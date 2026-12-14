@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>7. Complete Programming Bank (18 Solved Class-Design Programs) — Constructors (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 7. Complete Programming Bank (18 Solved Class-Design Programs) under Constructors for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-constructors-programs/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="7. Complete Programming Bank (18 Solved Class-Design Programs) — Constructors (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 7. Complete Programming Bank (18 Solved Class-Design Programs) under Constructors for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-constructors-programs/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="7. Complete Programming Bank (18 Solved Class-Design Programs) — Constructors (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 7. Complete Programming Bank (18 Solved Class-Design Programs) under Constructors for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"7. Complete Programming Bank (18 Solved Class-Design Programs)","description":"Study 7. Complete Programming Bank (18 Solved Class-Design Programs) under Constructors for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-constructors-programs/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"7. Complete Programming Bank (18 Solved Class-Design Programs)","item":"https://piandpixels.in/notes/class-10/c10-constructors-programs/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>Constructors</span>
+      </nav>
+      <article>
+        <h1>7. Complete Programming Bank (18 Solved Class-Design Programs) — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on Constructors: 7. Complete Programming Bank (18 Solved Class-Design Programs) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Program 1: Transport (Tariff Slabs + 18% GST)</h2>
+<p>Define a class Transport to calculate and print transportation charges based on weight with 18% GST added to the final amount. Write main() to invoke the methods.</p>
+<ul><li>Data Members: double weight (weight of items), double amount (final amount)</li><li>Transport(): default/no-arg constructor to initialize data members to 0.0</li><li>void input(): to accept weight from the user</li><li>void calculate(): to compute amount as per slab tariff below and add 18% GST</li><li>void display(): to print weight and final payable amount</li></ul>
+<table><thead><tr><th>Weight in KG</th><th>Rate Per 50 KGs</th></tr></thead><tbody><tr><td>Up to 300 kgs</td><td>Rs. 100</td></tr><tr><td>Next 450 kgs (301 to 750 kgs)</td><td>Rs. 150</td></tr><tr><td>More than 750 kgs</td><td>Rs. 200</td></tr></tbody></table>
+<section><article><h3>Show Complete Java Solution for Transport</h3><p>Note: First 300 kg = (300 / 50) * 100 = Rs. 600. Next 450 kg = (450 / 50) * 150 = Rs. 1350. Finally add 18% GST.</p></article></section></section>
+<section><h2>Program 2: DiceRoll (Math.random() + Parameterized Constructor)</h2>
+<p>Take two player names from the user and roll a dice 3 times for each player. The higher total scorer wins.</p>
+<ul><li>Data Members: String name1, name2; int score1, score2; String winner;</li><li>DiceRoll(String name1, String name2): parameterized constructor initializing names using this, and score1 = 0, score2 = 0</li><li>void roll(): rolls dice 3 times for each player using (int)(Math.random() * 6) + 1, accumulates scores, and stores the winner’s name (or &quot;Tie&quot;) in winner</li><li>void display(): prints scores and the winner’s name</li></ul>
+<aside><strong>How the Dice Formula Works:</strong> <p>Math.random() returns double x where 0.0 &lt;= x &lt; 1.0. Multiplying by 6 gives 0.0 &lt;= x &lt; 6.0. Adding 1 gives 1.0 &lt;= x &lt; 7.0. Casting to (int) yields an integer from 1 to 6 inclusive.</p></aside>
+<section><article><h3>Show Complete Java Solution for DiceRoll</h3><p>Uses this to resolve shadowing between constructor parameters and instance fields.</p></article></section></section>
+<section><h2>Program 3: UserData (Overloaded No-Arg &amp; Parameterized Constructors)</h2>
+<p>Design class UserData with overloaded constructors to store student profile details and print them using two separate objects in main().</p>
+<ul><li>Data Members: String name, schoolName; int age, roll, std; char section; (Note: &quot;class&quot; is a reserved keyword in Java, so we name the grade field std.)</li><li>UserData(): non-parameterized constructor initializing members with your own details</li><li>UserData(String n, String sclName, int a, int r, int c, char s): parameterized constructor</li><li>void display(): prints all user details</li></ul>
+<section><article><h3>Show Complete Java Solution for UserData</h3><p>Creates one object with the no-arg constructor and a second with the parameterized constructor.</p></article></section></section>
+<section><h2>Program 4: Bill (Telephone Bill with Fixed Rental &amp; Slabs)</h2>
+<p>Define a class Bill to calculate the monthly telephone bill of a consumer with a fixed monthly rental of Rs. 125.</p>
+<ul><li>Data Members: int bno (bill number), String name (consumer name), int call (calls consumed), double amt (bill amount)</li><li>Bill(): non-parameterized constructor to initialize data members with default values</li><li>Bill(int b, String n, int c): parameterized constructor to initialize bno, name, and call</li><li>void Calculate(): computes monthly bill using the slab table below + Rs. 125 fixed rental</li><li>void Display(): prints bill details</li></ul>
+<table><thead><tr><th>Calls Consumed</th><th>Rate per Call</th></tr></thead><tbody><tr><td>First 100 calls</td><td>Rs. 0.60 / call</td></tr><tr><td>Next 100 calls (101 to 200)</td><td>Rs. 0.80 / call</td></tr><tr><td>Next 100 calls (201 to 300)</td><td>Rs. 1.20 / call</td></tr><tr><td>Above 300 calls</td><td>Rs. 1.50 / call</td></tr></tbody></table>
+<section><article><h3>Show Complete Java Solution for Bill</h3><p>Fixed rental of Rs. 125 is added at the end of Calculate().</p></article></section></section>
+<section><h2>Programs 5 to 11: Core Number &amp; Geometry Classes (Worksheet Q1–Q7)</h2>
+<ul><li>Q5 (Rectangle): Instance members length, breadth (float). Rectangle() default init, Rectangle(float L, float B), float FindArea() returns length * breadth.</li><li>Q6 (FibSeries): private int first, second, third. FibSeries() stores 0 to first and 1 to second. void PrintSeries() prints Fibonacci series up to 30 terms using a while loop.</li><li>Q7 (Factorial): private int num, f. Factorial() assigns 1 to f. Factorial(int n) assigns num = n (and f = 1). int GetFactorial() calculates and returns factorial of num.</li><li>Q8 (Finder): int Start, Last. Finder(int S, int L) sets Start = S, Last = L. int checkPrime(int d) returns 1 if prime else -1. void printPrime() prints all primes in [Start, Last] by calling checkPrime().</li><li>Q9 (SUM): long num. SUM(long n) sets num = n. long FindSum() returns sum of all digits in num.</li><li>Q10 (Reverse): long num. Reverse(long n) sets num = n. long findReverse() returns reverse of num.</li><li>Q11 (Table): int num. Table(int v) sets num = v. void print() prints multiplication table of num from 1 to 10 (e.g., 4 x 1 = 4).</li></ul>
+<section><article><h3>Show Solution: Rectangle &amp; FibSeries (Q5 &amp; Q6)</h3><p>Notice how FibSeries uses a while loop counter starting at 3 after printing the first two terms.</p></article>
+<article><h3>Show Solution: Factorial &amp; Finder (Q7 &amp; Q8)</h3><p>In Factorial(int n), always initialize f = 1 as well; otherwise f stays 0 and the product becomes 0.</p></article>
+<article><h3>Show Solution: SUM, Reverse &amp; Table (Q9, Q10 &amp; Q11)</h3><p>Always copy num into a temporary variable temp before digit extraction so the original instance field num is preserved.</p></article></section></section>
+<section><h2>Programs 12 to 18: Applied OOP, Overloading &amp; Copy Constructor (Worksheet Q8–Q14)</h2>
+<ul><li>Q12 (Distance): int f1, f2, in1, in2. Distance(int f, int n1, int ff, int n2), showDistances(), sumOfDistances() converting every 12 inches to 1 foot (e.g., 10 ft 24 in + 5 ft 16 in = 18 ft 4 in).</li><li>Q13 (Account): long accountNumber, char typeOfAccount (&#39;S&#39; or &#39;C&#39;), int balance. Default constructor, deposit(int amt), withdraw(int amt) maintaining minimum balance Rs. 1000, and display().</li><li>Q14 (Compound): double p, r, t. Compound(double p, double r, double t), double FindInterest() using CI = p * Math.pow(1 + r / 100.0, t) - p, void printData().</li><li>Q15 (Product): long num. Product() default constructor, long productOfDigits() prints num and returns product of its digits.</li><li>Q16 (Student): String name; int roll_number, age, m1, m2, m3, maximum; double average. Parameterized constructor, accept(), compute() for max &amp; avg, and display().</li><li>Q17 (Data): int a, b, c. Overloaded Data(int x, int y) (sets c = 0) and Data(int x, int y, int z), plus show(). Create two objects in main() using both constructors.</li><li>Q18 (Information — Copy Constructor): int a, b; String s. Information(int a, int b, String s), copy constructor Information(Information ob), change() swaps a and b, show() prints members. Create ob1, copy into ob2, call ob2.change(), then call show() on both.</li></ul>
+<section><article><h3>Show Solution: Distance &amp; Account (Q12 &amp; Q13)</h3><p>In Distance, totalInches / 12 gives extra feet and totalInches % 12 gives remaining inches.</p></article>
+<article><h3>Show Solution: Compound, Product &amp; Student (Q14, Q15 &amp; Q16)</h3><p>Watch out for integer division in Compound Interest: always write r / 100.0 and use Math.pow().</p></article>
+<article><h3>Show Solution: Data (Overloading) &amp; Information (Copy Constructor) (Q17 &amp; Q18)</h3><p>Demonstrates both constructor overloading (2 vs 3 args) and independent object copying via a copy constructor.</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Constructors</h2>
+        <ul><li><a href="/notes/class-10/c10-constructors-intro-rules/">1. Introduction, Core Rules &amp; Access Specifiers</a></li><li><a href="/notes/class-10/c10-constructors-types/">2. Types of Constructors (Default, No-Arg, Parameterized, Copy)</a></li><li><a href="/notes/class-10/c10-constructors-this-chaining/">3. this Keyword, Variable Shadowing &amp; Constructor Chaining</a></li><li><a href="/notes/class-10/c10-constructors-overloading/">4. Constructor Overloading (Polymorphism in Constructors)</a></li><li><a href="/notes/class-10/c10-constructors-theory-mcqs/">5. Theory Q&amp;A &amp; Practice MCQs</a></li><li><a href="/notes/class-10/c10-constructors-output-errors/">6. Find Output &amp; Find Errors (Solved Snippets)</a></li><li><a href="/notes/class-10/c10-constructors-programs/">7. Complete Programming Bank (18 Solved Class-Design Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-constructors-programs/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

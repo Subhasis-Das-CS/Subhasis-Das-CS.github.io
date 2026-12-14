@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3. Reading Text Files (BufferedReader, FileReader, Scanner) &amp; the File Class — Basic I/O &amp; Data File Handling (Text &amp; Binary Files) (ISC Class 11) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 3. Reading Text Files (BufferedReader, FileReader, Scanner) &amp; the File Class under Basic I/O &amp; Data File Handling (Text &amp; Binary Files) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ISC Class 11, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-11/c11-io-text-read/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="3. Reading Text Files (BufferedReader, FileReader, Scanner) &amp; the File Class — Basic I/O &amp; Data File Handling (Text &amp; Binary Files) (ISC Class 11) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 3. Reading Text Files (BufferedReader, FileReader, Scanner) &amp; the File Class under Basic I/O &amp; Data File Handling (Text &amp; Binary Files) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-11/c11-io-text-read/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="3. Reading Text Files (BufferedReader, FileReader, Scanner) &amp; the File Class — Basic I/O &amp; Data File Handling (Text &amp; Binary Files) (ISC Class 11) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 3. Reading Text Files (BufferedReader, FileReader, Scanner) &amp; the File Class under Basic I/O &amp; Data File Handling (Text &amp; Binary Files) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"3. Reading Text Files (BufferedReader, FileReader, Scanner) & the File Class","description":"Study 3. Reading Text Files (BufferedReader, FileReader, Scanner) & the File Class under Basic I/O & Data File Handling (Text & Binary Files) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-11/c11-io-text-read/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"3. Reading Text Files (BufferedReader, FileReader, Scanner) & the File Class","item":"https://piandpixels.in/notes/class-11/c11-io-text-read/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-11/">Class 11 (ISC)</a> &rsaquo;
+        <span>Basic I/O &amp; Data File Handling (Text &amp; Binary Files)</span>
+      </nav>
+      <article>
+        <h1>3. Reading Text Files (BufferedReader, FileReader, Scanner) &amp; the File Class — Class 11 (ISC) | Pi &amp; Pixels</h1>
+        <p>Complete Class 11 (ISC) notes on Basic I/O &amp; Data File Handling (Text &amp; Binary Files): 3. Reading Text Files (BufferedReader, FileReader, Scanner) &amp; the File Class by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Three Ways to Read a Text File in Java</h2>
+<p>Just like writing, reading text files in ISC Java is typically done line-by-line with FileReader + BufferedReader, character-by-character with FileReader.read(), or token-by-token with Scanner(new File(...)).</p>
+<table><thead><tr><th>Approach</th><th>Reading Loop Pattern</th><th>EOF (End-of-File) Signal</th></tr></thead><tbody><tr><td>1. Line-by-Line (Most Common in ISC)</td><td>String line;
+while ((line = br.readLine()) != null) { ... }</td><td>br.readLine() returns null when no more lines remain.</td></tr><tr><td>2. Character-by-Character</td><td>int ch;
+while ((ch = fr.read()) != -1) { char c = (char) ch; ... }</td><td>fr.read() returns -1 (an int!) at End of File.</td></tr><tr><td>3. Scanner on File</td><td>Scanner fsc = new Scanner(new File(&quot;a.txt&quot;));
+while (fsc.hasNextLine()) { String s = fsc.nextLine(); }</td><td>fsc.hasNextLine() (or hasNext()) returns false at EOF.</td></tr></tbody></table>
+<aside><strong>Why FileReader.read() Returns int Instead of char!:</strong> <p>In Java, char is an unsigned 16-bit type (range 0 to 65,535), so it CANNOT hold -1! Therefore FileReader.read() returns an int (0..65535 for a valid character, or -1 for EOF). Always store the result in an int first, test != -1, and ONLY THEN cast to (char)!</p></aside></section>
+<section><h2>Worked Example: Reading Line-by-Line vs Character-by-Character</h2>
+<figure><figcaption>ReadTextDemo.java</figcaption><pre><code>import java.io.*;
+
+class ReadTextDemo {
+    public static void main(String[] args) throws IOException {
+        // Method 1: Line-by-Line using BufferedReader + FileReader
+        BufferedReader br = new BufferedReader(new FileReader(&quot;names.txt&quot;));
+        String line;
+        int lineNo = 1;
+        while ((line = br.readLine()) != null) {
+            System.out.println(lineNo + &quot;: &quot; + line);
+            lineNo++;
+        }
+        br.close();
+
+        // Method 2: Character-by-Character using FileReader.read()
+        FileReader fr = new FileReader(&quot;names.txt&quot;);
+        int code, vowels = 0;
+        while ((code = fr.read()) != -1) {
+            char ch = (char) code;
+            if (&quot;AEIOUaeiou&quot;.indexOf(ch) != -1) vowels++;
+        }
+        fr.close();
+        System.out.println(&quot;Total vowels in file = &quot; + vowels);
+    }
+}</code></pre></figure></section>
+<section><h2>Useful java.io.File Class Methods (Deleting &amp; Renaming for Record Updates)</h2>
+<p>The File class does NOT read or write content inside a file — instead, it represents a file/folder path on disk so you can check existence, inspect size, delete old files, or rename a temporary file after modifying/deleting records.</p>
+<table><thead><tr><th>Method (on File f = new File(&quot;data.txt&quot;))</th><th>Return Type</th><th>What It Does</th></tr></thead><tbody><tr><td>f.exists()</td><td>boolean</td><td>Returns true if the file or directory exists on disk.</td></tr><tr><td>f.length()</td><td>long</td><td>Returns the size of the file in bytes.</td></tr><tr><td>f.getName() / f.getAbsolutePath()</td><td>String</td><td>Returns the filename or full directory path.</td></tr><tr><td>f.delete()</td><td>boolean</td><td>Deletes the file permanently from disk (must close all open streams first!).</td></tr><tr><td>f.renameTo(File dest)</td><td>boolean</td><td>Renames/moves file f to dest (e.g., tempFile.renameTo(origFile)).</td></tr></tbody></table></section>
+      </article>
+      <aside>
+        <h2>More in Basic I/O &amp; Data File Handling (Text &amp; Binary Files)</h2>
+        <ul><li><a href="/notes/class-11/c11-io-streams-basics/">1. Streams, java.io Hierarchy, Console BufferedReader &amp; Text vs Binary Files</a></li><li><a href="/notes/class-11/c11-io-text-write/">2. Text Files: Writing, Appending, Flushing &amp; Closing (FileWriter, BufferedWriter, PrintWriter)</a></li><li><a href="/notes/class-11/c11-io-text-read/">3. Reading Text Files (BufferedReader, FileReader, Scanner) &amp; the File Class</a></li><li><a href="/notes/class-11/c11-io-binary-files/">4. Binary Files: DataOutputStream, DataInputStream &amp; EOFException Handling</a></li><li><a href="/notes/class-11/c11-io-text-programs/">5. Solved ISC Text File Programming Bank (4 Complete Board Programs)</a></li><li><a href="/notes/class-11/c11-io-binary-programs/">6. Solved ISC Binary File Programming Bank (4 Complete Board Programs)</a></li><li><a href="/notes/class-11/c11-io-practice-bank/">7. Complete Practice Bank (20 ISC MCQs, Theory Q&amp;A &amp; Find-the-Error Drills)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-11/c11-io-text-read/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>4. Advanced switch Patterns: Logical OR, Nested switch (AND) &amp; Class Exercises — Conditional Constructs (if-else, Ternary &amp; switch-case) (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 4. Advanced switch Patterns: Logical OR, Nested switch (AND) &amp; Class Exercises under Conditional Constructs (if-else, Ternary &amp; switch-case) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-cond-advanced-switch/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="4. Advanced switch Patterns: Logical OR, Nested switch (AND) &amp; Class Exercises — Conditional Constructs (if-else, Ternary &amp; switch-case) (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 4. Advanced switch Patterns: Logical OR, Nested switch (AND) &amp; Class Exercises under Conditional Constructs (if-else, Ternary &amp; switch-case) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-cond-advanced-switch/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="4. Advanced switch Patterns: Logical OR, Nested switch (AND) &amp; Class Exercises — Conditional Constructs (if-else, Ternary &amp; switch-case) (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 4. Advanced switch Patterns: Logical OR, Nested switch (AND) &amp; Class Exercises under Conditional Constructs (if-else, Ternary &amp; switch-case) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"4. Advanced switch Patterns: Logical OR, Nested switch (AND) & Class Exercises","description":"Study 4. Advanced switch Patterns: Logical OR, Nested switch (AND) & Class Exercises under Conditional Constructs (if-else, Ternary & switch-case) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-cond-advanced-switch/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"4. Advanced switch Patterns: Logical OR, Nested switch (AND) & Class Exercises","item":"https://piandpixels.in/notes/class-9/c9-cond-advanced-switch/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Conditional Constructs (if-else, Ternary &amp; switch-case)</span>
+      </nav>
+      <article>
+        <h1>4. Advanced switch Patterns: Logical OR, Nested switch (AND) &amp; Class Exercises — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Conditional Constructs (if-else, Ternary &amp; switch-case): 4. Advanced switch Patterns: Logical OR, Nested switch (AND) &amp; Class Exercises by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Pattern 1: Converting Logical OR (||) Using Intentional Fall-Through</h2>
+<p>When multiple values of the SAME variable should run identical code (e.g., if (a == 2 || a == 3)), you can stack case labels on top of each other without a break between them so fall-through works in your favour.</p>
+<figure><figcaption>Logical OR via Stacked Cases (From Class Notes)</figcaption><pre><code>// Original if-else:
+// if (a == 1) System.out.println(&quot;One&quot;);
+// else if (a == 2 || a == 3) System.out.println(&quot;Two or Three&quot;);
+// else System.out.println(&quot;None&quot;);
+
+switch (a) {
+    case 1:
+        System.out.println(&quot;One&quot;);
+        break;
+    case 2:
+    case 3:
+        System.out.println(&quot;Two or Three&quot;);
+        break;
+    default:
+        System.out.println(&quot;None&quot;);
+}</code></pre></figure></section>
+<section><h2>Pattern 2: Converting Logical AND (&amp;&amp;) Using Nested switch-case</h2>
+<p>Because a single switch statement can only test ONE expression at a time, testing two conditions combined with &amp;&amp; (such as a == 1 &amp;&amp; b == 2) requires placing a second switch inside the matching case of the outer switch!</p>
+<figure><figcaption>Logical AND via Nested switch-case (From Class Notes &amp; Test 1 SAQ 8)</figcaption><pre><code>// Example 1: if (a == 1 &amp;&amp; b == 2) println(&quot;Hello&quot;); else println(&quot;Bye&quot;);
+switch (a) {
+    case 1:
+        switch (b) {
+            case 2:
+                System.out.println(&quot;Hello&quot;);
+                break;
+            default:
+                System.out.println(&quot;Bye&quot;);
+        }
+        break;
+    default:
+        System.out.println(&quot;Bye&quot;);
+}
+
+// Example 2 (Test 1 SAQ 8): if ((a == 1 || a == 2) &amp;&amp; b == 3) println(&quot;Yo&quot;); else println(&quot;Nothing&quot;);
+switch (a) {
+    case 1:
+    case 2:
+        switch (b) {
+            case 3:
+                System.out.println(&quot;Yo&quot;);
+                break;
+            default:
+                System.out.println(&quot;Nothing&quot;);
+        }
+        break;
+    default:
+        System.out.println(&quot;Nothing&quot;);
+}</code></pre></figure></section>
+<section><h2>Pattern 3: Using Arithmetic Expressions (%, /) Inside switch(...)</h2>
+<p>You are not restricted to passing a plain variable to switch — you can pass ANY int expression such as n % 2 (for even/odd), n % 5 (for divisibility by 5), or n % 10 (for the last digit)!</p>
+<figure><figcaption>Even/Odd &amp; Last-Digit Checks Using switch-case</figcaption><pre><code>// 1. Check if n is Even or Odd using switch-case
+switch (n % 2) {
+    case 0:
+        System.out.println(&quot;Even&quot;);
+        break;
+    default:
+        System.out.println(&quot;Odd&quot;);
+}
+
+// 2. Check if n ends with 5 using switch-case
+switch (Math.abs(n) % 10) {
+    case 5:
+        System.out.println(&quot;Ends with 5&quot;);
+        break;
+    default:
+        System.out.println(&quot;Doesn&#39;t end with 5&quot;);
+}</code></pre></figure></section>
+<section><h2>All 5 Class Notes Exercises + Test 1 SAQ 9 (Solved Step-by-Step)</h2>
+<section><article><h3>Exercise 1: Check if a number n is a multiple of 5 or not using switch-case.</h3><p>Pass n % 5 into switch — if remainder is 0, n is a multiple of 5:</p></article>
+<article><h3>Exercise 2: Check if a number n ends with 5 AND is a multiple of 7 (or multiple of 3 &amp; ends with 1 — Test 1 SAQ 9) using nested switch-case.</h3><p>Outer switch checks last digit (n % 10); inner switch checks divisibility (n % 7 or n % 3). Notice BOTH defaults print the negative message!</p></article>
+<article><h3>Exercise 3: Check if a number n ends with 2, 3, or 5 using switch-case.</h3><p>Stack cases 2, 3, and 5 using intentional fall-through:</p></article>
+<article><h3>Exercise 4 (Tricky!): Convert to switch-case:
+if (a == 1) { k = 0; } else if (a == 2 || a == 3) { k = 1; } else if (a == 4 &amp;&amp; a == 5) { k = 2; } else { k = 100; }</h3><p>Sharp-eyed observation: The condition (a == 4 &amp;&amp; a == 5) can NEVER be true simultaneously because a single variable &quot;a&quot; cannot hold both 4 and 5 at the same time! So k = 2 is dead/unreachable code, and both 4 and 5 fall into default (k = 100):</p></article>
+<article><h3>Exercise 5 (From Snippets Class 9 Q5 — Two-Variable Conversion!): Convert to switch-case:
+if (x == 3) { System.out.println(&quot;React&quot;); } else if (y == 4) { System.out.println(&quot;Express&quot;); } else { System.out.println(&quot;Solidity&quot;); }</h3><p>Because the else-if checks a SECOND variable y ONLY when x != 3, place the second switch(y) inside the default block of switch(x)!</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Conditional Constructs (if-else, Ternary &amp; switch-case)</h2>
+        <ul><li><a href="/notes/class-9/c9-cond-if-else-ladder/">1. Decision Making: if, if-else, if-else if-else Ladder &amp; Nested if</a></li><li><a href="/notes/class-9/c9-cond-ternary/">2. Ternary Operator (? :), Chained/Nested Ternary &amp; Conversions</a></li><li><a href="/notes/class-9/c9-cond-switch-fallthrough/">3. The switch-case Statement, Allowed Data Types, break &amp; Fall-Through</a></li><li><a href="/notes/class-9/c9-cond-advanced-switch/">4. Advanced switch Patterns: Logical OR, Nested switch (AND) &amp; Class Exercises</a></li><li><a href="/notes/class-9/c9-cond-mcqs-theory/">5. Complete MCQ Bank &amp; Theory Q&amp;A (20 Questions)</a></li><li><a href="/notes/class-9/c9-cond-output-drills/">6. Solved Output, Conversion &amp; Error Drills (12 Exam Snippets)</a></li><li><a href="/notes/class-9/c9-cond-programming-bank/">7. Complete Programming Bank (12 Solved Tariff, Classification &amp; Menu Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-cond-advanced-switch/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic — Operators, Input (Scanner), Math Library &amp; Errors (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic under Operators, Input (Scanner), Math Library &amp; Errors for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-op-conditions-modular/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic — Operators, Input (Scanner), Math Library &amp; Errors (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic under Operators, Input (Scanner), Math Library &amp; Errors for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-op-conditions-modular/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic — Operators, Input (Scanner), Math Library &amp; Errors (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic under Operators, Input (Scanner), Math Library &amp; Errors for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"2. Writing Conditions, Divisibility Checks & Basic Modular Arithmetic","description":"Study 2. Writing Conditions, Divisibility Checks & Basic Modular Arithmetic under Operators, Input (Scanner), Math Library & Errors for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-op-conditions-modular/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"2. Writing Conditions, Divisibility Checks & Basic Modular Arithmetic","item":"https://piandpixels.in/notes/class-9/c9-op-conditions-modular/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Operators, Input (Scanner), Math Library &amp; Errors</span>
+      </nav>
+      <article>
+        <h1>2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Operators, Input (Scanner), Math Library &amp; Errors: 2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Relational Conditions (Single Checks)</h2>
+<p>Conditions are boolean expressions that evaluate to either true or false. They are built using relational, logical, and arithmetic operators and are used inside if-else statements, ternary expressions, and loops.</p>
+<table><thead><tr><th>English Statement</th><th>Java Condition</th></tr></thead><tbody><tr><td>A is greater than B / greater than 5</td><td>A &gt; B   |   A &gt; 5</td></tr><tr><td>A is smaller than B / less than 1</td><td>A &lt; B   |   B &lt; 1</td></tr><tr><td>A and B are equal / C equals 2</td><td>A == B   |   C == 2</td></tr><tr><td>A and B are unequal / k is not equal to 3</td><td>A != B   |   k != 3</td></tr><tr><td>n is greater than or equal to 10</td><td>n &gt;= 10</td></tr><tr><td>p is smaller than or equal to k</td><td>p &lt;= k</td></tr><tr><td>Sum of a and b equals 10</td><td>a + b == 10</td></tr></tbody></table></section>
+<section><h2>Compound Conditions (Using Logical Operators &amp;&amp;, ||, !)</h2>
+<table><thead><tr><th>Requirement</th><th>Java Condition</th></tr></thead><tbody><tr><td>N is between 10 and 20 (excluding 10 and 20)</td><td>N &gt; 10 &amp;&amp; N &lt; 20</td></tr><tr><td>N is between 10 and 20 (including 10 and 20)</td><td>N &gt;= 10 &amp;&amp; N &lt;= 20</td></tr><tr><td>N is exactly 10 or 20</td><td>N == 10 || N == 20</td></tr><tr><td>N is neither 10 nor 20</td><td>N != 10 &amp;&amp; N != 20</td></tr><tr><td>N is anything EXCEPT between 10 and 20 (inclusive)</td><td>!(N &gt;= 10 &amp;&amp; N &lt;= 20)   OR   N &lt; 10 || N &gt; 20</td></tr></tbody></table>
+<aside><strong>De Morgan’s Law Trap!:</strong> <p>Never write &quot;N &lt; 10 &amp;&amp; N &gt; 20&quot; for outside the range 10..20 — no number can be smaller than 10 AND greater than 20 at the same time! Negating (N &gt;= 10 &amp;&amp; N &lt;= 20) flips &amp;&amp; into ||, giving &quot;N &lt; 10 || N &gt; 20&quot;.</p></aside></section>
+<section><h2>Divisibility, Multiples &amp; Last-Digit Checks (Using %)</h2>
+<p>A number A is divisible by B (equivalently, A is a multiple of B) if dividing A by B leaves remainder 0: A % B == 0.</p>
+<p>To extract the last digit of any positive integer N, divide by 10 and take the remainder: int last = N % 10; (e.g., 12 % 10 = 2, 100 % 10 = 0, 123 % 10 = 3).</p>
+<table><thead><tr><th>Check / Operation</th><th>Java Expression</th></tr></thead><tbody><tr><td>A is divisible by 2 (Even check)</td><td>A % 2 == 0</td></tr><tr><td>A is NOT divisible by 2 (Odd check)</td><td>A % 2 != 0</td></tr><tr><td>N is divisible by 5  /  multiple of 3</td><td>N % 5 == 0   |   N % 3 == 0</td></tr><tr><td>N is divisible by i  /  A is divisible by B</td><td>N % i == 0   |   A % B == 0</td></tr><tr><td>N ends with 5  /  ends with 7  /  ends with P</td><td>N % 10 == 5   |   N % 10 == 7   |   N % 10 == P</td></tr><tr><td>N is a multiple of 3 AND ends with 1</td><td>N % 3 == 0 &amp;&amp; N % 10 == 1</td></tr></tbody></table></section>
+<section><h2>Basic Modular Arithmetic Formulas (Extracting &amp; Removing k Digits)</h2>
+<p>For any positive integer n having c total digits:</p>
+<table><thead><tr><th>Goal</th><th>Formula</th><th>Example (n = 54321, c = 5)</th></tr></thead><tbody><tr><td>Get last k digits of n</td><td>n % (int) Math.pow(10, k)</td><td>Last 2 digits: 54321 % 100 = 21</td></tr><tr><td>Remove last k digits of n</td><td>n / (int) Math.pow(10, k)</td><td>Remove last 2 digits: 54321 / 100 = 543</td></tr><tr><td>Get first k digits of n</td><td>n / (int) Math.pow(10, c - k)</td><td>First 2 digits: 54321 / 1000 = 54</td></tr><tr><td>Get middle digit of a 5-digit number</td><td>(n / 100) % 10</td><td>(54321 / 100) % 10 = 543 % 10 = 3</td></tr></tbody></table></section>
+<section><h2>Intro to the Ternary Operator (?:)</h2>
+<figure><figcaption>Ternary Syntax &amp; Examples</figcaption><pre><code>// Syntax: variable = (condition) ? valueIfTrue : valueIfFalse;
+
+double k = (5 &lt; 4) ? 1 : 0;          // 5 &lt; 4 is false -&gt; k = 0.0
+double m = (5 &gt; 4) ? 1 : 0;          // 5 &gt; 4 is true  -&gt; m = 1.0
+String s = (7 &gt; 2) ? &quot;HI&quot; : &quot;Hello&quot;; // 7 &gt; 2 is true  -&gt; s = &quot;HI&quot;
+int p    = (2 == 4) ? 5 : 25;        // 2 == 4 is false -&gt; p = 25
+
+// Converting simple if-else to ternary:
+// if (a &gt; b) p = 1; else p = 2;
+int res = (a &gt; b) ? 1 : 2;
+
+// Chained ternary — Greatest of 3 numbers (with logical &amp;&amp;):
+int max1 = (a &gt; b &amp;&amp; a &gt; c) ? a : (b &gt; c) ? b : c;
+
+// Nested ternary — Greatest of 3 numbers WITHOUT logical operators (Test 1 SAQ 14):
+int max2 = (a &gt; b) ? ((a &gt; c) ? a : c) : ((b &gt; c) ? b : c);</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Operators, Input (Scanner), Math Library &amp; Errors</h2>
+        <ul><li><a href="/notes/class-9/c9-op-types-precedence/">1. Operators in Java: Arithmetic, Relational, Logical, Unary &amp; Precedence</a></li><li><a href="/notes/class-9/c9-op-conditions-modular/">2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic</a></li><li><a href="/notes/class-9/c9-input-scanner-comments/">3. Input Using Scanner Class &amp; Comments in Java</a></li><li><a href="/notes/class-9/c9-math-library/">4. Math Library Functions, Constants &amp; Math.random() Range Formula</a></li><li><a href="/notes/class-9/c9-errors-types-drills/">5. Types of Errors in Java (Compilation, Runtime &amp; Logical — 16 Solved Drills)</a></li><li><a href="/notes/class-9/c9-op-math-snippets/">6. Solved Output &amp; Expression Drills (Arithmetic, Math &amp; Test 1 SAQs)</a></li><li><a href="/notes/class-9/c9-op-input-math-practice/">7. Practice MCQs &amp; Solved Scanner / Math Programs</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-op-conditions-modular/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>4. String ↔ Primitive Conversions (parseXxx, valueOf, toString) &amp; Exceptions — Library Classes (Wrapper Classes) (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 4. String ↔ Primitive Conversions (parseXxx, valueOf, toString) &amp; Exceptions under Library Classes (Wrapper Classes) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-library-conversions-exceptions/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="4. String ↔ Primitive Conversions (parseXxx, valueOf, toString) &amp; Exceptions — Library Classes (Wrapper Classes) (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 4. String ↔ Primitive Conversions (parseXxx, valueOf, toString) &amp; Exceptions under Library Classes (Wrapper Classes) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-library-conversions-exceptions/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="4. String ↔ Primitive Conversions (parseXxx, valueOf, toString) &amp; Exceptions — Library Classes (Wrapper Classes) (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 4. String ↔ Primitive Conversions (parseXxx, valueOf, toString) &amp; Exceptions under Library Classes (Wrapper Classes) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"4. String ↔ Primitive Conversions (parseXxx, valueOf, toString) & Exceptions","description":"Study 4. String ↔ Primitive Conversions (parseXxx, valueOf, toString) & Exceptions under Library Classes (Wrapper Classes) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-library-conversions-exceptions/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"4. String ↔ Primitive Conversions (parseXxx, valueOf, toString) & Exceptions","item":"https://piandpixels.in/notes/class-10/c10-library-conversions-exceptions/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>Library Classes (Wrapper Classes)</span>
+      </nav>
+      <article>
+        <h1>4. String ↔ Primitive Conversions (parseXxx, valueOf, toString) &amp; Exceptions — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on Library Classes (Wrapper Classes): 4. String ↔ Primitive Conversions (parseXxx, valueOf, toString) &amp; Exceptions by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>1. Converting Strings to Primitive Types — parseDataType()</h2>
+<p>Numeric Wrapper classes provide static parseXxx(String s) methods to convert numeric text (like &quot;10&quot; or &quot;15.06&quot;) directly into primitive numbers so you can perform arithmetic on them.</p>
+<figure><figcaption>Syntax &amp; Examples: WrapperClass.parseDataType(String)</figcaption><pre><code>// Syntax: data_type var = WrapperClass.parseDataType(String);
+
+byte b    = Byte.parseByte(&quot;120&quot;);
+short sh  = Short.parseShort(&quot;3200&quot;);
+int a     = Integer.parseInt(&quot;10&quot;);
+long l    = Long.parseLong(&quot;9876543210&quot;);
+float f   = Float.parseFloat(&quot;10.5&quot;);
+double d  = Double.parseDouble(&quot;15.06&quot;);
+boolean ok = Boolean.parseBoolean(&quot;true&quot;); // true (any other text gives false)
+
+// Using a String variable
+String s = &quot;20&quot;;
+int x = Integer.parseInt(s);      // 20
+float y = Float.parseFloat(s);    // 20.0f
+System.out.println(x + y);        // 40.0</code></pre></figure></section>
+<section><h2>2. Alternative: WrapperClass.valueOf(String)</h2>
+<p>The static valueOf(String s) method also converts a String into a numeric value, except it returns a Wrapper Class OBJECT instead of a primitive type. Because of Java’s auto-unboxing, you can still store the returned object directly into a primitive variable (e.g., int n = Integer.valueOf(&quot;10&quot;);).</p>
+<figure><figcaption>Using valueOf() With Wrapper &amp; Primitive Variables</figcaption><pre><code>Integer a = Integer.valueOf(&quot;10&quot;);     // Returns Integer object
+Float f   = Float.valueOf(&quot;10.5&quot;);     // Returns Float object
+Double d  = Double.valueOf(&quot;20.3&quot;);    // Returns Double object
+Long l    = Long.valueOf(&quot;50000&quot;);     // Returns Long object
+
+// Also works with primitives via automatic unboxing:
+int x = Integer.valueOf(&quot;45&quot;);         // Integer(45) auto-unboxed to int 45
+System.out.println(a + x);             // 55</code></pre></figure></section>
+<section><h2>Difference Between parseDataType() and valueOf() (Important Board Comparison)</h2>
+<table><thead><tr><th>Criteria</th><th>parseDataType(String)</th><th>valueOf(String)</th></tr></thead><tbody><tr><td>Return Type</td><td>Returns a PRIMITIVE data type.</td><td>Returns a WRAPPER CLASS OBJECT.</td></tr><tr><td>Return Examples</td><td>int, long, float, double</td><td>Integer, Long, Float, Double</td></tr><tr><td>Primary Usage</td><td>Directly obtain a primitive value from a String.</td><td>Obtain a wrapper object from a String (can also unbox to primitive).</td></tr><tr><td>Example</td><td>int x = Integer.parseInt(&quot;10&quot;);</td><td>Integer x = Integer.valueOf(&quot;10&quot;);</td></tr><tr><td>Performance</td><td>Slightly faster (no object creation/unboxing overhead).</td><td>Creates or reuses a cached Wrapper object.</td></tr></tbody></table></section>
+<section><h2>3. Converting Primitives to Strings — toString() vs String.valueOf()</h2>
+<p>To convert numbers, characters, or booleans into a String (for example, to count digits using .length() or reverse a number as text), Java offers two standard library approaches:</p>
+<figure><figcaption>Converting Primitives into Strings</figcaption><pre><code>// Method 1: WrapperClass.toString(primitive)
+String s1 = Integer.toString(10);      // &quot;10&quot;
+String s2 = Double.toString(13.12);    // &quot;13.12&quot;
+String s3 = Float.toString(12.3f);     // &quot;12.3&quot; (note &#39;f&#39; suffix for float literal!)
+String s4 = Long.toString(50L);        // &quot;50&quot;
+String s5 = Character.toString(&#39;A&#39;);   // &quot;A&quot;
+
+// Method 2: String.valueOf(anyPrimitive) — works uniformly for ALL types!
+int n = 123;
+double d = 45.67;
+long k = 50L;
+boolean flag = true;
+
+String t1 = String.valueOf(n);         // &quot;123&quot;
+String t2 = String.valueOf(d);         // &quot;45.67&quot;
+String t3 = String.valueOf(k);         // &quot;50&quot;
+String t4 = String.valueOf(flag);      // &quot;true&quot;
+
+System.out.println(t1 + t2);           // &quot;12345.67&quot; (String concatenation!)</code></pre></figure></section>
+<section><h2>4. Runtime Errors During Parsing (NumberFormatException &amp; NullPointerException)</h2>
+<p>If a String passed to parseXxx() or valueOf() does not represent a valid number of that target type, Java compiles fine — but crashes at RUNTIME with NumberFormatException (or NullPointerException for null in Double/Float).</p>
+<table><thead><tr><th>Code Example</th><th>Method Used</th><th>Runtime Error Type</th><th>Why It Fails</th></tr></thead><tbody><tr><td>Integer.parseInt(&quot;abc&quot;);</td><td>parseInt()</td><td>NumberFormatException</td><td>&quot;abc&quot; contains non-numeric letters.</td></tr><tr><td>Integer.parseInt(&quot;123A&quot;);</td><td>parseInt()</td><td>NumberFormatException</td><td>Trailing alphabetic character &#39;A&#39;.</td></tr><tr><td>Integer.parseInt(&quot;10.5&quot;);</td><td>parseInt()</td><td>NumberFormatException</td><td>Decimal point is invalid for an integer.</td></tr><tr><td>Integer.parseInt(&quot;&quot;);</td><td>parseInt()</td><td>NumberFormatException</td><td>Empty string has no digits.</td></tr><tr><td>Integer.parseInt(&quot; 10 &quot;);</td><td>parseInt()</td><td>NumberFormatException</td><td>Leading/trailing spaces are not allowed (call .trim() first!).</td></tr><tr><td>Integer.parseInt(null);</td><td>parseInt()</td><td>NumberFormatException</td><td>Cannot parse null string (Note: Double.parseDouble(null) throws NullPointerException).</td></tr><tr><td>Float.parseFloat(&quot;12.3abc&quot;);</td><td>parseFloat()</td><td>NumberFormatException</td><td>Trailing non-numeric characters &quot;abc&quot;.</td></tr></tbody></table>
+<aside><strong>Valid Edge Cases That DO NOT Throw Errors:</strong> <p>Leading signs ARE allowed: Integer.parseInt(&quot;-42&quot;) → -42, Integer.parseInt(&quot;+15&quot;) → 15, and Double.parseDouble(&quot;10&quot;) → 10.0 all work cleanly!</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Library Classes (Wrapper Classes)</h2>
+        <ul><li><a href="/notes/class-10/c10-library-packages-composite/">1. Java Library Classes, Packages &amp; Primitive vs Composite Types</a></li><li><a href="/notes/class-10/c10-library-wrapper-autoboxing/">2. Wrapper Classes, Boxing, Autoboxing &amp; Unboxing</a></li><li><a href="/notes/class-10/c10-library-character-methods/">3. Character Class Methods, Special Characters &amp; ASCII Codes</a></li><li><a href="/notes/class-10/c10-library-conversions-exceptions/">4. String ↔ Primitive Conversions (parseXxx, valueOf, toString) &amp; Exceptions</a></li><li><a href="/notes/class-10/c10-library-theory-mcqs/">5. Theory Q&amp;A &amp; Complete MCQ Bank (20 Board-Style Questions)</a></li><li><a href="/notes/class-10/c10-library-output-errors/">6. Find Output &amp; Find Errors (18 Solved Snippets)</a></li><li><a href="/notes/class-10/c10-library-programs/">7. Complete Programming Bank (8 Solved Board-Style Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-library-conversions-exceptions/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

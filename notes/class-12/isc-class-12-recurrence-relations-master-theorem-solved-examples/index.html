@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recurrence Relations &amp; Master Theorem Solved Examples | ISC &amp; CS Prep</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Master the 3 cases of the Master Theorem (plus extended log case) and solve 10 classic divide-and-conquer recurrence relations including unequal splits like T(n/3) + T(2n/3) + n." />
+    <meta name="keywords" content="Master Theorem cases, Solve recurrence relations, T(n/3) + T(2n/3) + n, Divide and conquer complexity, ISC Class 12 Computer Science, Time Complexity Big O notation, Summations and Integrals time complexity, Master Theorem recurrence relations, Infix to Postfix conversion stack Java, Postfix expression evaluation ISC, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-recurrence-relations-master-theorem-solved-examples/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Recurrence Relations &amp; Master Theorem Solved Examples | ISC &amp; CS Prep" />
+    <meta property="og:description" content="Master the 3 cases of the Master Theorem (plus extended log case) and solve 10 classic divide-and-conquer recurrence relations including unequal splits like T(n/3) + T(2n/3) + n." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-recurrence-relations-master-theorem-solved-examples/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Recurrence Relations &amp; Master Theorem Solved Examples | ISC &amp; CS Prep" />
+    <meta name="twitter:description" content="Master the 3 cases of the Master Theorem (plus extended log case) and solve 10 classic divide-and-conquer recurrence relations including unequal splits like T(n/3) + T(2n/3) + n." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Solving Recursive Time Complexity: Master Theorem & Recursion Tree Method","description":"Master the 3 cases of the Master Theorem (plus extended log case) and solve 10 classic divide-and-conquer recurrence relations including unequal splits like T(n/3) + T(2n/3) + n.","url":"https://piandpixels.in/notes/class-12/isc-class-12-recurrence-relations-master-theorem-solved-examples/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"4. Recurrence Relations, Recursion Trees & The Master Theorem (10 Solved Problems)","item":"https://piandpixels.in/notes/class-12/isc-class-12-recurrence-relations-master-theorem-solved-examples/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Computational Complexity (Big-O, Summations &amp; Integrals) &amp; Polish Expressions</span>
+      </nav>
+      <article>
+        <h1>Solving Recursive Time Complexity: Master Theorem &amp; Recursion Tree Method</h1>
+        <p>Master the 3 cases of the Master Theorem (plus extended log case) and solve 10 classic divide-and-conquer recurrence relations including unequal splits like T(n/3) + T(2n/3) + n.</p>
+        <section><h2>1. The Master Theorem for Divide-and-Conquer Recurrences</h2>
+<p>For recursive algorithms that split a problem of size $n$ into $a \ge 1$ subproblems each of size $n/b$ ($b &gt; 1$) with non-recursive combine cost $f(n)$, compare $f(n)$ directly against the critical polynomial (leaf work) $n^{\log_b a}$:</p></section>
+<section><h2>2. All 9 Unique Recurrences From Your Drive Sheet Solved Step-by-Step</h2>
+<section><article><h3>Master Theorem Set (R1 – R6):
+1) $T(n) = 2T(n/2) + n$
+2) $T(n) = 4T(n/2) + n^2$
+3) $T(n) = 3T(n/4) + n \log n$
+4) $T(n) = 5T(n/5) + \log n$
+5) $T(n) = 2T(n/4) + \sqrt{n}$
+6) $T(n) = T(n/2) + n^2$</h3><p>Compare $f(n)$ against $n^{\log_b a}$ in each case:</p></article>
+<article><h3>Advanced / Unequal-Split Recurrences (R7 – R9 — Recursion Tree &amp; Master Case 3):
+7) $T(n) = T(n/3) + T(2n/3) + n$
+8) $T(n) = T(n/2) + T(n/4) + T(n/8) + n$
+9) $T(n) = 3T(n/4) + \dfrac{n^2}{\log n}$</h3><p>Unequal splits like R7 and R8 cannot use the standard Master Theorem — analyze level-by-level sums on the Recursion Tree!</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Computational Complexity (Big-O, Summations &amp; Integrals) &amp; Polish Expressions</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-asymptotic-notations-big-o-omega-theta-space-complexity/">1. Asymptotic Analysis Deep-Dive (O, Ω, Θ), Limit Test, Cases &amp; Space Complexity</a></li><li><a href="/notes/class-12/isc-class-12-time-complexity-summations-harmonic-series-integral-bounds/">2. Mathematical Toolkit: Summations, Harmonic Series &amp; Integral Bounds (Calculus Method)</a></li><li><a href="/notes/class-12/isc-class-12-20-loop-time-complexity-questions-solved/">3. Complete Loop Analysis Drill: All 20 Drive Worksheet Loops Solved Step-by-Step</a></li><li><a href="/notes/class-12/isc-class-12-recurrence-relations-master-theorem-solved-examples/">4. Recurrence Relations, Recursion Trees &amp; The Master Theorem (10 Solved Problems)</a></li><li><a href="/notes/class-12/isc-class-12-infix-prefix-postfix-conversion-stack-algorithm/">5. Infix, Prefix &amp; Postfix Notations: Precedence, Associativity &amp; Conversions</a></li><li><a href="/notes/class-12/isc-class-12-postfix-prefix-evaluation-java-stack-program/">6. Evaluating Postfix &amp; Prefix Expressions + Complete Java Implementation</a></li><li><a href="/notes/class-12/isc-class-12-complexity-infix-postfix-pyqs-mcqs/">7. Complete Practice Bank (ISC Board PYQs Solved + 20 Board-Style MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-recurrence-relations-master-theorem-solved-examples/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

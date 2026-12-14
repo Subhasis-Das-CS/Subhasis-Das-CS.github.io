@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2. Jump Statements: break, continue &amp; return — Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 2. Jump Statements: break, continue &amp; return under Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-iter-jump-statements/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="2. Jump Statements: break, continue &amp; return — Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 2. Jump Statements: break, continue &amp; return under Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-iter-jump-statements/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="2. Jump Statements: break, continue &amp; return — Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 2. Jump Statements: break, continue &amp; return under Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"2. Jump Statements: break, continue & return","description":"Study 2. Jump Statements: break, continue & return under Iterative Constructs (Loops, Sequences, Series & Special Numbers) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-iter-jump-statements/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"2. Jump Statements: break, continue & return","item":"https://piandpixels.in/notes/class-9/c9-iter-jump-statements/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers)</span>
+      </nav>
+      <article>
+        <h1>2. Jump Statements: break, continue &amp; return — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers): 2. Jump Statements: break, continue &amp; return by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Three Jump Statements in Java</h2>
+<p>Jump statements alter the normal top-to-bottom sequential flow of loops and methods by transferring program control immediately to another point.</p>
+<table><thead><tr><th>Jump Statement</th><th>What It Does</th><th>Where Used</th></tr></thead><tbody><tr><td>break</td><td>Immediately terminates the innermost enclosing loop (or switch) and moves control to the first statement AFTER that loop.</td><td>for, while, do-while, switch</td></tr><tr><td>continue</td><td>Skips all remaining statements below it in the CURRENT iteration and jumps immediately to the NEXT iteration (update in for; condition in while/do-while).</td><td>for, while, do-while ONLY (NOT switch)</td></tr><tr><td>return</td><td>Immediately exits the ENTIRE enclosing method (and optionally sends a value back to the caller).</td><td>Any method</td></tr></tbody></table></section>
+<section><h2>Side-by-Side Comparison: break vs continue</h2>
+<figure><figcaption>BreakVsContinue.java (From Class Notes)</figcaption><pre><code>// 1. Using break -&gt; terminates loop completely when i == 5
+for (int i = 1; i &lt;= 10; i++) {
+    if (i == 5) break;
+    System.out.print(i + &quot; &quot;);
+}
+// Output: 1 2 3 4
+
+System.out.println();
+
+// 2. Using continue -&gt; skips printing ONLY for i == 5, then continues 6..10
+for (int i = 1; i &lt;= 10; i++) {
+    if (i == 5) continue;
+    System.out.print(i + &quot; &quot;);
+}
+// Output: 1 2 3 4 6 7 8 9 10</code></pre></figure>
+<aside><strong>Infinite Loop Danger: continue Inside while / do-while!:</strong> <p>In a for loop, &quot;continue&quot; still runs the header update (i++). In a while or do-while loop, &quot;continue&quot; jumps straight back to the condition — so if you put i++ AFTER continue (at the bottom of the loop), i never updates and the loop runs FOREVER! Always increment i BEFORE calling continue inside while / do-while.</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers)</h2>
+        <ul><li><a href="/notes/class-9/c9-iter-fundamentals/">1. Loop Fundamentals: Entry vs Exit Controlled, Syntax, Iterations &amp; Traps</a></li><li><a href="/notes/class-9/c9-iter-jump-statements/">2. Jump Statements: break, continue &amp; return</a></li><li><a href="/notes/class-9/c9-iter-sequences-series/">3. Sequences, Series (Fibonacci, Pell, Factorials) &amp; 20 State-Tracking Series</a></li><li><a href="/notes/class-9/c9-iter-special-numbers/">4. Factors, Primes, Digit Extraction &amp; All 13 Classic Special Numbers</a></li><li><a href="/notes/class-9/c9-iter-mcqs-theory/">5. Complete MCQ Bank &amp; Theory Q&amp;A (From Class 9 Loop Exams)</a></li><li><a href="/notes/class-9/c9-iter-snippets-level1/">6. Solved Loop Snippets — Level 1 (24 Core for, while &amp; do-while Drills)</a></li><li><a href="/notes/class-9/c9-iter-snippets-level2/">7. Solved Loop Snippets — Level 2 (37 Hard Drills + Final Boss)</a></li><li><a href="/notes/class-9/c9-iter-programming-bank/">8. Complete Programming Bank (All 9 Solved Class 9 Loop Exam Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-iter-jump-statements/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

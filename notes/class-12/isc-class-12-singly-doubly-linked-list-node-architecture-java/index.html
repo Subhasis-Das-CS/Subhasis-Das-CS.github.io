@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Singly vs Doubly Linked List &amp; Arrays vs Linked Lists | ISC Class 12 CS</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Understand Java self-referential Node classes, Singly vs Doubly Linked Lists with SVG diagrams, pointer-rewiring rules, and Arrays vs Linked Lists comparison." />
+    <meta name="keywords" content="Self referential class Node Java, Singly vs Doubly Linked List, Array vs Linked List ISC, ISC Class 12 Computer Science, Singly Linked List Java ISC, Doubly Linked List Palindrome Java, LinkedStack LinkedQueue ISC, Binary Tree Preorder Inorder Postorder, Construct Binary Tree from traversals, Binary Tree height max nodes formulas, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-singly-doubly-linked-list-node-architecture-java/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Singly vs Doubly Linked List &amp; Arrays vs Linked Lists | ISC Class 12 CS" />
+    <meta property="og:description" content="Understand Java self-referential Node classes, Singly vs Doubly Linked Lists with SVG diagrams, pointer-rewiring rules, and Arrays vs Linked Lists comparison." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-singly-doubly-linked-list-node-architecture-java/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Singly vs Doubly Linked List &amp; Arrays vs Linked Lists | ISC Class 12 CS" />
+    <meta name="twitter:description" content="Understand Java self-referential Node classes, Singly vs Doubly Linked Lists with SVG diagrams, pointer-rewiring rules, and Arrays vs Linked Lists comparison." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Singly & Doubly Linked Lists: Self-Referential Node Classes & Pointer Mechanics","description":"Understand Java self-referential Node classes, Singly vs Doubly Linked Lists with SVG diagrams, pointer-rewiring rules, and Arrays vs Linked Lists comparison.","url":"https://piandpixels.in/notes/class-12/isc-class-12-singly-doubly-linked-list-node-architecture-java/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"1. Singly & Doubly Linked Lists: Node Architecture, Pointer Rewiring & Arrays vs Lists","item":"https://piandpixels.in/notes/class-12/isc-class-12-singly-doubly-linked-list-node-architecture-java/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Linked Lists &amp; Binary Trees (Traversals, Reconstruction &amp; BST)</span>
+      </nav>
+      <article>
+        <h1>Singly &amp; Doubly Linked Lists: Self-Referential Node Classes &amp; Pointer Mechanics</h1>
+        <p>Understand Java self-referential Node classes, Singly vs Doubly Linked Lists with SVG diagrams, pointer-rewiring rules, and Arrays vs Linked Lists comparison.</p>
+        <section><h2>What Is a Linked List? (Self-Referential Dynamic Data Structure)</h2>
+<p>A Linked List is a dynamic linear data structure consisting of a chain of objects called Nodes scattered across Heap memory. Each Node stores two things: its data payload and one or more reference variables (links/pointers) storing the memory address of neighboring Nodes.</p>
+<p>In Java, a Linked List Node is implemented using a Self-Referential Class — a class that contains an instance variable of its OWN class type (e.g., Node link; or Node next;). The first node is accessed via a reference named start (or head), and the last node always terminates with null.</p>
+<figure><figcaption>Standard ISC Node Classes (Singly vs Doubly Linked List)</figcaption><pre><code>// 1. Singly Linked List Node (Self-Referential Class)
+class Node {
+    int data;
+    Node next;   // sometimes named &#39;link&#39; in ISC papers
+
+    Node(int d) {
+        data = d;
+        next = null;
+    }
+}
+
+// 2. Doubly Linked List Node
+class DNode {
+    int data;
+    DNode left;  // reference to previous node (prev)
+    DNode right; // reference to next node (next)
+
+    DNode(int d) {
+        data = d;
+        left = null;
+        right = null;
+    }
+}</code></pre></figure></section>
+<section><h2>Arrays vs Linked Lists (High-Frequency ISC Theory Question)</h2>
+<table><thead><tr><th>Feature</th><th>Array (Static Contiguous)</th><th>Linked List (Dynamic Non-Contiguous)</th></tr></thead><tbody><tr><td>Memory Allocation</td><td>Contiguous memory block allocated at creation; fixed capacity.</td><td>Non-contiguous Heap nodes allocated dynamically on demand via new.</td></tr><tr><td>Random Access (k-th element)</td><td>$O(1)$ direct index lookup arr[k].</td><td>$O(n)$ sequential traversal starting from start/head.</td></tr><tr><td>Insert / Delete at Front</td><td>$O(n)$ (must shift all remaining elements).</td><td>$O(1)$ (just rewire 1–2 references — zero shifting!).</td></tr><tr><td>Memory Overhead</td><td>No extra pointer memory; may waste unused allocated slots.</td><td>Extra memory per node for next (and prev) reference(s); zero unused slots.</td></tr><tr><td>Overflow Risk</td><td>Can overflow when capacity limit is reached.</td><td>No fixed upper cap (grows until Heap memory is exhausted).</td></tr></tbody></table>
+<aside><strong>Golden Rule of Linked List Coding: Never Lose the Head Pointer!:</strong> <p>1) When traversing a list, ALWAYS copy start into a temporary pointer (Node ptr = start; while (ptr != null) { ... ptr = ptr.next; }) — NEVER advance start itself during traversal or you permanently destroy the list!
+2) When inserting a new node at the front, ALWAYS set newNode.next = start FIRST, and ONLY THEN update start = newNode!</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Linked Lists &amp; Binary Trees (Traversals, Reconstruction &amp; BST)</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-singly-doubly-linked-list-node-architecture-java/">1. Singly &amp; Doubly Linked Lists: Node Architecture, Pointer Rewiring &amp; Arrays vs Lists</a></li><li><a href="/notes/class-12/isc-class-12-linked-list-traversal-methods-count-sum-max-search-java/">2. Master ISC Section C Pattern: All 15 Linked List Traversal Methods Solved</a></li><li><a href="/notes/class-12/isc-class-12-linked-stack-linked-queue-doubly-circular-linked-list-java/">3. Dynamic Linked Classes: LinkedStack, LinkedQueue, Delete Key, Circular &amp; Doubly Linked Lists</a></li><li><a href="/notes/class-12/isc-class-12-binary-tree-terminology-height-depth-formulas/">4. Binary Trees: Complete Terminology, 4 Tree Types &amp; Mathematical Formulas</a></li><li><a href="/notes/class-12/isc-class-12-binary-tree-traversals-reconstruction-bst-java/">5. Tree Traversals (Preorder, Inorder, Postorder), Tree Reconstruction &amp; BST Operations</a></li><li><a href="/notes/class-12/isc-class-12-linked-list-binary-tree-pyqs-mcqs/">6. Complete Practice Bank (ISC Board Tree PYQs Solved + 20 Linked List &amp; Tree MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-singly-doubly-linked-list-node-architecture-java/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1. Syntax, Memory Allocation, Variables &amp; Variable Shadowing — User-Defined Methods (Functions) (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 1. Syntax, Memory Allocation, Variables &amp; Variable Shadowing under User-Defined Methods (Functions) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-functions-memory-variables/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="1. Syntax, Memory Allocation, Variables &amp; Variable Shadowing — User-Defined Methods (Functions) (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 1. Syntax, Memory Allocation, Variables &amp; Variable Shadowing under User-Defined Methods (Functions) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-functions-memory-variables/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="1. Syntax, Memory Allocation, Variables &amp; Variable Shadowing — User-Defined Methods (Functions) (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 1. Syntax, Memory Allocation, Variables &amp; Variable Shadowing under User-Defined Methods (Functions) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"1. Syntax, Memory Allocation, Variables & Variable Shadowing","description":"Study 1. Syntax, Memory Allocation, Variables & Variable Shadowing under User-Defined Methods (Functions) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-functions-memory-variables/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"1. Syntax, Memory Allocation, Variables & Variable Shadowing","item":"https://piandpixels.in/notes/class-10/c10-functions-memory-variables/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>User-Defined Methods (Functions)</span>
+      </nav>
+      <article>
+        <h1>1. Syntax, Memory Allocation, Variables &amp; Variable Shadowing — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on User-Defined Methods (Functions): 1. Syntax, Memory Allocation, Variables &amp; Variable Shadowing by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>What is a Function (Method) in Java?</h2>
+<p>A method (or function) is a named block of code inside a class that performs a specific task. In Java, the term &quot;method&quot; is used because every function must belong to a class.</p>
+<p>Every class has two core aspects: State (represented by data members / instance variables) and Behaviour (represented by member methods that operate on and can modify the object’s state).</p>
+<ul><li>Data Members: All variables declared at the class level (both static and non-static).</li><li>Member Functions: All functions declared at the class level (both static and non-static).</li><li>Function Header (Prototype): Includes access specifier (optional), static/non-static, return type, function name, and parameter list.</li><li>Function Body: The executable code enclosed within curly braces { }.</li></ul>
+<figure><figcaption>General Method Syntax (Header + Body)</figcaption><pre><code>// Function Header / Prototype
+access_specifier [static] return_type function_name(parameter_list) {
+    // Function Body (statements enclosed inside curly braces { })
+}
+
+// Example:
+public int add(int a, int b) {
+    int sum = a + b;
+    return sum;
+}</code></pre></figure></section>
+<section><h2>Access Specifiers (Optional in Function Header)</h2>
+<table><thead><tr><th>Access Specifier</th><th>Visibility &amp; Access Scope</th></tr></thead><tbody><tr><td>public</td><td>Accessible from any class in any package.</td></tr><tr><td>protected</td><td>Accessible within its own class, same package, and subclasses (even in other packages).</td></tr><tr><td>default (no keyword)</td><td>Automatically applied when no specifier is written; accessible only within the same package.</td></tr><tr><td>private</td><td>Accessible ONLY within its own class.</td></tr></tbody></table></section>
+<section><h2>Three Types of Variables &amp; Memory Allocation</h2>
+<ul><li>Instantiation: The process of creating an object of a class using the syntax ClassName obj = new Constructor(...);.</li><li>The &quot;new&quot; keyword dynamically allocates memory for the new object in Heap Memory and returns its memory reference.</li><li>Reference Variable: In Apple obj = new Apple();, remember that obj is NOT the object itself — it is a reference variable that stores the address/reference of the object created in Heap Memory.</li></ul>
+<table><thead><tr><th>Variable Type</th><th>Where Declared</th><th>Memory Location</th><th>Copies Created</th></tr></thead><tbody><tr><td>Instance Variable</td><td>Class level (WITHOUT static)</td><td>Heap Memory (inside each object)</td><td>One separate copy per object (N objects = N copies).</td></tr><tr><td>Class (Static) Variable</td><td>Class level (WITH static)</td><td>Class Memory / MetaSpace</td><td>Only ONE single copy shared by the entire class and all objects.</td></tr><tr><td>Local Variable</td><td>Inside a method, constructor, or block</td><td>Stack Memory (during method call)</td><td>Created when method runs, destroyed when it exits; no default value.</td></tr></tbody></table></section>
+<section><h2>Heap Memory vs Class Memory (MetaSpace) — Worked Example</h2>
+<figure><figcaption>Apple.java — Static vs Non-Static Members in Memory</figcaption><pre><code>class Apple {
+    int a, b, c;           // Instance variables (belong to each object in Heap)
+    static int x, y, z;    // Class variables (belong to the class in MetaSpace)
+
+    // Non-static method: can access BOTH non-static (a,b,c) &amp; static (x,y,z) directly
+    void sum() {
+        int s1 = a + b + c;
+        int s2 = x + y + z;
+        System.out.println(s1 + &quot; &quot; + s2);
+    }
+
+    // Static method: can access ONLY static members (x,y,z) directly
+    static void product() {
+        int p1 = x * y * z;
+        System.out.println(p1);
+    }
+
+    public static void main(String[] args) {
+        x = 5; y = 2; z = 10;
+        product(); // Output: 100
+
+        Apple ob1 = new Apple();
+        ob1.a = 2; ob1.b = 3; ob1.c = 4;
+
+        Apple ob2 = new Apple();
+        ob2.a = 20; ob2.b = 30; ob2.c = 40;
+
+        Apple ob3 = new Apple();
+        ob3.a = 200; ob3.b = 300; ob3.c = 400;
+
+        ob1.sum(); // Output: 9 17
+        ob2.sum(); // Output: 90 17
+        ob3.sum(); // Output: 900 17
+    }
+}</code></pre></figure></section>
+<section><h2>Visual Memory Map (MetaSpace vs Heap)</h2>
+<figure><figcaption>How JVM Stores Static vs Non-Static Members</figcaption><pre><code>+-------------------------+      +------------------------------------+
+| Class Memory / MetaSpace|      |            Heap Memory             |
++-------------------------+      +------------------------------------+
+|  x = 5, y = 2, z = 10   |      | ob1 ---&gt; [ a=2,   b=3,   c=4   ]   |
+|  product()              |      | ob2 ---&gt; [ a=20,  b=30,  c=40  ]   |
+|  main()                 |      | ob3 ---&gt; [ a=200, b=300, c=400 ]   |
++-------------------------+      +------------------------------------+
+  (1 shared copy for all)         (3 objects = 3 distinct copies of a,b,c)</code></pre></figure></section>
+<section><h2>Calling &amp; Accessing Rules (Must-Know for Exams)</h2>
+<ol><li>Non-static to Non-static: A non-static method can directly access non-static variables and call other non-static methods of the same class (no new object required — both share the same &quot;this&quot; context).</li><li>Anywhere to Static: Static members can be accessed directly from BOTH static and non-static methods.</li><li>Static to Non-static: A static method (such as main()) CANNOT directly access instance variables or non-static methods. You MUST create/use an object reference (e.g., ob1.sum()).</li></ol>
+<aside><strong>Bad Practice Alert:</strong> <p>Java allows accessing static variables via an object (e.g., ob1.x), but it is considered bad practice and misleading because x is shared by the entire class. Always access static members directly inside the class or via ClassName.variableName.</p></aside></section>
+<section><h2>Variable Shadowing (Local vs Class-Level Variables)</h2>
+<p>Variable shadowing occurs when a local variable (or parameter) declared inside a method has the exact same name as a class-level variable (instance or static). Inside that method, the local variable takes precedence and hides the class-level variable.</p>
+<ul><li>Use this.variableName to access a shadowed instance (non-static) variable.</li><li>Use ClassName.variableName to access a shadowed static (class) variable.</li></ul>
+<figure><figcaption>Resolving Variable Shadowing (Class Apple)</figcaption><pre><code>class Apple {
+    int x = 10;         // Instance variable
+    static int y = 10;  // Class (static) variable
+
+    void display() {
+        int x = 20; // Local variable shadows instance variable x
+        int y = 20; // Local variable shadows static variable y
+
+        System.out.println(x);        // 20 (local)
+        System.out.println(y);        // 20 (local)
+        System.out.println(this.x);   // 10 (instance variable)
+        System.out.println(Apple.y);  // 10 (class/static variable)
+    }
+
+    public static void main(String[] args) {
+        Apple ob = new Apple();
+        ob.display();
+    }
+}</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in User-Defined Methods (Functions)</h2>
+        <ul><li><a href="/notes/class-10/c10-functions-memory-variables/">1. Syntax, Memory Allocation, Variables &amp; Variable Shadowing</a></li><li><a href="/notes/class-10/c10-functions-return-types/">2. Return Types, void, Type Promotion, Nested Calls &amp; Recursion</a></li><li><a href="/notes/class-10/c10-functions-parameters-call-pure/">3. Formal vs Actual Parameters, Call by Value/Reference &amp; Pure/Impure</a></li><li><a href="/notes/class-10/c10-functions-overloading-signature/">4. Method Prototype, Method Signature &amp; Function Overloading</a></li><li><a href="/notes/class-10/c10-functions-theory-mcqs/">5. Theory Q&amp;A, Fill-in-the-Blanks &amp; 20 Practice MCQs</a></li><li><a href="/notes/class-10/c10-functions-output-errors/">6. Find Output, Prototypes &amp; Find Errors (Solved Snippets)</a></li><li><a href="/notes/class-10/c10-functions-programming-bank/">7. Complete Programming Bank (Class Design, Overloading &amp; Exam Programs)</a></li><li><a href="/notes/class-10/c10-functions-advanced-challenges/">8. Advanced Function Challenges (8 High-Order Problems)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-functions-memory-variables/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

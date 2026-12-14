@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1. Java Library Classes, Packages &amp; Primitive vs Composite Types — Library Classes (Wrapper Classes) (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 1. Java Library Classes, Packages &amp; Primitive vs Composite Types under Library Classes (Wrapper Classes) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-library-packages-composite/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="1. Java Library Classes, Packages &amp; Primitive vs Composite Types — Library Classes (Wrapper Classes) (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 1. Java Library Classes, Packages &amp; Primitive vs Composite Types under Library Classes (Wrapper Classes) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-library-packages-composite/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="1. Java Library Classes, Packages &amp; Primitive vs Composite Types — Library Classes (Wrapper Classes) (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 1. Java Library Classes, Packages &amp; Primitive vs Composite Types under Library Classes (Wrapper Classes) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"1. Java Library Classes, Packages & Primitive vs Composite Types","description":"Study 1. Java Library Classes, Packages & Primitive vs Composite Types under Library Classes (Wrapper Classes) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-library-packages-composite/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"1. Java Library Classes, Packages & Primitive vs Composite Types","item":"https://piandpixels.in/notes/class-10/c10-library-packages-composite/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>Library Classes (Wrapper Classes)</span>
+      </nav>
+      <article>
+        <h1>1. Java Library Classes, Packages &amp; Primitive vs Composite Types — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on Library Classes (Wrapper Classes): 1. Java Library Classes, Packages &amp; Primitive vs Composite Types by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>What are Java Library Classes?</h2>
+<p>Library classes are predefined, ready-made classes built into the Java API (Application Programming Interface). Instead of writing low-level code from scratch for math formulas, text manipulation, keyboard input, or file handling, Java provides tested library classes grouped logically into packages.</p>
+<p>A package is a named folder/collection of related classes and interfaces (such as java.lang, java.util, and java.io).</p>
+<ul><li>Default Package Rule: The java.lang package is imported automatically into every Java program. You never need to write &quot;import java.lang.*;&quot; to use String, Math, System, or Wrapper classes.</li><li>Explicit Import: Classes outside java.lang (such as Scanner in java.util) must be imported using the import keyword.</li><li>Single-Class Import: import java.util.Scanner; imports only the Scanner class.</li><li>Wildcard Import: import java.util.*; imports all classes inside the java.util package.</li></ul></section>
+<section><h2>Commonly Used Java Packages &amp; Library Classes</h2>
+<table><thead><tr><th>Package</th><th>Key Library Classes</th><th>Primary Purpose</th></tr></thead><tbody><tr><td>java.lang (Default)</td><td>Object, String, Math, System, Integer, Double, Character, Boolean, Byte, Short, Long, Float</td><td>Core language features, strings, math methods, I/O console, and all 8 Wrapper classes (auto-imported).</td></tr><tr><td>java.util</td><td>Scanner, Random, ArrayList, HashMap, HashSet, Collections</td><td>User keyboard input, random numbers, utility classes, and dynamic data structures.</td></tr><tr><td>java.io</td><td>File, FileReader, FileWriter, BufferedReader, InputStream, OutputStream</td><td>Reading/writing files and byte/character stream I/O.</td></tr><tr><td>java.net</td><td>Socket, ServerSocket, URL, HttpURLConnection</td><td>Networking and internet communication over TCP/IP.</td></tr><tr><td>java.time</td><td>LocalDate, LocalTime, LocalDateTime</td><td>Modern date and time handling.</td></tr></tbody></table></section>
+<section><h2>Class as a Composite (User-Defined) Data Type</h2>
+<p>Every class in Java — whether a predefined Library Class like String / Integer or a user-defined class like Student — acts as a Composite (Non-Primitive / Reference) Data Type. It bundles multiple variables (state) and methods (behaviour) together into a single custom type.</p>
+<figure><figcaption>Declaring Primitive vs Composite Variables</figcaption><pre><code>// Primitive data types store values directly
+int age = 15;
+char grade = &#39;A&#39;;
+double marks = 98.5;
+
+// Composite (Class / Reference) data types store object references
+String name = &quot;Subhasis&quot;;
+Integer score = 100;               // Wrapper class object
+int[] arr = {10, 20, 30};          // Array (composite type)
+Student s1 = new Student();        // User-defined class type</code></pre></figure></section>
+<section><h2>Primitive vs Composite (Class) Data Types (High-Frequency ICSE Question)</h2>
+<table><thead><tr><th>Basis of Difference</th><th>Primitive Data Types</th><th>Composite (Non-Primitive / Class) Types</th></tr></thead><tbody><tr><td>Definition</td><td>Built-in fundamental types provided directly by Java.</td><td>Constructed from primitive types or other classes (classes, arrays, interfaces).</td></tr><tr><td>Examples</td><td>byte, short, int, long, float, double, char, boolean (8 types).</td><td>String, Wrapper classes (Integer, Character), Scanner, Arrays, user-defined classes.</td></tr><tr><td>Memory Size</td><td>Fixed size (e.g., int = 4 bytes, char = 2 bytes, double = 8 bytes).</td><td>Variable size — depends on the number and types of member variables inside the class.</td></tr><tr><td>Default Value (Instance)</td><td>0, 0.0, &#39;\u0000&#39;, or false.</td><td>null (for all object and array references).</td></tr><tr><td>Parameter Passing</td><td>Passed by Value (a copy of the value is sent).</td><td>Passed by Reference (the memory reference to the object is sent).</td></tr><tr><td>Methods Attached</td><td>Cannot call methods directly on a primitive (e.g., x.toString() is invalid).</td><td>Can invoke built-in or user-defined methods via the dot (.) operator.</td></tr></tbody></table></section>
+      </article>
+      <aside>
+        <h2>More in Library Classes (Wrapper Classes)</h2>
+        <ul><li><a href="/notes/class-10/c10-library-packages-composite/">1. Java Library Classes, Packages &amp; Primitive vs Composite Types</a></li><li><a href="/notes/class-10/c10-library-wrapper-autoboxing/">2. Wrapper Classes, Boxing, Autoboxing &amp; Unboxing</a></li><li><a href="/notes/class-10/c10-library-character-methods/">3. Character Class Methods, Special Characters &amp; ASCII Codes</a></li><li><a href="/notes/class-10/c10-library-conversions-exceptions/">4. String ↔ Primitive Conversions (parseXxx, valueOf, toString) &amp; Exceptions</a></li><li><a href="/notes/class-10/c10-library-theory-mcqs/">5. Theory Q&amp;A &amp; Complete MCQ Bank (20 Board-Style Questions)</a></li><li><a href="/notes/class-10/c10-library-output-errors/">6. Find Output &amp; Find Errors (18 Solved Snippets)</a></li><li><a href="/notes/class-10/c10-library-programs/">7. Complete Programming Bank (8 Solved Board-Style Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-library-packages-composite/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

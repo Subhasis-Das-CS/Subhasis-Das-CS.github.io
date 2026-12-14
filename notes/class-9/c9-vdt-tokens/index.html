@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3. Tokens in Java: Keywords, Identifiers, Literals, Separators &amp; Punctuators — Values, Data Types &amp; Tokens (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 3. Tokens in Java: Keywords, Identifiers, Literals, Separators &amp; Punctuators under Values, Data Types &amp; Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-vdt-tokens/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="3. Tokens in Java: Keywords, Identifiers, Literals, Separators &amp; Punctuators — Values, Data Types &amp; Tokens (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 3. Tokens in Java: Keywords, Identifiers, Literals, Separators &amp; Punctuators under Values, Data Types &amp; Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-vdt-tokens/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="3. Tokens in Java: Keywords, Identifiers, Literals, Separators &amp; Punctuators — Values, Data Types &amp; Tokens (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 3. Tokens in Java: Keywords, Identifiers, Literals, Separators &amp; Punctuators under Values, Data Types &amp; Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"3. Tokens in Java: Keywords, Identifiers, Literals, Separators & Punctuators","description":"Study 3. Tokens in Java: Keywords, Identifiers, Literals, Separators & Punctuators under Values, Data Types & Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-vdt-tokens/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"3. Tokens in Java: Keywords, Identifiers, Literals, Separators & Punctuators","item":"https://piandpixels.in/notes/class-9/c9-vdt-tokens/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Values, Data Types &amp; Tokens</span>
+      </nav>
+      <article>
+        <h1>3. Tokens in Java: Keywords, Identifiers, Literals, Separators &amp; Punctuators — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Values, Data Types &amp; Tokens: 3. Tokens in Java: Keywords, Identifiers, Literals, Separators &amp; Punctuators by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>What are Tokens?</h2>
+<p>A Token is the smallest individual meaningful unit in a Java program. Every statement you write is broken down by the Java compiler into tokens.</p>
+<ol><li>Keywords (Reserved Words)</li><li>Identifiers (Names of variables, classes, methods)</li><li>Literals (Constants / Fixed data values)</li><li>Operators (+, -, *, /, %, =, ==, &amp;&amp;, etc.)</li><li>Separators (comma ,  |  parentheses ()  |  curly braces {}  |  square brackets []  |  semicolon ;)</li><li>Punctuators (terminator ;  |  member/dot operator .  |  ternary operator ?)</li></ol></section>
+<section><h2>1. Keywords (Reserved Words)</h2>
+<p>Keywords are predefined reserved words that carry a fixed, special meaning to the Java compiler. They are always written in lowercase and CANNOT be used as variable names, class names, or method names.</p>
+<ul><li>Common Java Keywords: abstract, assert, boolean, break, byte, case, catch, char, class, const, continue, default, do, double, else, enum, extends, final, finally, float, for, goto, if, implements, import, instanceof, int, interface, long, native, new, package, private, protected, public, return, short, static, strictfp, super, switch, synchronized, this, throw, throws, transient, try, void, volatile, while.</li><li>Reserved But NOT Used (High-Frequency MCQ!): &quot;goto&quot; and &quot;const&quot; are reserved keywords in Java even though they have no functionality — you still cannot use them as variable names!</li><li>Symbolic Constants (final): To declare a constant whose value cannot be changed later, Java uses the &quot;final&quot; keyword (NOT const) — e.g., final double PI = 3.14159;.</li></ul></section>
+<section><h2>2. Identifiers &amp; Variable Naming Rules</h2>
+<p>Identifiers are the user-defined names given to variables, classes, methods, arrays, and objects (for example, &quot;a&quot; in int a = 10; or &quot;Apple&quot; in class Apple).</p>
+<ol><li>Allowed Characters: Can contain letters (A–Z, a–z), digits (0–9), underscore (_), and dollar sign ($). The ONLY two special characters permitted are _ and $.</li><li>Starting Character: Must start with a letter, underscore (_), or dollar sign ($). It CANNOT start with a digit (e.g., 2ndValue is INVALID).</li><li>No Keywords: Cannot be a Java reserved keyword (e.g., class, int, public, goto are INVALID).</li><li>No Spaces: Must NOT contain blank spaces (e.g., my var is INVALID; use my_var or myVar).</li><li>Case-Sensitive: Uppercase and lowercase letters are distinct (myVar, myvar, and MYVAR are three different identifiers).</li></ol>
+<table><thead><tr><th>Identifier</th><th>Valid or Invalid?</th><th>Reason</th></tr></thead><tbody><tr><td>$salary, _count, totalMarks2</td><td>VALID</td><td>Starts with $, _, or letter; contains only permitted characters.</td></tr><tr><td>2ndValue</td><td>INVALID</td><td>Starts with a digit (2).</td></tr><tr><td>my var</td><td>INVALID</td><td>Contains a blank space.</td></tr><tr><td>class, int, goto</td><td>INVALID</td><td>Java reserved keywords.</td></tr><tr><td>roll-no, price#1</td><td>INVALID</td><td>Contains disallowed special characters (- and #).</td></tr></tbody></table></section>
+<section><h2>3. Literals (Constant Values) &amp; Literal Suffixes</h2>
+<ul><li>f or F (Float Suffix): Required for float literals (e.g., float f = 15.5f;) because decimal numbers are double by default.</li><li>d or D (Double Suffix): Optional (e.g., 15.5d or 15.5D) because decimals are already double by default.</li><li>l or L (Long Suffix): Marks an integer literal as long (e.g., 15L, 9876543210L) because integers default to int. Uppercase L is strongly preferred over lowercase l because l looks almost identical to the digit 1.</li></ul>
+<table><thead><tr><th>Literal Type</th><th>Format / Rule</th><th>Valid Examples</th><th>Common Invalid Trap</th></tr></thead><tbody><tr><td>Integer Literal</td><td>Whole numbers (positive, negative, or zero); int by default.</td><td>10, 20, -50, 0, 15L</td><td>10,000 (commas not allowed)</td></tr><tr><td>Floating-Point (Real) Literal</td><td>Numbers with a decimal point; double by default.</td><td>12.5, -50.5, 0.0, .7, 1.2f, 4.5d</td><td>12.5.3 (two decimal points)</td></tr><tr><td>Character Literal</td><td>ONE single character enclosed in SINGLE quotes (&#39; &#39;).</td><td>&#39;A&#39;, &#39;B&#39;, &#39;#&#39;, &#39;*&#39;, &#39;5&#39;, &#39;\n&#39;</td><td>&#39;-2&#39; (two characters!) or &quot;A&quot; (double quotes)</td></tr><tr><td>String Literal</td><td>Zero or more characters enclosed in DOUBLE quotes (&quot; &quot;).</td><td>&quot;Hello&quot;, &quot;Yo&quot;, &quot;I am Iron Man&quot;, &quot;&quot;</td><td>&#39;Hello&#39; (single quotes)</td></tr><tr><td>Boolean Literal</td><td>ONLY lowercase true or false (no quotes!).</td><td>true, false</td><td>&#39;true&#39;, &quot;true&quot;, True (all INVALID as boolean!)</td></tr><tr><td>Null Literal</td><td>Represents absence of an object reference.</td><td>null</td><td>&quot;null&quot; (that is a String, not null)</td></tr></tbody></table></section>
+<section><h2>4. Separators vs Punctuators (Including the Member Operator .)</h2>
+<table><thead><tr><th>Category</th><th>Symbols</th><th>Purpose in Java</th></tr></thead><tbody><tr><td>Separators</td><td>,   ( )   { }   [ ]   ;</td><td>Separate list items (,), enclose method params/conditions (), group code blocks {}, index arrays [], separate statements (;).</td></tr><tr><td>Punctuators</td><td>;   .   ?</td><td>Terminator (;) ends statements; Member / Dot operator (.) accesses members/methods of a class or object (e.g., obj.show(), System.out.println(), Math.sqrt()); Ternary (?) forms conditional expressions.</td></tr></tbody></table></section>
+      </article>
+      <aside>
+        <h2>More in Values, Data Types &amp; Tokens</h2>
+        <ul><li><a href="/notes/class-9/c9-vdt-charset-encoding/">1. Character Set, Delimiters, ASCII, Extended ASCII &amp; Unicode</a></li><li><a href="/notes/class-9/c9-vdt-escape-sequences/">2. Escape Sequences (All 9 Non-Graphic Characters &amp; Output Tracing)</a></li><li><a href="/notes/class-9/c9-vdt-tokens/">3. Tokens in Java: Keywords, Identifiers, Literals, Separators &amp; Punctuators</a></li><li><a href="/notes/class-9/c9-vdt-datatypes-packages/">4. Data Types Hierarchy, Sizes, Ranges, Default Values &amp; Java Packages</a></li><li><a href="/notes/class-9/c9-vdt-variables-expressions/">5. Variable Declaration, Initialization, Pure/Impure Expressions &amp; Statements</a></li><li><a href="/notes/class-9/c9-vdt-type-conversion/">6. Type Conversion (Implicit &amp; Explicit), Type Promotion &amp; char Arithmetic</a></li><li><a href="/notes/class-9/c9-vdt-practice-bank/">7. Complete Practice Bank (25 MCQs, 10 T/F, 10 Blanks, Outputs &amp; 25 SAQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-vdt-tokens/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

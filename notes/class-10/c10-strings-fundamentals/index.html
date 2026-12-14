@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1. Fundamentals, 4 Declaration Ways, Immutability &amp; Exceptions — String Handling (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 1. Fundamentals, 4 Declaration Ways, Immutability &amp; Exceptions under String Handling for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-strings-fundamentals/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="1. Fundamentals, 4 Declaration Ways, Immutability &amp; Exceptions — String Handling (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 1. Fundamentals, 4 Declaration Ways, Immutability &amp; Exceptions under String Handling for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-strings-fundamentals/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="1. Fundamentals, 4 Declaration Ways, Immutability &amp; Exceptions — String Handling (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 1. Fundamentals, 4 Declaration Ways, Immutability &amp; Exceptions under String Handling for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"1. Fundamentals, 4 Declaration Ways, Immutability & Exceptions","description":"Study 1. Fundamentals, 4 Declaration Ways, Immutability & Exceptions under String Handling for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-strings-fundamentals/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"1. Fundamentals, 4 Declaration Ways, Immutability & Exceptions","item":"https://piandpixels.in/notes/class-10/c10-strings-fundamentals/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>String Handling</span>
+      </nav>
+      <article>
+        <h1>1. Fundamentals, 4 Declaration Ways, Immutability &amp; Exceptions — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on String Handling: 1. Fundamentals, 4 Declaration Ways, Immutability &amp; Exceptions by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>What is a String in Java?</h2>
+<p>In Java, a String is a sequence of characters enclosed inside double quotes (&quot; &quot;). Unlike C, a String in Java is NOT a primitive data type — it is a predefined Class in the java.lang package (imported automatically by default).</p>
+<p>Every String variable holds a reference to a String object in Heap Memory (or the String Constant Pool). Just like arrays, String characters are zero-indexed: for a String of length n, valid indices run from 0 to n - 1.</p>
+<figure><figcaption>Zero-Based Indexing of &quot;COMPUTER&quot; (length = 8)</figcaption><pre><code>Character :  C   O   M   P   U   T   E   R
+Index     :  0   1   2   3   4   5   6   7
+First index = 0  |  Last index = s.length() - 1 = 7</code></pre></figure></section>
+<section><h2>4 Ways to Declare &amp; Create a String (ICSE Syllabus)</h2>
+<figure><figcaption>StringDeclaration.java</figcaption><pre><code>// Way 1: String Literal (stored in String Constant Pool — most common)
+String s1 = &quot;COMPUTER&quot;;
+
+// Way 2: Using the new keyword (creates a new object in Heap Memory)
+String s2 = new String(&quot;COMPUTER&quot;);
+
+// Way 3: From a character array using String constructor
+char ch1[] = {&#39;C&#39;, &#39;O&#39;, &#39;M&#39;, &#39;P&#39;, &#39;U&#39;, &#39;T&#39;, &#39;E&#39;, &#39;R&#39;};
+String s3 = new String(ch1);
+
+// Way 4: From a character array using String.valueOf()
+char ch2[] = {&#39;C&#39;, &#39;O&#39;, &#39;M&#39;, &#39;P&#39;, &#39;U&#39;, &#39;T&#39;, &#39;E&#39;, &#39;R&#39;};
+String s4 = String.valueOf(ch2);</code></pre></figure>
+<aside><strong>Note on StringBuilder &amp; StringBuffer:</strong> <p>Java also has mutable classes StringBuilder and StringBuffer, which are outside the ICSE Class 10 syllabus. Stick to java.lang.String methods in board exams.</p></aside></section>
+<section><h2>Immutability of Strings (High-Frequency Board Concept)</h2>
+<p>Strings in Java are IMMUTABLE — once a String object is created, its character sequence can NEVER be modified in place.</p>
+<p>Every String-returning method (like toUpperCase(), trim(), replace(), concat(), substring()) leaves the original String untouched and returns a brand-new modified String object. If you do not store the returned String back into a variable, the change is lost!</p>
+<figure><figcaption>Classic Immutability Trap (Asked Repeatedly in MCQs)</figcaption><pre><code>String s = &quot;computer&quot;;
+s.toUpperCase();              // Creates &quot;COMPUTER&quot;, but discards it!
+System.out.println(s);        // Prints: computer (UNCHANGED!)
+
+String ns = s.toUpperCase();  // Captures the newly returned String
+System.out.println(ns);       // Prints: COMPUTER
+System.out.println(s);        // Still prints: computer</code></pre></figure></section>
+<section><h2>Key Distinctions &amp; Runtime Exceptions</h2>
+<table><thead><tr><th>Comparison / Error</th><th>Exact Rule &amp; Exam Note</th></tr></thead><tbody><tr><td>length  vs  length()</td><td>arr.length is a field/property giving array size; s.length() is a method returning number of characters in a String.</td></tr><tr><td>==  vs  .equals()</td><td>== compares memory references (addresses), NOT text content! Always use s1.equals(s2) or s1.equalsIgnoreCase(s2) to compare String contents.</td></tr><tr><td>isEmpty()  vs  isBlank()</td><td>&quot;&quot;.isEmpty() → true, &quot; &quot;.isEmpty() → false (length is 1). &quot;&quot;.isBlank() → true AND &quot; &quot;.isBlank() → true (ignores whitespace).</td></tr><tr><td>StringIndexOutOfBoundsException</td><td>Runtime Error thrown when accessing an index &lt; 0 or &gt;= s.length() — e.g., s.charAt(-1), s.charAt(s.length()), or s.substring(5, 2).</td></tr><tr><td>NullPointerException</td><td>Runtime Error thrown when invoking any method (e.g., str.length()) on a String reference that holds null.</td></tr></tbody></table>
+<aside><strong>Last Index Trap: s.charAt(s.length()):</strong> <p>There is NO character at index s.length()! For &quot;COMPUTER&quot; (length 8), valid indices are 0 to 7. Calling s.charAt(8) or s.charAt(-1) compiles cleanly but crashes at runtime with StringIndexOutOfBoundsException.</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in String Handling</h2>
+        <ul><li><a href="/notes/class-10/c10-strings-fundamentals/">1. Fundamentals, 4 Declaration Ways, Immutability &amp; Exceptions</a></li><li><a href="/notes/class-10/c10-strings-methods-reference/">2. Complete String Methods Reference (All 22 Methods by Return Type)</a></li><li><a href="/notes/class-10/c10-strings-core-algorithms/">3. Core String Algorithms (Word Extraction, Palindrome, Piglatin, Cipher &amp; Patterns)</a></li><li><a href="/notes/class-10/c10-strings-mcqs-theory/">4. Theory Q&amp;A &amp; Complete MCQ Bank (25 Board-Style Questions)</a></li><li><a href="/notes/class-10/c10-strings-snippets-level1/">5. Find Output Drills — Level 1 (24 Core &amp; Exam Snippets)</a></li><li><a href="/notes/class-10/c10-strings-snippets-level2/">6. Find Output Drills — Level 2 (41 Advanced Chaining &amp; Trap Snippets)</a></li><li><a href="/notes/class-10/c10-strings-programs-char-level/">7. Solved Programs: Character, Vowel, Name Initials, Duplicates &amp; Validation</a></li><li><a href="/notes/class-10/c10-strings-programs-word-level/">8. Solved Programs: Word Extraction, Sentence Manipulation &amp; Sorting Words</a></li><li><a href="/notes/class-10/c10-strings-complete-worksheet/">9. Complete 51-Question String Practice Worksheet</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-strings-fundamentals/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

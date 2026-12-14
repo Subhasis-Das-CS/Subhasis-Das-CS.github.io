@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2. ISC 1D Array Class-Design Programs (MergeArray, BinArray, PalinList, Intersect, Rearrange) — Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer) (ISC Class 11) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 2. ISC 1D Array Class-Design Programs (MergeArray, BinArray, PalinList, Intersect, Rearrange) under Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ISC Class 11, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-11/c11-1d-array-isc-programs/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="2. ISC 1D Array Class-Design Programs (MergeArray, BinArray, PalinList, Intersect, Rearrange) — Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer) (ISC Class 11) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 2. ISC 1D Array Class-Design Programs (MergeArray, BinArray, PalinList, Intersect, Rearrange) under Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-11/c11-1d-array-isc-programs/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="2. ISC 1D Array Class-Design Programs (MergeArray, BinArray, PalinList, Intersect, Rearrange) — Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer) (ISC Class 11) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 2. ISC 1D Array Class-Design Programs (MergeArray, BinArray, PalinList, Intersect, Rearrange) under Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"2. ISC 1D Array Class-Design Programs (MergeArray, BinArray, PalinList, Intersect, Rearrange)","description":"Study 2. ISC 1D Array Class-Design Programs (MergeArray, BinArray, PalinList, Intersect, Rearrange) under Arrays (1D & 2D), Insertion Sort & Strings (StringTokenizer) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-11/c11-1d-array-isc-programs/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"2. ISC 1D Array Class-Design Programs (MergeArray, BinArray, PalinList, Intersect, Rearrange)","item":"https://piandpixels.in/notes/class-11/c11-1d-array-isc-programs/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-11/">Class 11 (ISC)</a> &rsaquo;
+        <span>Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer)</span>
+      </nav>
+      <article>
+        <h1>2. ISC 1D Array Class-Design Programs (MergeArray, BinArray, PalinList, Intersect, Rearrange) — Class 11 (ISC) | Pi &amp; Pixels</h1>
+        <p>Complete Class 11 (ISC) notes on Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer): 2. ISC 1D Array Class-Design Programs (MergeArray, BinArray, PalinList, Intersect, Rearrange) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Question 1: MergeArray (Merge Two Sorted Arrays in O(n) Time)</h2>
+<p>Design class MergeArray with int arr1[], arr2[], arr3[], int size; constructor MergeArray(int s) allocating arr1 and arr2 of size s and arr3 of size 2*s; void readArrays(); void merge(); void display(); and main().</p>
+<section><article><h3>Show Complete Java Solution for MergeArray (Standard Practice Q1)</h3><p>Uses the linear two-pointer merge algorithm: compares arr1[i] and arr2[j], copies the smaller into arr3[k++], then flushes whichever input array has remaining elements.</p></article></section></section>
+<section><h2>Question 2: BinArray (Decimal Array → Binary Array Using Recursion)</h2>
+<p>Design class BinArray with int decArr[], binArr[], int size; constructor BinArray(int s); void fillArray(); recursive int decToBin(int n); void convert(); void show(); and main().</p>
+<section><article><h3>Show Complete Java Solution for BinArray (Standard Practice Q2)</h3><p>Recursive relation: decToBin(n) = (n % 2) + 10 * decToBin(n / 2), with base case n == 0 returning 0.</p></article></section></section>
+<section><h2>Question 3: PalinList (Extract Palindrome Words Recursively)</h2>
+<p>Design class PalinList with String words[], palinWords[], int size, count; PalinList(int s); void readWords(); recursive boolean isPalin(String s, int left, int right); void extractPalindromes(); void printList(); and main().</p>
+<section><article><h3>Show Complete Java Solution for PalinList (Standard Practice Q3)</h3><p>Base case: left &gt;= right returns true; mismatch returns false; otherwise recurses inward with (left + 1, right - 1).</p></article></section></section>
+<section><h2>Questions 4 &amp; 5: IntersectArray (Set Intersection) &amp; Rearrange (Evens Before Odds)</h2>
+<section><article><h3>Show Complete Java Solution for IntersectArray (Standard Practice Q4)</h3><p>Compares each element of arr1 against arr2; when matched, stores in common[count++] and breaks out of the inner loop.</p></article>
+<article><h3>Show Complete Java Solution for Rearrange (Standard Practice Q5)</h3><p>Copies all even elements first, then all odd elements into a temporary array, and writes back into arr[] — preserving original relative order!</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer)</h2>
+        <ul><li><a href="/notes/class-11/c11-insertion-sort/">1. Insertion Sort (Algorithm, Dry Run, Code &amp; Sorting Comparison)</a></li><li><a href="/notes/class-11/c11-1d-array-isc-programs/">2. ISC 1D Array Class-Design Programs (MergeArray, BinArray, PalinList, Intersect, Rearrange)</a></li><li><a href="/notes/class-11/c11-2d-array-isc-programs/">3. ISC 2D Matrix Class-Design Programs (MatMult, Boundary, 90° Rotate, SwapDiag, SortRow, ArrayMax)</a></li><li><a href="/notes/class-11/c11-stringtokenizer-buffer/">4. StringTokenizer, StringBuffer &amp; StringBuilder (ISC Class 11 Additions)</a></li><li><a href="/notes/class-11/c11-string-isc-programs/">5. ISC Class-Design String Programs (WordWise, Sentence Validation, Sorting &amp; Ciphers)</a></li><li><a href="/notes/class-11/c11-string-traps-snippets/">6. High-Order String, StringTokenizer &amp; StringBuffer Output Drills (14 Snippets)</a></li><li><a href="/notes/class-11/c11-arrays-strings-mcqs/">7. Complete Practice Bank (15 ISC MCQs &amp; Dry-Run SAQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-11/c11-1d-array-isc-programs/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

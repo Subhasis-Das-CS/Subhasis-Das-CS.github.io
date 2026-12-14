@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minterms, Maxterms, Canonical &amp; Cardinal SOP/POS | ISC Class 12 CS</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Learn the difference between Minterms and Maxterms, Canonical vs Cardinal Boolean expressions, and SOP (Σ) vs POS (Π) notation for ISC Class 12 Computer Science." />
+    <meta name="keywords" content="Minterms, Maxterms, Canonical SOP, Canonical POS, Cardinal form ISC, ISC Class 12 Computer Science, Karnaugh Map K-Map, Canonical SOP and POS, Minterms and Maxterms, 4-variable K-Map solved examples, Boolean Algebra ISC Class 12, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-canonical-cardinal-sop-pos-minterms-maxterms/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Minterms, Maxterms, Canonical &amp; Cardinal SOP/POS | ISC Class 12 CS" />
+    <meta property="og:description" content="Learn the difference between Minterms and Maxterms, Canonical vs Cardinal Boolean expressions, and SOP (Σ) vs POS (Π) notation for ISC Class 12 Computer Science." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-canonical-cardinal-sop-pos-minterms-maxterms/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Minterms, Maxterms, Canonical &amp; Cardinal SOP/POS | ISC Class 12 CS" />
+    <meta name="twitter:description" content="Learn the difference between Minterms and Maxterms, Canonical vs Cardinal Boolean expressions, and SOP (Σ) vs POS (Π) notation for ISC Class 12 Computer Science." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Minterms, Maxterms, Canonical & Cardinal SOP and POS Forms","description":"Learn the difference between Minterms and Maxterms, Canonical vs Cardinal Boolean expressions, and SOP (Σ) vs POS (Π) notation for ISC Class 12 Computer Science.","url":"https://piandpixels.in/notes/class-12/isc-class-12-canonical-cardinal-sop-pos-minterms-maxterms/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"1. Canonical vs Cardinal Forms: Minterms, Maxterms, SOP (Σ) & POS (Π)","item":"https://piandpixels.in/notes/class-12/isc-class-12-canonical-cardinal-sop-pos-minterms-maxterms/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Boolean Algebra, Canonical SOP/POS &amp; Karnaugh Maps (K-Maps)</span>
+      </nav>
+      <article>
+        <h1>Minterms, Maxterms, Canonical &amp; Cardinal SOP and POS Forms</h1>
+        <p>Learn the difference between Minterms and Maxterms, Canonical vs Cardinal Boolean expressions, and SOP (Σ) vs POS (Π) notation for ISC Class 12 Computer Science.</p>
+        <section><h2>What are Minterms and Maxterms?</h2>
+<p>In Class 12 ISC Boolean Algebra, every Boolean function of n variables can be expressed in two standardized forms: Sum of Products (SOP) built from Minterms, and Product of Sums (POS) built from Maxterms.</p>
+<p>A Canonical (Standard) Expression is a Boolean expression in which EVERY single term contains ALL variables of the function (either in uncomplemented or complemented form).</p>
+<table><thead><tr><th>Feature</th><th>Minterm (SOP — Sum of Products)</th><th>Maxterm (POS — Product of Sums)</th></tr></thead><tbody><tr><td>Definition</td><td>A product (AND) term containing all n variables of the function.</td><td>A sum (OR) term containing all n variables of the function.</td></tr><tr><td>Bit Convention (CRITICAL!)</td><td>1 → Uncomplemented (A)
+0 → Complemented (A&#39;)</td><td>0 → Uncomplemented (A)
+1 → Complemented (A&#39;)  [OPPOSITE of Minterms!]</td></tr><tr><td>Truth Table Output Used</td><td>Collect rows where output F = 1.</td><td>Collect rows where output F = 0.</td></tr><tr><td>Symbolic Notation</td><td>Lowercase m_i and Sigma: F = Σ(m_i)</td><td>Uppercase M_i and Pi: F = Π(M_i)</td></tr><tr><td>Example for Row (1, 0, 1)</td><td>m₅ = A · B&#39; · C</td><td>M₅ = (A&#39; + B + C&#39;)</td></tr><tr><td>Relationship</td><td>m_i = (M_i)&#39;  (Every Minterm is the De Morgan complement of the same-indexed Maxterm!)</td><td>M_i = (m_i)&#39;</td></tr></tbody></table>
+<aside><strong>Most Common ISC Exam Mistake: Mixing Up Minterm vs Maxterm Bit Rules!:</strong> <p>Memorize this anchor:
+• Minterm (SOP, output = 1): 1 = Letter (A), 0 = Prime (A&#39;). Why? Because A·B&#39;·C evaluates to 1 when A=1, B=0, C=1.
+• Maxterm (POS, output = 0): 0 = Letter (A), 1 = Prime (A&#39;). Why? Because (A&#39; + B + C&#39;) evaluates to 0 when A=1, B=0, C=1!</p></aside></section>
+<section><h2>Complete 3-Variable Minterm &amp; Maxterm Reference Table</h2>
+<table><thead><tr><th>Index</th><th>A B C</th><th>Minterm (m_i) — for F = 1</th><th>Maxterm (M_i) — for F = 0</th></tr></thead><tbody><tr><td>0</td><td>0 0 0</td><td>m₀ = A&#39;B&#39;C&#39;</td><td>M₀ = A + B + C</td></tr><tr><td>1</td><td>0 0 1</td><td>m₁ = A&#39;B&#39;C</td><td>M₁ = A + B + C&#39;</td></tr><tr><td>2</td><td>0 1 0</td><td>m₂ = A&#39;BC&#39;</td><td>M₂ = A + B&#39; + C</td></tr><tr><td>3</td><td>0 1 1</td><td>m₃ = A&#39;BC</td><td>M₃ = A + B&#39; + C&#39;</td></tr><tr><td>4</td><td>1 0 0</td><td>m₄ = AB&#39;C&#39;</td><td>M₄ = A&#39; + B + C</td></tr><tr><td>5</td><td>1 0 1</td><td>m₅ = AB&#39;C</td><td>M₅ = A&#39; + B + C&#39;</td></tr><tr><td>6</td><td>1 1 0</td><td>m₆ = ABC&#39;</td><td>M₆ = A&#39; + B&#39; + C</td></tr><tr><td>7</td><td>1 1 1</td><td>m₇ = ABC</td><td>M₇ = A&#39; + B&#39; + C&#39;</td></tr></tbody></table></section>
+<section><h2>Canonical Form vs Cardinal Form</h2>
+<ul><li>Canonical Form: Lists every complete minterm or maxterm explicitly using literals (variables and their complements).</li><li>Cardinal Form (Shorthand): Lists ONLY the decimal indices of the minterms with Σ(...) or maxterms with Π(...).</li><li>Total Minterms/Maxterms for n Variables: Always 2ⁿ (8 for 3 variables: 0–7; 16 for 4 variables: 0–15).</li></ul></section>
+      </article>
+      <aside>
+        <h2>More in Boolean Algebra, Canonical SOP/POS &amp; Karnaugh Maps (K-Maps)</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-canonical-cardinal-sop-pos-minterms-maxterms/">1. Canonical vs Cardinal Forms: Minterms, Maxterms, SOP (Σ) &amp; POS (Π)</a></li><li><a href="/notes/class-12/isc-class-12-convert-canonical-sop-pos-interconversion/">2. Converting Any Expression to Canonical SOP/POS &amp; SOP ↔ POS Interconversion</a></li><li><a href="/notes/class-12/isc-class-12-karnaugh-map-gray-code-rules-3-variable/">3. Karnaugh Maps (K-Maps) Fundamentals: Gray Code, Grouping Rules &amp; 3-Variable K-Maps</a></li><li><a href="/notes/class-12/isc-class-12-4-variable-sop-kmap-minimization-examples/">4. 4-Variable SOP K-Map Minimization (Octets, Quads, 4-Corner Rolling &amp; Redundant Groups)</a></li><li><a href="/notes/class-12/isc-class-12-4-variable-pos-kmap-dont-care-conditions/">5. 4-Variable POS K-Map Minimization &amp; Don’t Care Conditions (d / X)</a></li><li><a href="/notes/class-12/isc-class-12-kmap-word-problems-truth-table-logic-circuit/">6. ISC 10-Mark Board Problems: Word Problem → Truth Table → K-Map → Logic Circuit</a></li><li><a href="/notes/class-12/isc-class-12-boolean-kmap-worksheet-solutions-mcqs/">7. Complete Practice Bank (ISC Worksheet Sections A–F Solved + 20 Board MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-canonical-cardinal-sop-pos-minterms-maxterms/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

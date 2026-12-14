@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>5. Find Output Drills — Level 1 (24 Core &amp; Exam Snippets) — String Handling (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 5. Find Output Drills — Level 1 (24 Core &amp; Exam Snippets) under String Handling for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-strings-snippets-level1/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="5. Find Output Drills — Level 1 (24 Core &amp; Exam Snippets) — String Handling (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 5. Find Output Drills — Level 1 (24 Core &amp; Exam Snippets) under String Handling for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-strings-snippets-level1/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="5. Find Output Drills — Level 1 (24 Core &amp; Exam Snippets) — String Handling (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 5. Find Output Drills — Level 1 (24 Core &amp; Exam Snippets) under String Handling for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"5. Find Output Drills — Level 1 (24 Core & Exam Snippets)","description":"Study 5. Find Output Drills — Level 1 (24 Core & Exam Snippets) under String Handling for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-strings-snippets-level1/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"5. Find Output Drills — Level 1 (24 Core & Exam Snippets)","item":"https://piandpixels.in/notes/class-10/c10-strings-snippets-level1/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>String Handling</span>
+      </nav>
+      <article>
+        <h1>5. Find Output Drills — Level 1 (24 Core &amp; Exam Snippets) — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on String Handling: 5. Find Output Drills — Level 1 (24 Core &amp; Exam Snippets) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Set A: Revision Snippets (3 Classic Chaining Drills)</h2>
+<section><article><h3>Rev 1:
+String s = &quot; Mathematics &quot;;
+String ss = s.trim().toLowerCase().replace(&#39;a&#39;, &#39;e&#39;).substring(1, 5);
+System.out.println(ss);</h3><p>Step 1: trim() → &quot;Mathematics&quot;
+Step 2: toLowerCase() → &quot;mathematics&quot;
+Step 3: replace(&#39;a&#39;, &#39;e&#39;) → &quot;methemetics&quot;
+Step 4: substring(1, 5) → indices 1..4:</p></article>
+<article><h3>Rev 2:
+String s = &quot;Diamond and star&quot;;
+String ss = s.replace(s.charAt(2), s.charAt(1)).substring(5);
+System.out.println(ss.toUpperCase());</h3><p>s.charAt(2)=&#39;a&#39;, s.charAt(1)=&#39;i&#39;. replace(&#39;a&#39;,&#39;i&#39;) → &quot;Diimond ind stir&quot;. substring(5) → &quot;nd ind stir&quot;. toUpperCase():</p></article>
+<article><h3>Rev 3:
+String s1 = &quot;Hello&quot;, s2 = &quot;hello&quot;;
+int r = s1.compareTo(s2); System.out.println(r);
+int r1 = s2.substring(1).compareTo(s1.substring(1)); System.out.println(r1);
+int r2 = s2.substring(1).compareTo(s1.substring(1) + &quot;HI&quot;); System.out.println(r2);
+System.out.println(s1.equals(s2) + &quot;&quot; + s1.equalsIgnoreCase(s2));</h3><p>r = &#39;H&#39;(72) - &#39;h&#39;(104) = -32.
+r1 = &quot;ello&quot;.compareTo(&quot;ello&quot;) = 0.
+r2 = &quot;ello&quot;.compareTo(&quot;elloHI&quot;) = 4 - 6 = -2.
+equals + equalsIgnoreCase = false + &quot;&quot; + true = &quot;falsetrue&quot;.</p></article></section></section>
+<section><h2>Set B: charAt(), trim() &amp; length() Traps (5 Snippets)</h2>
+<section><article><h3>Trim 1:
+String str = &quot; Hello World &quot;; // 1 leading &amp; 1 trailing space
+System.out.println(str.charAt(str.trim().length() - 1));</h3><p>str.trim() is &quot;Hello World&quot; (length 11), so 11 - 1 = 10. Notice charAt(10) is called on UNTRIMMED str (0:&#39; &#39;, 1:H ... 10:l, 11:d, 12:&#39; &#39;) → prints:</p></article>
+<article><h3>Trim 2:
+String str = &quot;Java Programming &quot;; // 1 trailing space
+System.out.println(str.charAt(str.length() - str.trim().length()));</h3><p>str.length() = 17, str.trim().length() = 16 → 17 - 16 = 1. str.charAt(1) =</p></article>
+<article><h3>Trim 3:
+String str = &quot; Welcome to Java &quot;;
+System.out.println(str.trim().charAt(5));</h3><p>str.trim() = &quot;Welcome to Java&quot; (0:W,1:e,2:l,3:c,4:o,5:m) → prints:</p></article>
+<article><h3>Trim 4:
+String str = &quot; Learning &quot;;
+System.out.println(str.trim().charAt(str.trim().length() - 1));</h3><p>Last character of trimmed &quot;Learning&quot; (length 8, index 7) → prints:</p></article>
+<article><h3>Trim 5:
+String str = &quot; Trim &quot;; // 1 leading &amp; 1 trailing space
+System.out.println(str.trim().charAt(str.length() - str.trim().length()));</h3><p>str.length() = 6, str.trim().length() = 4 → 6 - 4 = 2. &quot;Trim&quot;.charAt(2) =</p></article></section></section>
+<section><h2>Set C: String Snippets Sheet — 10 Core Drills</h2>
+<section><article><h3>S1:
+String s1 = &quot;COMPUTER&quot;, s2 = &quot;APPLICATION&quot;;
+String ns = s1.toLowerCase().substring(1, 7).concat(s2.substring(2, s2.lastIndexOf(&#39;I&#39;)));
+System.out.println(ns);</h3><p>s1.toLowerCase().substring(1, 7) = &quot;ompute&quot;. s2.lastIndexOf(&#39;I&#39;) = 8, so s2.substring(2, 8) = &quot;PLICAT&quot;. Concat:</p></article>
+<article><h3>S2:
+String s1 = &quot;hello&quot;;
+String s2 = s1.toUpperCase().substring(s1.indexOf(&quot;llo&quot;));
+System.out.println(s2);</h3><p>s1.indexOf(&quot;llo&quot;) = 2. &quot;HELLO&quot;.substring(2) =</p></article>
+<article><h3>S3:
+int r = &quot;ALPHABET&quot;.compareTo(&quot;ALPHABAT&quot;); System.out.println(r);</h3><p>First mismatch at index 6: &#39;E&#39; (69) - &#39;A&#39; (65) = 4.</p></article>
+<article><h3>S4:
+int r = &quot;magic&quot;.compareTo(&quot;magicsquare&quot;); System.out.println(r);</h3><p>No mismatch → length difference 5 - 11 = -6.</p></article>
+<article><h3>S5:
+String s = &quot;HELLO&quot;; char ch[] = new char[s.length()];
+for (int i = 0; i &lt; s.length(); i++) ch[i] = s.charAt(i);
+int f = 0, l = ch.length - 1;
+while (f &lt;= l) { char t = ch[f]; ch[f] = ch[l]; ch[l] = t; f++; l--; }
+System.out.println(new String(ch));</h3><p>Two-pointer character array reversal reverses &quot;HELLO&quot; into:</p></article>
+<article><h3>S6:
+String s = &quot;HELLO COMPUTER&quot;; String vowels = &quot;AEIOU&quot;;
+for (int i = 0; i &lt; vowels.length(); i++) s = s.replace(vowels.charAt(i), &#39;?&#39;);
+System.out.println(s);</h3><p>Replaces every uppercase vowel with &#39;?&#39;:</p></article>
+<article><h3>S7 (Tricky Reverse-Words Loop!):
+String s = &quot; &quot; + &quot; &quot; + &quot;JAVA IS OOP&quot;; String ns = &quot;&quot;;
+while (s.lastIndexOf(&#39; &#39;) != 0) {
+    String lp = s.substring(s.lastIndexOf(&#39; &#39;));
+    ns += lp;
+    s = s.substring(0, s.lastIndexOf(&#39; &#39;));
+}
+System.out.println(ns);</h3><p>Starts with two leading spaces &quot;  JAVA IS OOP&quot;. Each iteration extracts from the last space onward: &quot; OOP&quot; → &quot; IS&quot; → &quot; JAVA&quot;, stopping when only index 0 has a space left. Output (with 1 leading space):</p></article>
+<article><h3>S8, S9 &amp; S10:
+8) System.out.println(&quot;HELLO JAVA&quot;.substring(6).startsWith(&quot;JAV&quot;));
+9) System.out.println(&quot;Hello&quot;.equals(&quot;hello&quot;)); System.out.println(&quot;Hello&quot;.equalsIgnoreCase(&quot;hello&quot;));
+10) System.out.println(&quot;JAVA&quot;.charAt(&quot;JAVA&quot;.length() - 1));</h3><p>8) true (&quot;JAVA&quot; starts with &quot;JAV&quot;)
+9) false then true
+10) A</p></article></section></section>
+<section><h2>Set D: Classic Board Snippets (From Test On String Handling)</h2>
+<section><article><h3>B1:
+String a = &quot;Smartphone&quot;, b = &quot;Graphic Art&quot;;
+String h = a.substring(2, 5);
+String k = b.substring(8).toUpperCase();
+System.out.println(h);
+System.out.println(k.equalsIgnoreCase(h));</h3><p>h = &quot;art&quot;, k = &quot;Art&quot;.toUpperCase() = &quot;ART&quot;. k.equalsIgnoreCase(h) is true:</p></article>
+<article><h3>B2:
+String s = &quot;Today is test&quot;;
+System.out.println(s.indexOf(&#39;T&#39;));
+System.out.println(s.substring(0, 7) + &quot; &quot; + &quot;Holiday&quot;);</h3><p>indexOf(&#39;T&#39;) = 0; substring(0, 7) = &quot;Today i&quot;. Output:</p></article>
+<article><h3>B3:
+String arr[] = {&quot;DELHI&quot;, &quot;CHENNAI&quot;, &quot;MUMBAI&quot;, &quot;LUCKNOW&quot;, &quot;JAIPUR&quot;};
+System.out.println(arr[0].length() &gt; arr[3].length());
+System.out.println(arr[4].substring(0, 3));</h3><p>arr[0].length() = 5, arr[3].length() = 7 → 5 &gt; 7 is false. arr[4].substring(0, 3) = &quot;JAI&quot;.</p></article>
+<article><h3>B4:
+String s1 = &quot;phoenix&quot;, s2 = &quot;island&quot;;
+System.out.println(s1.substring(0).concat(s2.substring(2)));
+System.out.println(s2.toUpperCase());</h3><p>&quot;phoenix&quot; + &quot;land&quot; = &quot;phoenixland&quot;, then &quot;ISLAND&quot;:</p></article>
+<article><h3>B5:
+String x[] = {&quot;SAMSUNG&quot;, &quot;NOKIA&quot;, &quot;SONY&quot;, &quot;MICROMAX&quot;, &quot;BLACKBERRY&quot;};
+System.out.println(x[1]);
+System.out.println(x[3].length());</h3><p>x[1] is &quot;NOKIA&quot;; x[3] is &quot;MICROMAX&quot; (length 8).</p></article>
+<article><h3>B6:
+String A = &quot;26&quot;, B = &quot;100&quot;;
+String D = A + B + &quot;200&quot;;
+int x = Integer.parseInt(A); int y = Integer.parseInt(B); int d = x + y;
+System.out.println(&quot;Result 1=&quot; + D);
+System.out.println(&quot;Result 2=&quot; + d);</h3><p>D concatenates text (&quot;26100200&quot;), while d adds parsed ints (126):</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in String Handling</h2>
+        <ul><li><a href="/notes/class-10/c10-strings-fundamentals/">1. Fundamentals, 4 Declaration Ways, Immutability &amp; Exceptions</a></li><li><a href="/notes/class-10/c10-strings-methods-reference/">2. Complete String Methods Reference (All 22 Methods by Return Type)</a></li><li><a href="/notes/class-10/c10-strings-core-algorithms/">3. Core String Algorithms (Word Extraction, Palindrome, Piglatin, Cipher &amp; Patterns)</a></li><li><a href="/notes/class-10/c10-strings-mcqs-theory/">4. Theory Q&amp;A &amp; Complete MCQ Bank (25 Board-Style Questions)</a></li><li><a href="/notes/class-10/c10-strings-snippets-level1/">5. Find Output Drills — Level 1 (24 Core &amp; Exam Snippets)</a></li><li><a href="/notes/class-10/c10-strings-snippets-level2/">6. Find Output Drills — Level 2 (41 Advanced Chaining &amp; Trap Snippets)</a></li><li><a href="/notes/class-10/c10-strings-programs-char-level/">7. Solved Programs: Character, Vowel, Name Initials, Duplicates &amp; Validation</a></li><li><a href="/notes/class-10/c10-strings-programs-word-level/">8. Solved Programs: Word Extraction, Sentence Manipulation &amp; Sorting Words</a></li><li><a href="/notes/class-10/c10-strings-complete-worksheet/">9. Complete 51-Question String Practice Worksheet</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-strings-snippets-level1/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

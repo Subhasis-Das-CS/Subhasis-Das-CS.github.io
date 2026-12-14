@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1. ISC OOP Review: JVM, Static vs Non-Static, this &amp; Class-Design Blueprint — OOP, Exception Handling &amp; Object Passing (ISC Class 11) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 1. ISC OOP Review: JVM, Static vs Non-Static, this &amp; Class-Design Blueprint under OOP, Exception Handling &amp; Object Passing for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ISC Class 11, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-11/c11-oop-architecture-design/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="1. ISC OOP Review: JVM, Static vs Non-Static, this &amp; Class-Design Blueprint — OOP, Exception Handling &amp; Object Passing (ISC Class 11) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 1. ISC OOP Review: JVM, Static vs Non-Static, this &amp; Class-Design Blueprint under OOP, Exception Handling &amp; Object Passing for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-11/c11-oop-architecture-design/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="1. ISC OOP Review: JVM, Static vs Non-Static, this &amp; Class-Design Blueprint — OOP, Exception Handling &amp; Object Passing (ISC Class 11) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 1. ISC OOP Review: JVM, Static vs Non-Static, this &amp; Class-Design Blueprint under OOP, Exception Handling &amp; Object Passing for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"1. ISC OOP Review: JVM, Static vs Non-Static, this & Class-Design Blueprint","description":"Study 1. ISC OOP Review: JVM, Static vs Non-Static, this & Class-Design Blueprint under OOP, Exception Handling & Object Passing for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-11/c11-oop-architecture-design/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"1. ISC OOP Review: JVM, Static vs Non-Static, this & Class-Design Blueprint","item":"https://piandpixels.in/notes/class-11/c11-oop-architecture-design/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-11/">Class 11 (ISC)</a> &rsaquo;
+        <span>OOP, Exception Handling &amp; Object Passing</span>
+      </nav>
+      <article>
+        <h1>1. ISC OOP Review: JVM, Static vs Non-Static, this &amp; Class-Design Blueprint — Class 11 (ISC) | Pi &amp; Pixels</h1>
+        <p>Complete Class 11 (ISC) notes on OOP, Exception Handling &amp; Object Passing: 1. ISC OOP Review: JVM, Static vs Non-Static, this &amp; Class-Design Blueprint by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Java Execution Model &amp; Memory Areas (ISC Theory Foundation)</h2>
+<p>Java achieves platform independence (&quot;Write Once, Run Anywhere&quot;) through a two-stage pipeline: the Java Compiler (javac) converts .java source code into platform-independent Bytecode (.class), and the Java Virtual Machine (JVM) interprets and JIT-compiles that bytecode into native machine instructions.</p>
+<p>At runtime, the JVM organizes memory into three regions relevant to ISC Class 11–12: Method Area / MetaSpace (stores class bytecode and static members), Heap Memory (stores all objects and arrays allocated with new), and Stack Memory (stores method call frames, parameters, and local variables — crucial for Recursion!).</p>
+<table><thead><tr><th>Basis of Difference</th><th>Static Variable (Class Variable)</th><th>Non-Static Variable (Instance Variable)</th></tr></thead><tbody><tr><td>Declaration</td><td>Declared inside a class WITH the static keyword.</td><td>Declared inside a class WITHOUT the static keyword.</td></tr><tr><td>Ownership</td><td>Belongs to the entire class, shared across all objects.</td><td>Belongs individually to each object (instance).</td></tr><tr><td>Memory Copies</td><td>Only ONE single copy is created in Class Memory (MetaSpace) when the class loads.</td><td>A separate copy is created in Heap Memory for every object instantiated with new.</td></tr><tr><td>How Accessed</td><td>Directly inside static/non-static methods or via ClassName.varName.</td><td>Directly inside non-static methods; requires an object reference (obj.varName) inside static methods like main().</td></tr></tbody></table></section>
+<section><h2>The Standard ISC Section B Class-Design Pattern</h2>
+<p>Nearly every ISC Class 11 &amp; Class 12 programming question specifies an exact Class Name, Data Members, Constructors, and Member Methods. Following this blueprint avoids losing easy structure marks:</p>
+<ol><li>Match every identifier exactly (class name, variable names, method names, return types, and parameter lists — Java is case-sensitive).</li><li>Initialize all instance variables cleanly in the constructor (and allocate arrays with new inside parameterized constructors when size is passed).</li><li>Use this.varName whenever a constructor or method parameter shares the same name as an instance variable (resolving variable shadowing).</li><li>Validate input ranges whenever the problem specifies constraints (e.g., 0 &lt; m &lt; n &lt; 30000 or 9 &lt; N &lt; 50 with N even) and display a clear message for invalid inputs.</li><li>Always invoke the methods in the specified sequence inside main() (unless the paper explicitly states &quot;main() need not be written&quot;).</li></ol>
+<aside><strong>Compile-Time vs Run-Time vs Logical Errors:</strong> <p>• Compile-Time (Syntax) Errors: Detected by javac before running (missing semicolon, type mismatch, undeclared symbol, unhandled checked exception).
+• Run-Time Errors (Exceptions): Occur during execution (division by zero, array out-of-bounds, null reference) — handled via Java Exception Handling.
+• Logical Errors: Program compiles and runs cleanly, but produces incorrect output due to flawed logic.</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in OOP, Exception Handling &amp; Object Passing</h2>
+        <ul><li><a href="/notes/class-11/c11-oop-architecture-design/">1. ISC OOP Review: JVM, Static vs Non-Static, this &amp; Class-Design Blueprint</a></li><li><a href="/notes/class-11/c11-exceptions-fundamentals/">2. Exception Handling: Hierarchy, Checked vs Unchecked &amp; 5 Keywords</a></li><li><a href="/notes/class-11/c11-exceptions-code-throw-throws/">3. try-catch, Multiple catch, finally &amp; throw vs throws (Worked Code)</a></li><li><a href="/notes/class-11/c11-object-passing-reference/">4. Object Passing &amp; Returning Objects (Call by Reference Concepts)</a></li><li><a href="/notes/class-11/c11-object-passing-set-a/">5. Solved Object-Passing Programs — Set A (TimeCalc, TransMat, Distance, MixString, PrimeDigits)</a></li><li><a href="/notes/class-11/c11-object-passing-set-b/">6. Solved Object-Passing Programs — Set B (MergeArray, SeriesSum, VowelShift, MatAdd, Complex)</a></li><li><a href="/notes/class-11/c11-isc-number-programs-solved/">7. ISC Class-Design Number Programs (10 Flagship Board-Style Solutions)</a></li><li><a href="/notes/class-11/c11-oop-exceptions-practice/">8. Complete 29-Program ISC Checklist, 15 MCQs &amp; Output/Error Drills</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-11/c11-oop-architecture-design/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

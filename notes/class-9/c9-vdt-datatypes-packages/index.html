@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>4. Data Types Hierarchy, Sizes, Ranges, Default Values &amp; Java Packages — Values, Data Types &amp; Tokens (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 4. Data Types Hierarchy, Sizes, Ranges, Default Values &amp; Java Packages under Values, Data Types &amp; Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-vdt-datatypes-packages/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="4. Data Types Hierarchy, Sizes, Ranges, Default Values &amp; Java Packages — Values, Data Types &amp; Tokens (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 4. Data Types Hierarchy, Sizes, Ranges, Default Values &amp; Java Packages under Values, Data Types &amp; Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-vdt-datatypes-packages/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="4. Data Types Hierarchy, Sizes, Ranges, Default Values &amp; Java Packages — Values, Data Types &amp; Tokens (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 4. Data Types Hierarchy, Sizes, Ranges, Default Values &amp; Java Packages under Values, Data Types &amp; Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"4. Data Types Hierarchy, Sizes, Ranges, Default Values & Java Packages","description":"Study 4. Data Types Hierarchy, Sizes, Ranges, Default Values & Java Packages under Values, Data Types & Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-vdt-datatypes-packages/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"4. Data Types Hierarchy, Sizes, Ranges, Default Values & Java Packages","item":"https://piandpixels.in/notes/class-9/c9-vdt-datatypes-packages/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Values, Data Types &amp; Tokens</span>
+      </nav>
+      <article>
+        <h1>4. Data Types Hierarchy, Sizes, Ranges, Default Values &amp; Java Packages — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Values, Data Types &amp; Tokens: 4. Data Types Hierarchy, Sizes, Ranges, Default Values &amp; Java Packages by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Java Data Types Hierarchy</h2>
+<figure><figcaption>Primitive vs Non-Primitive (Composite / Reference) Data Types</figcaption><pre><code>Java Data Types
+├── 1. Primitive Data Types (8 Built-in Fundamental Types)
+│   ├── Numeric
+│   │   ├── Integer Types        -&gt; byte, short, int, long
+│   │   └── Floating-Point Types -&gt; float, double
+│   └── Non-Numeric
+│       ├── Character Type       -&gt; char
+│       └── Boolean Type         -&gt; boolean
+│
+└── 2. Non-Primitive (Composite / Reference) Data Types
+    ├── Classes (e.g., String, Scanner, Integer, Student)
+    ├── Arrays  (e.g., int[], String[][])
+    └── Interfaces</code></pre></figure></section>
+<section><h2>Master Table: Sizes, Default Values &amp; Ranges of All 8 Primitive Types</h2>
+<p>Remember: 1 byte = 8 bits. For any signed integer data type occupying k bits, its exact range formula is: −2^(k − 1) to 2^(k − 1) − 1.</p>
+<ul><li>Ascending Size Order (Memorize for MCQs!): byte → char / short → int → long → float → double.</li><li>Descending Size Order: double → float → long → int → short / char → byte.</li><li>Why boolean size is not precisely defined: The Java specification leaves boolean memory size up to each JVM implementation — logically it represents 1 bit of information (true/false), but individually in memory it typically occupies 1 byte (8 bits).</li><li>Best Practice — Phone Numbers: Always store 10-digit phone numbers in a long variable (e.g., long phone = 7449858122L;) because 10-digit numbers exceed the maximum range of int (~2.14 billion)!</li><li>Non-Primitive Default Value: All reference/composite types (String, arrays, objects) have a default value of null.</li></ul>
+<table><thead><tr><th>Data Type</th><th>Size (Bytes)</th><th>Size (Bits)</th><th>Default Value</th><th>Range</th></tr></thead><tbody><tr><td>byte</td><td>1 byte</td><td>8 bits</td><td>0</td><td>-128 to 127  (−2⁷ to 2⁷ − 1)</td></tr><tr><td>short</td><td>2 bytes</td><td>16 bits</td><td>0</td><td>-32,768 to 32,767  (−2¹⁵ to 2¹⁵ − 1)</td></tr><tr><td>char</td><td>2 bytes</td><td>16 bits</td><td>&#39;\u0000&#39;</td><td>0 to 65,535  (0x0000 to 0xFFFF — unsigned UTF-16)</td></tr><tr><td>int</td><td>4 bytes</td><td>32 bits</td><td>0</td><td>-2,147,483,648 to 2,147,483,647  (−2³¹ to 2³¹ − 1)</td></tr><tr><td>long</td><td>8 bytes</td><td>64 bits</td><td>0L (0)</td><td>−2⁶³ to 2⁶³ − 1  (≈ −9.22 × 10¹⁸ to +9.22 × 10¹⁸)</td></tr><tr><td>float</td><td>4 bytes</td><td>32 bits</td><td>0.0f</td><td>≈ −3.4 × 10³⁸ to 3.4 × 10³⁸ (IEEE 754 single precision)</td></tr><tr><td>double</td><td>8 bytes</td><td>64 bits</td><td>0.0d (0.0)</td><td>≈ −1.7 × 10³⁰⁸ to 1.7 × 10³⁰⁸ (IEEE 754 double precision)</td></tr><tr><td>boolean</td><td>JVM-dependent (~1 byte)</td><td>1 bit logically (typically 8 bits)</td><td>false</td><td>true or false ONLY</td></tr></tbody></table></section>
+<section><h2>Java Library Packages, import Keyword &amp; Standalone vs Applets</h2>
+<table><thead><tr><th>Package</th><th>Key Classes</th><th>Import Needed?</th></tr></thead><tbody><tr><td>java.lang</td><td>Object, String, Math, System, Integer, Double, Character</td><td>NO — Automatically imported into every Java program!</td></tr><tr><td>java.util</td><td>Scanner, Random, ArrayList, LinkedList, HashMap, Collections</td><td>Yes: import java.util.Scanner; or import java.util.*;</td></tr><tr><td>java.io</td><td>File, FileReader, FileWriter, BufferedReader, InputStream</td><td>Yes: import java.io.*;</td></tr><tr><td>java.net</td><td>Socket, ServerSocket, URL, HttpURLConnection</td><td>Yes: import java.net.*;</td></tr></tbody></table></section>
+      </article>
+      <aside>
+        <h2>More in Values, Data Types &amp; Tokens</h2>
+        <ul><li><a href="/notes/class-9/c9-vdt-charset-encoding/">1. Character Set, Delimiters, ASCII, Extended ASCII &amp; Unicode</a></li><li><a href="/notes/class-9/c9-vdt-escape-sequences/">2. Escape Sequences (All 9 Non-Graphic Characters &amp; Output Tracing)</a></li><li><a href="/notes/class-9/c9-vdt-tokens/">3. Tokens in Java: Keywords, Identifiers, Literals, Separators &amp; Punctuators</a></li><li><a href="/notes/class-9/c9-vdt-datatypes-packages/">4. Data Types Hierarchy, Sizes, Ranges, Default Values &amp; Java Packages</a></li><li><a href="/notes/class-9/c9-vdt-variables-expressions/">5. Variable Declaration, Initialization, Pure/Impure Expressions &amp; Statements</a></li><li><a href="/notes/class-9/c9-vdt-type-conversion/">6. Type Conversion (Implicit &amp; Explicit), Type Promotion &amp; char Arithmetic</a></li><li><a href="/notes/class-9/c9-vdt-practice-bank/">7. Complete Practice Bank (25 MCQs, 10 T/F, 10 Blanks, Outputs &amp; 25 SAQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-vdt-datatypes-packages/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

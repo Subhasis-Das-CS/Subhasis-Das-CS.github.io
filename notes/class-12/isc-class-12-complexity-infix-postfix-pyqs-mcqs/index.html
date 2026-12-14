@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ISC Class 12 Complexity &amp; Polish Notation PYQs + 20 MCQs | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Practice solved ISC Board questions on Infix-to-Postfix/Prefix conversion, Postfix evaluation, and Big-O complexity plus 20 exam-focused MCQs." />
+    <meta name="keywords" content="ISC Infix to Postfix PYQs, Big O complexity MCQs ISC, Postfix evaluation questions, ISC Class 12 Computer Science, Time Complexity Big O notation, Summations and Integrals time complexity, Master Theorem recurrence relations, Infix to Postfix conversion stack Java, Postfix expression evaluation ISC, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-complexity-infix-postfix-pyqs-mcqs/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="ISC Class 12 Complexity &amp; Polish Notation PYQs + 20 MCQs | Pi &amp; Pixels" />
+    <meta property="og:description" content="Practice solved ISC Board questions on Infix-to-Postfix/Prefix conversion, Postfix evaluation, and Big-O complexity plus 20 exam-focused MCQs." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-complexity-infix-postfix-pyqs-mcqs/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ISC Class 12 Complexity &amp; Polish Notation PYQs + 20 MCQs | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Practice solved ISC Board questions on Infix-to-Postfix/Prefix conversion, Postfix evaluation, and Big-O complexity plus 20 exam-focused MCQs." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Computational Complexity & Polish Notations — Solved ISC PYQs & 20 MCQs","description":"Practice solved ISC Board questions on Infix-to-Postfix/Prefix conversion, Postfix evaluation, and Big-O complexity plus 20 exam-focused MCQs.","url":"https://piandpixels.in/notes/class-12/isc-class-12-complexity-infix-postfix-pyqs-mcqs/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"7. Complete Practice Bank (ISC Board PYQs Solved + 20 Board-Style MCQs)","item":"https://piandpixels.in/notes/class-12/isc-class-12-complexity-infix-postfix-pyqs-mcqs/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Computational Complexity (Big-O, Summations &amp; Integrals) &amp; Polish Expressions</span>
+      </nav>
+      <article>
+        <h1>Computational Complexity &amp; Polish Notations — Solved ISC PYQs &amp; 20 MCQs</h1>
+        <p>Practice solved ISC Board questions on Infix-to-Postfix/Prefix conversion, Postfix evaluation, and Big-O complexity plus 20 exam-focused MCQs.</p>
+        <section><h2>Part A: Official ISC Board PYQs (Infix/Postfix/Prefix &amp; Complexity)</h2>
+<section><article><h3>PYQ 1 (ISC 2020 Q2b [2 Marks]): Convert the following Infix notation to Postfix form:
+(A + B * C) - (E * F / H) + J</h3><p>Step-by-step grouping: (A + (B * C)) = A B C * +;  ((E * F) / H) = E F * H /.
+Left-to-right subtraction then addition:
+((A B C * +) - (E F * H /)) + J  $\implies$  A B C * + E F * H / - J +</p></article>
+<article><h3>PYQ 2 (ISC 2019 Q2b [2 Marks]): Convert the following Infix notation to Postfix form:
+(P + Q * R - S) / T * U</h3><p>Inside parentheses: P + (Q * R) - S $\implies$ P Q R * + S -.
+Outside (left-to-right / then *): ((P Q R * + S -) / T) * U  $\implies$  P Q R * + S - T / U *</p></article>
+<article><h3>PYQ 3 (ISC 2018 Q2b [2 Marks]): Convert the following Infix notation to Prefix form:
+(X + Y) / (Z * W / V)</h3><p>Left group: + X Y. Right group (left-to-right): (Z * W) / V $\implies$ / * Z W V.
+Combine with /:  / + X Y / * Z W V</p></article>
+<article><h3>PYQ 4 (ISC 2023 Pattern [2 Marks]): Evaluate the Postfix expression showing stack states at each step:
+4, 5, 2, ^, +, 10, 2, /, -</h3><p>Trace: push 4, 5, 2 $\to$ ^ pops 2, 5 $\implies 5^2 = 25$ (stack: [4, 25]) $\to$ + gives $4 + 25 = 29$ (stack: [29]) $\to$ push 10, 2 $\to$ / pops 2, 10 $\implies 10 / 2 = 5$ (stack: [29, 5]) $\to$ - pops 5, 29 $\implies 29 - 5 = \mathbf{24}$.</p></article>
+<article><h3>PYQ 5 (ISC Theory [2 Marks]): What is Big-O notation? Arrange the following growth rates in ascending order of complexity:
+$O(n^2),\; O(1),\; O(n \log n),\; O(2^n),\; O(\log n),\; O(n),\; O(\sqrt{n})$.</h3><p>Big-$O$ notation expresses the asymptotic upper bound (worst-case growth rate) of an algorithm’s running time as input size $n \to \infty$, ignoring lower-order terms and constant factors.
+Ascending order: $O(1) &lt; O(\log n) &lt; O(\sqrt{n}) &lt; O(n) &lt; O(n \log n) &lt; O(n^2) &lt; O(2^n)$.</p></article></section></section>
+<section><h2>Part B: 20 ISC Board-Style MCQs (Complexity, Summations &amp; Polish Notations)</h2>
+<section><article><h3>MCQ 1. What is the Big-O complexity of $T(n) = 7n^3 + 400n^2 \log n + 99999$?
+(a) $O(n^2 \log n)$   (b) $O(n^3)$   (c) $O(7n^3)$   (d) $O(n^5)$</h3><p>Correct Option: (b) $O(n^3)$ (drop lower-order terms and constant factor $7$).</p></article>
+<article><h3>MCQ 2. Which asymptotic notation represents a TIGHT bound (both upper and lower bound)?
+(a) Big-$O$   (b) Big-$\Omega$   (c) Big-$\Theta$   (d) Little-$o$</h3><p>Correct Option: (c) Big-$\Theta$.</p></article>
+<article><h3>MCQ 3. What is the time complexity of: for(int i = 1; i * i &lt;= n; i++) sum += i;?
+(a) $O(n)$   (b) $O(\log n)$   (c) $O(\sqrt{n})$   (d) $O(n^2)$</h3><p>Correct Option: (c) $O(\sqrt{n})$.</p></article>
+<article><h3>MCQ 4. What is the time complexity of the Harmonic loop: for(i=1..n) for(j=1..n; j+=i) c++;?
+(a) $O(n)$   (b) $O(n \log n)$   (c) $O(n\sqrt{n})$   (d) $O(n^2)$</h3><p>Correct Option: (b) $O(n \log n)$ (since $\sum_{i=1}^n n/i = n H_n \approx n \ln n$).</p></article>
+<article><h3>MCQ 5. What is the time complexity of: for(i=n; i&gt;=1; i/=2) for(j=1; j&lt;=i; j++) c++;?
+(a) $O(\log n)$   (b) $O(n)$   (c) $O(n \log n)$   (d) $O(n^2)$</h3><p>Correct Option: (b) $O(n)$ (geometric series $n + n/2 + n/4 + \dots &lt; 2n$).</p></article>
+<article><h3>MCQ 6. Using the integral $\int_1^n \ln x\,dx = n\ln n - n + 1$, the complexity of $\log_2(n!)$ is:
+(a) $O(n)$   (b) $O(\log n)$   (c) $O(n \log n)$   (d) $O(n^2)$</h3><p>Correct Option: (c) $O(n \log n)$ (Stirling’s approximation).</p></article>
+<article><h3>MCQ 7. What is the time complexity of: for(i=1; i&lt;=n; i++) for(j=1; j&lt;=n*n; j*=2) c++;?
+(a) $O(n^2)$   (b) $O(n^2 \log n)$   (c) $O(n \log n)$   (d) $O(n^3)$</h3><p>Correct Option: (c) $O(n \log n)$ (since $\log_2(n^2) = 2\log_2 n$).</p></article>
+<article><h3>MCQ 8. What is the time complexity of: for(i=1; i*i*i &lt;= n; i++) for(j=1; j&lt;=n; j++) c++;?
+(a) $O(n \log n)$   (b) $O(n^{4/3})$   (c) $O(n^{3/2})$   (d) $O(n^2)$</h3><p>Correct Option: (b) $O(n^{4/3})$ ($n^{1/3} \times n = n^{4/3}$).</p></article>
+<article><h3>MCQ 9. Using the Master Theorem, the solution to $T(n) = 2T(n/2) + n$ is:
+(a) $\Theta(n)$   (b) $\Theta(n \log n)$   (c) $\Theta(n^2)$   (d) $\Theta(\log n)$</h3><p>Correct Option: (b) $\Theta(n \log n)$ (Master Theorem Case 2).</p></article>
+<article><h3>MCQ 10. Using the Master Theorem, the solution to $T(n) = 4T(n/2) + n$ is:
+(a) $\Theta(n)$   (b) $\Theta(n \log n)$   (c) $\Theta(n^2)$   (d) $\Theta(n^2 \log n)$</h3><p>Correct Option: (c) $\Theta(n^2)$ (Case 1: $n^{\log_2 4} = n^2 \gg n$).</p></article>
+<article><h3>MCQ 11. What is the BEST-case time complexity of Insertion Sort on an already sorted array of size $n$?
+(a) $O(1)$   (b) $O(\log n)$   (c) $O(n)$   (d) $O(n^2)$</h3><p>Correct Option: (c) $O(n)$ (inner while loop makes only $1$ comparison per pass and never shifts).</p></article>
+<article><h3>MCQ 12. Which sorting algorithm ALWAYS runs in $\Theta(n^2)$ in Best, Average, AND Worst cases?
+(a) Insertion Sort   (b) Selection Sort   (c) Merge Sort   (d) Optimized Bubble Sort</h3><p>Correct Option: (b) Selection Sort (always scans the entire unsorted suffix to find the minimum).</p></article>
+<article><h3>MCQ 13. Which pair correctly compares the growth of $(\log n)^{10}$ and $n^{0.1}$ as $n \to \infty$?
+(a) $(\log n)^{10} = \Omega(n^{0.1})$   (b) $(\log n)^{10} = O(n^{0.1})$   (c) Both are $\Theta$-equivalent   (d) Cannot be compared</h3><p>Correct Option: (b) $(\log n)^{10} = O(n^{0.1})$ — every positive power of $n$ eventually dominates every polylogarithm.</p></article>
+<article><h3>MCQ 14. Which data structure is used internally to convert an Infix expression to Postfix and evaluate it?
+(a) Queue   (b) Stack   (c) Binary Search Tree   (d) Linked List only</h3><p>Correct Option: (b) Stack (LIFO).</p></article>
+<article><h3>MCQ 15. Another standard name for Postfix notation is:
+(a) Polish Notation   (b) Reverse Polish Notation (RPN)   (c) Cambridge Notation   (d) Parenthesized Notation</h3><p>Correct Option: (b) Reverse Polish Notation (RPN) — whereas Prefix is Polish Notation.</p></article>
+<article><h3>MCQ 16. What is the Postfix equivalent of the right-associative expression A ^ B ^ C?
+(a) A B ^ C ^   (b) A B C ^ ^   (c) ^ ^ A B C   (d) ^ A ^ B C</h3><p>Correct Option: (b) A B C ^ ^ (since $A \wedge (B \wedge C)$ evaluates $B \wedge C$ first).</p></article>
+<article><h3>MCQ 17. Evaluate the Postfix expression: 10 2 3 * + 4 -
+(a) $12$   (b) $32$   (c) $20$   (d) $8$</h3><p>Correct Option: (a) $12$. $2 * 3 = 6 \to 10 + 6 = 16 \to 16 - 4 = 12$.</p></article>
+<article><h3>MCQ 18. Evaluate the Postfix expression: 15 3 / 2 -
+(a) $-3$   (b) $3$   (c) $5$   (d) $1$</h3><p>Correct Option: (b) $3$. $15 / 3 = 5 \to 5 - 2 = 3$ (remember: $op_1 - op_2$, NOT $2 - 5$!).</p></article>
+<article><h3>MCQ 19. Which tree traversal of an Expression Tree yields the exact Prefix expression?
+(a) Inorder   (b) Preorder   (c) Postorder   (d) Level-order</h3><p>Correct Option: (b) Preorder (Root → Left → Right). Postorder gives Postfix!</p></article>
+<article><h3>MCQ 20. What is the Prefix form of (A + B) * C?
+(a) + A B * C   (b) * + A B C   (c) A B + C *   (d) * A + B C</h3><p>Correct Option: (b) * + A B C.</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Computational Complexity (Big-O, Summations &amp; Integrals) &amp; Polish Expressions</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-asymptotic-notations-big-o-omega-theta-space-complexity/">1. Asymptotic Analysis Deep-Dive (O, Ω, Θ), Limit Test, Cases &amp; Space Complexity</a></li><li><a href="/notes/class-12/isc-class-12-time-complexity-summations-harmonic-series-integral-bounds/">2. Mathematical Toolkit: Summations, Harmonic Series &amp; Integral Bounds (Calculus Method)</a></li><li><a href="/notes/class-12/isc-class-12-20-loop-time-complexity-questions-solved/">3. Complete Loop Analysis Drill: All 20 Drive Worksheet Loops Solved Step-by-Step</a></li><li><a href="/notes/class-12/isc-class-12-recurrence-relations-master-theorem-solved-examples/">4. Recurrence Relations, Recursion Trees &amp; The Master Theorem (10 Solved Problems)</a></li><li><a href="/notes/class-12/isc-class-12-infix-prefix-postfix-conversion-stack-algorithm/">5. Infix, Prefix &amp; Postfix Notations: Precedence, Associativity &amp; Conversions</a></li><li><a href="/notes/class-12/isc-class-12-postfix-prefix-evaluation-java-stack-program/">6. Evaluating Postfix &amp; Prefix Expressions + Complete Java Implementation</a></li><li><a href="/notes/class-12/isc-class-12-complexity-infix-postfix-pyqs-mcqs/">7. Complete Practice Bank (ISC Board PYQs Solved + 20 Board-Style MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-complexity-infix-postfix-pyqs-mcqs/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

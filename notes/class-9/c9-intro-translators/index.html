@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2. Language Translators (Compiler, Interpreter &amp; Assembler) — Introduction to OOP &amp; Java (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 2. Language Translators (Compiler, Interpreter &amp; Assembler) under Introduction to OOP &amp; Java for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-intro-translators/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="2. Language Translators (Compiler, Interpreter &amp; Assembler) — Introduction to OOP &amp; Java (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 2. Language Translators (Compiler, Interpreter &amp; Assembler) under Introduction to OOP &amp; Java for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-intro-translators/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="2. Language Translators (Compiler, Interpreter &amp; Assembler) — Introduction to OOP &amp; Java (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 2. Language Translators (Compiler, Interpreter &amp; Assembler) under Introduction to OOP &amp; Java for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"2. Language Translators (Compiler, Interpreter & Assembler)","description":"Study 2. Language Translators (Compiler, Interpreter & Assembler) under Introduction to OOP & Java for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-intro-translators/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"2. Language Translators (Compiler, Interpreter & Assembler)","item":"https://piandpixels.in/notes/class-9/c9-intro-translators/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Introduction to OOP &amp; Java</span>
+      </nav>
+      <article>
+        <h1>2. Language Translators (Compiler, Interpreter &amp; Assembler) — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Introduction to OOP &amp; Java: 2. Language Translators (Compiler, Interpreter &amp; Assembler) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Why Do We Need Language Translators?</h2>
+<p>A computer’s CPU can only execute binary machine code (0s and 1s). A Language Translator is a system program that converts source code written by a programmer (in a High-Level or Assembly language) into machine-understandable Object Code.</p>
+<ul><li>Source Code: Human-readable program written by the programmer in a high-level or assembly language (e.g., saved as Program.java).</li><li>Object Code: Low-level machine-understandable binary instructions generated after translation that the CPU can directly execute.</li></ul></section>
+<section><h2>Three Types of Language Translators</h2>
+<ol><li>Compiler: Translates the ENTIRE high-level source code into machine code (or bytecode in Java) all at once before execution. Detects and lists all syntax errors together. Produces faster execution. Examples: C, C++ (and Java’s javac).</li><li>Interpreter: Translates and executes high-level code LINE BY LINE (statement by statement). Stops immediately at the first error encountered. Execution is slower because translation happens during runtime. Examples: Python, JavaScript (and Java’s JVM).</li><li>Assembler: Converts Assembly Language programs (written in mnemonics like ADD, MOV) into machine language. Example: MASM (Microsoft Assembler).</li></ol></section>
+<section><h2>Compiler vs Interpreter (High-Frequency ICSE 2-Mark Question)</h2>
+<table><thead><tr><th>Feature</th><th>Compiler</th><th>Interpreter</th></tr></thead><tbody><tr><td>Translation Method</td><td>Translates the entire source code at once.</td><td>Translates and executes code line by line.</td></tr><tr><td>Execution Speed</td><td>Faster execution after compilation.</td><td>Slower execution (translates while running).</td></tr><tr><td>Error Detection</td><td>Detects and displays all syntax errors together at once.</td><td>Detects errors one by one and stops at the first error.</td></tr><tr><td>Intermediate Code</td><td>Generates an intermediate object/bytecode file.</td><td>Does not save a separate machine code file.</td></tr><tr><td>Example Languages</td><td>C, C++ (Java uses javac compiler).</td><td>Python, JavaScript (Java uses JVM interpreter).</td></tr></tbody></table>
+<aside><strong>Exam Favorite: Which Translator Does Java Use?:</strong> <p>Java uses BOTH a Compiler and an Interpreter! First, the Java Compiler (javac) translates .java source code into platform-independent Bytecode (.class). Then, the Java Interpreter — called the JVM (Java Virtual Machine) — converts bytecode into machine-specific object code and executes it.</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Introduction to OOP &amp; Java</h2>
+        <ul><li><a href="/notes/class-9/c9-intro-languages/">1. Classification of Programming Languages (Low-Level vs High-Level, POP vs OOP)</a></li><li><a href="/notes/class-9/c9-intro-translators/">2. Language Translators (Compiler, Interpreter &amp; Assembler)</a></li><li><a href="/notes/class-9/c9-intro-oop-principles/">3. Four Principles (Pillars) of Object-Oriented Programming</a></li><li><a href="/notes/class-9/c9-intro-objects-classes/">4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program)</a></li><li><a href="/notes/class-9/c9-intro-java-architecture/">5. Java Compilation Process, Bytecode, JVM, JRE, JDK, IDE &amp; Features of Java</a></li><li><a href="/notes/class-9/c9-intro-practice-bank/">6. Complete Practice Bank (30 MCQs, True/False, Fill-in-the-Blanks &amp; Theory Q&amp;A)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-intro-translators/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

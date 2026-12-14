@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML5 Images, Hyperlinks, Audio/Video &amp; Forms | ICSE Class 8</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Learn &lt;img&gt; (src, alt, width, height), &lt;a href&gt; internal vs external links, &lt;audio&gt;/&lt;video&gt; controls, and basic &lt;form&gt; inputs (text, password, radio, checkbox, submit)." />
+    <meta name="keywords" content="HTML img src alt, HTML anchor tag a href target blank, HTML5 audio video controls, HTML form input radio checkbox, ICSE Class 8 HTML5, Container vs Empty tags HTML, HTML ordered and unordered lists ul ol li, HTML table rowspan colspan Class 8, HTML img src alt and anchor a href, HTML5 basic form input tags, ICSE Class 8, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-8/icse-class-8-html5-images-hyperlinks-audio-video-forms/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="HTML5 Images, Hyperlinks, Audio/Video &amp; Forms | ICSE Class 8" />
+    <meta property="og:description" content="Learn &lt;img&gt; (src, alt, width, height), &lt;a href&gt; internal vs external links, &lt;audio&gt;/&lt;video&gt; controls, and basic &lt;form&gt; inputs (text, password, radio, checkbox, submit)." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-8/icse-class-8-html5-images-hyperlinks-audio-video-forms/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="HTML5 Images, Hyperlinks, Audio/Video &amp; Forms | ICSE Class 8" />
+    <meta name="twitter:description" content="Learn &lt;img&gt; (src, alt, width, height), &lt;a href&gt; internal vs external links, &lt;audio&gt;/&lt;video&gt; controls, and basic &lt;form&gt; inputs (text, password, radio, checkbox, submit)." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Inserting Images, Hyperlinks, Multimedia & Basic Input Forms in HTML5","description":"Learn <img> (src, alt, width, height), <a href> internal vs external links, <audio>/<video> controls, and basic <form> inputs (text, password, radio, checkbox, submit).","url":"https://piandpixels.in/notes/class-8/icse-class-8-html5-images-hyperlinks-audio-video-forms/","educationalLevel":"ICSE Class 8","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 8 (ICSE)","item":"https://piandpixels.in/notes/class-8/"},{"@type":"ListItem","position":4,"name":"4. Images (<img>), Hyperlinks (<a>), Audio/Video & Basic Forms (<form>)","item":"https://piandpixels.in/notes/class-8/icse-class-8-html5-images-hyperlinks-audio-video-forms/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-8/">Class 8 (ICSE)</a> &rsaquo;
+        <span>HTML5 &amp; Web Design (Lists, Tables, Links &amp; Forms)</span>
+      </nav>
+      <article>
+        <h1>Inserting Images, Hyperlinks, Multimedia &amp; Basic Input Forms in HTML5</h1>
+        <p>Learn &lt;img&gt; (src, alt, width, height), &lt;a href&gt; internal vs external links, &lt;audio&gt;/&lt;video&gt; controls, and basic &lt;form&gt; inputs (text, password, radio, checkbox, submit).</p>
+        <section><h2>Images, Hyperlinks &amp; HTML5 Audio / Video</h2>
+<table><thead><tr><th>Element</th><th>Key Attributes</th><th>Example &amp; Role</th></tr></thead><tbody><tr><td>&lt;img&gt; (Empty)</td><td>src (image path/URL), alt (fallback text), width, height</td><td>&lt;img src=&quot;school.jpg&quot; alt=&quot;School Campus&quot; width=&quot;300&quot;&gt;</td></tr><tr><td>&lt;a&gt; (Anchor / Hyperlink)</td><td>href (destination URL), target=&quot;_blank&quot; (opens in new tab)</td><td>&lt;a href=&quot;https://piandpixels.in&quot; target=&quot;_blank&quot;&gt;Visit Site&lt;/a&gt;</td></tr><tr><td>Internal / Bookmark Link</td><td>href=&quot;#sectionId&quot; jumping to an element with id=&quot;sectionId&quot;</td><td>&lt;a href=&quot;#top&quot;&gt;Back to Top&lt;/a&gt;</td></tr><tr><td>&lt;audio&gt; &amp; &lt;video&gt;</td><td>src, controls (shows play/pause bar), autoplay, loop</td><td>&lt;audio src=&quot;bell.mp3&quot; controls&gt;&lt;/audio&gt;</td></tr><tr><td>&lt;iframe&gt;</td><td>src, width, height</td><td>Embeds another webpage or video inside the current page.</td></tr></tbody></table></section>
+<section><h2>Basic HTML5 Forms (&lt;form&gt; &amp; &lt;input&gt; Types)</h2>
+<p>Forms collect user input on a webpage (such as a student registration or quiz form). All input controls sit inside &lt;form&gt;...&lt;/form&gt;.</p>
+<figure><figcaption>student_form.html (Essential Class 8 Form Controls)</figcaption><pre><code>&lt;form&gt;
+  &lt;!-- Single-line text box --&gt;
+  Name: &lt;input type=&quot;text&quot; placeholder=&quot;Enter full name&quot;&gt;&lt;br&gt;&lt;br&gt;
+
+  &lt;!-- Masked password field --&gt;
+  Password: &lt;input type=&quot;password&quot;&gt;&lt;br&gt;&lt;br&gt;
+
+  &lt;!-- Radio buttons: same &quot;name&quot; lets user pick ONLY ONE --&gt;
+  Track:
+  &lt;input type=&quot;radio&quot; name=&quot;track&quot; value=&quot;java&quot;&gt; Java
+  &lt;input type=&quot;radio&quot; name=&quot;track&quot; value=&quot;python&quot;&gt; Python&lt;br&gt;&lt;br&gt;
+
+  &lt;!-- Checkboxes: user can select MULTIPLE options --&gt;
+  Interests:
+  &lt;input type=&quot;checkbox&quot;&gt; Coding
+  &lt;input type=&quot;checkbox&quot;&gt; Robotics&lt;br&gt;&lt;br&gt;
+
+  &lt;!-- Submit &amp; Reset buttons --&gt;
+  &lt;input type=&quot;submit&quot; value=&quot;Register&quot;&gt;
+  &lt;input type=&quot;reset&quot; value=&quot;Clear&quot;&gt;
+&lt;/form&gt;</code></pre></figure>
+<aside><strong>Radio Button vs. Checkbox (Classic 2-Mark Question):</strong> <p>• Radio Button (&lt;input type=&quot;radio&quot;&gt;): Allows selecting ONLY ONE option from a group (when all share the same name attribute).
+• Checkbox (&lt;input type=&quot;checkbox&quot;&gt;): Allows selecting ZERO, ONE, or MULTIPLE options independently.</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in HTML5 &amp; Web Design (Lists, Tables, Links &amp; Forms)</h2>
+        <ul><li><a href="/notes/class-8/icse-class-8-html5-document-structure-container-empty-tags/">1. HTML5 Document Structure, Container vs. Empty Tags &amp; Basic Styling</a></li><li><a href="/notes/class-8/icse-class-8-html5-lists-ul-ol-dl-nested-lists/">2. Lists in HTML5: Unordered (&lt;ul&gt;), Ordered (&lt;ol&gt;), Description (&lt;dl&gt;) &amp; Nested</a></li><li><a href="/notes/class-8/icse-class-8-html5-tables-tr-th-td-rowspan-colspan/">3. Tables in HTML5: &lt;table&gt;, &lt;tr&gt;, &lt;th&gt;, &lt;td&gt;, colspan &amp; rowspan</a></li><li><a href="/notes/class-8/icse-class-8-html5-images-hyperlinks-audio-video-forms/">4. Images (&lt;img&gt;), Hyperlinks (&lt;a&gt;), Audio/Video &amp; Basic Forms (&lt;form&gt;)</a></li><li><a href="/notes/class-8/icse-class-8-html5-mcqs-saqs-solved/">5. Complete Practice Bank (Solved SAQs, Code Fixing &amp; 15 Exam MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-8/icse-class-8-html5-images-hyperlinks-audio-video-forms/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

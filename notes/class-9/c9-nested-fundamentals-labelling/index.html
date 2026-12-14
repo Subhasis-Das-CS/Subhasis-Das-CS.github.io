@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1. Structure, Execution Count, Dependent vs Independent &amp; Labelling — Nested Loops, Patterns &amp; Nested-Loop Programming (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 1. Structure, Execution Count, Dependent vs Independent &amp; Labelling under Nested Loops, Patterns &amp; Nested-Loop Programming for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-nested-fundamentals-labelling/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="1. Structure, Execution Count, Dependent vs Independent &amp; Labelling — Nested Loops, Patterns &amp; Nested-Loop Programming (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 1. Structure, Execution Count, Dependent vs Independent &amp; Labelling under Nested Loops, Patterns &amp; Nested-Loop Programming for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-nested-fundamentals-labelling/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="1. Structure, Execution Count, Dependent vs Independent &amp; Labelling — Nested Loops, Patterns &amp; Nested-Loop Programming (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 1. Structure, Execution Count, Dependent vs Independent &amp; Labelling under Nested Loops, Patterns &amp; Nested-Loop Programming for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"1. Structure, Execution Count, Dependent vs Independent & Labelling","description":"Study 1. Structure, Execution Count, Dependent vs Independent & Labelling under Nested Loops, Patterns & Nested-Loop Programming for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-nested-fundamentals-labelling/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"1. Structure, Execution Count, Dependent vs Independent & Labelling","item":"https://piandpixels.in/notes/class-9/c9-nested-fundamentals-labelling/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Nested Loops, Patterns &amp; Nested-Loop Programming</span>
+      </nav>
+      <article>
+        <h1>1. Structure, Execution Count, Dependent vs Independent &amp; Labelling — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Nested Loops, Patterns &amp; Nested-Loop Programming: 1. Structure, Execution Count, Dependent vs Independent &amp; Labelling by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>What is a Nested Loop?</h2>
+<p>A nested loop is a loop placed completely inside the body of another loop (&quot;a loop inside a loop&quot;). The enclosing loop is called the Outer Loop, and the enclosed loop is called the Inner Loop.</p>
+<p>Golden Execution Rule: For EVERY SINGLE iteration of the outer loop, the inner loop starts fresh from its initialization and runs through ALL of its iterations from start to end (unless interrupted by a jump statement).</p>
+<figure><figcaption>Common Nested Loop Combinations (for, while, do-while)</figcaption><pre><code>// 1. for inside for (Most common in ICSE patterns &amp; ranges)
+for (int i = 1; i &lt;= n; i++) {
+    for (int j = 1; j &lt;= m; j++) {
+        // Inner body
+    }
+}
+
+// 2. while inside while
+int i = 1;
+while (i &lt;= n) {
+    int j = 1; // MUST reset j inside outer loop!
+    while (j &lt;= m) {
+        // Inner body
+        j++;
+    }
+    i++;
+}
+
+// 3. while inside for (e.g., extracting digits of every number i in a range)
+for (int num = 1; num &lt;= 500; num++) {
+    int temp = num;
+    while (temp &gt; 0) {
+        int d = temp % 10;
+        temp /= 10;
+    }
+}</code></pre></figure>
+<aside><strong>Two Classic Beginner Bugs in Nested Loops:</strong> <p>(1) Never reuse the same control variable name (e.g., i) in both outer and inner loops — Java throws a compile-time &quot;variable i is already defined&quot; error.
+(2) In nested while / do-while loops, ALWAYS initialize the inner counter (int j = 1;) INSIDE the outer loop — initializing j before the outer loop makes the inner loop run only during the 1st outer iteration!</p></aside></section>
+<section><h2>Execution Count Property</h2>
+<ul><li>Independent Nested Loops: If the outer loop runs n times and the inner loop runs a fixed m times, the inner body executes exactly n × m times.</li><li>Example: Outer loop i = 1..3 (3 times) + Inner loop j = 1..4 (4 times) → System.out.println(&quot;HI&quot;); runs 3 × 4 = 12 times.</li><li>Dependent Triangular Loop: If outer runs i = 1..n and inner runs j = 1..i, total inner executions = 1 + 2 + 3 + ... + n = n × (n + 1) / 2 (e.g., for n = 5 → 15 executions).</li></ul></section>
+<section><h2>Dependent vs Independent Nested Loops (From Class Notes)</h2>
+<table><thead><tr><th>Type</th><th>Definition</th><th>Examples</th></tr></thead><tbody><tr><td>Dependent Nested Loop</td><td>The inner loop’s start value, end condition, or update step DEPENDS on the outer loop’s control variable (i).</td><td>1) for (int j = 1; j &lt;= i; j++)
+2) for (int j = i; j &lt;= 5; j++)
+3) for (int j = 1; j &lt;= 5; j += i)</td></tr><tr><td>Independent Nested Loop</td><td>Both outer and inner loops run for fixed counts — the inner loop does NOT depend on the outer loop’s control variable.</td><td>1) for (int i = 1; i &lt;= 5; i++) { for (int j = 1; j &lt;= 4; j++) ... }
+2) for (int i = 1; i &lt;= 5; i++) { for (int j = 1; j &lt;= 5; j += 3) ... }
+3) for (int i = 1; i &lt;= 5; i++) { for (int j = 2; j &lt;= 5; j++) ... }</td></tr></tbody></table></section>
+<section><h2>Labelling of Loops (Controlling Outer Loops From Inside Inner Loops)</h2>
+<p>Without a label, break and continue affect ONLY the innermost loop in which they are written. Java allows attaching an identifier label (followed by a colon :) directly before a loop so you can break or continue an outer loop from inside an inner loop.</p>
+<figure><figcaption>Labelled break vs Labelled continue vs Unlabelled break</figcaption><pre><code>// Syntax: LabelName: for (...) { ... }
+
+// Example 1: break outerloop; (Terminates BOTH inner and outer loops at j == 5)
+outerloop:
+for (int i = 1; i &lt;= 5; i++) {
+    innerloop:
+    for (int j = 1; j &lt;= 5; j++) {
+        if (j == 5) {
+            break outerloop;
+        }
+        System.out.print(j);
+    }
+}
+// Output 1: 1234
+
+System.out.println();
+
+// Example 2: continue outerloop; (Skips rest of inner loop &amp; jumps to next i)
+outerloop:
+for (int i = 1; i &lt;= 5; i++) {
+    innerloop:
+    for (int j = 1; j &lt;= 5; j++) {
+        if (j == 5) {
+            continue outerloop;
+        }
+        System.out.print(j);
+    }
+}
+// Output 2: 12341234123412341234</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Nested Loops, Patterns &amp; Nested-Loop Programming</h2>
+        <ul><li><a href="/notes/class-9/c9-nested-fundamentals-labelling/">1. Structure, Execution Count, Dependent vs Independent &amp; Labelling</a></li><li><a href="/notes/class-9/c9-nested-symbol-patterns/">2. Symbol &amp; Star Patterns (Independent, Dependent, Mixed &amp; Index Map Method)</a></li><li><a href="/notes/class-9/c9-nested-number-char-patterns/">3. Number &amp; Character Patterns (All 4 Dependent Types, Floyd’s, Pascal’s &amp; Alphabets)</a></li><li><a href="/notes/class-9/c9-nested-series-sigma-pi/">4. Mathematical Nested Series (Sigma Σ &amp; Pi Π Notation to Nested Loops)</a></li><li><a href="/notes/class-9/c9-nested-loop-programming/">5. Nested Loop Programming (Ranges, Primes, Special Numbers, Tables &amp; Triplets)</a></li><li><a href="/notes/class-9/c9-nested-mcqs-theory/">6. Complete MCQ Bank &amp; Theory Q&amp;A (16 Board Questions)</a></li><li><a href="/notes/class-9/c9-nested-output-drills/">7. Solved Output &amp; Error Drills (All 16 Drive Nested-Loop Snippets)</a></li><li><a href="/notes/class-9/c9-nested-complete-worksheet/">8. Complete Pattern Exam &amp; Homework Solutions (All Drive Worksheets)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-nested-fundamentals-labelling/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

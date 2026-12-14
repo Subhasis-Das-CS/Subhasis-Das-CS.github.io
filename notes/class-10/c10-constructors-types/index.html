@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2. Types of Constructors (Default, No-Arg, Parameterized, Copy) — Constructors (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 2. Types of Constructors (Default, No-Arg, Parameterized, Copy) under Constructors for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-constructors-types/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="2. Types of Constructors (Default, No-Arg, Parameterized, Copy) — Constructors (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 2. Types of Constructors (Default, No-Arg, Parameterized, Copy) under Constructors for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-constructors-types/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="2. Types of Constructors (Default, No-Arg, Parameterized, Copy) — Constructors (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 2. Types of Constructors (Default, No-Arg, Parameterized, Copy) under Constructors for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"2. Types of Constructors (Default, No-Arg, Parameterized, Copy)","description":"Study 2. Types of Constructors (Default, No-Arg, Parameterized, Copy) under Constructors for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-constructors-types/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"2. Types of Constructors (Default, No-Arg, Parameterized, Copy)","item":"https://piandpixels.in/notes/class-10/c10-constructors-types/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>Constructors</span>
+      </nav>
+      <article>
+        <h1>2. Types of Constructors (Default, No-Arg, Parameterized, Copy) — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on Constructors: 2. Types of Constructors (Default, No-Arg, Parameterized, Copy) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Overview of the Four Types of Constructors</h2>
+<table><thead><tr><th>Constructor Type</th><th>Defined By</th><th>Parameters</th><th>Primary Use</th></tr></thead><tbody><tr><td>Default Constructor</td><td>Java Compiler (implicitly)</td><td>None</td><td>Initializes instance variables to standard default values (0, 0.0, false, null).</td></tr><tr><td>Non-Parameterized (No-Arg)</td><td>Programmer (explicitly)</td><td>None</td><td>Initializes instance variables with custom fixed initial values.</td></tr><tr><td>Parameterized Constructor</td><td>Programmer (explicitly)</td><td>One or more</td><td>Initializes different objects with distinct custom values at creation time.</td></tr><tr><td>Copy Constructor</td><td>Programmer (manually in Java)</td><td>An object of the same class</td><td>Creates a new independent object by copying field values from an existing object.</td></tr></tbody></table></section>
+<section><h2>1. Default Constructor (Compiler-Provided)</h2>
+<p>If a class contains NO constructor written by the programmer, the Java compiler automatically inserts an invisible no-argument constructor into the bytecode (.class file). It takes no parameters and leaves all instance variables at their default Java values.</p>
+<p>Crucial Rule: The moment you define ANY constructor (parameterized or non-parameterized), the compiler stops generating the default constructor. Therefore, a compiler-generated default constructor and a user-defined non-parameterized constructor can NEVER coexist in the same class.</p>
+<figure><figcaption>Default Constructor in Action</figcaption><pre><code>class Box {
+    int length;
+    double weight;
+    String label;
+
+    // No constructor written here -&gt; Java compiler provides Box() implicitly
+
+    void show() {
+        System.out.println(length + &quot;, &quot; + weight + &quot;, &quot; + label);
+    }
+
+    public static void main(String[] args) {
+        Box b = new Box(); // Calls compiler&#39;s default constructor
+        b.show();
+    }
+}</code></pre></figure></section>
+<section><h2>2. Non-Parameterized (No-Argument) Constructor</h2>
+<p>This is a constructor explicitly written by the programmer with empty parentheses (). Unlike the compiler-provided default constructor, it lets you assign your own meaningful starting values or execute setup statements.</p>
+<figure><figcaption>User-Defined Non-Parameterized Constructor</figcaption><pre><code>class Apple {
+    int count;
+
+    Apple() {
+        count = 10;
+        System.out.println(&quot;Non-parameterized constructor called&quot;);
+    }
+
+    public static void main(String[] args) {
+        Apple a = new Apple();
+        System.out.println(&quot;Count = &quot; + a.count);
+    }
+}</code></pre></figure></section>
+<section><h2>3. Parameterized Constructor</h2>
+<p>A parameterized constructor accepts one or more arguments so that each object can be initialized with its own custom values right when it is created.</p>
+<figure><figcaption>Parameterized Constructor &amp; Missing No-Arg Trap</figcaption><pre><code>class Apple {
+    int x;
+
+    Apple(int value) {
+        x = value;
+    }
+
+    public static void main(String[] args) {
+        Apple a1 = new Apple(25);
+        Apple a2 = new Apple(99);
+        System.out.println(a1.x + &quot; and &quot; + a2.x);
+
+        // Apple a3 = new Apple(); // COMPILE-TIME ERROR!
+        // Why? Because a parameterized constructor exists, so Java
+        // did NOT generate a default no-argument constructor.
+    }
+}</code></pre></figure>
+<aside><strong>Important Exam Question:</strong> <p>Q: What happens if a class has only parameterized constructors and you write &quot;new ClassName()&quot;? Answer: Compile-time error, because the compiler does not create a default constructor once any user-defined constructor exists. You must either pass matching arguments or explicitly write a no-arg constructor.</p></aside></section>
+<section><h2>4. Copy Constructor</h2>
+<p>Unlike C++, Java does not provide a built-in copy constructor, but you can easily create one manually by defining a constructor that accepts a reference to another object of the same class.</p>
+<p>It copies every field from the passed object into the newly created object. Because both objects occupy separate memory locations in the Heap, modifying one later does NOT change the other.</p>
+<figure><figcaption>Copy Constructor Example (Class Information)</figcaption><pre><code>class Information {
+    int a, b;
+    String s;
+
+    // Parameterized Constructor
+    Information(int a, int b, String s) {
+        this.a = a;
+        this.b = b;
+        this.s = s;
+    }
+
+    // Copy Constructor
+    Information(Information ob) {
+        this.a = ob.a;
+        this.b = ob.b;
+        this.s = ob.s;
+    }
+
+    void change() {
+        int temp = a;
+        a = b;
+        b = temp;
+    }
+
+    void show() {
+        System.out.println(&quot;a = &quot; + a + &quot;, b = &quot; + b + &quot;, s = &quot; + s);
+    }
+
+    public static void main(String[] args) {
+        Information ob1 = new Information(10, 20, &quot;Pi &amp; Pixels&quot;);
+        Information ob2 = new Information(ob1); // Copy ob1 into ob2
+
+        ob2.change(); // Swaps a and b ONLY inside ob2
+
+        ob1.show();
+        ob2.show();
+    }
+}</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Constructors</h2>
+        <ul><li><a href="/notes/class-10/c10-constructors-intro-rules/">1. Introduction, Core Rules &amp; Access Specifiers</a></li><li><a href="/notes/class-10/c10-constructors-types/">2. Types of Constructors (Default, No-Arg, Parameterized, Copy)</a></li><li><a href="/notes/class-10/c10-constructors-this-chaining/">3. this Keyword, Variable Shadowing &amp; Constructor Chaining</a></li><li><a href="/notes/class-10/c10-constructors-overloading/">4. Constructor Overloading (Polymorphism in Constructors)</a></li><li><a href="/notes/class-10/c10-constructors-theory-mcqs/">5. Theory Q&amp;A &amp; Practice MCQs</a></li><li><a href="/notes/class-10/c10-constructors-output-errors/">6. Find Output &amp; Find Errors (Solved Snippets)</a></li><li><a href="/notes/class-10/c10-constructors-programs/">7. Complete Programming Bank (18 Solved Class-Design Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-constructors-types/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

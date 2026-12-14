@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3. The switch-case Statement, Allowed Data Types, break &amp; Fall-Through — Conditional Constructs (if-else, Ternary &amp; switch-case) (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 3. The switch-case Statement, Allowed Data Types, break &amp; Fall-Through under Conditional Constructs (if-else, Ternary &amp; switch-case) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-cond-switch-fallthrough/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="3. The switch-case Statement, Allowed Data Types, break &amp; Fall-Through — Conditional Constructs (if-else, Ternary &amp; switch-case) (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 3. The switch-case Statement, Allowed Data Types, break &amp; Fall-Through under Conditional Constructs (if-else, Ternary &amp; switch-case) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-cond-switch-fallthrough/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="3. The switch-case Statement, Allowed Data Types, break &amp; Fall-Through — Conditional Constructs (if-else, Ternary &amp; switch-case) (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 3. The switch-case Statement, Allowed Data Types, break &amp; Fall-Through under Conditional Constructs (if-else, Ternary &amp; switch-case) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"3. The switch-case Statement, Allowed Data Types, break & Fall-Through","description":"Study 3. The switch-case Statement, Allowed Data Types, break & Fall-Through under Conditional Constructs (if-else, Ternary & switch-case) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-cond-switch-fallthrough/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"3. The switch-case Statement, Allowed Data Types, break & Fall-Through","item":"https://piandpixels.in/notes/class-9/c9-cond-switch-fallthrough/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Conditional Constructs (if-else, Ternary &amp; switch-case)</span>
+      </nav>
+      <article>
+        <h1>3. The switch-case Statement, Allowed Data Types, break &amp; Fall-Through — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Conditional Constructs (if-else, Ternary &amp; switch-case): 3. The switch-case Statement, Allowed Data Types, break &amp; Fall-Through by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>How switch-case Works</h2>
+<p>The switch-case construct is a multi-way branch statement that evaluates a single expression/variable once and jumps directly to the case label whose constant value matches it for exact equality (==).</p>
+<ul><li>default Block: Optional fallback executed only if NO case label matches (similar to the final else in an if-else ladder).</li><li>break Statement: Terminates the enclosing switch-case (or loop) immediately and transfers control to the statement right after the switch block.</li><li>System.exit(0): Terminates the ENTIRE Java program (JVM) immediately — unlike break, which only exits the current switch or loop.</li><li>Fall-Through: Absence of a break statement at the end of a matching case causes execution to &quot;fall through&quot; into the next case(s) — executing their statements regardless of whether their labels match — until a break or the closing brace } is reached!</li><li>Unique Constant Labels: Every case value must be a compile-time constant (literal or final constant) and no two cases can have the same value.</li></ul>
+<figure><figcaption>Standard switch-case vs Fall-Through Behaviour (From Class Notes)</figcaption><pre><code>// Example A: WITH break (Normal switch)
+switch (a) {
+    case 1: System.out.println(&quot;One&quot;);   break;
+    case 2: System.out.println(&quot;Two&quot;);   break;
+    case 3: System.out.println(&quot;Three&quot;); break;
+    case 4: System.out.println(&quot;Four&quot;);  break;
+    default: System.out.println(&quot;Invalid&quot;);
+}
+// a=1 -&gt; One | a=2 -&gt; Two | a=3 -&gt; Three | a=4 -&gt; Four | a=10 -&gt; Invalid
+
+// Example B: WITHOUT break (Fall-Through!)
+switch (a) {
+    case 1: System.out.println(&quot;One&quot;);
+            break;
+    case 2: System.out.println(&quot;Two&quot;);   // No break!
+    case 3: System.out.println(&quot;Three&quot;); // No break!
+    case 4: System.out.println(&quot;Four&quot;);
+            break;
+    default: System.out.println(&quot;Invalid&quot;);
+}
+// Trace:
+// a=1  -&gt; One
+// a=2  -&gt; Two, Three, Four   (falls through 2 -&gt; 3 -&gt; 4!)
+// a=3  -&gt; Three, Four        (falls through 3 -&gt; 4!)
+// a=4  -&gt; Four
+// a=10 -&gt; Invalid</code></pre></figure></section>
+<section><h2>Allowed vs Disallowed Data Types in switch (High-Frequency MCQ!)</h2>
+<table><thead><tr><th>Allowed in switch(...) &amp; case labels</th><th>NOT Allowed in switch(...) (Compile-Time Error)</th></tr></thead><tbody><tr><td>byte, short, char, int</td><td>long</td></tr><tr><td>String (Java 7+)</td><td>float</td></tr><tr><td>Wrapper classes: Byte, Short, Character, Integer</td><td>double</td></tr><tr><td>enum</td><td>boolean</td></tr></tbody></table>
+<aside><strong>Memorize the 4 Disallowed Primitive Types!:</strong> <p>switch CANNOT accept long, float, double, or boolean! Also, case labels cannot contain relational range checks like &quot;case &gt; 10:&quot; — switch checks exact equality only.</p></aside></section>
+<section><h2>if-else if-else Ladder vs switch-case (ICSE 2-Mark Comparison)</h2>
+<table><thead><tr><th>Feature</th><th>if-else if-else Ladder</th><th>switch-case</th></tr></thead><tbody><tr><td>Conditions Supported</td><td>Can test relational ranges (&lt;, &gt;, &lt;=, &gt;=), equality (==, !=), and logical combinations (&amp;&amp;, ||, !).</td><td>Tests ONLY exact equality against constant case labels.</td></tr><tr><td>Data Types Allowed</td><td>Works with ALL data types (int, double, float, long, char, boolean, String).</td><td>Restricted to byte, short, char, int, String, enum (NO long, float, double, boolean).</td></tr><tr><td>Fall-Through</td><td>No fall-through — only one matching branch executes.</td><td>Absence of break causes fall-through into subsequent cases.</td></tr><tr><td>Best Used For</td><td>Range slabs (marks, bills, tax) and multi-variable boolean conditions.</td><td>Menu-driven programs and discrete fixed choices (1, 2, 3 or &#39;a&#39;, &#39;b&#39;, &#39;c&#39;).</td></tr></tbody></table></section>
+      </article>
+      <aside>
+        <h2>More in Conditional Constructs (if-else, Ternary &amp; switch-case)</h2>
+        <ul><li><a href="/notes/class-9/c9-cond-if-else-ladder/">1. Decision Making: if, if-else, if-else if-else Ladder &amp; Nested if</a></li><li><a href="/notes/class-9/c9-cond-ternary/">2. Ternary Operator (? :), Chained/Nested Ternary &amp; Conversions</a></li><li><a href="/notes/class-9/c9-cond-switch-fallthrough/">3. The switch-case Statement, Allowed Data Types, break &amp; Fall-Through</a></li><li><a href="/notes/class-9/c9-cond-advanced-switch/">4. Advanced switch Patterns: Logical OR, Nested switch (AND) &amp; Class Exercises</a></li><li><a href="/notes/class-9/c9-cond-mcqs-theory/">5. Complete MCQ Bank &amp; Theory Q&amp;A (20 Questions)</a></li><li><a href="/notes/class-9/c9-cond-output-drills/">6. Solved Output, Conversion &amp; Error Drills (12 Exam Snippets)</a></li><li><a href="/notes/class-9/c9-cond-programming-bank/">7. Complete Programming Bank (12 Solved Tariff, Classification &amp; Menu Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-cond-switch-fallthrough/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

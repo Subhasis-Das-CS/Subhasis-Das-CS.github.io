@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1. Fundamentals, Declaration, Memory Size &amp; Exceptions — One-Dimensional (1D) Arrays (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 1. Fundamentals, Declaration, Memory Size &amp; Exceptions under One-Dimensional (1D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-arrays1d-fundamentals/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="1. Fundamentals, Declaration, Memory Size &amp; Exceptions — One-Dimensional (1D) Arrays (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 1. Fundamentals, Declaration, Memory Size &amp; Exceptions under One-Dimensional (1D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-arrays1d-fundamentals/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="1. Fundamentals, Declaration, Memory Size &amp; Exceptions — One-Dimensional (1D) Arrays (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 1. Fundamentals, Declaration, Memory Size &amp; Exceptions under One-Dimensional (1D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"1. Fundamentals, Declaration, Memory Size & Exceptions","description":"Study 1. Fundamentals, Declaration, Memory Size & Exceptions under One-Dimensional (1D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-arrays1d-fundamentals/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"1. Fundamentals, Declaration, Memory Size & Exceptions","item":"https://piandpixels.in/notes/class-10/c10-arrays1d-fundamentals/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>One-Dimensional (1D) Arrays</span>
+      </nav>
+      <article>
+        <h1>1. Fundamentals, Declaration, Memory Size &amp; Exceptions — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on One-Dimensional (1D) Arrays: 1. Fundamentals, Declaration, Memory Size &amp; Exceptions by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>What is a One-Dimensional (1D) Array?</h2>
+<p>An array is a fixed-size, contiguous collection of homogeneous elements (all of the exact same data type) stored under a single common name. Each individual element is accessed by its position number called an index or subscript.</p>
+<p>Because elements are accessed with a single subscript such as a[0], a[1], ..., a[n - 1], a 1D array is also called a Subscripted Variable or Indexed Variable.</p>
+<ul><li>Composite / Non-Primitive Data Type: In Java, an array is an object (reference/composite type) stored in Heap Memory, even when it holds primitive values like int or double.</li><li>Fixed Size: Once an array is created with new, its size CANNOT be increased or decreased.</li><li>Zero-Based Indexing: If an array has n elements, valid indices run from 0 to n - 1. The nth element is at index n - 1.</li><li>Array Size &amp; Last Index: If the last index is i, the size (number of elements) is i + 1. Use arrayName.length to get the size.</li><li>Reference &amp; Object Count: Writing int[] a = new int[3]; creates 1 reference variable (a) pointing to 1 array object in Heap Memory holding 3 int slots.</li><li>Pass by Reference: When an array is passed to a method, its memory reference is passed — any modification to array elements inside the method reflects directly on the original array.</li></ul></section>
+<section><h2>Valid vs Invalid Ways to Declare &amp; Initialize a 1D Array</h2>
+<figure><figcaption>Array Creation Syntax in Java</figcaption><pre><code>// 1. Dynamic Allocation (all elements automatically initialized to default value 0)
+int[] arr1 = new int[5];
+int arr2[] = new int[5];
+
+// 2. Separate Declaration and Allocation
+int[] arr3;
+arr3 = new int[5];
+
+// 3. Static Initialization (size inferred automatically from list)
+int[] arr4 = {10, 20, 30, 40, 50};
+
+// 4. Re-assigning an existing reference with an anonymous array
+arr3 = new int[]{1, 2, 3, 4, 5};
+
+// --- INVALID SYNTAX (COMPILE-TIME ERRORS) ---
+// int a[5];                    // Error: cannot specify size in declaration
+// int arr[5] = new int[];      // Error: size must be on the right with new
+// int arr[5] = {1,2,3,4,5};    // Error: cannot combine size and initializer list
+// int a[] = new int[5];
+// a = {1, 2, 3, 4, 5};         // Error: shorthand { } only allowed at declaration</code></pre></figure></section>
+<section><h2>Default Values, Physical Size (Bytes/Bits) &amp; Memory Address</h2>
+<p>Because arrays are objects in Heap Memory, uninitialized array elements automatically receive Java default values (0 for int/byte/short/long, 0.0 for float/double, &#39;\u0000&#39; for char, false for boolean, null for String/Objects).</p>
+<ul><li>Physical Size Formula: Total Bytes = array.length × size of data type; Total Bits = Total Bytes × 8.</li><li>Example: double d[] = {3.5, 2.3, 1.4, 5.0, 9.2, 4.8}; has 6 elements → 6 × 8 = 48 bytes (384 bits).</li><li>1D Memory Address Formula (0-based): Address(A[i]) = Base Address + (i × size of each element).</li><li>Example: For an int array A with Base Address 200, Address(A[5]) = 200 + (5 × 4) = 220.</li></ul>
+<table><thead><tr><th>Data Type</th><th>Size (Bytes)</th><th>Size (Bits)</th><th>Physical Size Formula (for N elements)</th></tr></thead><tbody><tr><td>byte</td><td>1 byte</td><td>8 bits</td><td>N × 1 bytes</td></tr><tr><td>short / char</td><td>2 bytes</td><td>16 bits</td><td>N × 2 bytes</td></tr><tr><td>int / float</td><td>4 bytes</td><td>32 bits</td><td>N × 4 bytes</td></tr><tr><td>long / double</td><td>8 bytes</td><td>64 bits</td><td>N × 8 bytes</td></tr></tbody></table></section>
+<section><h2>High-Frequency Exam Distinctions &amp; ArrayIndexOutOfBoundsException</h2>
+<table><thead><tr><th>Comparison</th><th>Key Difference</th></tr></thead><tbody><tr><td>length  vs  length()</td><td>array.length is a property/field giving array size; str.length() is a method returning String character count.</td></tr><tr><td>a[1 + 2]  vs  a[1] + a[2]</td><td>a[1 + 2] evaluates the index first → accesses a[3]. a[1] + a[2] fetches both values and adds them.</td></tr><tr><td>a[a[3]] (Nested Indexing)</td><td>Evaluate inner subscript a[3] first, then use that value as the index into a[]. If a[3] &gt;= a.length, throws an exception!</td></tr></tbody></table>
+<aside><strong>ArrayIndexOutOfBoundsException (Runtime Error):</strong> <p>Thrown at runtime (NOT compile time) whenever you access an index that is: (1) Negative like a[-1], (2) Equal to array length like a[a.length] (e.g., a[5] for a 5-element array), or (3) Greater than the last index. Common mistake: writing &quot;i &lt;= arr.length&quot; instead of &quot;i &lt; arr.length&quot; in a for loop.</p></aside></section>
+<section><h2>Comparison Logic Equivalence (Primitives vs Strings)</h2>
+<p>Every searching and sorting algorithm works identically on numeric/char arrays and String arrays — you only swap the comparison operator using the table below:</p>
+<table><thead><tr><th>Primitives (int, double, char)</th><th>String (Alphabetical / Lexicographical)</th><th>Meaning</th></tr></thead><tbody><tr><td>a &lt; b</td><td>a.compareTo(b) &lt; 0</td><td>a comes before b (smaller)</td></tr><tr><td>a &gt; b</td><td>a.compareTo(b) &gt; 0</td><td>a comes after b (greater)</td></tr><tr><td>a == b</td><td>a.compareTo(b) == 0  OR  a.equals(b)</td><td>a and b are identical</td></tr><tr><td>Case-insensitive equality</td><td>a.equalsIgnoreCase(b)  /  a.compareToIgnoreCase(b)</td><td>Ignores uppercase vs lowercase</td></tr></tbody></table></section>
+      </article>
+      <aside>
+        <h2>More in One-Dimensional (1D) Arrays</h2>
+        <ul><li><a href="/notes/class-10/c10-arrays1d-fundamentals/">1. Fundamentals, Declaration, Memory Size &amp; Exceptions</a></li><li><a href="/notes/class-10/c10-arrays1d-searching/">2. Searching Algorithms (Linear Search &amp; Binary Search)</a></li><li><a href="/notes/class-10/c10-arrays1d-sorting/">3. Sorting Algorithms (Selection Sort, Bubble Sort &amp; Parallel Arrays)</a></li><li><a href="/notes/class-10/c10-arrays1d-manipulations/">4. Duplicates, Reversal, Insertion, Deletion &amp; Merging</a></li><li><a href="/notes/class-10/c10-arrays1d-mcqs/">5. Complete MCQ Bank (30 Board-Style Questions)</a></li><li><a href="/notes/class-10/c10-arrays1d-output-errors/">6. Find Output &amp; Find Errors (All 37 Solved Snippets)</a></li><li><a href="/notes/class-10/c10-arrays1d-core-programs/">7. Solved Core Programs (Statistics, Frequency, Primes &amp; Student Reports)</a></li><li><a href="/notes/class-10/c10-arrays1d-46-worksheet/">8. Complete 46-Question 1D Array Practice Worksheet</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-arrays1d-fundamentals/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

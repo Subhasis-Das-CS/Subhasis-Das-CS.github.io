@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1. Operators in Java: Arithmetic, Relational, Logical, Unary &amp; Precedence — Operators, Input (Scanner), Math Library &amp; Errors (ICSE Class 8) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 1. Operators in Java: Arithmetic, Relational, Logical, Unary &amp; Precedence under Operators, Input (Scanner), Math Library &amp; Errors for ICSE Class 8 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 8, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-8/c9-op-types-precedence/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="1. Operators in Java: Arithmetic, Relational, Logical, Unary &amp; Precedence — Operators, Input (Scanner), Math Library &amp; Errors (ICSE Class 8) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 1. Operators in Java: Arithmetic, Relational, Logical, Unary &amp; Precedence under Operators, Input (Scanner), Math Library &amp; Errors for ICSE Class 8 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-8/c9-op-types-precedence/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="1. Operators in Java: Arithmetic, Relational, Logical, Unary &amp; Precedence — Operators, Input (Scanner), Math Library &amp; Errors (ICSE Class 8) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 1. Operators in Java: Arithmetic, Relational, Logical, Unary &amp; Precedence under Operators, Input (Scanner), Math Library &amp; Errors for ICSE Class 8 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"1. Operators in Java: Arithmetic, Relational, Logical, Unary & Precedence","description":"Study 1. Operators in Java: Arithmetic, Relational, Logical, Unary & Precedence under Operators, Input (Scanner), Math Library & Errors for ICSE Class 8 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-8/c9-op-types-precedence/","educationalLevel":"ICSE Class 8","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 8 (ICSE)","item":"https://piandpixels.in/notes/class-8/"},{"@type":"ListItem","position":4,"name":"1. Operators in Java: Arithmetic, Relational, Logical, Unary & Precedence","item":"https://piandpixels.in/notes/class-8/c9-op-types-precedence/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-8/">Class 8 (ICSE)</a> &rsaquo;
+        <span>Operators, Input (Scanner), Math Library &amp; Errors</span>
+      </nav>
+      <article>
+        <h1>1. Operators in Java: Arithmetic, Relational, Logical, Unary &amp; Precedence — Class 8 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 8 (ICSE) notes on Operators, Input (Scanner), Math Library &amp; Errors: 1. Operators in Java: Arithmetic, Relational, Logical, Unary &amp; Precedence by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Classification of Operators by Operand Count</h2>
+<p>An operator is a symbol that performs a specific mathematical, relational, logical, or assignment operation on one or more values called operands.</p>
+<table><thead><tr><th>Category</th><th>Operands</th><th>Java Operators</th></tr></thead><tbody><tr><td>Unary Operators</td><td>1 operand</td><td>Unary +, Unary -, ++ (increment), -- (decrement), ! (logical NOT)</td></tr><tr><td>Binary Operators</td><td>2 operands</td><td>Arithmetic (+, -, *, /, %), Relational (&gt;, &lt;, &gt;=, &lt;=, ==, !=), Logical (&amp;&amp;, ||), Assignment (=, +=, -=, *=, /=, %=)</td></tr><tr><td>Ternary Operator</td><td>3 operands</td><td>Conditional operator: (condition) ? valueIfTrue : valueIfFalse</td></tr></tbody></table></section>
+<section><h2>1. Arithmetic, Relational &amp; Logical Operators</h2>
+<table><thead><tr><th>Group</th><th>Operators</th><th>Key Behaviour &amp; Exam Rules</th></tr></thead><tbody><tr><td>Arithmetic</td><td>+  -  *  /  %</td><td>/ returns quotient (integer division drops decimals: 5 / 2 = 2, 1 / 2 = 0). % (modulo) returns remainder (5 % 10 = 5).</td></tr><tr><td>Relational</td><td>&gt;  &lt;  &gt;=  &lt;=  ==  !=</td><td>Always evaluate to boolean (true or false). Remember: == compares equality, whereas = assigns a value!</td></tr><tr><td>Logical</td><td>!  &amp;&amp;  ||</td><td>! reverses boolean; &amp;&amp; returns true ONLY if BOTH conditions are true; || returns true if AT LEAST ONE condition is true.</td></tr><tr><td>Assignment / Shorthand</td><td>=  +=  -=  *=  /=  %=</td><td>a += b means a = a + (b). Watch out: a *= 10 + b means a = a * (10 + b), NOT a * 10 + b!</td></tr></tbody></table>
+<aside><strong>High-Frequency Exam Trap: a = a * 10 + b  vs  a *= 10 + b:</strong> <p>In &quot;a = a * 10 + b&quot;, * executes before +, so it means (a * 10) + b.
+In &quot;a *= 10 + b&quot;, the entire right-hand expression evaluates FIRST, so it means a = a * (10 + b)! Example for a = 2, b = 3: first gives 23, second gives 26.</p></aside></section>
+<section><h2>2. Prefix vs Postfix Increment (++) &amp; Decrement (--)</h2>
+<table><thead><tr><th>Form</th><th>Rule (&quot;Change-Use&quot; vs &quot;Use-Change&quot;)</th><th>Example (if a = 10)</th></tr></thead><tbody><tr><td>Prefix (++a / --a)</td><td>Change FIRST, then use the updated value in the expression.</td><td>int b = ++a;  // a becomes 11 first, then b gets 11</td></tr><tr><td>Postfix (a++ / a--)</td><td>Use the CURRENT value in the expression first, then change by 1.</td><td>int b = a++;  // b gets 10 first, then a becomes 11</td></tr></tbody></table>
+<figure><figcaption>Step-by-Step Dry Run of Prefix &amp; Postfix Expressions</figcaption><pre><code>// Example 1 (From Class Notes)
+int a = 10, b = 5, c = 0;
+c = a++ + ++a - --b;
+// Trace: a++ uses 10 (a-&gt;11), ++a updates a-&gt;12 (uses 12), --b updates b-&gt;4 (uses 4)
+// c = 10 + 12 - 4 = 18
+System.out.println(&quot;a=&quot; + a + &quot;, b=&quot; + b + &quot;, c=&quot; + c);
+
+// Example 2 (Shorthand Compound Assignment)
+int x = 2, y = 4, z = 5;
+z -= --x + ++x + y % 5;
+// Trace: z = 5 - (--x + ++x + y % 5)
+// --x (x-&gt;1, uses 1), ++x (x-&gt;2, uses 2), y % 5 = 4 % 5 = 4
+// z = 5 - (1 + 2 + 4) = 5 - 7 = -2
+System.out.println(&quot;x=&quot; + x + &quot;, y=&quot; + y + &quot;, z=&quot; + z);</code></pre></figure></section>
+<section><h2>3. Java Operator Precedence &amp; Associativity (Highest → Lowest)</h2>
+<p>Precedence determines which operator executes first (just like BODMAS in mathematics). Associativity decides the direction (Left-to-Right or Right-to-Left) when two operators have the same precedence.</p>
+<ul><li>Quick Arithmetic Precedence: * , / , % (equal priority, left-to-right) → then + , -.</li><li>Quick Logical Precedence: ! (NOT) → then &amp;&amp; (AND) → then || (OR).</li><li>Short-Circuit Evaluation: In (cond1 &amp;&amp; cond2), if cond1 is false, Java skips cond2. In (cond1 || cond2), if cond1 is true, Java skips cond2.</li></ul>
+<table><thead><tr><th>Priority</th><th>Operator Group</th><th>Symbols</th><th>Associativity</th></tr></thead><tbody><tr><td>1 (Highest)</td><td>Parentheses / Member / Array</td><td>( )   .   [ ]</td><td>Left to Right</td></tr><tr><td>2</td><td>Unary &amp; Type Cast</td><td>++  --  +  -  !  (type)</td><td>Right to Left</td></tr><tr><td>3</td><td>Multiplicative Arithmetic</td><td>*   /   %</td><td>Left to Right</td></tr><tr><td>4</td><td>Additive Arithmetic &amp; Concatenation</td><td>+   -</td><td>Left to Right</td></tr><tr><td>5</td><td>Relational Comparison</td><td>&lt;   &lt;=   &gt;   &gt;=</td><td>Left to Right</td></tr><tr><td>6</td><td>Equality Comparison</td><td>==   !=</td><td>Left to Right</td></tr><tr><td>7</td><td>Logical AND</td><td>&amp;&amp;</td><td>Left to Right</td></tr><tr><td>8</td><td>Logical OR</td><td>||</td><td>Left to Right</td></tr><tr><td>9</td><td>Ternary (Conditional)</td><td>? :</td><td>Right to Left</td></tr><tr><td>10 (Lowest)</td><td>Assignment &amp; Shorthand</td><td>=   +=   -=   *=   /=   %=</td><td>Right to Left</td></tr></tbody></table></section>
+<section><h2>4. Two Fundamental Integer Properties (Division &amp; Modulo)</h2>
+<ul><li>Integer Division Property: a / b = 0 for all integers a, b where 0 &lt;= a &lt; b (e.g., 1 / 2 = 0, 3 / 6 = 0).</li><li>Modulo Property: a % b = a for all integers a, b where 0 &lt;= a &lt; b (e.g., 5 % 10 = 5, 4 % 8 = 4, 9 % 63 = 9).</li></ul></section>
+      </article>
+      <aside>
+        <h2>More in Operators, Input (Scanner), Math Library &amp; Errors</h2>
+        <ul><li><a href="/notes/class-8/c9-op-types-precedence/">1. Operators in Java: Arithmetic, Relational, Logical, Unary &amp; Precedence</a></li><li><a href="/notes/class-8/c9-op-conditions-modular/">2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic</a></li><li><a href="/notes/class-8/c9-input-scanner-comments/">3. Input Using Scanner Class &amp; Comments in Java</a></li><li><a href="/notes/class-8/c9-math-library/">4. Math Library Functions, Constants &amp; Math.random() Range Formula</a></li><li><a href="/notes/class-8/c9-errors-types-drills/">5. Types of Errors in Java (Compilation, Runtime &amp; Logical — 16 Solved Drills)</a></li><li><a href="/notes/class-8/c9-op-math-snippets/">6. Solved Output &amp; Expression Drills (Arithmetic, Math &amp; Test 1 SAQs)</a></li><li><a href="/notes/class-8/c9-op-input-math-practice/">7. Practice MCQs &amp; Solved Scanner / Math Programs</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-8/c9-op-types-precedence/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

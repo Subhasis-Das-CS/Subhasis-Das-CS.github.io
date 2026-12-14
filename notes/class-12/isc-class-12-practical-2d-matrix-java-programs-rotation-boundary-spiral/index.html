@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ISC Class 12 Practical 2D Matrix Java Programs (Rotation, Boundary Sort, Spiral)</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Visual square matrix region cheat sheet plus complete ISC Class 12 Practical Java programs for 90° clockwise rotation, non-boundary sorting, symmetric/mirror matrix, and spiral filling." />
+    <meta name="keywords" content="ISC matrix 90 degree rotation, Non boundary sorting Java ISC, Spiral matrix Java ISC, Matrix diagonal conditions, ISC Class 12 Computer Science, Row Major Order formula, Column Major Order formula, 2D Array memory address calculation ISC, ISC Practical Java programs, Day number to date Java ISC, Matrix 90 degree rotation Java, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-practical-2d-matrix-java-programs-rotation-boundary-spiral/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="ISC Class 12 Practical 2D Matrix Java Programs (Rotation, Boundary Sort, Spiral)" />
+    <meta property="og:description" content="Visual square matrix region cheat sheet plus complete ISC Class 12 Practical Java programs for 90° clockwise rotation, non-boundary sorting, symmetric/mirror matrix, and spiral filling." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-practical-2d-matrix-java-programs-rotation-boundary-spiral/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ISC Class 12 Practical 2D Matrix Java Programs (Rotation, Boundary Sort, Spiral)" />
+    <meta name="twitter:description" content="Visual square matrix region cheat sheet plus complete ISC Class 12 Practical Java programs for 90° clockwise rotation, non-boundary sorting, symmetric/mirror matrix, and spiral filling." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Matrix Index Geometry & 4 Flagship ISC Class 12 Practical 2D Matrix Java Programs","description":"Visual square matrix region cheat sheet plus complete ISC Class 12 Practical Java programs for 90° clockwise rotation, non-boundary sorting, symmetric/mirror matrix, and spiral filling.","url":"https://piandpixels.in/notes/class-12/isc-class-12-practical-2d-matrix-java-programs-rotation-boundary-spiral/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"4. Matrix Geometry & ISC Class 12 Practical 2D Matrix Programs (4 Full Programs)","item":"https://piandpixels.in/notes/class-12/isc-class-12-practical-2d-matrix-java-programs-rotation-boundary-spiral/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>2D Array Memory Address Calculation &amp; ISC Practical Programming Suite</span>
+      </nav>
+      <article>
+        <h1>Matrix Index Geometry &amp; 4 Flagship ISC Class 12 Practical 2D Matrix Java Programs</h1>
+        <p>Visual square matrix region cheat sheet plus complete ISC Class 12 Practical Java programs for 90° clockwise rotation, non-boundary sorting, symmetric/mirror matrix, and spiral filling.</p>
+        <section><h2>Visual Cheat Sheet: Square Matrix ($N \times N$) Index Conditions &amp; Transformations</h2>
+<table><thead><tr><th>Matrix Region / Operation</th><th>Exact Index Condition / Formula (0-Based $N \times N$)</th></tr></thead><tbody><tr><td>Primary (Left) Diagonal / Secondary (Right) Diagonal</td><td>$i == j$   |   $i + j == N - 1$</td></tr><tr><td>Upper / Lower Primary Triangle (including diagonal)</td><td>$i \le j$   |   $i \ge j$</td></tr><tr><td>Upper / Lower Secondary Triangle (including diagonal)</td><td>$i + j \le N - 1$   |   $i + j \ge N - 1$</td></tr><tr><td>Boundary Elements vs Interior (Non-Boundary) Elements</td><td>Boundary: $i == 0 \lor i == N-1 \lor j == 0 \lor j == N-1$
+Interior: $0 &lt; i &lt; N - 1 \land 0 &lt; j &lt; N - 1$</td></tr><tr><td>Transpose / Mirror Image (Horizontal Flip)</td><td>Transpose: $T[j][i] = A[i][j]$   |   Mirror: $M[i][N - 1 - j] = A[i][j]$</td></tr><tr><td>$90^\circ$ Clockwise Rotation / $90^\circ$ Counter-Clockwise</td><td>CW: $R[j][N - 1 - i] = A[i][j]$   |   CCW: $R[N - 1 - j][i] = A[i][j]$</td></tr></tbody></table></section>
+<section><h2>Practical Program 1: $90^\circ$ Clockwise Matrix Rotation &amp; Sum of Corner Elements (ISC Practical Classic)</h2>
+<p>Accept a square matrix A[M][M] where $2 &lt; M &lt; 10$ (otherwise print &quot;SIZE OUT OF RANGE&quot;). Rotate the matrix by $90^\circ$ clockwise, display both original and rotated matrices, and print the sum of the four corner elements.</p>
+<section><article><h3>Show Complete ISC Practical Java Solution — RotateMatrix90.java</h3><p>Maps every (i, j) directly to rot[j][m - 1 - i] (notice column j becomes the new row, and row i reverses into column m - 1 - i).</p></article></section></section>
+<section><h2>Practical Program 2: Sort Non-Boundary (Interior) Elements &amp; Print Diagonals + Sum (ISC Practical Classic)</h2>
+<p>Accept a square matrix A[M][M] ($3 &lt; M &lt; 10$). Extract ONLY the non-boundary (interior) elements into a 1D array, sort them in ascending order using Insertion Sort, place them back row-wise into the interior, and display: (1) Original Matrix, (2) Rearranged Matrix, and (3) Only Diagonal Elements along with their sum (avoiding double-counting the center element when $M$ is odd!).</p>
+<section><article><h3>Show Complete ISC Practical Java Solution — SortInteriorMatrix.java</h3><p>There are exactly $(M - 2)^2$ interior elements at $1 \le i \le M - 2$ and $1 \le j \le M - 2$. When summing diagonals, using if (i == j || i + j == m - 1) automatically prevents double-counting the center cell!</p></article></section></section>
+<section><h2>Practical Program 3: Symmetric Matrix Checker &amp; Mirror Image Matrix (ISC Practical Classic)</h2>
+<p>Accept an $M \times M$ square matrix ($2 &lt; M &lt; 10$), check whether it is Symmetric ($A[i][j] == A[j][i]$ for all $i, j$), and display its Mirror Image Matrix (reversing every row left-to-right).</p>
+<section><article><h3>Show Complete Java Solution — SymmetricAndMirror.java</h3><p>Checks only the upper triangle (j = i + 1 to m - 1) for $2\times$ faster symmetry checking, then prints the mirror matrix by scanning columns right-to-left.</p></article></section></section>
+<section><h2>Practical Program 4: Spiral / Circular Matrix Filler ($1$ to $N^2$)</h2>
+<p>Given $N$ ($2 \le N \le 10$), fill an $N \times N$ matrix with consecutive integers $1$ to $N^2$ moving in a clockwise inward spiral using four shrinking boundary pointers (top, bottom, left, right).</p>
+<section><article><h3>Show Complete Java Solution — SpiralMatrix.java</h3><p>Four clean directional sweeps shrink the active rectangle layer by layer until val &gt; n * n.</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in 2D Array Memory Address Calculation &amp; ISC Practical Programming Suite</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-row-major-column-major-address-derivation/">1. Linear Memory Mapping: Row-Major (RMO) vs Column-Major (CMO) &amp; Derivations</a></li><li><a href="/notes/class-12/isc-class-12-array-address-calculation-types-worked-examples/">2. Master Problem-Solving Guide: All 6 ISC Address Calculation Archetypes</a></li><li><a href="/notes/class-12/isc-class-12-array-address-calculation-pyqs-worksheet-solutions/">3. Complete Solved ISC PYQ &amp; Worksheet Bank (All 15 Board PYQs 2011–2023 + 10 Worksheet Qs)</a></li><li><a href="/notes/class-12/isc-class-12-practical-2d-matrix-java-programs-rotation-boundary-spiral/">4. Matrix Geometry &amp; ISC Class 12 Practical 2D Matrix Programs (4 Full Programs)</a></li><li><a href="/notes/class-12/isc-class-12-practical-java-programs-date-kaprekar-isbn-sentence-sort/">5. Flagship ISC Practical Suite: Date Calculation, Kaprekar, ISBN-10 &amp; Sentence Sorting</a></li><li><a href="/notes/class-12/isc-class-12-2d-array-address-calculation-mcqs-snippets/">6. Complete Practice Bank (20 ISC MCQs + 6 Tricky 2D Array Dry-Run Snippets)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-practical-2d-matrix-java-programs-rotation-boundary-spiral/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

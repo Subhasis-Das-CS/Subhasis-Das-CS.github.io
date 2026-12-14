@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2. Five Types of Inheritance &amp; Why Java Disallows Multiple Class Inheritance — Inheritance, Encapsulation &amp; Scope (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 2. Five Types of Inheritance &amp; Why Java Disallows Multiple Class Inheritance under Inheritance, Encapsulation &amp; Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-inheritance-types/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="2. Five Types of Inheritance &amp; Why Java Disallows Multiple Class Inheritance — Inheritance, Encapsulation &amp; Scope (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 2. Five Types of Inheritance &amp; Why Java Disallows Multiple Class Inheritance under Inheritance, Encapsulation &amp; Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-inheritance-types/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="2. Five Types of Inheritance &amp; Why Java Disallows Multiple Class Inheritance — Inheritance, Encapsulation &amp; Scope (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 2. Five Types of Inheritance &amp; Why Java Disallows Multiple Class Inheritance under Inheritance, Encapsulation &amp; Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"2. Five Types of Inheritance & Why Java Disallows Multiple Class Inheritance","description":"Study 2. Five Types of Inheritance & Why Java Disallows Multiple Class Inheritance under Inheritance, Encapsulation & Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-inheritance-types/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"2. Five Types of Inheritance & Why Java Disallows Multiple Class Inheritance","item":"https://piandpixels.in/notes/class-10/c10-inheritance-types/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>Inheritance, Encapsulation &amp; Scope</span>
+      </nav>
+      <article>
+        <h1>2. Five Types of Inheritance &amp; Why Java Disallows Multiple Class Inheritance — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on Inheritance, Encapsulation &amp; Scope: 2. Five Types of Inheritance &amp; Why Java Disallows Multiple Class Inheritance by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Visual Structure of All 5 Types of Inheritance</h2>
+<figure><figcaption>Class Hierarchy Diagrams (Recognize These in Board Picture MCQs!)</figcaption><pre><code>1. SINGLE           2. MULTILEVEL       3. HIERARCHICAL
+   [ A ]                [ A ]                [ A ]
+     |                    |                 /     \
+     v                    v               v         v
+   [ B ]                [ B ]           [ B ]     [ C ]
+                          |
+                          v
+                        [ C ]
+
+4. MULTIPLE (Not via classes in Java)   5. HYBRID (Combination of 2+ types)
+   [ A ]     [ B ]                             [ A ]
+      \       /                               /     \
+       v     v                              v         v
+        [ C ]                             [ B ]     [ C ]
+                                             \       /
+                                              v     v
+                                               [ D ]  (Diamond Problem!)</code></pre></figure></section>
+<section><h2>Detailed Breakdown of All 5 Types of Inheritance</h2>
+<table><thead><tr><th>Type</th><th>Definition</th><th>Supported by Java Classes?</th><th>Structure / Example</th></tr></thead><tbody><tr><td>1. Single Inheritance</td><td>One child class inherits properties and methods from only ONE parent class, reusing and extending its functionality.</td><td>Yes (extends)</td><td>A → B  (e.g., Vehicle → Car)</td></tr><tr><td>2. Multilevel Inheritance</td><td>A child class inherits from a parent class, which itself is derived from a grandparent class, forming a chain of inheritance across multiple levels.</td><td>Yes (extends)</td><td>A → B → C  (e.g., Animal → Mammal → Dog)</td></tr><tr><td>3. Hierarchical Inheritance</td><td>Multiple child classes inherit independently from a SINGLE common parent class.</td><td>Yes (extends)</td><td>A → B and A → C  (e.g., Shape → Circle, Shape → Rectangle)</td></tr><tr><td>4. Hybrid Inheritance</td><td>A combination of two or more types of inheritance (such as single, multilevel, and hierarchical) forming a complex hierarchy.</td><td>Only if no class has &gt;1 parent class (otherwise needs Interfaces)</td><td>e.g., A → B, A → C, B → D (valid via classes); Diamond A → B,C → D (requires Interfaces)</td></tr><tr><td>5. Multiple Inheritance</td><td>A single child class inherits properties and methods from MORE THAN ONE parent class simultaneously.</td><td>NO via classes; YES via Interfaces (implements)</td><td>A, B → C</td></tr></tbody></table></section>
+<section><h2>Why Java Does NOT Support Multiple Inheritance With Classes (The Diamond Problem)</h2>
+<p>Java intentionally forbids a class from extending more than one superclass (writing class C extends A, B causes a compile-time syntax error) to avoid ambiguity issues — most famously the Diamond Problem.</p>
+<p>Imagine both parent classes A and B define a method with the exact same signature void display(). If child class C inherited from both A and B and you called obj.display(), the compiler would have no way to know whether to execute A’s display() or B’s display().</p>
+<p>How Java Solves It: Java allows Multiple Inheritance through Interfaces using the implements keyword (e.g., class SmartPhone implements Camera, MusicPlayer). Because classic interfaces declare method headers without conflicting state/implementations, the implementing class provides its own unambiguous method body.</p>
+<figure><figcaption>Valid Multilevel &amp; Hierarchical Inheritance vs Interface-Based Multiple Inheritance</figcaption><pre><code>// 1. Multilevel Inheritance (Grandparent -&gt; Parent -&gt; Child)
+class LivingThing { void breathe() { System.out.println(&quot;Breathing&quot;); } }
+class Animal extends LivingThing { void eat() { System.out.println(&quot;Eating&quot;); } }
+class Dog extends Animal { void bark() { System.out.println(&quot;Barking&quot;); } }
+
+// 2. Hierarchical Inheritance (One Parent -&gt; Multiple Children)
+class Shape { void info() { System.out.println(&quot;Geometric Shape&quot;); } }
+class Circle extends Shape { double r; }
+class Rectangle extends Shape { double l, b; }
+
+// 3. Multiple Inheritance using Interfaces (VALID in Java!)
+interface Printable { void print(); }
+interface Scannable { void scan(); }
+
+class AllInOnePrinter implements Printable, Scannable {
+    public void print() { System.out.println(&quot;Printing document...&quot;); }
+    public void scan()  { System.out.println(&quot;Scanning document...&quot;); }
+}</code></pre></figure>
+<aside><strong>Exam Trap: extends vs implements:</strong> <p>• A class inherits from a class using: extends (at most ONE superclass)
+• A class inherits from one or more interfaces using: implements (can list multiple interfaces separated by commas)
+• An interface inherits from another interface using: extends</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Inheritance, Encapsulation &amp; Scope</h2>
+        <ul><li><a href="/notes/class-10/c10-inheritance-fundamentals/">1. Introduction to Inheritance, Terminology &amp; IS-A Relationship</a></li><li><a href="/notes/class-10/c10-inheritance-types/">2. Five Types of Inheritance &amp; Why Java Disallows Multiple Class Inheritance</a></li><li><a href="/notes/class-10/c10-inheritance-super-overriding/">3. The super Keyword, Constructor Chaining &amp; Method Overriding</a></li><li><a href="/notes/class-10/c10-encapsulation-access-specifiers/">4. Encapsulation &amp; Access Specifiers (public, protected, default, private)</a></li><li><a href="/notes/class-10/c10-variable-types-scope/">5. Variable Types, Four Scopes &amp; Lifetimes (Local, Block, Instance, Static)</a></li><li><a href="/notes/class-10/c10-inheritance-mcqs-theory/">6. Complete MCQ Bank (30 Board MCQs), Theory Q&amp;A &amp; Error Drills</a></li><li><a href="/notes/class-10/c10-inheritance-programs/">7. Solved Inheritance Programming Bank (4 Complete Exam Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-inheritance-types/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

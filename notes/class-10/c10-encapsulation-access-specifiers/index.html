@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>4. Encapsulation &amp; Access Specifiers (public, protected, default, private) — Inheritance, Encapsulation &amp; Scope (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 4. Encapsulation &amp; Access Specifiers (public, protected, default, private) under Inheritance, Encapsulation &amp; Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-encapsulation-access-specifiers/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="4. Encapsulation &amp; Access Specifiers (public, protected, default, private) — Inheritance, Encapsulation &amp; Scope (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 4. Encapsulation &amp; Access Specifiers (public, protected, default, private) under Inheritance, Encapsulation &amp; Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-encapsulation-access-specifiers/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="4. Encapsulation &amp; Access Specifiers (public, protected, default, private) — Inheritance, Encapsulation &amp; Scope (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 4. Encapsulation &amp; Access Specifiers (public, protected, default, private) under Inheritance, Encapsulation &amp; Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"4. Encapsulation & Access Specifiers (public, protected, default, private)","description":"Study 4. Encapsulation & Access Specifiers (public, protected, default, private) under Inheritance, Encapsulation & Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-encapsulation-access-specifiers/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"4. Encapsulation & Access Specifiers (public, protected, default, private)","item":"https://piandpixels.in/notes/class-10/c10-encapsulation-access-specifiers/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>Inheritance, Encapsulation &amp; Scope</span>
+      </nav>
+      <article>
+        <h1>4. Encapsulation &amp; Access Specifiers (public, protected, default, private) — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on Inheritance, Encapsulation &amp; Scope: 4. Encapsulation &amp; Access Specifiers (public, protected, default, private) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>What is Encapsulation?</h2>
+<p>Encapsulation is the OOP mechanism of wrapping (binding) data members (variables) and member methods (functions) together into a single unit — a class — and restricting unauthorized direct access to internal data using access specifiers.</p>
+<p>How Encapsulation Achieves Data Hiding: By declaring sensitive instance variables as private and exposing controlled public getter/setter methods, a class protects its internal state from invalid or unauthorized modification.</p>
+<ul><li>Improves Data Security: External classes cannot directly corrupt private fields (e.g., setting a BankAccount balance to a negative value).</li><li>Improves Maintainability &amp; Flexibility: Internal implementation can change without breaking code that calls the public methods.</li><li>Real-World Analogy: A medical capsule wrapping medicine inside a protective shell, or a BankAccount exposing deposit() and withdraw() while hiding the internal balance variable.</li></ul></section>
+<section><h2>All Four Access Specifiers (Visibility Modifiers) in Java</h2>
+<ul><li>1. public: Accessible from ANY class in ANY package (widest visibility). Public members of a parent class are fully inherited and accessible in the child class.</li><li>2. protected: Accessible within the same package AND in subclasses (even when the subclass is in a different package). Specifically designed to provide visibility for inheritance.</li><li>3. default (No Modifier / Package-Private): Applied automatically when no access specifier is written. Accessible ONLY within classes of the same package. Inherited ONLY if the child class is in the same package as the parent class.</li><li>4. private: Accessible ONLY within the same class where it is declared (most restricted visibility). Private members are NOT inherited by subclasses, though subclasses can access them indirectly through public or protected methods in the parent class.</li></ul>
+<table><thead><tr><th>Access Specifier</th><th>Same Class</th><th>Same Package (Non-Subclass)</th><th>Same Package (Subclass)</th><th>Different Package (Subclass)</th><th>Different Package (Non-Subclass)</th></tr></thead><tbody><tr><td>private</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr><tr><td>default (no modifier)</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td></tr><tr><td>protected</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td></tr><tr><td>public</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr></tbody></table>
+<aside><strong>Remember the Visibility Ladder (Most Restricted → Widest):</strong> <p>private  &lt;  default (package-private)  &lt;  protected  &lt;  public
+Notice that &quot;default&quot; is NOT typed as a keyword before a variable or method — you simply omit the access modifier!</p></aside></section>
+<section><h2>Encapsulation in Practice: Indirect Access to Private Members</h2>
+<figure><figcaption>BankAccount.java — Protecting Private Data via Public Methods</figcaption><pre><code>class BankAccount {
+    private double balance; // Hidden from outside classes and subclasses
+
+    public BankAccount(double initialBalance) {
+        if (initialBalance &gt;= 0) balance = initialBalance;
+    }
+
+    // Controlled public method (setter with validation)
+    public void deposit(double amount) {
+        if (amount &gt; 0) balance += amount;
+    }
+
+    // Controlled public method (getter)
+    public double getBalance() {
+        return balance;
+    }
+}
+
+class SavingsAccount extends BankAccount {
+    public SavingsAccount(double amt) {
+        super(amt);
+    }
+
+    void showSavings() {
+        // System.out.println(balance);   // COMPILE-TIME ERROR: balance is private!
+        System.out.println(&quot;Balance = Rs. &quot; + getBalance()); // Valid indirect access!
+    }
+
+    public static void main(String[] args) {
+        SavingsAccount sa = new SavingsAccount(5000);
+        sa.deposit(1500);
+        sa.showSavings();
+    }
+}</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Inheritance, Encapsulation &amp; Scope</h2>
+        <ul><li><a href="/notes/class-10/c10-inheritance-fundamentals/">1. Introduction to Inheritance, Terminology &amp; IS-A Relationship</a></li><li><a href="/notes/class-10/c10-inheritance-types/">2. Five Types of Inheritance &amp; Why Java Disallows Multiple Class Inheritance</a></li><li><a href="/notes/class-10/c10-inheritance-super-overriding/">3. The super Keyword, Constructor Chaining &amp; Method Overriding</a></li><li><a href="/notes/class-10/c10-encapsulation-access-specifiers/">4. Encapsulation &amp; Access Specifiers (public, protected, default, private)</a></li><li><a href="/notes/class-10/c10-variable-types-scope/">5. Variable Types, Four Scopes &amp; Lifetimes (Local, Block, Instance, Static)</a></li><li><a href="/notes/class-10/c10-inheritance-mcqs-theory/">6. Complete MCQ Bank (30 Board MCQs), Theory Q&amp;A &amp; Error Drills</a></li><li><a href="/notes/class-10/c10-inheritance-programs/">7. Solved Inheritance Programming Bank (4 Complete Exam Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-encapsulation-access-specifiers/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2. Wrapper Classes, Boxing, Autoboxing &amp; Unboxing — Library Classes (Wrapper Classes) (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 2. Wrapper Classes, Boxing, Autoboxing &amp; Unboxing under Library Classes (Wrapper Classes) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-library-wrapper-autoboxing/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="2. Wrapper Classes, Boxing, Autoboxing &amp; Unboxing — Library Classes (Wrapper Classes) (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 2. Wrapper Classes, Boxing, Autoboxing &amp; Unboxing under Library Classes (Wrapper Classes) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-library-wrapper-autoboxing/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="2. Wrapper Classes, Boxing, Autoboxing &amp; Unboxing — Library Classes (Wrapper Classes) (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 2. Wrapper Classes, Boxing, Autoboxing &amp; Unboxing under Library Classes (Wrapper Classes) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"2. Wrapper Classes, Boxing, Autoboxing & Unboxing","description":"Study 2. Wrapper Classes, Boxing, Autoboxing & Unboxing under Library Classes (Wrapper Classes) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-library-wrapper-autoboxing/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"2. Wrapper Classes, Boxing, Autoboxing & Unboxing","item":"https://piandpixels.in/notes/class-10/c10-library-wrapper-autoboxing/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>Library Classes (Wrapper Classes)</span>
+      </nav>
+      <article>
+        <h1>2. Wrapper Classes, Boxing, Autoboxing &amp; Unboxing — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on Library Classes (Wrapper Classes): 2. Wrapper Classes, Boxing, Autoboxing &amp; Unboxing by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>What are Wrapper Classes &amp; Why Do We Need Them?</h2>
+<p>Wrapper classes are predefined classes in the java.lang package that &quot;wrap&quot; (encapsulate) each of Java’s 8 primitive data types inside an object. They bridge the gap between primitive values and object-oriented features.</p>
+<ul><li>Object Representation: Allows primitive values to be stored and passed wherever Java requires an Object (e.g., Java Collections like ArrayList&lt;Integer&gt; cannot store raw int).</li><li>Utility Conversion Methods: Provide static methods to convert Strings into numeric primitives (parseInt(), parseDouble()) and primitives back into Strings (toString()).</li><li>Character Operations: The Character wrapper class provides static methods to inspect and transform characters (isDigit(), isLetter(), toUpperCase()).</li><li>Built-in Constants: Provide useful bounds like Integer.MAX_VALUE (2147483647) and Integer.MIN_VALUE (-2147483648).</li></ul></section>
+<section><h2>All 8 Primitive Data Types &amp; Their Wrapper Classes</h2>
+<table><thead><tr><th>Primitive Data Type</th><th>Wrapper Class (java.lang)</th><th>Size</th><th>Watch Out For</th></tr></thead><tbody><tr><td>byte</td><td>Byte</td><td>1 byte (8 bits)</td><td>Capital B</td></tr><tr><td>short</td><td>Short</td><td>2 bytes (16 bits)</td><td>Capital S</td></tr><tr><td>int</td><td>Integer</td><td>4 bytes (32 bits)</td><td>Full word &quot;Integer&quot; (NOT Int!)</td></tr><tr><td>long</td><td>Long</td><td>8 bytes (64 bits)</td><td>Capital L</td></tr><tr><td>float</td><td>Float</td><td>4 bytes (32 bits)</td><td>Capital F</td></tr><tr><td>double</td><td>Double</td><td>8 bytes (64 bits)</td><td>Capital D</td></tr><tr><td>char</td><td>Character</td><td>2 bytes (16 bits)</td><td>Full word &quot;Character&quot; (NOT Char!)</td></tr><tr><td>boolean</td><td>Boolean</td><td>1 bit (JVM dependent)</td><td>Capital B</td></tr></tbody></table>
+<aside><strong>Easy Memory Rule:</strong> <p>All 8 wrapper class names start with a CAPITAL letter. Six simply capitalize the primitive name, while only TWO spell out the full word: int → Integer and char → Character.</p></aside></section>
+<section><h2>Boxing vs Autoboxing vs Unboxing</h2>
+<table><thead><tr><th>Term</th><th>Direction</th><th>How It Happens</th><th>Java Example</th></tr></thead><tbody><tr><td>Boxing (Manual)</td><td>Primitive → Wrapper Object</td><td>Explicitly done by programmer via constructor (older style) or valueOf().</td><td>Integer ob = new Integer(20);  // or Integer.valueOf(20);</td></tr><tr><td>Autoboxing</td><td>Primitive → Wrapper Object</td><td>Done AUTOMATICALLY by the Java compiler.</td><td>Integer ob = 20;  // int auto-converted to Integer</td></tr><tr><td>Unboxing (Auto-Unboxing)</td><td>Wrapper Object → Primitive</td><td>Done AUTOMATICALLY by the Java compiler.</td><td>Integer i = 50;  int a = i;  // Integer auto-converted to int</td></tr></tbody></table>
+<figure><figcaption>Boxing, Autoboxing &amp; Unboxing in Action</figcaption><pre><code>class BoxingDemo {
+    public static void main(String[] args) {
+        // 1. Manual Boxing (older style using constructor - deprecated in modern Java, still tested in ICSE)
+        int a = 10;
+        Integer b1 = new Integer(a);     // Boxing
+        Integer b2 = Integer.valueOf(a); // Modern manual boxing
+
+        // 2. Autoboxing (primitive -&gt; Wrapper object automatically)
+        Integer ob = 20;                 // int 20 autoboxed into Integer
+        Character chObj = &#39;A&#39;;           // char &#39;A&#39; autoboxed into Character
+        Double dObj = 12.75;             // double autoboxed into Double
+
+        // 3. Unboxing (Wrapper object -&gt; primitive automatically)
+        int x = ob;                      // Integer unboxed into int (x = 20)
+        int y = new Integer(50);         // Wrapper object unboxed directly into int (y = 50)
+        char c = chObj;                  // Character unboxed into char (&#39;A&#39;)
+
+        // 4. Arithmetic directly on Wrapper objects (unboxes, adds, then autoboxes!)
+        Integer sum = ob + b2;           // 20 + 10 -&gt; 30 (autoboxed into Integer)
+        System.out.println(&quot;x = &quot; + x + &quot;, y = &quot; + y + &quot;, sum = &quot; + sum);
+    }
+}</code></pre></figure>
+<aside><strong>Classic ICSE MCQ Distinction!:</strong> <p>Watch the left-hand side vs right-hand side carefully:
+• Integer ob = new Integer(20);  →  Boxing (manual object creation)
+• Integer ob = 20;  →  Autoboxing (primitive to Wrapper automatically)
+• int a = new Integer(10);  OR  int a = ob;  →  Unboxing (Wrapper object assigned to primitive int)</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Library Classes (Wrapper Classes)</h2>
+        <ul><li><a href="/notes/class-10/c10-library-packages-composite/">1. Java Library Classes, Packages &amp; Primitive vs Composite Types</a></li><li><a href="/notes/class-10/c10-library-wrapper-autoboxing/">2. Wrapper Classes, Boxing, Autoboxing &amp; Unboxing</a></li><li><a href="/notes/class-10/c10-library-character-methods/">3. Character Class Methods, Special Characters &amp; ASCII Codes</a></li><li><a href="/notes/class-10/c10-library-conversions-exceptions/">4. String ↔ Primitive Conversions (parseXxx, valueOf, toString) &amp; Exceptions</a></li><li><a href="/notes/class-10/c10-library-theory-mcqs/">5. Theory Q&amp;A &amp; Complete MCQ Bank (20 Board-Style Questions)</a></li><li><a href="/notes/class-10/c10-library-output-errors/">6. Find Output &amp; Find Errors (18 Solved Snippets)</a></li><li><a href="/notes/class-10/c10-library-programs/">7. Complete Programming Bank (8 Solved Board-Style Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-library-wrapper-autoboxing/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

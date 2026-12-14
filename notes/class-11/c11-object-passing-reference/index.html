@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>4. Object Passing &amp; Returning Objects (Call by Reference Concepts) — OOP, Exception Handling &amp; Object Passing (ISC Class 11) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 4. Object Passing &amp; Returning Objects (Call by Reference Concepts) under OOP, Exception Handling &amp; Object Passing for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ISC Class 11, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-11/c11-object-passing-reference/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="4. Object Passing &amp; Returning Objects (Call by Reference Concepts) — OOP, Exception Handling &amp; Object Passing (ISC Class 11) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 4. Object Passing &amp; Returning Objects (Call by Reference Concepts) under OOP, Exception Handling &amp; Object Passing for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-11/c11-object-passing-reference/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="4. Object Passing &amp; Returning Objects (Call by Reference Concepts) — OOP, Exception Handling &amp; Object Passing (ISC Class 11) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 4. Object Passing &amp; Returning Objects (Call by Reference Concepts) under OOP, Exception Handling &amp; Object Passing for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"4. Object Passing & Returning Objects (Call by Reference Concepts)","description":"Study 4. Object Passing & Returning Objects (Call by Reference Concepts) under OOP, Exception Handling & Object Passing for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-11/c11-object-passing-reference/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"4. Object Passing & Returning Objects (Call by Reference Concepts)","item":"https://piandpixels.in/notes/class-11/c11-object-passing-reference/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-11/">Class 11 (ISC)</a> &rsaquo;
+        <span>OOP, Exception Handling &amp; Object Passing</span>
+      </nav>
+      <article>
+        <h1>4. Object Passing &amp; Returning Objects (Call by Reference Concepts) — Class 11 (ISC) | Pi &amp; Pixels</h1>
+        <p>Complete Class 11 (ISC) notes on OOP, Exception Handling &amp; Object Passing: 4. Object Passing &amp; Returning Objects (Call by Reference Concepts) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>How Object Passing Works in Memory (Call by Reference)</h2>
+<p>In Java, primitive arguments (int, double, char, boolean) are passed by value — a copy of the number is sent, so modifying the formal parameter never affects the caller’s variable.</p>
+<p>When you pass an OBJECT (or an Array) as a parameter to a method, Java passes the reference (memory address) pointing to that Heap object. Inside the called method, the formal parameter points to the EXACT SAME object in Heap Memory — so you can read all of its fields (even private fields of the same class!) and any changes made to its fields reflect directly on the caller’s original object.</p>
+<figure><figcaption>Heap Memory Model When Calling T3.addTime(T1, T2)</figcaption><pre><code>  main() Stack References               Heap Memory (TimeCalc Objects)
+  -----------------------               ------------------------------
+  T1  ------------------------------&gt;   [ hours = 2, minutes = 45 ]
+  T2  ------------------------------&gt;   [ hours = 3, minutes = 30 ]
+  T3  ------------------------------&gt;   [ hours = 0, minutes = 0  ]
+                                              ^
+  Inside T3.addTime(TimeCalc A, TimeCalc B):  |
+    this  ------------------------------------+   (writes result: 6 hrs 15 mins)
+    A     ---&gt; points to T1&#39;s object
+    B     ---&gt; points to T2&#39;s object</code></pre></figure></section>
+<section><h2>Three Standard ISC Object-Passing Patterns</h2>
+<table><thead><tr><th>Pattern</th><th>Method Signature Example</th><th>How It Works in main()</th></tr></thead><tbody><tr><td>1. Store Result in Current Object (2 Input Objects)</td><td>void addTime(TimeCalc T1, TimeCalc T2)</td><td>Create T1, T2, and result object T3; call T3.addTime(T1, T2); then T3.display();. Inside addTime(), unqualified fields (hours, minutes) belong to T3 (this).</td></tr><tr><td>2. Transform 1 Passed Object Into Current Object</td><td>void findTranspose(TransMat P)</td><td>Create source object A (m × n) and target object B (n × m); call B.findTranspose(A); then B.show();.</td></tr><tr><td>3. Return a Newly Created Object</td><td>Complex add(Complex other)</td><td>Inside method: create Complex res = new Complex(r, i); return res;. In main(): Complex c3 = c1.add(c2);.</td></tr></tbody></table>
+<aside><strong>Critical Dimension Rule for Object-Passing Arrays &amp; Matrices!:</strong> <p>When passing arrays or matrices between objects — such as TransMat (m × n transposed to n × m) or MergeArray (size s1 + size s2) — ALWAYS construct the destination object with the CORRECT target dimensions BEFORE calling the object-passing method! Otherwise you will trigger ArrayIndexOutOfBoundsException.</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in OOP, Exception Handling &amp; Object Passing</h2>
+        <ul><li><a href="/notes/class-11/c11-oop-architecture-design/">1. ISC OOP Review: JVM, Static vs Non-Static, this &amp; Class-Design Blueprint</a></li><li><a href="/notes/class-11/c11-exceptions-fundamentals/">2. Exception Handling: Hierarchy, Checked vs Unchecked &amp; 5 Keywords</a></li><li><a href="/notes/class-11/c11-exceptions-code-throw-throws/">3. try-catch, Multiple catch, finally &amp; throw vs throws (Worked Code)</a></li><li><a href="/notes/class-11/c11-object-passing-reference/">4. Object Passing &amp; Returning Objects (Call by Reference Concepts)</a></li><li><a href="/notes/class-11/c11-object-passing-set-a/">5. Solved Object-Passing Programs — Set A (TimeCalc, TransMat, Distance, MixString, PrimeDigits)</a></li><li><a href="/notes/class-11/c11-object-passing-set-b/">6. Solved Object-Passing Programs — Set B (MergeArray, SeriesSum, VowelShift, MatAdd, Complex)</a></li><li><a href="/notes/class-11/c11-isc-number-programs-solved/">7. ISC Class-Design Number Programs (10 Flagship Board-Style Solutions)</a></li><li><a href="/notes/class-11/c11-oop-exceptions-practice/">8. Complete 29-Program ISC Checklist, 15 MCQs &amp; Output/Error Drills</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-11/c11-object-passing-reference/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

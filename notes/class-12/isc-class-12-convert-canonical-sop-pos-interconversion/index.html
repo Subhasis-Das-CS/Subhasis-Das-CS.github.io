@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Convert to Canonical SOP &amp; POS + SOP to POS Conversion | ISC Class 12 CS</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Step-by-step method to expand non-canonical Boolean expressions into Canonical SOP and Canonical POS forms, plus fast Cardinal SOP to POS conversion." />
+    <meta name="keywords" content="Convert to Canonical SOP, Convert to Canonical POS, SOP to POS conversion, ISC Boolean Algebra, ISC Class 12 Computer Science, Karnaugh Map K-Map, Canonical SOP and POS, Minterms and Maxterms, 4-variable K-Map solved examples, Boolean Algebra ISC Class 12, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-convert-canonical-sop-pos-interconversion/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Convert to Canonical SOP &amp; POS + SOP to POS Conversion | ISC Class 12 CS" />
+    <meta property="og:description" content="Step-by-step method to expand non-canonical Boolean expressions into Canonical SOP and Canonical POS forms, plus fast Cardinal SOP to POS conversion." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-convert-canonical-sop-pos-interconversion/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Convert to Canonical SOP &amp; POS + SOP to POS Conversion | ISC Class 12 CS" />
+    <meta name="twitter:description" content="Step-by-step method to expand non-canonical Boolean expressions into Canonical SOP and Canonical POS forms, plus fast Cardinal SOP to POS conversion." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Algebraic Conversion to Canonical SOP/POS & SOP ↔ POS Interconversion","description":"Step-by-step method to expand non-canonical Boolean expressions into Canonical SOP and Canonical POS forms, plus fast Cardinal SOP to POS conversion.","url":"https://piandpixels.in/notes/class-12/isc-class-12-convert-canonical-sop-pos-interconversion/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"2. Converting Any Expression to Canonical SOP/POS & SOP ↔ POS Interconversion","item":"https://piandpixels.in/notes/class-12/isc-class-12-convert-canonical-sop-pos-interconversion/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Boolean Algebra, Canonical SOP/POS &amp; Karnaugh Maps (K-Maps)</span>
+      </nav>
+      <article>
+        <h1>Algebraic Conversion to Canonical SOP/POS &amp; SOP ↔ POS Interconversion</h1>
+        <p>Step-by-step method to expand non-canonical Boolean expressions into Canonical SOP and Canonical POS forms, plus fast Cardinal SOP to POS conversion.</p>
+        <section><h2>1. Expanding Any Expression to Canonical SOP (Multiply Missing Variables by V + V&#39;)</h2>
+<ol><li>Identify which variable(s) of the function are missing from each product term.</li><li>Multiply (AND) the term by (V + V&#39;) = 1 for every missing variable V (Identity &amp; Complement Laws).</li><li>Expand using the Distributive Law.</li><li>Drop duplicate minterms using the Idempotent Law (X + X = X) and arrange in ascending binary order.</li></ol>
+<figure><figcaption>Worked Example (Worksheet Section C Q1): Canonical SOP of F(X, Y, Z) = X + Y&#39;Z</figcaption><pre><code>Given: F(X, Y, Z) = X + Y&#39;Z
+
+Term 1 (X) is missing Y and Z:
+  X = X · (Y + Y&#39;) · (Z + Z&#39;)
+    = (XY + XY&#39;) · (Z + Z&#39;)
+    = XYZ + XYZ&#39; + XY&#39;Z + XY&#39;Z&#39;        -&gt; minterms m7, m6, m5, m4
+
+Term 2 (Y&#39;Z) is missing X:
+  Y&#39;Z = (X + X&#39;) · Y&#39;Z
+      = XY&#39;Z + X&#39;Y&#39;Z                   -&gt; minterms m5, m1
+
+Combine and remove duplicate XY&#39;Z (Idempotent Law: m5 + m5 = m5):
+  Canonical SOP: F(X, Y, Z) = X&#39;Y&#39;Z + XY&#39;Z&#39; + XY&#39;Z + XYZ&#39; + XYZ
+  Cardinal SOP : F(X, Y, Z) = Σ(1, 4, 5, 6, 7)</code></pre></figure></section>
+<section><h2>2. Expanding Any Expression to Canonical POS (Add Missing Variables as V · V&#39;)</h2>
+<ol><li>Identify which variable(s) are missing from each sum term.</li><li>Add (OR) the term with (V · V&#39;) = 0 for every missing variable V (Identity &amp; Complement Laws).</li><li>Split using the 2nd Distributive Law: A + (V · V&#39;) = (A + V)(A + V&#39;).</li><li>Remove duplicate maxterms using the Idempotent Law (M · M = M).</li></ol>
+<figure><figcaption>Worked Example: Convert F(A, B, C) = (A + B)(B&#39; + C) to Canonical POS</figcaption><pre><code>Given: F(A, B, C) = (A + B) · (B&#39; + C)
+
+Term 1 (A + B) is missing C:
+  A + B = (A + B) + (C · C&#39;)
+        = (A + B + C)(A + B + C&#39;)           -&gt; M0, M1
+
+Term 2 (B&#39; + C) is missing A:
+  B&#39; + C = (A · A&#39;) + (B&#39; + C)
+         = (A + B&#39; + C)(A&#39; + B&#39; + C)        -&gt; M2, M6
+
+Canonical POS: F(A, B, C) = (A + B + C)(A + B + C&#39;)(A + B&#39; + C)(A&#39; + B&#39; + C)
+Cardinal POS : F(A, B, C) = Π(0, 1, 2, 6)</code></pre></figure></section>
+<section><h2>3. Fast SOP ↔ POS Interconversion Rule (Complement of Index Sets!)</h2>
+<p>Every row of a truth table produces EITHER output 1 (a Minterm) OR output 0 (a Maxterm) — never both! Therefore, the cardinal SOP indices and cardinal POS indices of the SAME function are exact set complements inside {0, 1, ..., 2ⁿ − 1}.</p>
+<figure><figcaption>Worked Examples (Worksheet Section C Q2, Q3 &amp; Q4)</figcaption><pre><code>1) Worksheet C-Q2: Cardinal expression of F(A,B,C) = (A+B+C)(A+B&#39;+C)(A&#39;+B+C&#39;)
+   Convert each maxterm (0 = letter, 1 = prime):
+     (A+B+C) -&gt; 000 = M0,   (A+B&#39;+C) -&gt; 010 = M2,   (A&#39;+B+C&#39;) -&gt; 101 = M5
+   Cardinal POS: F(A, B, C) = Π(0, 2, 5)
+   Equivalent Cardinal SOP  = Σ(1, 3, 4, 6, 7)
+
+2) Worksheet C-Q3: Canonical POS of F(P, Q, R) = Π(0, 2, 5, 7)
+   M0(000) = (P+Q+R),   M2(010) = (P+Q&#39;+R),   M5(101) = (P&#39;+Q+R&#39;),   M7(111) = (P&#39;+Q&#39;+R&#39;)
+   Canonical POS: F(P, Q, R) = (P+Q+R)(P+Q&#39;+R)(P&#39;+Q+R&#39;)(P&#39;+Q&#39;+R&#39;)
+
+3) Worksheet C-Q4: Convert F(A,B,C,D) = Σ(1, 3, 5, 7, 9, 11) to Cardinal POS
+   Universe for 4 variables = {0, 1, ..., 15}
+   Missing indices = {0, 2, 4, 6, 8, 10, 12, 13, 14, 15}
+   Cardinal POS: F(A, B, C, D) = Π(0, 2, 4, 6, 8, 10, 12, 13, 14, 15)</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Boolean Algebra, Canonical SOP/POS &amp; Karnaugh Maps (K-Maps)</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-canonical-cardinal-sop-pos-minterms-maxterms/">1. Canonical vs Cardinal Forms: Minterms, Maxterms, SOP (Σ) &amp; POS (Π)</a></li><li><a href="/notes/class-12/isc-class-12-convert-canonical-sop-pos-interconversion/">2. Converting Any Expression to Canonical SOP/POS &amp; SOP ↔ POS Interconversion</a></li><li><a href="/notes/class-12/isc-class-12-karnaugh-map-gray-code-rules-3-variable/">3. Karnaugh Maps (K-Maps) Fundamentals: Gray Code, Grouping Rules &amp; 3-Variable K-Maps</a></li><li><a href="/notes/class-12/isc-class-12-4-variable-sop-kmap-minimization-examples/">4. 4-Variable SOP K-Map Minimization (Octets, Quads, 4-Corner Rolling &amp; Redundant Groups)</a></li><li><a href="/notes/class-12/isc-class-12-4-variable-pos-kmap-dont-care-conditions/">5. 4-Variable POS K-Map Minimization &amp; Don’t Care Conditions (d / X)</a></li><li><a href="/notes/class-12/isc-class-12-kmap-word-problems-truth-table-logic-circuit/">6. ISC 10-Mark Board Problems: Word Problem → Truth Table → K-Map → Logic Circuit</a></li><li><a href="/notes/class-12/isc-class-12-boolean-kmap-worksheet-solutions-mcqs/">7. Complete Practice Bank (ISC Worksheet Sections A–F Solved + 20 Board MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-convert-canonical-sop-pos-interconversion/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

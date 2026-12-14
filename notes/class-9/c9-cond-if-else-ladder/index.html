@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1. Decision Making: if, if-else, if-else if-else Ladder &amp; Nested if — Conditional Constructs (if-else, Ternary &amp; switch-case) (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 1. Decision Making: if, if-else, if-else if-else Ladder &amp; Nested if under Conditional Constructs (if-else, Ternary &amp; switch-case) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-cond-if-else-ladder/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="1. Decision Making: if, if-else, if-else if-else Ladder &amp; Nested if — Conditional Constructs (if-else, Ternary &amp; switch-case) (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 1. Decision Making: if, if-else, if-else if-else Ladder &amp; Nested if under Conditional Constructs (if-else, Ternary &amp; switch-case) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-cond-if-else-ladder/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="1. Decision Making: if, if-else, if-else if-else Ladder &amp; Nested if — Conditional Constructs (if-else, Ternary &amp; switch-case) (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 1. Decision Making: if, if-else, if-else if-else Ladder &amp; Nested if under Conditional Constructs (if-else, Ternary &amp; switch-case) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"1. Decision Making: if, if-else, if-else if-else Ladder & Nested if","description":"Study 1. Decision Making: if, if-else, if-else if-else Ladder & Nested if under Conditional Constructs (if-else, Ternary & switch-case) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-cond-if-else-ladder/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"1. Decision Making: if, if-else, if-else if-else Ladder & Nested if","item":"https://piandpixels.in/notes/class-9/c9-cond-if-else-ladder/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Conditional Constructs (if-else, Ternary &amp; switch-case)</span>
+      </nav>
+      <article>
+        <h1>1. Decision Making: if, if-else, if-else if-else Ladder &amp; Nested if — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Conditional Constructs (if-else, Ternary &amp; switch-case): 1. Decision Making: if, if-else, if-else if-else Ladder &amp; Nested if by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>What are Conditional (Selection / Branching) Constructs?</h2>
+<p>By default, Java executes statements sequentially from top to bottom. Conditional constructs allow a program to test boolean conditions (returning true or false) and choose which block of code to execute based on the outcome.</p>
+<p>Java provides three main conditional constructs: (1) if / if-else / if-else if-else ladder, (2) the Ternary Operator (? :), and (3) the switch-case statement.</p></section>
+<section><h2>Four Forms of the if Construct</h2>
+<table><thead><tr><th>Construct Form</th><th>Behaviour</th><th>When to Use</th></tr></thead><tbody><tr><td>1. Simple if</td><td>Executes the if block ONLY when condition is true; does nothing when false.</td><td>Single optional action (e.g., add Rs. 100 if AC is ON).</td></tr><tr><td>2. if-else</td><td>Executes the if block when true, otherwise executes the else block (exactly one branch runs).</td><td>Two mutually exclusive paths (e.g., Even vs Odd, Pass vs Fail).</td></tr><tr><td>3. if-else if-else Ladder</td><td>Tests conditions top-to-bottom; executes the FIRST matching branch and skips all remaining branches. The final else is optional.</td><td>Multiple range-based slabs (e.g., electricity bills, tax brackets, grade remarks).</td></tr><tr><td>4. Nested if</td><td>Placing an if or if-else statement inside another if or else block.</td><td>Dependent multi-step checks (e.g., checking leap year inside century year check).</td></tr></tbody></table>
+<figure><figcaption>Syntax of All Four if Forms in Java</figcaption><pre><code>// 1. Simple if
+if (ac == 1) {
+    fare += 100;
+}
+
+// 2. if-else
+if (n &gt; 0) {
+    System.out.println(&quot;Positive Number&quot;);
+} else {
+    System.out.println(&quot;Zero or Negative Number&quot;);
+}
+
+// 3. if-else if-else Ladder (you may add as many else-if branches as needed)
+if (n &gt; 0) {
+    System.out.println(&quot;Positive&quot;);
+} else if (n &lt; 0) {
+    System.out.println(&quot;Negative&quot;);
+} else {
+    System.out.println(&quot;Zero&quot;);
+}
+
+// 4. Nested if (Leap Year / Century Year Classification)
+if (year % 100 == 0) {
+    if (year % 400 == 0) {
+        System.out.println(&quot;Century Leap Year&quot;);
+    } else {
+        System.out.println(&quot;Just a Century Year (Not Leap)&quot;);
+    }
+} else if (year % 4 == 0) {
+    System.out.println(&quot;Leap Year&quot;);
+} else {
+    System.out.println(&quot;Not a Leap Year&quot;);
+}</code></pre></figure></section>
+<section><h2>Critical Rule: Writing if Without Curly Braces { } &amp; Dangling Semicolon Trap</h2>
+<p>Curly braces { } group multiple statements into a single code block. You CAN omit curly braces after if or else — however, in that case ONLY the very first statement after if/else is controlled by the condition. Any second statement runs unconditionally!</p>
+<figure><figcaption>Single-Statement Rule &amp; Semicolon Trap</figcaption><pre><code>// 1. Without curly braces — ONLY the 1st line belongs to if!
+int x = 5;
+if (x &gt; 10)
+    System.out.println(&quot;Inside if&quot;);   // Skipped (5 &gt; 10 is false)
+    System.out.println(&quot;Always runs&quot;); // NOT inside if! Always prints!
+
+// 2. Semicolon Trap: NEVER put a semicolon directly after if(condition);
+if (x &gt; 10); // &lt;-- Empty statement terminates the if!
+{
+    System.out.println(&quot;Runs even though 5 &gt; 10 is FALSE!&quot;);
+}</code></pre></figure>
+<aside><strong>Best Practice for ICSE Exams:</strong> <p>Always use curly braces { } around if / else blocks in your own programs, and remember that placing a stray semicolon right after if(condition); creates an empty body so the next block executes unconditionally!</p></aside></section>
+<section><h2>How Progressive Slab Billing Works (ICSE Section B Staple)</h2>
+<p>Many Class 9 &amp; Class 10 programs give a tariff table like &quot;First 100 units @ Rs. 7.5, Next 200 units @ Rs. 9, Above 300 units @ Rs. 10&quot;. Always charge progressively across slabs — NEVER multiply the entire consumption by the highest slab rate unless the question explicitly says &quot;flat rate&quot;.</p>
+<ul><li>Slab 1 (units &lt;= 100): units * 7.5</li><li>Slab 2 (101 to 300): First 100 units at Rs. 7.5 + remaining (units - 100) at Rs. 9.0</li><li>Slab 3 (units &gt; 300): First 100 at Rs. 7.5 + next 200 at Rs. 9.0 + remaining (units - 300) at Rs. 10.0</li><li>Check continuity at boundaries: Avoid writing &quot;basic &gt; 10001 &amp;&amp; basic &lt;= 20000&quot; after &quot;basic &lt;= 10000&quot; — that leaves a gap at exactly 10001! Simply write &quot;else if (basic &lt;= 20000)&quot; because the previous branch already ruled out &lt;= 10000.</li></ul></section>
+      </article>
+      <aside>
+        <h2>More in Conditional Constructs (if-else, Ternary &amp; switch-case)</h2>
+        <ul><li><a href="/notes/class-9/c9-cond-if-else-ladder/">1. Decision Making: if, if-else, if-else if-else Ladder &amp; Nested if</a></li><li><a href="/notes/class-9/c9-cond-ternary/">2. Ternary Operator (? :), Chained/Nested Ternary &amp; Conversions</a></li><li><a href="/notes/class-9/c9-cond-switch-fallthrough/">3. The switch-case Statement, Allowed Data Types, break &amp; Fall-Through</a></li><li><a href="/notes/class-9/c9-cond-advanced-switch/">4. Advanced switch Patterns: Logical OR, Nested switch (AND) &amp; Class Exercises</a></li><li><a href="/notes/class-9/c9-cond-mcqs-theory/">5. Complete MCQ Bank &amp; Theory Q&amp;A (20 Questions)</a></li><li><a href="/notes/class-9/c9-cond-output-drills/">6. Solved Output, Conversion &amp; Error Drills (12 Exam Snippets)</a></li><li><a href="/notes/class-9/c9-cond-programming-bank/">7. Complete Programming Bank (12 Solved Tariff, Classification &amp; Menu Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-cond-if-else-ladder/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

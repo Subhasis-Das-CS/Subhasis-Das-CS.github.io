@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>4. Binary Files: DataOutputStream, DataInputStream &amp; EOFException Handling — Basic I/O &amp; Data File Handling (Text &amp; Binary Files) (ISC Class 11) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 4. Binary Files: DataOutputStream, DataInputStream &amp; EOFException Handling under Basic I/O &amp; Data File Handling (Text &amp; Binary Files) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ISC Class 11, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-11/c11-io-binary-files/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="4. Binary Files: DataOutputStream, DataInputStream &amp; EOFException Handling — Basic I/O &amp; Data File Handling (Text &amp; Binary Files) (ISC Class 11) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 4. Binary Files: DataOutputStream, DataInputStream &amp; EOFException Handling under Basic I/O &amp; Data File Handling (Text &amp; Binary Files) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-11/c11-io-binary-files/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="4. Binary Files: DataOutputStream, DataInputStream &amp; EOFException Handling — Basic I/O &amp; Data File Handling (Text &amp; Binary Files) (ISC Class 11) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 4. Binary Files: DataOutputStream, DataInputStream &amp; EOFException Handling under Basic I/O &amp; Data File Handling (Text &amp; Binary Files) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"4. Binary Files: DataOutputStream, DataInputStream & EOFException Handling","description":"Study 4. Binary Files: DataOutputStream, DataInputStream & EOFException Handling under Basic I/O & Data File Handling (Text & Binary Files) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-11/c11-io-binary-files/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"4. Binary Files: DataOutputStream, DataInputStream & EOFException Handling","item":"https://piandpixels.in/notes/class-11/c11-io-binary-files/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-11/">Class 11 (ISC)</a> &rsaquo;
+        <span>Basic I/O &amp; Data File Handling (Text &amp; Binary Files)</span>
+      </nav>
+      <article>
+        <h1>4. Binary Files: DataOutputStream, DataInputStream &amp; EOFException Handling — Class 11 (ISC) | Pi &amp; Pixels</h1>
+        <p>Complete Class 11 (ISC) notes on Basic I/O &amp; Data File Handling (Text &amp; Binary Files): 4. Binary Files: DataOutputStream, DataInputStream &amp; EOFException Handling by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>How Binary File Streams Work in Java</h2>
+<p>Binary files store Java primitive values (int, double, boolean, char) and UTF-encoded Strings directly in raw binary bytes without converting them into human-readable text. In ISC Java, we chain FileOutputStream → DataOutputStream to write binary data, and FileInputStream → DataInputStream to read it back.</p>
+<figure><figcaption>Creating Binary Output &amp; Input Streams</figcaption><pre><code>// Writing to a Binary File (pass true as 2nd arg to FileOutputStream to APPEND!)
+FileOutputStream fos = new FileOutputStream(&quot;records.dat&quot;);        // Overwrite
+FileOutputStream fosApp = new FileOutputStream(&quot;records.dat&quot;, true); // Append
+DataOutputStream dos = new DataOutputStream(fos);
+
+// Reading from a Binary File
+FileInputStream fis = new FileInputStream(&quot;records.dat&quot;);
+DataInputStream dis = new DataInputStream(fis);</code></pre></figure></section>
+<section><h2>Paired Write &amp; Read Methods (DataOutputStream ↔ DataInputStream)</h2>
+<table><thead><tr><th>Data Type</th><th>Write Method (DataOutputStream)</th><th>Read Method (DataInputStream)</th><th>Bytes Stored</th></tr></thead><tbody><tr><td>int</td><td>dos.writeInt(int v)</td><td>dis.readInt()</td><td>4 bytes</td></tr><tr><td>long</td><td>dos.writeLong(long v)</td><td>dis.readLong()</td><td>8 bytes</td></tr><tr><td>float</td><td>dos.writeFloat(float v)</td><td>dis.readFloat()</td><td>4 bytes</td></tr><tr><td>double</td><td>dos.writeDouble(double v)</td><td>dis.readDouble()</td><td>8 bytes</td></tr><tr><td>char</td><td>dos.writeChar(int v)</td><td>dis.readChar()</td><td>2 bytes</td></tr><tr><td>boolean</td><td>dos.writeBoolean(boolean v)</td><td>dis.readBoolean()</td><td>1 byte</td></tr><tr><td>String</td><td>dos.writeUTF(String s)</td><td>dis.readUTF()</td><td>2-byte length prefix + modified UTF-8 bytes</td></tr></tbody></table>
+<aside><strong>Two Golden Rules of Binary File Handling (Never Break These!):</strong> <p>1) EXACT ORDER RULE: You MUST read fields back in the EXACT SAME order and data types in which they were written! If you wrote (writeInt, writeUTF, writeDouble) and try reading (readUTF, readInt, readDouble), Java misinterprets the raw bytes and produces garbage or crashes.
+2) CATCH ORDER RULE: DataInputStream signals End-of-File by throwing EOFException (a subclass of IOException). Always catch EOFException BEFORE IOException — catching IOException first hides EOFException and causes a compile-time error!</p></aside></section>
+<section><h2>Standard ISC EOFException Pattern for Reading All Binary Records</h2>
+<figure><figcaption>BinaryEofPattern.java</figcaption><pre><code>import java.io.*;
+
+class BinaryEofPattern {
+    public static void main(String[] args) throws IOException {
+        DataInputStream dis = new DataInputStream(new FileInputStream(&quot;records.dat&quot;));
+        boolean eof = false;
+
+        while (!eof) {
+            try {
+                // Read fields in the EXACT sequence they were written!
+                int id = dis.readInt();
+                String name = dis.readUTF();
+                double salary = dis.readDouble();
+                System.out.println(id + &quot;\t&quot; + name + &quot;\t&quot; + salary);
+            } catch (EOFException e) {
+                eof = true; // Clean exit when End-of-File is reached!
+            }
+        }
+        dis.close();
+    }
+}</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Basic I/O &amp; Data File Handling (Text &amp; Binary Files)</h2>
+        <ul><li><a href="/notes/class-11/c11-io-streams-basics/">1. Streams, java.io Hierarchy, Console BufferedReader &amp; Text vs Binary Files</a></li><li><a href="/notes/class-11/c11-io-text-write/">2. Text Files: Writing, Appending, Flushing &amp; Closing (FileWriter, BufferedWriter, PrintWriter)</a></li><li><a href="/notes/class-11/c11-io-text-read/">3. Reading Text Files (BufferedReader, FileReader, Scanner) &amp; the File Class</a></li><li><a href="/notes/class-11/c11-io-binary-files/">4. Binary Files: DataOutputStream, DataInputStream &amp; EOFException Handling</a></li><li><a href="/notes/class-11/c11-io-text-programs/">5. Solved ISC Text File Programming Bank (4 Complete Board Programs)</a></li><li><a href="/notes/class-11/c11-io-binary-programs/">6. Solved ISC Binary File Programming Bank (4 Complete Board Programs)</a></li><li><a href="/notes/class-11/c11-io-practice-bank/">7. Complete Practice Bank (20 ISC MCQs, Theory Q&amp;A &amp; Find-the-Error Drills)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-11/c11-io-binary-files/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

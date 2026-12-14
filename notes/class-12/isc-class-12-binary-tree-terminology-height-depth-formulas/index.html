@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Binary Tree Terminology, Height, Depth, Size &amp; Formulas | ISC Class 12 CS</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Complete ISC Class 12 reference on Binary Tree terminology (Root, Leaf/External, Internal, Siblings, Height, Depth, Size, Path Length), Full/Complete/Perfect/Skewed trees, and exact node/height formulas." />
+    <meta name="keywords" content="Binary Tree terminology ISC, Internal vs external nodes, Binary tree height max nodes formula, Strict Complete Perfect Binary Tree, ISC Class 12 Computer Science, Singly Linked List Java ISC, Doubly Linked List Palindrome Java, LinkedStack LinkedQueue ISC, Binary Tree Preorder Inorder Postorder, Construct Binary Tree from traversals, Binary Tree height max nodes formulas, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-binary-tree-terminology-height-depth-formulas/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Binary Tree Terminology, Height, Depth, Size &amp; Formulas | ISC Class 12 CS" />
+    <meta property="og:description" content="Complete ISC Class 12 reference on Binary Tree terminology (Root, Leaf/External, Internal, Siblings, Height, Depth, Size, Path Length), Full/Complete/Perfect/Skewed trees, and exact node/height formulas." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-binary-tree-terminology-height-depth-formulas/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Binary Tree Terminology, Height, Depth, Size &amp; Formulas | ISC Class 12 CS" />
+    <meta name="twitter:description" content="Complete ISC Class 12 reference on Binary Tree terminology (Root, Leaf/External, Internal, Siblings, Height, Depth, Size, Path Length), Full/Complete/Perfect/Skewed trees, and exact node/height formulas." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Binary Trees: Root, Height, Depth, Level, Degree, Types & Mathematical Properties","description":"Complete ISC Class 12 reference on Binary Tree terminology (Root, Leaf/External, Internal, Siblings, Height, Depth, Size, Path Length), Full/Complete/Perfect/Skewed trees, and exact node/height formulas.","url":"https://piandpixels.in/notes/class-12/isc-class-12-binary-tree-terminology-height-depth-formulas/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"4. Binary Trees: Complete Terminology, 4 Tree Types & Mathematical Formulas","item":"https://piandpixels.in/notes/class-12/isc-class-12-binary-tree-terminology-height-depth-formulas/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Linked Lists &amp; Binary Trees (Traversals, Reconstruction &amp; BST)</span>
+      </nav>
+      <article>
+        <h1>Binary Trees: Root, Height, Depth, Level, Degree, Types &amp; Mathematical Properties</h1>
+        <p>Complete ISC Class 12 reference on Binary Tree terminology (Root, Leaf/External, Internal, Siblings, Height, Depth, Size, Path Length), Full/Complete/Perfect/Skewed trees, and exact node/height formulas.</p>
+        <section><h2>1. What Is a Binary Tree? Complete ISC Terminology Guide</h2>
+<p>A Tree is a non-linear hierarchical data structure consisting of nodes connected by directed edges with NO cycles. A Binary Tree is a specialized tree in which EVERY node has AT MOST TWO children — called its Left Child and Right Child (maximum degree of any node $= 2$).</p>
+<table><thead><tr><th>Term</th><th>Exact ISC Definition</th></tr></thead><tbody><tr><td>Root</td><td>The topmost unique node with NO parent (indegree $= 0$, depth $= 0$, level $= 0$).</td></tr><tr><td>Parent &amp; Child</td><td>If an edge connects $u \to v$, then $u$ is the Parent of $v$, and $v$ is a Child of $u$.</td></tr><tr><td>Siblings</td><td>Nodes that share the exact same immediate Parent (e.g., $D$ and $E$ above).</td></tr><tr><td>Leaf / External / Terminal Node</td><td>A node with ZERO children (degree $= 0$; both left == null and right == null).</td></tr><tr><td>Internal / Non-Terminal Node</td><td>A node having AT LEAST ONE child (degree $\ge 1$).</td></tr><tr><td>Degree of a Node / Tree</td><td>Number of direct children of a node ($0, 1,$ or $2$ in a Binary Tree). Degree of a tree = max degree of any node.</td></tr><tr><td>Size of a Binary Tree</td><td>Total number of nodes $N$ present in the entire tree (Size of left subtree + Size of right subtree + $1$).</td></tr><tr><td>Depth / Level of a Node</td><td>Number of edges along the unique path from the Root down to that node (Root has depth $0$).</td></tr><tr><td>Height of a Tree</td><td>Length of the longest path from the Root down to the deepest leaf (see convention note below!).</td></tr><tr><td>Ancestor &amp; Descendant</td><td>Any node on the path from Root to $X$ is an Ancestor of $X$; any node in $X$’s subtrees is a Descendant of $X$.</td></tr></tbody></table></section>
+<section><h2>2. Four Standard Binary Tree Classifications</h2></section>
+<section><h2>3. Essential Binary Tree Mathematical Formulas (Including DSA Tree Test Q1 &amp; Q2!)</h2>
+<aside><strong>CRITICAL Exam Note — Edge-Count Height vs Node-Count Height (DSA Tree Test A1 &amp; A2):</strong> <p>In Computer Science textbooks, two height conventions exist — ALWAYS state which convention you use in your exam answer!
+• Edge Convention (Root alone has height $h = 0$): Height $h = 5 \implies N_{\max} = 2^{5+1} - 1 = 63$; $N = 9$ nodes $\implies h_{\min} = \lfloor \log_2 9 \rfloor = 3$.
+• Node / Level Convention (Root alone has height $H = 1$ — common in ISC textbooks): Height $H = 5 \implies N_{\max} = 2^5 - 1 = 31$; $N = 9$ nodes $\implies H_{\min} = \lfloor \log_2 9 \rfloor + 1 = 4$.</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Linked Lists &amp; Binary Trees (Traversals, Reconstruction &amp; BST)</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-singly-doubly-linked-list-node-architecture-java/">1. Singly &amp; Doubly Linked Lists: Node Architecture, Pointer Rewiring &amp; Arrays vs Lists</a></li><li><a href="/notes/class-12/isc-class-12-linked-list-traversal-methods-count-sum-max-search-java/">2. Master ISC Section C Pattern: All 15 Linked List Traversal Methods Solved</a></li><li><a href="/notes/class-12/isc-class-12-linked-stack-linked-queue-doubly-circular-linked-list-java/">3. Dynamic Linked Classes: LinkedStack, LinkedQueue, Delete Key, Circular &amp; Doubly Linked Lists</a></li><li><a href="/notes/class-12/isc-class-12-binary-tree-terminology-height-depth-formulas/">4. Binary Trees: Complete Terminology, 4 Tree Types &amp; Mathematical Formulas</a></li><li><a href="/notes/class-12/isc-class-12-binary-tree-traversals-reconstruction-bst-java/">5. Tree Traversals (Preorder, Inorder, Postorder), Tree Reconstruction &amp; BST Operations</a></li><li><a href="/notes/class-12/isc-class-12-linked-list-binary-tree-pyqs-mcqs/">6. Complete Practice Bank (ISC Board Tree PYQs Solved + 20 Linked List &amp; Tree MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-binary-tree-terminology-height-depth-formulas/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

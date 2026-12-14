@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Python if-elif-else, Indentation &amp; Slab Billing Program | ICSE Class 8</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Learn Python’s colon + 4-space indentation rules and write parallel Python solutions for Electricity Slab Billing, Triangle Classification, and Leap Year." />
+    <meta name="keywords" content="Python if elif else Class 8, IndentationError Python, Electricity bill Python program, ICSE Class 8 Python programming, Interactive mode vs Script mode Python, Python floor division // and exponent **, Python if elif else indentation, Python for loop range Class 8, Python Strings and Lists basics, ICSE Class 8, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-8/icse-class-8-python-if-elif-else-indentation-slab-billing/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Python if-elif-else, Indentation &amp; Slab Billing Program | ICSE Class 8" />
+    <meta property="og:description" content="Learn Python’s colon + 4-space indentation rules and write parallel Python solutions for Electricity Slab Billing, Triangle Classification, and Leap Year." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-8/icse-class-8-python-if-elif-else-indentation-slab-billing/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python if-elif-else, Indentation &amp; Slab Billing Program | ICSE Class 8" />
+    <meta name="twitter:description" content="Learn Python’s colon + 4-space indentation rules and write parallel Python solutions for Electricity Slab Billing, Triangle Classification, and Leap Year." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Decision Control in Python: Indentation, if-elif-else & Solved Programs","description":"Learn Python’s colon + 4-space indentation rules and write parallel Python solutions for Electricity Slab Billing, Triangle Classification, and Leap Year.","url":"https://piandpixels.in/notes/class-8/icse-class-8-python-if-elif-else-indentation-slab-billing/","educationalLevel":"ICSE Class 8","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 8 (ICSE)","item":"https://piandpixels.in/notes/class-8/"},{"@type":"ListItem","position":4,"name":"3. Indentation & Decision Control (if, elif, else + Parallel Class 8 Programs)","item":"https://piandpixels.in/notes/class-8/icse-class-8-python-if-elif-else-indentation-slab-billing/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-8/">Class 8 (ICSE)</a> &rsaquo;
+        <span>Program Coding (Track B): Python Fundamentals &amp; Control Flow</span>
+      </nav>
+      <article>
+        <h1>Decision Control in Python: Indentation, if-elif-else &amp; Solved Programs</h1>
+        <p>Learn Python’s colon + 4-space indentation rules and write parallel Python solutions for Electricity Slab Billing, Triangle Classification, and Leap Year.</p>
+        <section><h2>Python Indentation &amp; range() Visual Guide</h2></section>
+<section><h2>Parallel Python Programs: Electricity Slab Billing &amp; Triangle Check</h2>
+<figure><figcaption>electricity_and_triangle.py (ICSE Class 8 Decision Programs)</figcaption><pre><code># Program 1: Cumulative Electricity Slab Billing
+u = int(input(&quot;Enter units consumed: &quot;))
+if u &lt;= 100:
+    bill = u * 2.0
+elif u &lt;= 300:
+    bill = (100 * 2.0) + (u - 100) * 3.0
+else:
+    bill = (100 * 2.0) + (200 * 3.0) + (u - 300) * 5.0
+print(&quot;Total Electricity Bill = Rs.&quot;, bill)
+
+# Program 2: Triangle Validity &amp; Type
+a = int(input(&quot;Side 1: &quot;))
+b = int(input(&quot;Side 2: &quot;))
+c = int(input(&quot;Side 3: &quot;))
+if a + b &gt; c and b + c &gt; a and c + a &gt; b:
+    if a == b == c:
+        print(&quot;Equilateral Triangle&quot;)
+    elif a == b or b == c or c == a:
+        print(&quot;Isosceles Triangle&quot;)
+    else:
+        print(&quot;Scalene Triangle&quot;)
+else:
+    print(&quot;Triangle is NOT possible&quot;)
+
+# Program 3: Leap Year Check
+yr = int(input(&quot;Enter year: &quot;))
+if (yr % 400 == 0) or (yr % 4 == 0 and yr % 100 != 0):
+    print(yr, &quot;is a Leap Year&quot;)
+else:
+    print(yr, &quot;is NOT a Leap Year&quot;)</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Program Coding (Track B): Python Fundamentals &amp; Control Flow</h2>
+        <ul><li><a href="/notes/class-8/icse-class-8-python-idle-interactive-script-mode-input-print/">1. Intro to Python: IDLE Modes, Dynamic Typing, input() &amp; print()</a></li><li><a href="/notes/class-8/icse-class-8-python-operators-floor-division-exponent-logical/">2. Python Operators: Division (/ vs //), Exponent (**) &amp; Logical Words</a></li><li><a href="/notes/class-8/icse-class-8-python-if-elif-else-indentation-slab-billing/">3. Indentation &amp; Decision Control (if, elif, else + Parallel Class 8 Programs)</a></li><li><a href="/notes/class-8/icse-class-8-python-for-loop-range-while-loop-break-continue/">4. Loops in Python: for With range(), while, break &amp; continue</a></li><li><a href="/notes/class-8/icse-class-8-python-strings-lists-indexing-slicing-methods/">5. Introduction to Python Strings &amp; Lists (Indexing, Slicing &amp; Methods)</a></li><li><a href="/notes/class-8/icse-class-8-python-mcqs-output-questions-solved/">6. Complete Practice Bank (Output Dry Runs &amp; 15 Exam MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-8/icse-class-8-python-if-elif-else-indentation-slab-billing/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

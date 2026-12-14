@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>6. Type Conversion (Implicit &amp; Explicit), Type Promotion &amp; char Arithmetic — Values, Data Types &amp; Tokens (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 6. Type Conversion (Implicit &amp; Explicit), Type Promotion &amp; char Arithmetic under Values, Data Types &amp; Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-vdt-type-conversion/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="6. Type Conversion (Implicit &amp; Explicit), Type Promotion &amp; char Arithmetic — Values, Data Types &amp; Tokens (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 6. Type Conversion (Implicit &amp; Explicit), Type Promotion &amp; char Arithmetic under Values, Data Types &amp; Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-vdt-type-conversion/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="6. Type Conversion (Implicit &amp; Explicit), Type Promotion &amp; char Arithmetic — Values, Data Types &amp; Tokens (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 6. Type Conversion (Implicit &amp; Explicit), Type Promotion &amp; char Arithmetic under Values, Data Types &amp; Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"6. Type Conversion (Implicit & Explicit), Type Promotion & char Arithmetic","description":"Study 6. Type Conversion (Implicit & Explicit), Type Promotion & char Arithmetic under Values, Data Types & Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-vdt-type-conversion/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"6. Type Conversion (Implicit & Explicit), Type Promotion & char Arithmetic","item":"https://piandpixels.in/notes/class-9/c9-vdt-type-conversion/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Values, Data Types &amp; Tokens</span>
+      </nav>
+      <article>
+        <h1>6. Type Conversion (Implicit &amp; Explicit), Type Promotion &amp; char Arithmetic — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Values, Data Types &amp; Tokens: 6. Type Conversion (Implicit &amp; Explicit), Type Promotion &amp; char Arithmetic by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Implicit Type Conversion (Coercion) vs Explicit Type Casting</h2>
+<p>Type Conversion (Type Casting) is the process of converting a value from one data type to another. The type cast operator in Java is parentheses: (targetType).</p>
+<p>Why does Java allow Implicit conversion automatically, but NOT Explicit conversion? Because widening a smaller type into a larger type (like int → double) NEVER loses data, whereas narrowing a larger type into a smaller type (like double → int or float → long) can cause data loss (truncating decimals or overflowing the range), so Java forces the programmer to write an explicit cast to confirm the risk.</p>
+<table><thead><tr><th>Feature</th><th>Implicit Type Conversion (Coercion / Widening)</th><th>Explicit Type Casting (Narrowing)</th></tr></thead><tbody><tr><td>Direction</td><td>Smaller data type → Larger data type.</td><td>Larger data type → Smaller data type.</td></tr><tr><td>Performed By</td><td>Java Compiler automatically.</td><td>Programmer manually using (type) cast operator.</td></tr><tr><td>Data Loss Risk</td><td>No loss of magnitude (safe widening).</td><td>Lossy conversion possible (e.g., 13.5 becomes 13, losing .5).</td></tr><tr><td>Examples</td><td>char ch = &#39;A&#39;; int b = ch; (65)
+int a = 10; float f = a; (10.0f)
+double d = 10; (10.0)
+int x = &#39;A&#39;; (65)</td><td>int a = (int) 13.5; (13)
+char ch = (char) 66; (&#39;B&#39;)
+float f = (float) 15.6d;
+int n = (int) 5L;
+long l = (long) 4.8f;</td></tr></tbody></table>
+<aside><strong>Famous ICSE Trap: Converting float to long!:</strong> <p>Even though float is 4 bytes and long is 8 bytes, converting float → long is EXPLICIT (NOT implicit)! Why? Because float stores fractional decimals and has a much larger range (~10^38) than long (~10^18), so converting float to long loses precision/range. Going the other way (long → float) IS implicit!</p></aside></section>
+<section><h2>Data Type Promotion in Mixed (Impure) Expressions</h2>
+<ul><li>Primitive Promotion Rule: When an arithmetic expression mixes multiple primitive types, the final result automatically promotes to the LARGEST data type present among the operands (following: byte/short/char → int → long → float → double).</li><li>Non-Primitive (String) Rule: If a String is involved with the + operator, Java performs String concatenation and the resultant type becomes String!</li><li>Integer Division &amp; Modulo Rules: For integers a and b with 0 &lt;= a &lt; b: a / b = 0 (e.g., 5 / 2 = 2, 1 / 2 = 0) and a % b = a (e.g., 5 % 10 = 5).</li></ul>
+<figure><figcaption>TypePromotionExamples.java</figcaption><pre><code>int a = 10;
+float f = 10.4f;
+double d = 12.4;
+double res1 = a + f + d;   // int + float + double -&gt; double
+
+int p = 12;
+float m = 2.5f;
+char ch = &#39;A&#39;;             // ASCII 65
+float res2 = p + m + ch;   // int + float + char -&gt; float (79.5f)
+
+// String involvement (evaluated strictly LEFT TO RIGHT!)
+String s1 = 2 + 5 + &quot;Hello&quot; + 2 + 5;   // 7 + &quot;Hello&quot; + 2 + 5 -&gt; &quot;7Hello25&quot;
+String s2 = &quot;Hello&quot; + 10 + 20.0;       // &quot;Hello10&quot; + 20.0 -&gt; &quot;Hello1020.0&quot;
+String s3 = a + d + &quot;Hello&quot;;           // 22.4 + &quot;Hello&quot; -&gt; &quot;22.4Hello&quot;
+
+System.out.println(s1);
+System.out.println(s2);
+System.out.println(s3);</code></pre></figure></section>
+<section><h2>The Special char Arithmetic Rule &amp; Compound Assignment (+=) Exception</h2>
+<p>In Java, arithmetic operations (+, -, *, /) on byte, short, or char variables automatically promote operands to int before calculating. Therefore, char + char produces an int!</p>
+<figure><figcaption>CharArithmeticAndCompoundTrap.java</figcaption><pre><code>// 1. char + char = int (ASCII addition!)
+char ch1 = &#39;A&#39;, ch2 = &#39;B&#39;;
+System.out.println(ch1 + ch2); // Output: 131 (65 + 66)
+
+// 2. Storing back into a char variable requires explicit cast WITH parentheses!
+// char wrong = ch1 + ch2;              // COMPILE-TIME ERROR: int cannot fit in char
+// char alsoWrong = (char) ch1 + ch2;   // COMPILE-TIME ERROR: casts ch1 only, still adds to int!
+char correct = (char) (ch1 + ch2);      // VALID!
+
+// 3. Compound Assignment Exception (+= automatically applies an implicit cast!)
+char letter = &#39;A&#39;;
+// letter = letter + 2;                 // COMPILE-TIME ERROR (int -&gt; char lossy conversion)
+letter += 2;                            // VALID &amp; SAFE! Equivalent to letter = (char)(letter + 2);
+System.out.println(letter);             // Output: C
+
+// 4. Case conversion using ASCII difference of 32
+char lower = &#39;A&#39; + 32;                  // Compile-time constant 97 fits in char -&gt; &#39;a&#39;
+char upper = &#39;a&#39; - 32;                  // Compile-time constant 65 fits in char -&gt; &#39;A&#39;
+int r = 10;
+System.out.println(lower + &quot;&quot; + upper + &quot;&quot; + (lower + upper + r)); // aA172</code></pre></figure>
+<aside><strong>Best Practice for Character Updates:</strong> <p>Whenever incrementing a char variable, write ch += 2; (or ch = (char)(ch + 2);) instead of ch = ch + 2; so Java never throws a lossy-conversion compile error.</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Values, Data Types &amp; Tokens</h2>
+        <ul><li><a href="/notes/class-9/c9-vdt-charset-encoding/">1. Character Set, Delimiters, ASCII, Extended ASCII &amp; Unicode</a></li><li><a href="/notes/class-9/c9-vdt-escape-sequences/">2. Escape Sequences (All 9 Non-Graphic Characters &amp; Output Tracing)</a></li><li><a href="/notes/class-9/c9-vdt-tokens/">3. Tokens in Java: Keywords, Identifiers, Literals, Separators &amp; Punctuators</a></li><li><a href="/notes/class-9/c9-vdt-datatypes-packages/">4. Data Types Hierarchy, Sizes, Ranges, Default Values &amp; Java Packages</a></li><li><a href="/notes/class-9/c9-vdt-variables-expressions/">5. Variable Declaration, Initialization, Pure/Impure Expressions &amp; Statements</a></li><li><a href="/notes/class-9/c9-vdt-type-conversion/">6. Type Conversion (Implicit &amp; Explicit), Type Promotion &amp; char Arithmetic</a></li><li><a href="/notes/class-9/c9-vdt-practice-bank/">7. Complete Practice Bank (25 MCQs, 10 T/F, 10 Blanks, Outputs &amp; 25 SAQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-vdt-type-conversion/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

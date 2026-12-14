@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Row-Major &amp; Column-Major Address Formulas &amp; Derivation | ISC Class 12 CS</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Understand how 2D matrices map onto 1D linear RAM in Row-Major and Column-Major order with visual diagrams, LaTeX proofs, Relative Anchor Theorem, and Java heap layout." />
+    <meta name="keywords" content="Row Major derivation, Column Major derivation, Java primitive byte sizes, Jagged array memory, ISC Class 12 Computer Science, Row Major Order formula, Column Major Order formula, 2D Array memory address calculation ISC, ISC Practical Java programs, Day number to date Java ISC, Matrix 90 degree rotation Java, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-row-major-column-major-address-derivation/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Row-Major &amp; Column-Major Address Formulas &amp; Derivation | ISC Class 12 CS" />
+    <meta property="og:description" content="Understand how 2D matrices map onto 1D linear RAM in Row-Major and Column-Major order with visual diagrams, LaTeX proofs, Relative Anchor Theorem, and Java heap layout." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-row-major-column-major-address-derivation/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Row-Major &amp; Column-Major Address Formulas &amp; Derivation | ISC Class 12 CS" />
+    <meta name="twitter:description" content="Understand how 2D matrices map onto 1D linear RAM in Row-Major and Column-Major order with visual diagrams, LaTeX proofs, Relative Anchor Theorem, and Java heap layout." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"First-Principles Derivation of 1D & 2D Array Memory Address Formulas (RMO vs CMO)","description":"Understand how 2D matrices map onto 1D linear RAM in Row-Major and Column-Major order with visual diagrams, LaTeX proofs, Relative Anchor Theorem, and Java heap layout.","url":"https://piandpixels.in/notes/class-12/isc-class-12-row-major-column-major-address-derivation/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"1. Linear Memory Mapping: Row-Major (RMO) vs Column-Major (CMO) & Derivations","item":"https://piandpixels.in/notes/class-12/isc-class-12-row-major-column-major-address-derivation/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>2D Array Memory Address Calculation &amp; ISC Practical Programming Suite</span>
+      </nav>
+      <article>
+        <h1>First-Principles Derivation of 1D &amp; 2D Array Memory Address Formulas (RMO vs CMO)</h1>
+        <p>Understand how 2D matrices map onto 1D linear RAM in Row-Major and Column-Major order with visual diagrams, LaTeX proofs, Relative Anchor Theorem, and Java heap layout.</p>
+        <section><h2>Why Do We Need Address Calculation Formulas?</h2>
+<p>Although programmers visualize a 2D array $A[M][N]$ as a rectangular grid of rows and columns, physical computer memory (RAM) is strictly a one-dimensional linear sequence of byte addresses. To access any element $A[i][j]$ in $O(1)$ constant time, the compiler computes its exact byte offset from the array’s starting memory address — called the Base Address ($B$).</p>
+<p>Before computing any 2D address, know the exact Word Size ($W$, in bytes) of Java’s primitive types, because ISC questions often write &quot;contains double type elements&quot; or &quot;character array&quot; without explicitly stating the byte size:</p>
+<table><thead><tr><th>Java Data Type</th><th>Word Size ($W$)</th><th>Java Data Type</th><th>Word Size ($W$)</th></tr></thead><tbody><tr><td>byte</td><td>$1$ byte</td><td>int / float</td><td>$4$ bytes</td></tr><tr><td>short / char</td><td>$2$ bytes</td><td>long / double</td><td>$8$ bytes</td></tr></tbody></table></section>
+<section><h2>1. 1D Array Address Formula &amp; Generalized Bounds</h2>
+<p>For a 1D array $A[L \dots U]$ with lower bound $L$, upper bound $U$, Base Address $B$ (address of $A[L]$), and element size $W$ bytes, there are exactly $(i - L)$ elements stored ahead of $A[i]$:</p></section>
+<section><h2>2. Visualizing 2D Storage: Row-Major Order (RMO) vs Column-Major Order (CMO)</h2>
+<p>There are two standard conventions for flattening a 2D matrix into 1D RAM: Row-Major Order (RMO) stores entire rows sequentially one after another (used by C, C++, Python/NumPy), whereas Column-Major Order (CMO) stores entire columns sequentially one after another (used by Fortran, MATLAB, R).</p></section>
+<section><h2>3. First-Principles Geometric Proof of RMO &amp; CMO Formulas</h2>
+<p>Consider a general 2D array $A[L_r \dots U_r][L_c \dots U_c]$ where row indices span $L_r$ to $U_r$ (possibly negative!) and column indices span $L_c$ to $U_c$. First compute the exact dimensions:</p>
+<aside><strong>3-Second Memory Hook: Which Dimension Multiplies Which Index?:</strong> <p>• In ROW-Major, you skip complete rows — each row has $C$ (number of Columns) elements $\implies$ multiply $(i - L_r)$ by $C$!
+• In COLUMN-Major, you skip complete columns — each column has $R$ (number of Rows) elements $\implies$ multiply $(j - L_c)$ by $R$!
+• Notice why the Relative Anchor Theorem works: subtracting $\text{Addr}(A[i_0][j_0])$ cancels $L_r$ and $L_c$ identically — crucial for ISC 2020 &amp; 2022 questions where the anchor is given at MAT[1][2] or B[2][1]!</p></aside></section>
+<section><h2>4. Reverse Lookup (Finding Coordinates $(i, j)$ From a Memory Address) &amp; Java’s Heap Model</h2>
+<p>Important Java Theory Distinction (High-Frequency ISC MCQ): While C/C++ allocate a 2D array as one flat contiguous block in RAM, Java implements a 2D array int[][] arr = new int[R][C] as an array of $R$ references, where each reference points to an independent 1D int[] array object on the Heap. This is why Java naturally supports Jagged Arrays where different rows have different lengths (arr[0].length != arr[1].length).</p></section>
+      </article>
+      <aside>
+        <h2>More in 2D Array Memory Address Calculation &amp; ISC Practical Programming Suite</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-row-major-column-major-address-derivation/">1. Linear Memory Mapping: Row-Major (RMO) vs Column-Major (CMO) &amp; Derivations</a></li><li><a href="/notes/class-12/isc-class-12-array-address-calculation-types-worked-examples/">2. Master Problem-Solving Guide: All 6 ISC Address Calculation Archetypes</a></li><li><a href="/notes/class-12/isc-class-12-array-address-calculation-pyqs-worksheet-solutions/">3. Complete Solved ISC PYQ &amp; Worksheet Bank (All 15 Board PYQs 2011–2023 + 10 Worksheet Qs)</a></li><li><a href="/notes/class-12/isc-class-12-practical-2d-matrix-java-programs-rotation-boundary-spiral/">4. Matrix Geometry &amp; ISC Class 12 Practical 2D Matrix Programs (4 Full Programs)</a></li><li><a href="/notes/class-12/isc-class-12-practical-java-programs-date-kaprekar-isbn-sentence-sort/">5. Flagship ISC Practical Suite: Date Calculation, Kaprekar, ISBN-10 &amp; Sentence Sorting</a></li><li><a href="/notes/class-12/isc-class-12-2d-array-address-calculation-mcqs-snippets/">6. Complete Practice Bank (20 ISC MCQs + 6 Tricky 2D Array Dry-Run Snippets)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-row-major-column-major-address-derivation/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

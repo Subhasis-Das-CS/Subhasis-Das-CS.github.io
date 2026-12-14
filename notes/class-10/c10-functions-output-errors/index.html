@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>6. Find Output, Prototypes &amp; Find Errors (Solved Snippets) — User-Defined Methods (Functions) (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 6. Find Output, Prototypes &amp; Find Errors (Solved Snippets) under User-Defined Methods (Functions) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-functions-output-errors/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="6. Find Output, Prototypes &amp; Find Errors (Solved Snippets) — User-Defined Methods (Functions) (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 6. Find Output, Prototypes &amp; Find Errors (Solved Snippets) under User-Defined Methods (Functions) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-functions-output-errors/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="6. Find Output, Prototypes &amp; Find Errors (Solved Snippets) — User-Defined Methods (Functions) (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 6. Find Output, Prototypes &amp; Find Errors (Solved Snippets) under User-Defined Methods (Functions) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"6. Find Output, Prototypes & Find Errors (Solved Snippets)","description":"Study 6. Find Output, Prototypes & Find Errors (Solved Snippets) under User-Defined Methods (Functions) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-functions-output-errors/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"6. Find Output, Prototypes & Find Errors (Solved Snippets)","item":"https://piandpixels.in/notes/class-10/c10-functions-output-errors/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>User-Defined Methods (Functions)</span>
+      </nav>
+      <article>
+        <h1>6. Find Output, Prototypes &amp; Find Errors (Solved Snippets) — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on User-Defined Methods (Functions): 6. Find Output, Prototypes &amp; Find Errors (Solved Snippets) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Snippet 1: Prototype &amp; Signature Drills</h2>
+<section><article><h3>a) Write prototype of a function that takes an integer and a double value and returns a character.</h3><p>char compute(int a, double b)</p></article>
+<article><h3>b) Write prototype of a function that takes a char and an int and returns a String.</h3><p>String convert(char ch, int n)</p></article>
+<article><h3>c) Write prototype of a function that takes a String and a char and returns an integer.</h3><p>int count(String s, char ch)</p></article>
+<article><h3>d) Write the method signature of: double product(int a, double b, char ch)</h3><p>product(int, double, char)</p></article>
+<article><h3>e) Write the method signature of: int sum(int a, char ch, float f)</h3><p>sum(int, char, float)</p></article></section></section>
+<section><h2>Snippet 2: Validating Function Overloading (SAQ 2 — Test on Functions)</h2>
+<figure><figcaption>Check Overloading Validity</figcaption><pre><code>void area(int a)
+void area(int a, int b)
+int area(int n)</code></pre></figure>
+<section><article><h3>Is overloading done correctly? If not, explain why and how to fix it.</h3><p>NO. &quot;void area(int a)&quot; and &quot;int area(int n)&quot; have the exact same method signature area(int). Java does NOT consider return type or parameter names for overloading, so this causes a compile-time error (&quot;method area(int) is already defined&quot;).
+Fix: Change the parameter data type or count of the third method — e.g., int area(double r) or int area(int a, int b, int c).</p></article></section></section>
+<section><h2>Snippet 3: Swapping Instance Fields Across Two Objects (SAQ 7)</h2>
+<figure><figcaption>Find Output</figcaption><pre><code>class Program {
+    int a;
+
+    public static void main(String args[]) {
+        Program ob1 = new Program();
+        ob1.a = 10;
+        Program ob2 = new Program();
+        ob2.a = 20;
+
+        int k = ob1.a;
+        ob1.a = ob2.a;
+        ob2.a = k;
+
+        System.out.println(&quot;Value 1= &quot; + ob1.a);
+        System.out.println(&quot;Value 2= &quot; + ob2.a);
+    }
+}</code></pre></figure>
+<section><article><h3>What is the output of Snippet 3?</h3><p>ob1 and ob2 are two separate objects with distinct copies of a. Swapping ob1.a and ob2.a using temporary variable k exchanges 10 and 20:</p></article></section></section>
+<section><h2>Snippet 4: Two Reference Variables Pointing to Same Object (SAQ 8)</h2>
+<figure><figcaption>Find Output</figcaption><pre><code>class Program {
+    int a;
+
+    public static void main(String args[]) {
+        Program ob1 = new Program();
+        ob1.a = 10;
+        Program ob2 = ob1;
+        System.out.println(ob1.a == ob2.a);
+    }
+}</code></pre></figure>
+<section><article><h3>What is the output of Snippet 4? What if we added ob2.a = 99; before printing ob1.a?</h3><p>Output is true. Because &quot;Program ob2 = ob1;&quot; copies the reference (not the object), BOTH ob1 and ob2 point to the exact same object in Heap Memory. If you changed ob2.a = 99;, then ob1.a would also become 99!</p></article></section></section>
+<section><h2>Snippet 5: Returning Method Call (SAQ 9)</h2>
+<figure><figcaption>Find Output</figcaption><pre><code>class Program {
+    int show(int a, int b) {
+        int s = a + b;
+        return s;
+    }
+
+    public static void main(String args[]) {
+        Program obj = new Program();
+        int s = obj.show(2, 3);
+        System.out.println(s);
+    }
+}</code></pre></figure>
+<section><article><h3>What is the output of Snippet 5?</h3><p>obj.show(2, 3) computes 2 + 3 = 5 and returns 5 into main()’s local variable s, printing 5.</p></article></section></section>
+<section><h2>Snippet 6: Three Hidden Compile-Time Errors (SAQ 10 — Test on Functions)</h2>
+<figure><figcaption>Find ALL Errors and Fix Them</figcaption><pre><code>class Program {
+    int product(int a, float b) {
+        int p = a * b;
+        return p;
+        System.out.println(p);
+    }
+
+    public static void main(String args[]) {
+        Program ob = new Program();
+        System.out.println(ob.product(4, 5.5));
+    }
+}</code></pre></figure>
+<section><article><h3>Identify all 3 compile-time errors in Snippet 6 and show the corrected code.</h3><p>There are 3 compile-time errors:
+1) Lossy conversion: &quot;a * b&quot; is int * float = float, which cannot be assigned to int p without explicit casting (or changing p and return type to float/double).
+2) Unreachable statement: &quot;System.out.println(p);&quot; appears AFTER &quot;return p;&quot;, so it can never execute.
+3) Double passed to float parameter: &quot;5.5&quot; is a double literal by default in Java, so ob.product(4, 5.5) fails for float b unless written as 5.5f (or changing parameter b to double).</p></article></section></section>
+<section><h2>Snippet 7: Case-Sensitivity in Method Calls (From Find Errors Sheet)</h2>
+<figure><figcaption>Find &amp; Fix the Error</figcaption><pre><code>public class Test {
+    public static void main(String args[]) {
+        printMessage();
+    }
+
+    public static void PrintMessage() {
+        System.out.println(&quot;Hello!&quot;);
+    }
+}</code></pre></figure>
+<section><article><h3>Identify the error type and fix it.</h3><p>Compilation (Syntax) Error: Java is case-sensitive. main() calls printMessage() with a lowercase &quot;p&quot;, while the method is defined as PrintMessage() with an uppercase &quot;P&quot;. Fix: Match the exact casing in both places.</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in User-Defined Methods (Functions)</h2>
+        <ul><li><a href="/notes/class-10/c10-functions-memory-variables/">1. Syntax, Memory Allocation, Variables &amp; Variable Shadowing</a></li><li><a href="/notes/class-10/c10-functions-return-types/">2. Return Types, void, Type Promotion, Nested Calls &amp; Recursion</a></li><li><a href="/notes/class-10/c10-functions-parameters-call-pure/">3. Formal vs Actual Parameters, Call by Value/Reference &amp; Pure/Impure</a></li><li><a href="/notes/class-10/c10-functions-overloading-signature/">4. Method Prototype, Method Signature &amp; Function Overloading</a></li><li><a href="/notes/class-10/c10-functions-theory-mcqs/">5. Theory Q&amp;A, Fill-in-the-Blanks &amp; 20 Practice MCQs</a></li><li><a href="/notes/class-10/c10-functions-output-errors/">6. Find Output, Prototypes &amp; Find Errors (Solved Snippets)</a></li><li><a href="/notes/class-10/c10-functions-programming-bank/">7. Complete Programming Bank (Class Design, Overloading &amp; Exam Programs)</a></li><li><a href="/notes/class-10/c10-functions-advanced-challenges/">8. Advanced Function Challenges (8 High-Order Problems)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-functions-output-errors/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

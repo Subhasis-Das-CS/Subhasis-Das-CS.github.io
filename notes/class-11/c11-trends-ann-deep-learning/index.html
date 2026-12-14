@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2. Artificial Neural Networks (ANN) &amp; Deep Learning Families (DNN, CNN, RNN) — Trends in Computing &amp; Ethical Issues (ISC Class 11) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 2. Artificial Neural Networks (ANN) &amp; Deep Learning Families (DNN, CNN, RNN) under Trends in Computing &amp; Ethical Issues for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ISC Class 11, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-11/c11-trends-ann-deep-learning/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="2. Artificial Neural Networks (ANN) &amp; Deep Learning Families (DNN, CNN, RNN) — Trends in Computing &amp; Ethical Issues (ISC Class 11) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 2. Artificial Neural Networks (ANN) &amp; Deep Learning Families (DNN, CNN, RNN) under Trends in Computing &amp; Ethical Issues for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-11/c11-trends-ann-deep-learning/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="2. Artificial Neural Networks (ANN) &amp; Deep Learning Families (DNN, CNN, RNN) — Trends in Computing &amp; Ethical Issues (ISC Class 11) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 2. Artificial Neural Networks (ANN) &amp; Deep Learning Families (DNN, CNN, RNN) under Trends in Computing &amp; Ethical Issues for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"2. Artificial Neural Networks (ANN) & Deep Learning Families (DNN, CNN, RNN)","description":"Study 2. Artificial Neural Networks (ANN) & Deep Learning Families (DNN, CNN, RNN) under Trends in Computing & Ethical Issues for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-11/c11-trends-ann-deep-learning/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"2. Artificial Neural Networks (ANN) & Deep Learning Families (DNN, CNN, RNN)","item":"https://piandpixels.in/notes/class-11/c11-trends-ann-deep-learning/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-11/">Class 11 (ISC)</a> &rsaquo;
+        <span>Trends in Computing &amp; Ethical Issues</span>
+      </nav>
+      <article>
+        <h1>2. Artificial Neural Networks (ANN) &amp; Deep Learning Families (DNN, CNN, RNN) — Class 11 (ISC) | Pi &amp; Pixels</h1>
+        <p>Complete Class 11 (ISC) notes on Trends in Computing &amp; Ethical Issues: 2. Artificial Neural Networks (ANN) &amp; Deep Learning Families (DNN, CNN, RNN) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>1.3 Artificial Neural Networks (ANN)</h2>
+<p>An Artificial Neural Network (ANN) is a machine learning model loosely inspired by the network of biological neurons in the human brain. Just as biological neurons receive electrical signals and fire when a threshold is reached, an ANN consists of interconnected processing units called artificial neurons (nodes) arranged in layers.</p>
+<p>How a Single Artificial Neuron Works: Each neuron receives one or more numerical inputs. Every connection carries a weight representing the importance of that input. The neuron combines its weighted inputs, adds a bias to shift its activation threshold, and passes the combined signal through an activation function to decide its output.</p></section>
+<section><h2>Layers &amp; How an ANN Learns (Forward Propagation &amp; Backpropagation)</h2>
+<ul><li>Input Layer: Receives raw numerical features (such as pixel intensities or sensor readings) and passes them into the network.</li><li>Hidden Layer(s): Perform intermediate weighted computations between the input and output layers to extract meaningful, increasingly abstract patterns.</li><li>Output Layer: Produces the final prediction (such as a class label or numerical estimate).</li><li>Weights &amp; Bias: Weights control how strongly each input influences a neuron, while bias shifts the threshold at which the neuron activates.</li><li>Activation Function: Determines whether and how strongly a neuron should fire based on its combined input signal.</li><li>Forward Propagation: Input data flows forward layer-by-layer from the Input Layer through the Hidden Layer(s) to the Output Layer to produce a prediction.</li><li>Backpropagation: The network compares its prediction against the known correct answer to measure the error, then works backward through the layers adjusting weights slightly so future predictions become more accurate.</li></ul></section>
+<section><h2>1.4 Specialized Neural Network Families: DNN, CNN, and RNN</h2>
+<p>A basic ANN with one hidden layer is only the starting point. As computing power and datasets expanded, three major specialized architectures emerged to power modern Deep Learning:</p>
+<table><thead><tr><th>Architecture</th><th>Full Form</th><th>Primary Data Type</th><th>How It Works &amp; Key Applications</th></tr></thead><tbody><tr><td>DNN</td><td>Deep Neural Network</td><td>Tabular / structured numerical datasets</td><td>Stacks many hidden layers (&quot;deep&quot;) between input and output to learn complex, multi-level patterns from massive datasets.</td></tr><tr><td>CNN</td><td>Convolutional Neural Network</td><td>Images &amp; video (spatial data)</td><td>Slides small learnable filters across an image to detect edges, textures, shapes, and whole objects. Powers facial recognition, medical X-ray analysis, and self-driving vision.</td></tr><tr><td>RNN</td><td>Recurrent Neural Network</td><td>Sequential &amp; time-series data (text, audio, stock prices)</td><td>Contains a feedback loop passing information from the previous time step into the current step (short-term memory). Used in speech recognition, language translation, and predictive text.</td></tr></tbody></table>
+<figure><figcaption>Figure 3: Specialized Deep Learning Architectures</figcaption><pre><code>1. DNN (Deep Neural Network)       : Input -&gt; [Hidden 1] -&gt; [Hidden 2] -&gt; ... -&gt; [Hidden k] -&gt; Output
+2. CNN (Convolutional Neural Net)  : Image -&gt; [Conv Filters + Pooling] -&gt; [Dense] -&gt; Class Label
+3. RNN (Recurrent Neural Network)  : Seq Input (t) -&gt; [RNN Cell + Memory State Loop] -&gt; Output (t)</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Trends in Computing &amp; Ethical Issues</h2>
+        <ul><li><a href="/notes/class-11/c11-trends-ai-ml/">1. Artificial Intelligence (AI) &amp; Machine Learning (Supervised, Unsupervised, RL)</a></li><li><a href="/notes/class-11/c11-trends-ann-deep-learning/">2. Artificial Neural Networks (ANN) &amp; Deep Learning Families (DNN, CNN, RNN)</a></li><li><a href="/notes/class-11/c11-trends-iot-vr-ar/">3. Internet of Things (IoT), Virtual Reality (VR), Augmented Reality (AR) &amp; Societal Impact</a></li><li><a href="/notes/class-11/c11-ethics-security-phishing/">4. Cyber Security (CIA Triad), Digital Privacy, Netiquette, Spam &amp; Phishing</a></li><li><a href="/notes/class-11/c11-ethics-ipr-fsf-licenses/">5. Intellectual Property Rights (IPR), Free Software Foundation (FSF) &amp; GPL vs BSD</a></li><li><a href="/notes/class-11/c11-trends-practice-bank/">6. Complete Practice Bank (All 7 Revision Qs Solved + 20 ISC Board MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-11/c11-trends-ann-deep-learning/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

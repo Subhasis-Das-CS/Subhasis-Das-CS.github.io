@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>5. Theory Q&amp;A &amp; Practice MCQs — Constructors (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 5. Theory Q&amp;A &amp; Practice MCQs under Constructors for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-constructors-theory-mcqs/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="5. Theory Q&amp;A &amp; Practice MCQs — Constructors (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 5. Theory Q&amp;A &amp; Practice MCQs under Constructors for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-constructors-theory-mcqs/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="5. Theory Q&amp;A &amp; Practice MCQs — Constructors (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 5. Theory Q&amp;A &amp; Practice MCQs under Constructors for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"5. Theory Q&A & Practice MCQs","description":"Study 5. Theory Q&A & Practice MCQs under Constructors for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-constructors-theory-mcqs/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"5. Theory Q&A & Practice MCQs","item":"https://piandpixels.in/notes/class-10/c10-constructors-theory-mcqs/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>Constructors</span>
+      </nav>
+      <article>
+        <h1>5. Theory Q&amp;A &amp; Practice MCQs — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on Constructors: 5. Theory Q&amp;A &amp; Practice MCQs by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Part A: Important Theory Q&amp;A (Click Show Answer to Check)</h2>
+<section><article><h3>1. What is a constructor in Java?</h3><p>A constructor is a special member of a class having the same name as the class and no return type, used to initialize the non-static data members of an object automatically when the object is created using the new keyword.</p></article>
+<article><h3>2. How many values can a constructor return?</h3><p>Zero. Constructors do not return any value and have no return type — not even void.</p></article>
+<article><h3>3. How is a constructor different from a normal method?</h3><p>1) A constructor has no return type (not even void), while a method must have one. 2) A constructor must have the exact same name as the class, whereas a method can have any valid name. 3) A constructor is called automatically on object creation via new, while a method is invoked explicitly. 4) A constructor initializes data members; a method defines object behavior.</p></article>
+<article><h3>4. Can a constructor be overloaded?</h3><p>Yes. You can define multiple constructors in the same class with different parameter lists (different number, types, or order of parameters). This is called Constructor Overloading.</p></article>
+<article><h3>5. What is a default constructor vs a user-defined non-parameterized constructor?</h3><p>A default constructor is implicitly inserted by the Java compiler ONLY when no constructor is written in the class; it initializes fields to default values (0, 0.0, false, null). A non-parameterized (no-arg) constructor is explicitly written by the programmer with empty parentheses () to assign custom initial values.</p></article>
+<article><h3>6. Can we call a constructor manually like a normal method (e.g., ob.MyClass())?</h3><p>No. Constructors are invoked automatically only when an object is created using the new keyword (or from another constructor via this() / super()).</p></article>
+<article><h3>7. Can a constructor be declared private? Why would you do that?</h3><p>Yes. A private constructor restricts direct object creation from outside the class. It is commonly used in the Singleton Design Pattern or in utility classes containing only static methods.</p></article>
+<article><h3>8. Can a constructor call another constructor in the same class?</h3><p>Yes, using the this(...) keyword as the very first statement inside the constructor body. This is called Constructor Chaining.</p></article>
+<article><h3>9. What happens if a class has only parameterized constructors and no default constructor?</h3><p>You must pass matching arguments whenever creating an object with new. Trying to call new ClassName() with no arguments produces a compile-time error because the compiler does not generate a default constructor once a user-defined constructor exists.</p></article>
+<article><h3>10. Why is the &quot;this&quot; keyword needed inside a constructor?</h3><p>When a constructor parameter has the same name as an instance variable, the parameter shadows the instance variable. Writing this.varName explicitly refers to the current object’s instance variable.</p></article>
+<article><h3>11. Write a Java statement to create an object of class Hello with reference name ref passing two integers and one double to its constructor.</h3><p>Use the new keyword followed by the class name and arguments matching the parameter order:</p></article></section></section>
+<section><h2>Part B: Board-Style MCQs (From Test on Constructors &amp; Practice Papers)</h2>
+<section><article><h3>MCQ 1. The constructor supplied by the compiler if no constructor is defined by the user is known as:
+(a) No-argument constructor   (b) Default constructor   (c) Copy constructor   (d) Parameterized constructor</h3><p>Correct Option: (b) Default constructor. Java automatically inserts a default constructor only when the programmer defines no constructors.</p></article>
+<article><h3>MCQ 2. A constructor is called when:
+(a) An object is created   (b) It is called using an object   (c) It never gets called   (d) Constructor is defined</h3><p>Correct Option: (a) An object is created (using the new keyword).</p></article>
+<article><h3>MCQ 3. The name of a constructor is the same as:
+(a) Nearest function   (b) Function above it   (c) Class name   (d) Package name</h3><p>Correct Option: (c) Class name.</p></article>
+<article><h3>MCQ 4. What is the return type of a constructor?
+(a) int   (b) double   (c) void   (d) Constructor has no return type (not even void)</h3><p>Correct Option: (d) Constructor has no return type (not even void).</p></article>
+<article><h3>MCQ 5. Defining multiple constructors with different parameter lists is known as:
+(a) Constructor Re-defining   (b) Constructor Overloading   (c) Constructor Overriding   (d) It will throw an error</h3><p>Correct Option: (b) Constructor Overloading.</p></article>
+<article><h3>MCQ 6. A constructor is used to initialize:
+(a) Static data members of a class   (b) Non-static data members of a class   (c) Constants   (d) All data members</h3><p>Correct Option: (b) Non-static data members of a class.</p></article>
+<article><h3>MCQ 7. Which keyword is used to resolve a conflict when a local variable name is the same as an instance variable?
+(a) this   (b) new   (c) goto   (d) const</h3><p>Correct Option: (a) this.</p></article>
+<article><h3>MCQ 8. The &quot;this&quot; keyword refers to:
+(a) Current object’s members   (b) Local member   (c) Parameterized member   (d) Static members</h3><p>Correct Option: (a) Current object’s members.</p></article>
+<article><h3>MCQ 9. If a constructor is defined by the user, will the compiler generate the default constructor?
+(a) Yes   (b) No</h3><p>Correct Option: (b) No. Defining any constructor disables automatic generation of the default constructor.</p></article>
+<article><h3>MCQ 10. Can a compiler-generated default constructor and a user-defined non-parameterized constructor coexist in a class?
+(a) Yes   (b) No</h3><p>Correct Option: (b) No. The moment you write a user-defined non-parameterized constructor, the compiler stops generating the default constructor (and two 0-arg constructors cannot exist in the same class anyway).</p></article>
+<article><h3>MCQ 11. Which of the following statements about constructors in Java is TRUE?
+(a) A constructor can have a return type.   (b) A constructor must always be declared as public.   (c) A constructor is automatically called when an object is created.   (d) A class can have only one constructor.</h3><p>Correct Option: (c) A constructor is automatically called when an object is created. (Constructors cannot have return types, can have any access specifier, and can be overloaded.)</p></article>
+<article><h3>MCQ 12. Which of the following is NOT a valid way to create an object in Java?
+(a) new ClassName();   (b) ClassName obj = new ClassName();   (c) ClassName obj = ClassName();   (d) new ClassName().methodName();</h3><p>Correct Option: (c) ClassName obj = ClassName(); — it is missing the new keyword!</p></article>
+<article><h3>MCQ 13. Identify the constructor type: class Fruit { int a, b; Fruit(int a, int b) { this.a = a; this.b = b; } }
+(a) Default Constructor   (b) Parameterized Constructor   (c) Copy Constructor   (d) Logical Error</h3><p>Correct Option: (b) Parameterized Constructor (it accepts two int arguments and initializes instance fields using this).</p></article>
+<article><h3>MCQ 14. Default values are automatically assigned to:
+(a) Local variables only   (b) Instance variables and array elements   (c) Only static final variables   (d) Every variable in Java</h3><p>Correct Option: (b) Instance variables (and static class variables) and array elements. Printing an uninitialized local variable causes a compile-time error!</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Constructors</h2>
+        <ul><li><a href="/notes/class-10/c10-constructors-intro-rules/">1. Introduction, Core Rules &amp; Access Specifiers</a></li><li><a href="/notes/class-10/c10-constructors-types/">2. Types of Constructors (Default, No-Arg, Parameterized, Copy)</a></li><li><a href="/notes/class-10/c10-constructors-this-chaining/">3. this Keyword, Variable Shadowing &amp; Constructor Chaining</a></li><li><a href="/notes/class-10/c10-constructors-overloading/">4. Constructor Overloading (Polymorphism in Constructors)</a></li><li><a href="/notes/class-10/c10-constructors-theory-mcqs/">5. Theory Q&amp;A &amp; Practice MCQs</a></li><li><a href="/notes/class-10/c10-constructors-output-errors/">6. Find Output &amp; Find Errors (Solved Snippets)</a></li><li><a href="/notes/class-10/c10-constructors-programs/">7. Complete Programming Bank (18 Solved Class-Design Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-constructors-theory-mcqs/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

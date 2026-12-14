@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Binary, Octal, Hex Arithmetic &amp; 1’s/2’s Complement Subtraction | ISC Class 11</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Complete guide to Binary +, −, ×, ÷, Octal and Hexadecimal column arithmetic, and 1’s &amp; 2’s complement subtraction with a visual decision flowchart." />
+    <meta name="keywords" content="ISC Class 11 Computer Science, Number Systems Conversion, 1s and 2s Complement Subtraction, IEEE 754 Single Double Precision, ASCII ISCII Unicode, ISC Class 11, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-11/isc-class-11-binary-octal-hex-arithmetic-complement-subtraction/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Binary, Octal, Hex Arithmetic &amp; 1’s/2’s Complement Subtraction | ISC Class 11" />
+    <meta property="og:description" content="Complete guide to Binary +, −, ×, ÷, Octal and Hexadecimal column arithmetic, and 1’s &amp; 2’s complement subtraction with a visual decision flowchart." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-11/isc-class-11-binary-octal-hex-arithmetic-complement-subtraction/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Binary, Octal, Hex Arithmetic &amp; 1’s/2’s Complement Subtraction | ISC Class 11" />
+    <meta name="twitter:description" content="Complete guide to Binary +, −, ×, ÷, Octal and Hexadecimal column arithmetic, and 1’s &amp; 2’s complement subtraction with a visual decision flowchart." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Binary, Octal & Hexadecimal Arithmetic + 1’s & 2’s Complement Subtraction","description":"Complete guide to Binary +, −, ×, ÷, Octal and Hexadecimal column arithmetic, and 1’s & 2’s complement subtraction with a visual decision flowchart.","url":"https://piandpixels.in/notes/class-11/isc-class-11-binary-octal-hex-arithmetic-complement-subtraction/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"4. Binary, Octal & Hex Arithmetic + 1’s & 2’s Complement Subtraction","item":"https://piandpixels.in/notes/class-11/isc-class-11-binary-octal-hex-arithmetic-complement-subtraction/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-11/">Class 11 (ISC)</a> &rsaquo;
+        <span>Numbers, Complements, IEEE 754 &amp; Encodings</span>
+      </nav>
+      <article>
+        <h1>Binary, Octal &amp; Hexadecimal Arithmetic + 1’s &amp; 2’s Complement Subtraction</h1>
+        <p>Complete guide to Binary +, −, ×, ÷, Octal and Hexadecimal column arithmetic, and 1’s &amp; 2’s complement subtraction with a visual decision flowchart.</p>
+        <section><h2>1. Direct Binary Arithmetic Rules ($+, -, \times, \div$)</h2>
+<table><thead><tr><th>Binary Addition</th><th>Binary Subtraction</th><th>Binary Multiplication</th></tr></thead><tbody><tr><td>$0 + 0 = 0$ (carry $0$)</td><td>$0 - 0 = 0$ (borrow $0$)</td><td>$0 \times 0 = 0$</td></tr><tr><td>$0 + 1 = 1$ (carry $0$)</td><td>$1 - 0 = 1$ (borrow $0$)</td><td>$0 \times 1 = 0$</td></tr><tr><td>$1 + 0 = 1$ (carry $0$)</td><td>$1 - 1 = 0$ (borrow $0$)</td><td>$1 \times 0 = 0$</td></tr><tr><td>$1 + 1 = 0$ (carry $1 \to 10_2$)</td><td>$0 - 1 = 1$ (borrow $1 \to 10_2 - 1 = 1$)</td><td>$1 \times 1 = 1$</td></tr><tr><td>$1 + 1 + 1 = 1$ (carry $1 \to 11_2$)</td><td>Borrow from next higher column $= 2$</td><td>Shift left &amp; add partial products</td></tr></tbody></table></section>
+<section><h2>2. Binary Subtraction Using $1$’s Complement &amp; $2$’s Complement (High-Frequency ISC Q!)</h2>
+<p>To compute $A - B$ using complements, ALWAYS pad both $A$ and $B$ with leading zeros first so they have the EXACT SAME bit-width $n$!</p></section>
+<section><h2>3. Octal (Base $8$) &amp; Hexadecimal (Base $16$) Addition and Subtraction</h2>
+<ul><li>Base-$r$ Addition Rule: Add column digits in decimal. If column sum $S \ge r$, write $(S \bmod r)$ and carry $\lfloor S / r \rfloor$ to the next left column.</li><li>Base-$r$ Subtraction Rule: If top digit <div id="root"></div>lt;$ bottom digit, borrow $1$ from the next left column — that borrowed $1$ adds $+r$ (i.e., $+8$ in Octal, $+16$ in Hexadecimal) to the current column!</li></ul></section>
+      </article>
+      <aside>
+        <h2>More in Numbers, Complements, IEEE 754 &amp; Encodings</h2>
+        <ul><li><a href="/notes/class-11/isc-class-11-positional-number-systems-radix-memory-units/">1. Positional Number Systems, Radix/Base, Memory Units &amp; Observations</a></li><li><a href="/notes/class-11/isc-class-11-base-conversions-binary-octal-decimal-hexadecimal/">2. Base Conversions (Integer &amp; Fractional — All 12 Directions)</a></li><li><a href="/notes/class-11/isc-class-11-radix-complements-1s-2s-8s-16s-signed-range/">3. Radix Complements (1’s, 2’s, 7’s, 8’s, 15’s, 16’s) &amp; Signed Binary Range</a></li><li><a href="/notes/class-11/isc-class-11-binary-octal-hex-arithmetic-complement-subtraction/">4. Binary, Octal &amp; Hex Arithmetic + 1’s &amp; 2’s Complement Subtraction</a></li><li><a href="/notes/class-11/isc-class-11-ieee-754-floating-point-half-single-double-precision/">5. Floating-Point Normalization &amp; IEEE 754 (Half, Single, Double, Subnormals &amp; Special Cases)</a></li><li><a href="/notes/class-11/isc-class-11-character-encodings-ascii-iscii-unicode/">6. Character Encodings: ASCII, ISCII &amp; Unicode (UTF-8, UTF-16, UTF-32)</a></li><li><a href="/notes/class-11/isc-class-11-number-systems-solved-exercises-mcqs/">7. Complete Solved Exercise Bank (All 42 Exercises + Test Q1–Q10 + MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-11/isc-class-11-binary-octal-hex-arithmetic-complement-subtraction/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

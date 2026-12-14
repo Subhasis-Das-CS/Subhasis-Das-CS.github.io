@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>5. Variable Types, Four Scopes &amp; Lifetimes (Local, Block, Instance, Static) — Inheritance, Encapsulation &amp; Scope (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 5. Variable Types, Four Scopes &amp; Lifetimes (Local, Block, Instance, Static) under Inheritance, Encapsulation &amp; Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-variable-types-scope/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="5. Variable Types, Four Scopes &amp; Lifetimes (Local, Block, Instance, Static) — Inheritance, Encapsulation &amp; Scope (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 5. Variable Types, Four Scopes &amp; Lifetimes (Local, Block, Instance, Static) under Inheritance, Encapsulation &amp; Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-variable-types-scope/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="5. Variable Types, Four Scopes &amp; Lifetimes (Local, Block, Instance, Static) — Inheritance, Encapsulation &amp; Scope (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 5. Variable Types, Four Scopes &amp; Lifetimes (Local, Block, Instance, Static) under Inheritance, Encapsulation &amp; Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"5. Variable Types, Four Scopes & Lifetimes (Local, Block, Instance, Static)","description":"Study 5. Variable Types, Four Scopes & Lifetimes (Local, Block, Instance, Static) under Inheritance, Encapsulation & Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-variable-types-scope/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"5. Variable Types, Four Scopes & Lifetimes (Local, Block, Instance, Static)","item":"https://piandpixels.in/notes/class-10/c10-variable-types-scope/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>Inheritance, Encapsulation &amp; Scope</span>
+      </nav>
+      <article>
+        <h1>5. Variable Types, Four Scopes &amp; Lifetimes (Local, Block, Instance, Static) — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on Inheritance, Encapsulation &amp; Scope: 5. Variable Types, Four Scopes &amp; Lifetimes (Local, Block, Instance, Static) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Identifying All Four Variable Scopes in One Class</h2>
+<p>Scope defines the region of a program where a variable is visible and can be accessed. Lifetime defines how long that variable remains allocated in memory before being destroyed.</p>
+<figure><figcaption>Apple.java — All Four Variable Scopes Side by Side (From Class Notes)</figcaption><pre><code>class Apple {
+    int a;              // 1. Instance variable (Instance Scope)
+    static int b;       // 2. Class variable (Static / Class Scope)
+
+    void sum() {
+        int k = 5;      // 3. Local variable (Local / Method Scope)
+
+        if (true) {
+            int p = 10; // 4. Block-scoped local variable (Block Scope)
+            System.out.println(a + b + k + p); // All 4 variables are visible here!
+        }
+
+        // System.out.println(p); // COMPILE-TIME ERROR: p was destroyed when if-block ended!
+        System.out.println(a + b + k); // Valid: a, b, and k are still in scope
+    }
+}</code></pre></figure></section>
+<section><h2>Master Comparison Table: All Four Variable Scopes</h2>
+<table><thead><tr><th>Scope Type</th><th>Where Declared</th><th>Accessible From (Scope)</th><th>Lifetime</th><th>Default Value</th></tr></thead><tbody><tr><td>1. Local Scope (Method / Parameter)</td><td>Inside a method, constructor, or parameter list.</td><td>Only inside that specific method or constructor.</td><td>Created when method is called; destroyed when method finishes.</td><td>NO default value! Must be initialized before use.</td></tr><tr><td>2. Block Scope</td><td>Inside any { } block (e.g., if, else, for, while loop).</td><td>Only inside that enclosing { } block (and inner nested blocks).</td><td>Exists only while execution is inside that block; destroyed upon exiting.</td><td>NO default value! Must be initialized before use.</td></tr><tr><td>3. Instance Scope (Non-Static Field)</td><td>Inside a class, outside all methods/blocks, WITHOUT static.</td><td>All non-static methods of the class (and via object reference elsewhere based on access specifier).</td><td>Exists in Heap Memory for as long as the object exists.</td><td>Yes (0, 0.0, false, &#39;\u0000&#39;, null).</td></tr><tr><td>4. Static / Class Scope</td><td>Inside a class, outside all methods/blocks, WITH static.</td><td>Shared across all objects; accessible directly inside class or via ClassName.varName.</td><td>Exists in Class Memory (MetaSpace) for the entire duration of the program (while class is loaded).</td><td>Yes (0, 0.0, false, &#39;\u0000&#39;, null).</td></tr></tbody></table>
+<aside><strong>Classic Loop Variable Block-Scope Trap:</strong> <p>In &quot;for (int i = 0; i &lt; 5; i++) { ... } System.out.println(i);&quot;, printing i AFTER the for loop causes a COMPILE-TIME ERROR (&quot;cannot find symbol: variable i&quot;) because i is declared inside the for header and has block scope limited to the loop!</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Inheritance, Encapsulation &amp; Scope</h2>
+        <ul><li><a href="/notes/class-10/c10-inheritance-fundamentals/">1. Introduction to Inheritance, Terminology &amp; IS-A Relationship</a></li><li><a href="/notes/class-10/c10-inheritance-types/">2. Five Types of Inheritance &amp; Why Java Disallows Multiple Class Inheritance</a></li><li><a href="/notes/class-10/c10-inheritance-super-overriding/">3. The super Keyword, Constructor Chaining &amp; Method Overriding</a></li><li><a href="/notes/class-10/c10-encapsulation-access-specifiers/">4. Encapsulation &amp; Access Specifiers (public, protected, default, private)</a></li><li><a href="/notes/class-10/c10-variable-types-scope/">5. Variable Types, Four Scopes &amp; Lifetimes (Local, Block, Instance, Static)</a></li><li><a href="/notes/class-10/c10-inheritance-mcqs-theory/">6. Complete MCQ Bank (30 Board MCQs), Theory Q&amp;A &amp; Error Drills</a></li><li><a href="/notes/class-10/c10-inheritance-programs/">7. Solved Inheritance Programming Bank (4 Complete Exam Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-variable-types-scope/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

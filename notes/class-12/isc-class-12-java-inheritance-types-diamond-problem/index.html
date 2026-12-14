@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Java Inheritance &amp; All 5 Types + Diamond Problem | ISC Class 12 CS</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Understand Java inheritance terminology, extends keyword, Single, Multilevel, Hierarchical, Hybrid, and Multiple Inheritance with UML diagrams and why Java uses Interfaces." />
+    <meta name="keywords" content="Types of inheritance in Java, Diamond problem Java, IS-A relationship, extends keyword, ISC Class 12 Computer Science, Java Inheritance notes, super keyword constructor chaining, Abstract class vs Interface Java, Method Overloading vs Overriding, ISC Section C Inheritance programs, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-java-inheritance-types-diamond-problem/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Java Inheritance &amp; All 5 Types + Diamond Problem | ISC Class 12 CS" />
+    <meta property="og:description" content="Understand Java inheritance terminology, extends keyword, Single, Multilevel, Hierarchical, Hybrid, and Multiple Inheritance with UML diagrams and why Java uses Interfaces." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-java-inheritance-types-diamond-problem/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Java Inheritance &amp; All 5 Types + Diamond Problem | ISC Class 12 CS" />
+    <meta name="twitter:description" content="Understand Java inheritance terminology, extends keyword, Single, Multilevel, Hierarchical, Hybrid, and Multiple Inheritance with UML diagrams and why Java uses Interfaces." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Inheritance Fundamentals, IS-A Relationship, All 5 Types & The Diamond Problem","description":"Understand Java inheritance terminology, extends keyword, Single, Multilevel, Hierarchical, Hybrid, and Multiple Inheritance with UML diagrams and why Java uses Interfaces.","url":"https://piandpixels.in/notes/class-12/isc-class-12-java-inheritance-types-diamond-problem/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"1. Inheritance Fundamentals, All 5 Types & The Diamond Problem","item":"https://piandpixels.in/notes/class-12/isc-class-12-java-inheritance-types-diamond-problem/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Inheritance, Interfaces, Polymorphism &amp; Abstract Classes</span>
+      </nav>
+      <article>
+        <h1>Inheritance Fundamentals, IS-A Relationship, All 5 Types &amp; The Diamond Problem</h1>
+        <p>Understand Java inheritance terminology, extends keyword, Single, Multilevel, Hierarchical, Hybrid, and Multiple Inheritance with UML diagrams and why Java uses Interfaces.</p>
+        <section><h2>What Is Inheritance? (IS-A Relationship)</h2>
+<p>Inheritance is a core Object-Oriented Programming (OOP) mechanism in which a new class (called the Child Class, Derived Class, or Subclass) acquires accessible data members (properties) and member methods (behaviors) from an existing class (called the Parent Class, Base Class, or Superclass).</p>
+<p>Inheritance models an IS-A relationship (e.g., Manager IS-A Employee, Car IS-A Vehicle) using the extends keyword. Its primary advantages are Code Reusability, Reduced Redundancy, Easier Maintenance, and Extensibility.</p>
+<ul><li>Default Universal Superclass: If a Java class does not explicitly extend any class, the compiler automatically makes it extend java.lang.Object.</li><li>What Is Inherited vs NOT Inherited: A subclass inherits all accessible (public, protected, and same-package default) variables and methods of its superclass. It NEVER directly inherits private members or Constructors (constructors are invoked via super(), not inherited).</li><li>Preventing Inheritance (final Keyword): Declaring a class as final (e.g., public final class String) prevents any other class from extending it. Declaring a method as final prevents subclasses from overriding it.</li></ul></section>
+<section><h2>The Five Types of Inheritance &amp; Java’s Diamond Problem Solution</h2>
+<table><thead><tr><th>Type of Inheritance</th><th>Structure / Hierarchy</th><th>Supported Directly by Java Classes?</th></tr></thead><tbody><tr><td>1. Single Inheritance</td><td>One child class inherits from a single parent class (A ← B).</td><td>Yes (class B extends A)</td></tr><tr><td>2. Multilevel Inheritance</td><td>A chain of inheritance where C inherits from B and B inherits from grandparent A (A ← B ← C).</td><td>Yes (class C extends B)</td></tr><tr><td>3. Hierarchical Inheritance</td><td>Multiple child classes inherit independently from one common parent class (A ← B and A ← C).</td><td>Yes (class B extends A; class C extends A)</td></tr><tr><td>4. Hybrid Inheritance</td><td>Combination of two or more inheritance types (e.g., Hierarchical + Multilevel or Multiple).</td><td>Only if no class has 2+ parent classes; otherwise via Interfaces</td></tr><tr><td>5. Multiple Inheritance</td><td>One child class inherits properties and methods from more than one parent simultaneously.</td><td>NO for classes (Diamond Problem); YES via Interfaces (implements I1, I2)!</td></tr></tbody></table>
+<aside><strong>High-Frequency ISC Question: Why Does Java NOT Support Multiple Inheritance With Classes?:</strong> <p>To prevent the Diamond Problem (ambiguity error): if Class B and Class C both inherit from Class A and override the same method show(), and Class D were allowed to extend both B and C, then calling d.show() would be ambiguous — the compiler could not decide whether to execute B’s or C’s version. Java solves this cleanly using Interfaces, which declare abstract method signatures so the implementing class provides a single unambiguous body.</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Inheritance, Interfaces, Polymorphism &amp; Abstract Classes</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-java-inheritance-types-diamond-problem/">1. Inheritance Fundamentals, All 5 Types &amp; The Diamond Problem</a></li><li><a href="/notes/class-12/isc-class-12-java-super-keyword-constructor-chaining-overriding/">2. The super Keyword, Constructor Chaining &amp; Method Overriding</a></li><li><a href="/notes/class-12/isc-class-12-java-access-specifiers-variable-scope/">3. Access Specifiers (Visibility Matrix) &amp; Variable Types / Scopes</a></li><li><a href="/notes/class-12/isc-class-12-polymorphism-abstract-classes-interfaces-java/">4. Polymorphism (Overloading vs Overriding), Abstract Classes &amp; Interfaces</a></li><li><a href="/notes/class-12/isc-class-12-section-c-inheritance-java-programs-solved/">5. ISC Section C Inheritance Programming Masterclass (5 Complete Board Programs)</a></li><li><a href="/notes/class-12/isc-class-12-java-inheritance-mcqs-output-snippets/">6. Complete Practice Bank (All 20 Drive MCQs + 6 ISC Bonus MCQs + 4 Output Snippets)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-java-inheritance-types-diamond-problem/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

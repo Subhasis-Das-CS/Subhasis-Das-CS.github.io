@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2. Lecture Masterclass Part 1: Recurrence Relations (Sum, Factorial, Power, Series &amp; Fibonacci) — Recursion (Recurrence Relations &amp; ISC Programs) (ISC Class 11) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 2. Lecture Masterclass Part 1: Recurrence Relations (Sum, Factorial, Power, Series &amp; Fibonacci) under Recursion (Recurrence Relations &amp; ISC Programs) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ISC Class 11, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-11/c11-recursion-lecture-part1/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="2. Lecture Masterclass Part 1: Recurrence Relations (Sum, Factorial, Power, Series &amp; Fibonacci) — Recursion (Recurrence Relations &amp; ISC Programs) (ISC Class 11) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 2. Lecture Masterclass Part 1: Recurrence Relations (Sum, Factorial, Power, Series &amp; Fibonacci) under Recursion (Recurrence Relations &amp; ISC Programs) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-11/c11-recursion-lecture-part1/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="2. Lecture Masterclass Part 1: Recurrence Relations (Sum, Factorial, Power, Series &amp; Fibonacci) — Recursion (Recurrence Relations &amp; ISC Programs) (ISC Class 11) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 2. Lecture Masterclass Part 1: Recurrence Relations (Sum, Factorial, Power, Series &amp; Fibonacci) under Recursion (Recurrence Relations &amp; ISC Programs) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"2. Lecture Masterclass Part 1: Recurrence Relations (Sum, Factorial, Power, Series & Fibonacci)","description":"Study 2. Lecture Masterclass Part 1: Recurrence Relations (Sum, Factorial, Power, Series & Fibonacci) under Recursion (Recurrence Relations & ISC Programs) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-11/c11-recursion-lecture-part1/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"2. Lecture Masterclass Part 1: Recurrence Relations (Sum, Factorial, Power, Series & Fibonacci)","item":"https://piandpixels.in/notes/class-11/c11-recursion-lecture-part1/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-11/">Class 11 (ISC)</a> &rsaquo;
+        <span>Recursion (Recurrence Relations &amp; ISC Programs)</span>
+      </nav>
+      <article>
+        <h1>2. Lecture Masterclass Part 1: Recurrence Relations (Sum, Factorial, Power, Series &amp; Fibonacci) — Class 11 (ISC) | Pi &amp; Pixels</h1>
+        <p>Complete Class 11 (ISC) notes on Recursion (Recurrence Relations &amp; ISC Programs): 2. Lecture Masterclass Part 1: Recurrence Relations (Sum, Factorial, Power, Series &amp; Fibonacci) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>1. Sum of First n Natural Numbers</h2>
+<p>Since the sum of the first 5 numbers equals 5 plus the sum of the first 4 numbers, generalizing for any non-negative integer n yields a first-order additive recurrence with base case 0 (the additive identity):</p>
+<figure><figcaption>Java Implementation — sum(int n)</figcaption><pre><code>static int sum(int n) {
+    if (n == 0) {
+        return 0;
+    } else {
+        return n + sum(n - 1);
+    }
+}</code></pre></figure></section>
+<section><h2>2. Factorial (n!) and Exponentiation (a^b)</h2>
+<p>For any product-based recurrence, the base case returns 1 (the multiplicative identity — returning 0 would collapse the entire product to 0).</p>
+<figure><figcaption>Java Implementation — fact(int n) &amp; power(int a, int b)</figcaption><pre><code>static int fact(int n) {
+    if (n == 0) {
+        return 1;
+    } else {
+        return n * fact(n - 1);
+    }
+}
+
+static int power(int a, int b) {
+    if (b == 0) {
+        return 1;
+    } else {
+        return a * power(a, b - 1);
+    }
+}</code></pre></figure></section>
+<section><h2>3. Fractional Custom Series (Non-Zero Starting Term)</h2>
+<p>Consider the series starting at n = 2. Stripping off the n-th term leaves the sum up to n − 1. Because the first valid term is at n = 2, the base case stops whenever n &lt; 2 by returning 0.</p>
+<figure><figcaption>Java Implementation — seriesSum(double x, double y, int n)</figcaption><pre><code>static double seriesSum(double x, double y, int n) {
+    if (n &lt; 2) {
+        return 0.0;
+    } else {
+        return (Math.pow(x, n) / Math.pow(y, n + 1)) + seriesSum(x, y, n - 1);
+    }
+}</code></pre></figure></section>
+<section><h2>4. Second-Order Recurrence: n-th Fibonacci Term &amp; Pure-Recursive Fibonacci Sum</h2>
+<p>In the 0-indexed Fibonacci sequence (0, 1, 1, 2, 3, 5, 8, ...), each term depends on two preceding terms, making it a second-order recurrence with two base cases. Combining F(n) with a second recurrence computes the cumulative Fibonacci sum without loops.</p>
+<figure><figcaption>Java Implementation — fib(int n) &amp; sumFib(int n)</figcaption><pre><code>static int fib(int n) {
+    if (n == 0) return 0;
+    else if (n == 1) return 1;
+    else return fib(n - 1) + fib(n - 2);
+}
+
+static int sumFib(int n) {
+    if (n == 0) return 0;
+    else return fib(n) + sumFib(n - 1);
+}</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Recursion (Recurrence Relations &amp; ISC Programs)</h2>
+        <ul><li><a href="/notes/class-11/c11-recursion-theory-stack/">1. Recursion Theory: Base Case, Call Stack, Types &amp; Recursion vs Iteration</a></li><li><a href="/notes/class-11/c11-recursion-lecture-part1/">2. Lecture Masterclass Part 1: Recurrence Relations (Sum, Factorial, Power, Series &amp; Fibonacci)</a></li><li><a href="/notes/class-11/c11-recursion-lecture-part2/">3. Lecture Masterclass Part 2: Digits, Palindromes, √n Prime &amp; Base Conversions</a></li><li><a href="/notes/class-11/c11-recursion-isc-programs-a/">4. ISC Board Recursion Programs — Set A (Perni, Emirp, Happy, Combination, SeriesSum)</a></li><li><a href="/notes/class-11/c11-recursion-isc-programs-b/">5. ISC Board Recursion Programs — Set B (ArmNum, DeciOct, NumDude, Binary Search &amp; Tower of Hanoi)</a></li><li><a href="/notes/class-11/c11-recursion-dry-run-snippets/">6. Recursive Output Tracing &amp; Dry-Run Drills (All 8 Drive Board Snippets)</a></li><li><a href="/notes/class-11/c11-recursion-mcqs/">7. Complete Practice Bank (15 ISC Board MCQs &amp; Theory Questions)</a></li><li><a href="/notes/class-11/c11-recursion-80-question-bank/">8. Complete 80-Question Recursion Practice Bank (All 13 Categories)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-11/c11-recursion-lecture-part1/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>6. Find Output Drills — Level 2 (41 Advanced Chaining &amp; Trap Snippets) — String Handling (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 6. Find Output Drills — Level 2 (41 Advanced Chaining &amp; Trap Snippets) under String Handling for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-strings-snippets-level2/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="6. Find Output Drills — Level 2 (41 Advanced Chaining &amp; Trap Snippets) — String Handling (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 6. Find Output Drills — Level 2 (41 Advanced Chaining &amp; Trap Snippets) under String Handling for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-strings-snippets-level2/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="6. Find Output Drills — Level 2 (41 Advanced Chaining &amp; Trap Snippets) — String Handling (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 6. Find Output Drills — Level 2 (41 Advanced Chaining &amp; Trap Snippets) under String Handling for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"6. Find Output Drills — Level 2 (41 Advanced Chaining & Trap Snippets)","description":"Study 6. Find Output Drills — Level 2 (41 Advanced Chaining & Trap Snippets) under String Handling for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-strings-snippets-level2/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"6. Find Output Drills — Level 2 (41 Advanced Chaining & Trap Snippets)","item":"https://piandpixels.in/notes/class-10/c10-strings-snippets-level2/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>String Handling</span>
+      </nav>
+      <article>
+        <h1>6. Find Output Drills — Level 2 (41 Advanced Chaining &amp; Trap Snippets) — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on String Handling: 6. Find Output Drills — Level 2 (41 Advanced Chaining &amp; Trap Snippets) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Set A: Test on String Handling 2025 (All 10 Snippets + 4-Mark Bonus)</h2>
+<section><article><h3>2025-Q1:
+String s = &quot;INHERITANCE&quot;; int mid = s.length() / 2;
+System.out.println(s.substring(mid - 1, mid + 2));</h3><p>length = 11 → mid = 5 → substring(4, 7) = indices 4(R), 5(I), 6(T):</p></article>
+<article><h3>2025-Q2:
+String s = &quot;EXCEPTION&quot;; String ns = &quot;&quot;;
+for (int i = 0; i &lt; s.length(); i++) if (i % 2 == 0) ns += s.charAt(i);
+System.out.println(ns);</h3><p>Even indices 0(E), 2(C), 4(P), 6(I), 8(N):</p></article>
+<article><h3>2025-Q3:
+String s = &quot;SOFTWARE&quot;; String rev = &quot;&quot;;
+for (int i = s.length() - 1; i &gt;= 0; i--) rev += s.charAt(i);
+System.out.println(rev.substring(2, 6));</h3><p>rev = &quot;ERAWTFOS&quot; → substring(2, 6) = indices 2..5:</p></article>
+<article><h3>2025-Q4:
+String s = &quot;PROGRAMMING&quot;;
+System.out.println(s.substring(0, 4).concat(s.substring(s.length() - 3)).toLowerCase());</h3><p>&quot;PROG&quot; + &quot;ING&quot; → toLowerCase():</p></article>
+<article><h3>2025-Q5:
+String s = &quot;HELLO WORLD&quot;;
+System.out.println(s.replace(&quot;L&quot;, &quot;X&quot;).substring(2, 9));</h3><p>&quot;HEXXO WORXD&quot;.substring(2, 9) = indices 2..8:</p></article>
+<article><h3>2025-Q6:
+String s = &quot;MICROPROCESSOR&quot;;
+System.out.println(s.substring(0, s.indexOf(&quot;PRO&quot;)) + s.substring(s.lastIndexOf(&quot;O&quot;)));</h3><p>indexOf(&quot;PRO&quot;)=5 → &quot;MICRO&quot;; lastIndexOf(&quot;O&quot;)=12 → &quot;OR&quot;:</p></article>
+<article><h3>2025-Q7:
+String s1 = &quot;ENCAPSULATION&quot;;
+String s2 = s1.substring(3, 7).toLowerCase();
+String s3 = s1.substring(s1.indexOf(&#39;A&#39;), s1.lastIndexOf(&#39;A&#39;)).toUpperCase();
+System.out.println(s2.compareTo(s3));</h3><p>s2 = &quot;apsu&quot;, s3 = &quot;APSUL&quot;. First mismatch is &#39;a&#39;(97) - &#39;A&#39;(65) = 32.</p></article>
+<article><h3>2025-Q8:
+String v = &quot;AEIOUaeiou&quot;; String s = &quot;What you see is a trick of the light&quot;;
+for (int i = 0; i &lt; v.length(); i++) s = s.replace(v.charAt(i), &#39;*&#39;);
+System.out.println(s);</h3><p>Replaces every vowel with &#39;*&#39;:</p></article>
+<article><h3>2025-Q9:
+String s = &quot;JAVAPROGRAM&quot;; String res = &quot;&quot;;
+for (int i = 0; i &lt; s.length(); i++) res += (i % 2 == 0) ? Character.toUpperCase(s.charAt(i)) : Character.toLowerCase(s.charAt(i));
+System.out.println(res);</h3><p>Alternating upper/lower case:</p></article>
+<article><h3>2025-Q10:
+String s = &quot;MAGIC&quot;; String res = &quot;&quot;;
+for (int i = 0; i &lt; s.length(); i++) res += (char)(s.charAt(i) + i);
+System.out.println(res);</h3><p>M+0=M, A+1=B, G+2=I, I+3=L, C+4=G:</p></article>
+<article><h3>2025 BONUS (4 Marks Extra!):
+String s = &quot;ENCAPSULATION&quot;;
+System.out.println(
+  s.substring(s.indexOf(&#39;C&#39;) - 1, s.lastIndexOf(&#39;A&#39;))
+   .toLowerCase()
+   .replace(s.substring(2, 4).toLowerCase(), &quot;**&quot;)
+   .concat(s.substring(s.length() - 3).toUpperCase())
+   .replaceFirst(&quot;a&quot;, &quot;@&quot;)
+   .substring(1, 8)
+);</h3><p>Trace carefully:
+1) substring(2-1, 8) = &quot;NCAPSUL&quot; → toLowerCase() = &quot;ncapsul&quot;
+2) replace(&quot;ca&quot;, &quot;**&quot;) = &quot;n**psul&quot;
+3) concat(&quot;ION&quot;) = &quot;n**psulION&quot;
+4) replaceFirst(&quot;a&quot;, &quot;@&quot;) = &quot;n**psulION&quot; (no &#39;a&#39; left!)
+5) substring(1, 8) = indices 1..7:</p></article></section></section>
+<section><h2>Set B: 20-Question String Snippets Sheet (All 20 Solved)</h2>
+<section><article><h3>Q1–Q5:
+1) &quot; JaVa ProGRam &quot;.trim().toLowerCase().substring(2, 8).toUpperCase()
+2) a=&quot;Computer&quot;, b=&quot;computer&quot; → a.compareTo(b) + &quot; &quot; + a.equalsIgnoreCase(b) + &quot; &quot; + a.equals(b)
+3) s=&quot;programming&quot; → s.charAt(3) + &quot; &quot; + s.indexOf(&#39;m&#39;) + &quot; &quot; + s.lastIndexOf(&#39;m&#39;)
+4) s=&quot; Java Strings &quot; (1 space each side) → s.trim().length() + &quot; &quot; + s.length()
+5) s=&quot;HelloWorld&quot; → s.substring(0, 5).concat(s.substring(5)).equals(s)</h3><p>1) VA PRO
+2) -32 true false
+3) g 6 7
+4) 12 14
+5) true</p></article>
+<article><h3>Q6–Q10:
+6) &quot;developer&quot;.replace(&#39;e&#39;,&#39;E&#39;).startsWith(&quot;dE&quot;)
+7) &quot;JavaProgramming&quot;.substring(4, 11).toLowerCase().endsWith(&quot;ming&quot;)
+8) &quot; Learn Java &quot;.trim().substring(6).concat(&quot;!&quot;)
+9) x=100, s=&quot;Marks: &quot; → s.concat(String.valueOf(x)).endsWith(&quot;00&quot;)
+10) s=&quot;MISSISSIPPI&quot; → s.indexOf(&#39;S&#39;) + &quot; &quot; + s.lastIndexOf(&#39;S&#39;) + &quot; &quot; + s.substring(s.indexOf(&#39;I&#39;), s.lastIndexOf(&#39;I&#39;))</h3><p>6) true
+7) false (substring(4,11) is &quot;Program&quot;, does NOT end with &quot;ming&quot;!)
+8) Java!
+9) true
+10) 2 6 ISSISSIPP</p></article>
+<article><h3>Q11–Q15:
+11) &quot; Coding &quot;.trim().toUpperCase().charAt(2)
+12) &quot;Java&quot;.compareTo(&quot;JavaScript&quot;) &lt; 0
+13) &quot;Exam2026&quot;.substring(4).concat(String.valueOf(10))
+14) s=&quot; Java &quot; → s.startsWith(&quot;J&quot;) + &quot; &quot; + s.trim().startsWith(&quot;J&quot;)
+15) &quot; JaVa2026 &quot;.trim().replace(&#39;a&#39;,&#39;A&#39;).toUpperCase().substring(0, 6)</h3><p>11) D
+12) true (-6 &lt; 0)
+13) 202610
+14) false true
+15) JAVA20</p></article>
+<article><h3>Q16 (Index + Substring Trap):
+String s = &quot; ProGramMing &quot;; // 1 leading &amp; 1 trailing space
+System.out.println(s.trim().substring(s.indexOf(&#39;G&#39;), s.lastIndexOf(&#39;g&#39;)).toLowerCase());</h3><p>Trap! indexOf is on UNTRIMMED s (indexOf(&#39;G&#39;)=4, lastIndexOf(&#39;g&#39;)=11), while substring(4, 11) runs on TRIMMED &quot;ProGramMing&quot; (length 11)! Indices 4..10 = &quot;ramMing&quot; → toLowerCase():</p></article>
+<article><h3>Q17–Q19:
+17) a=&quot;java&quot;, b=&quot;JAVA&quot; → a.toUpperCase().compareTo(b.toLowerCase().toUpperCase()) == 0
+18) s=&quot; DataStructure &quot; → s.trim().replace(&#39;t&#39;,&#39;T&#39;).substring(2, s.trim().length() - 3)
+19) s=&quot;Coding2026&quot; → String.valueOf(s.charAt(s.indexOf(&#39;2&#39;) - 1)).concat(s.substring(s.lastIndexOf(&#39;2&#39;)))</h3><p>17) true
+18) TaSTrucT (&quot;DaTaSTrucTure&quot;.substring(2, 10))
+19) g26 (charAt(5)=&#39;g&#39;, substring(8)=&quot;26&quot;)</p></article>
+<article><h3>Q20 (Full Nesting Challenge):
+String s = &quot; InTerNetWORK &quot;; // 1 leading &amp; 1 trailing space
+System.out.println(s.trim().toLowerCase().replace(&#39;n&#39;,&#39;N&#39;).substring(s.indexOf(&#39;T&#39;), s.lastIndexOf(&#39;O&#39;)).toUpperCase());</h3><p>s.indexOf(&#39;T&#39;)=3, s.lastIndexOf(&#39;O&#39;)=10 (on untrimmed s). Trimmed+lower+replace = &quot;iNterNetwork&quot;. substring(3, 10) = &quot;erNetwo&quot; → toUpperCase():</p></article></section></section>
+<section><h2>Set C: 10 High-Order Trap Snippets (From Number System &amp; String Sheet)</h2>
+<section><article><h3>Trap 1:
+String str = &quot; Programming &quot;; // 1 space each side
+int index = str.indexOf(&#39;g&#39;);
+System.out.println(&quot;&quot; + str.trim().charAt(index) + str.length());</h3><p>index = 4 (on untrimmed str). &quot;Programming&quot;.charAt(4) = &#39;r&#39;. str.length() = 13 → r13</p></article>
+<article><h3>Trap 2:
+String s1 = &quot;Concept&quot;, s2 = &quot; First&quot;;
+boolean result = s1.concat(s2).substring(3, 8).equalsIgnoreCase(s1.substring(3).concat(&quot; F&quot;));
+System.out.println(result);</h3><p>&quot;Concept First&quot;.substring(3, 8) = &quot;cept &quot; (5 chars) vs &quot;cept F&quot; (6 chars) → false.</p></article>
+<article><h3>Trap 3:
+String word = &quot;abracadabra&quot;;
+int start = word.indexOf(&#39;a&#39;, 4);
+System.out.println(word.substring(start, word.length() - 2).indexOf(&quot;cad&quot;));</h3><p>start = 5 → word.substring(5, 9) = &quot;adab&quot; → does NOT contain &quot;cad&quot; → -1.</p></article>
+<article><h3>Trap 4 &amp; Trap 5:
+4) x=&quot;Logic&quot;, y=&quot;Logid&quot; → System.out.println(x.compareTo(y) + x.length() * 2);
+5) path=&quot; /user/local/bin &quot;; clean=path.trim();
+   System.out.println(clean.startsWith(&quot;/&quot;, clean.indexOf(&#39;u&#39;)) || path.endsWith(&quot;bin&quot;));</h3><p>4) -1 + 10 = 9.
+5) clean.indexOf(&#39;u&#39;)=1; index 1 starts with &#39;u&#39;, not &#39;/&#39; (false). Untrimmed path ends with space, not &quot;bin&quot; (false) → false.</p></article>
+<article><h3>Trap 6 &amp; Trap 7:
+6) a=&quot;Code&quot;, b=&quot;Logic&quot; → a.concat(b).substring(a.length() - 1, b.length() + 2).charAt(2)
+7) str1=&quot; Java&quot;, str2=&quot;java &quot; → (str1.trim().length() + str2.length()) == str1.concat(str2).trim().length()</h3><p>6) &quot;CodeLogic&quot;.substring(3, 7) = &quot;eLog&quot; → charAt(2) = o.
+7) (4 + 5) == &quot;Javajava&quot;.length() → 9 == 8 → false.</p></article>
+<article><h3>Trap 8:
+String s = &quot;Mississippi&quot;;
+int val1 = s.indexOf(&#39;s&#39;, s.indexOf(&#39;i&#39;) + 2);
+int val2 = s.substring(val1).compareTo(&quot;sippi&quot;);
+System.out.println(val2);</h3><p>indexOf(&#39;i&#39;)=1 → indexOf(&#39;s&#39;, 3)=3 → &quot;sissippi&quot;.compareTo(&quot;sippi&quot;) → &#39;s&#39;(115) - &#39;p&#39;(112) = 3.</p></article>
+<article><h3>Trap 9 &amp; Trap 10:
+9) text=&quot;ObjectOriented&quot; → text.substring(text.indexOf(&#39;O&#39;, 1)).endsWith(text.substring(text.length() - 3))
+10) base=&quot; Substrings &quot;; p1=base.trim().substring(3,6); p2=base.substring(base.indexOf(&#39;t&#39;)).trim();
+    System.out.println(p1.concat(p2).equalsIgnoreCase(&quot;STRrings&quot;) + &quot;-&quot; + base.charAt(p1.length() + p2.length()));</h3><p>9) &quot;Oriented&quot;.endsWith(&quot;ted&quot;) → true.
+10) p1=&quot;str&quot; (3), p2=&quot;trings&quot; (6) → &quot;strtrings&quot;.equalsIgnoreCase(&quot;STRrings&quot;) is false; base.charAt(9)=&#39;g&#39; → false-g.</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in String Handling</h2>
+        <ul><li><a href="/notes/class-10/c10-strings-fundamentals/">1. Fundamentals, 4 Declaration Ways, Immutability &amp; Exceptions</a></li><li><a href="/notes/class-10/c10-strings-methods-reference/">2. Complete String Methods Reference (All 22 Methods by Return Type)</a></li><li><a href="/notes/class-10/c10-strings-core-algorithms/">3. Core String Algorithms (Word Extraction, Palindrome, Piglatin, Cipher &amp; Patterns)</a></li><li><a href="/notes/class-10/c10-strings-mcqs-theory/">4. Theory Q&amp;A &amp; Complete MCQ Bank (25 Board-Style Questions)</a></li><li><a href="/notes/class-10/c10-strings-snippets-level1/">5. Find Output Drills — Level 1 (24 Core &amp; Exam Snippets)</a></li><li><a href="/notes/class-10/c10-strings-snippets-level2/">6. Find Output Drills — Level 2 (41 Advanced Chaining &amp; Trap Snippets)</a></li><li><a href="/notes/class-10/c10-strings-programs-char-level/">7. Solved Programs: Character, Vowel, Name Initials, Duplicates &amp; Validation</a></li><li><a href="/notes/class-10/c10-strings-programs-word-level/">8. Solved Programs: Word Extraction, Sentence Manipulation &amp; Sorting Words</a></li><li><a href="/notes/class-10/c10-strings-complete-worksheet/">9. Complete 51-Question String Practice Worksheet</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-strings-snippets-level2/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

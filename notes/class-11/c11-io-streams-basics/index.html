@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1. Streams, java.io Hierarchy, Console BufferedReader &amp; Text vs Binary Files — Basic I/O &amp; Data File Handling (Text &amp; Binary Files) (ISC Class 11) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 1. Streams, java.io Hierarchy, Console BufferedReader &amp; Text vs Binary Files under Basic I/O &amp; Data File Handling (Text &amp; Binary Files) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ISC Class 11, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-11/c11-io-streams-basics/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="1. Streams, java.io Hierarchy, Console BufferedReader &amp; Text vs Binary Files — Basic I/O &amp; Data File Handling (Text &amp; Binary Files) (ISC Class 11) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 1. Streams, java.io Hierarchy, Console BufferedReader &amp; Text vs Binary Files under Basic I/O &amp; Data File Handling (Text &amp; Binary Files) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-11/c11-io-streams-basics/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="1. Streams, java.io Hierarchy, Console BufferedReader &amp; Text vs Binary Files — Basic I/O &amp; Data File Handling (Text &amp; Binary Files) (ISC Class 11) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 1. Streams, java.io Hierarchy, Console BufferedReader &amp; Text vs Binary Files under Basic I/O &amp; Data File Handling (Text &amp; Binary Files) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"1. Streams, java.io Hierarchy, Console BufferedReader & Text vs Binary Files","description":"Study 1. Streams, java.io Hierarchy, Console BufferedReader & Text vs Binary Files under Basic I/O & Data File Handling (Text & Binary Files) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-11/c11-io-streams-basics/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"1. Streams, java.io Hierarchy, Console BufferedReader & Text vs Binary Files","item":"https://piandpixels.in/notes/class-11/c11-io-streams-basics/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-11/">Class 11 (ISC)</a> &rsaquo;
+        <span>Basic I/O &amp; Data File Handling (Text &amp; Binary Files)</span>
+      </nav>
+      <article>
+        <h1>1. Streams, java.io Hierarchy, Console BufferedReader &amp; Text vs Binary Files — Class 11 (ISC) | Pi &amp; Pixels</h1>
+        <p>Complete Class 11 (ISC) notes on Basic I/O &amp; Data File Handling (Text &amp; Binary Files): 1. Streams, java.io Hierarchy, Console BufferedReader &amp; Text vs Binary Files by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Why Do We Need Data Files &amp; Streams?</h2>
+<p>Variables and arrays store data in primary memory (RAM), which is volatile — the moment a Java program terminates, all data in RAM is permanently lost. Data File Handling stores information permanently on secondary storage (HDD/SSD) so programs can write, retrieve, append, search, and update records across runs.</p>
+<p>In Java, all input and output operations happen through a Stream — an ordered, logical sequence (flow) of data connecting a program to a data source (keyboard, file, network) or destination (monitor, file, printer). All file-handling classes belong to the java.io package (imported via import java.io.*;).</p>
+<ul><li>Input Stream: Reads data FROM an external source (keyboard or file) INTO the Java program.</li><li>Output Stream: Writes data FROM the Java program OUT TO an external destination (screen or file).</li><li>Three Predefined Standard Streams (in java.lang.System): System.in (standard keyboard input), System.out (standard console output), and System.err (standard error output).</li></ul></section>
+<section><h2>Two Main Stream Families in java.io: Byte Streams vs Character Streams</h2>
+<table><thead><tr><th>Basis of Difference</th><th>Byte Streams</th><th>Character Streams</th></tr></thead><tbody><tr><td>Unit of Data</td><td>Reads/writes raw 8-bit bytes.</td><td>Reads/writes 16-bit Unicode characters.</td></tr><tr><td>Base Abstract Classes</td><td>InputStream and OutputStream.</td><td>Reader and Writer.</td></tr><tr><td>Key ISC Classes</td><td>FileInputStream, FileOutputStream, DataInputStream, DataOutputStream.</td><td>FileReader, FileWriter, BufferedReader, BufferedWriter, PrintWriter.</td></tr><tr><td>Best Used For</td><td>Binary files (.dat, images, audio, raw primitives).</td><td>Human-readable text files (.txt, .csv, source code).</td></tr></tbody></table>
+<figure><figcaption>Core java.io Stream Hierarchy (ISC Syllabus)</figcaption><pre><code>java.io Streams
+├── 1. Character Streams (16-bit Unicode chars -&gt; Used for TEXT files)
+│   ├── Reader (Abstract)
+│   │   ├── InputStreamReader  --&gt;  FileReader
+│   │   └── BufferedReader
+│   └── Writer (Abstract)
+│       ├── OutputStreamWriter --&gt;  FileWriter
+│       ├── BufferedWriter
+│       └── PrintWriter
+│
+└── 2. Byte Streams (8-bit raw bytes -&gt; Used for BINARY files)
+    ├── InputStream (Abstract)
+    │   ├── FileInputStream
+    │   └── FilterInputStream  --&gt;  DataInputStream
+    └── OutputStream (Abstract)
+        ├── FileOutputStream
+        └── FilterOutputStream --&gt;  DataOutputStream</code></pre></figure></section>
+<section><h2>Text Files vs Binary Files (High-Frequency ISC 2-Mark Comparison)</h2>
+<table><thead><tr><th>Feature</th><th>Text File (Character File)</th><th>Binary File (Byte File)</th></tr></thead><tbody><tr><td>Storage Format</td><td>Stores everything as ASCII / Unicode characters (human-readable).</td><td>Stores data in exact internal binary bit format (not human-readable).</td></tr><tr><td>Readability</td><td>Can be opened and read directly in Notepad / VS Code.</td><td>Appears as gibberish symbols in a plain text editor.</td></tr><tr><td>Memory / Storage Size</td><td>Larger — e.g., integer 123456 takes 6 characters (6 bytes in UTF-8), plus newline delimiters.</td><td>Compact — any int ALWAYS takes exactly 4 bytes regardless of digit count.</td></tr><tr><td>Processing Speed</td><td>Slightly slower (requires converting numbers to/from String text).</td><td>Faster (no text-to-number parsing overhead).</td></tr><tr><td>EOF Detection in Java</td><td>readLine() returns null  |  read() returns -1.</td><td>Throws EOFException when reading past the end of the file.</td></tr><tr><td>Java Classes Used</td><td>FileReader, BufferedReader, FileWriter, BufferedWriter, PrintWriter.</td><td>FileInputStream, DataInputStream, FileOutputStream, DataOutputStream.</td></tr></tbody></table></section>
+<section><h2>Console Input Using BufferedReader (Classic ISC Alternative to Scanner)</h2>
+<p>Before Scanner was introduced in Java 5, ISC programs took keyboard input by wrapping System.in (byte stream) inside an InputStreamReader (bridge converting bytes → chars), and then inside a BufferedReader (for fast line-by-line reading). Because readLine() always returns a String, numeric values must be parsed via wrapper methods like Integer.parseInt() and Double.parseDouble().</p>
+<figure><figcaption>ConsoleBufferedReader.java</figcaption><pre><code>import java.io.*;
+
+class ConsoleBufferedReader {
+    public static void main(String[] args) throws IOException {
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+
+        System.out.print(&quot;Enter student name: &quot;);
+        String name = br.readLine();
+
+        System.out.print(&quot;Enter roll number: &quot;);
+        int roll = Integer.parseInt(br.readLine());
+
+        System.out.print(&quot;Enter percentage: &quot;);
+        double pct = Double.parseDouble(br.readLine());
+
+        System.out.print(&quot;Enter grade character: &quot;);
+        char grade = br.readLine().charAt(0);
+
+        System.out.println(roll + &quot; | &quot; + name + &quot; | &quot; + pct + &quot;% | Grade &quot; + grade);
+    }
+}</code></pre></figure>
+<aside><strong>Mandatory Checked Exception Rule (throws IOException):</strong> <p>Almost every constructor and read/write method in java.io throws the checked exception IOException (or its subclass FileNotFoundException). Your code will NOT compile unless you either wrap file operations in try-catch(IOException e) OR declare &quot;throws IOException&quot; in the method header!</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Basic I/O &amp; Data File Handling (Text &amp; Binary Files)</h2>
+        <ul><li><a href="/notes/class-11/c11-io-streams-basics/">1. Streams, java.io Hierarchy, Console BufferedReader &amp; Text vs Binary Files</a></li><li><a href="/notes/class-11/c11-io-text-write/">2. Text Files: Writing, Appending, Flushing &amp; Closing (FileWriter, BufferedWriter, PrintWriter)</a></li><li><a href="/notes/class-11/c11-io-text-read/">3. Reading Text Files (BufferedReader, FileReader, Scanner) &amp; the File Class</a></li><li><a href="/notes/class-11/c11-io-binary-files/">4. Binary Files: DataOutputStream, DataInputStream &amp; EOFException Handling</a></li><li><a href="/notes/class-11/c11-io-text-programs/">5. Solved ISC Text File Programming Bank (4 Complete Board Programs)</a></li><li><a href="/notes/class-11/c11-io-binary-programs/">6. Solved ISC Binary File Programming Bank (4 Complete Board Programs)</a></li><li><a href="/notes/class-11/c11-io-practice-bank/">7. Complete Practice Bank (20 ISC MCQs, Theory Q&amp;A &amp; Find-the-Error Drills)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-11/c11-io-streams-basics/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

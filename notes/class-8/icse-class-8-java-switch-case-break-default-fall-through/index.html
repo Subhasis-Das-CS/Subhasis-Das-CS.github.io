@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Java switch-case, Fall-Through &amp; if-else vs switch | ICSE Class 8</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Understand how switch-case works, what happens when break is omitted (fall-through), valid switch data types, and differences between if-else-if and switch-case." />
+    <meta name="keywords" content="switch case Java Class 8, Fall through in switch, if else vs switch case, ICSE Class 8 Java if else, switch case fall through Java Class 8, Slab billing Java program ICSE, if else to ternary conversion Java, Relational and logical operators Java, ICSE Class 8, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-8/icse-class-8-java-switch-case-break-default-fall-through/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Java switch-case, Fall-Through &amp; if-else vs switch | ICSE Class 8" />
+    <meta property="og:description" content="Understand how switch-case works, what happens when break is omitted (fall-through), valid switch data types, and differences between if-else-if and switch-case." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-8/icse-class-8-java-switch-case-break-default-fall-through/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Java switch-case, Fall-Through &amp; if-else vs switch | ICSE Class 8" />
+    <meta name="twitter:description" content="Understand how switch-case works, what happens when break is omitted (fall-through), valid switch data types, and differences between if-else-if and switch-case." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"switch-case in Java: Syntax, Fall-Through, Rules & Comparison With if-else","description":"Understand how switch-case works, what happens when break is omitted (fall-through), valid switch data types, and differences between if-else-if and switch-case.","url":"https://piandpixels.in/notes/class-8/icse-class-8-java-switch-case-break-default-fall-through/","educationalLevel":"ICSE Class 8","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 8 (ICSE)","item":"https://piandpixels.in/notes/class-8/"},{"@type":"ListItem","position":4,"name":"3. The switch-case Statement, break, default & Fall-Through","item":"https://piandpixels.in/notes/class-8/icse-class-8-java-switch-case-break-default-fall-through/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-8/">Class 8 (ICSE)</a> &rsaquo;
+        <span>Program Coding (Track A): Java Decision Control &amp; Practice</span>
+      </nav>
+      <article>
+        <h1>switch-case in Java: Syntax, Fall-Through, Rules &amp; Comparison With if-else</h1>
+        <p>Understand how switch-case works, what happens when break is omitted (fall-through), valid switch data types, and differences between if-else-if and switch-case.</p>
+        <section><h2>How switch-case Executes (With break vs. Fall-Through)</h2>
+<p>The switch statement tests a single variable or expression against a list of constant case values. When a match is found, execution jumps to that case and runs until a break statement or the closing brace } is reached.</p>
+<p>If break is omitted at the end of a matching case, execution continues straight into the next cases regardless of their labels — this behavior is called Fall-Through.</p></section>
+<section><h2>if-else-if Ladder vs. switch-case (Guaranteed Exam Table)</h2>
+<table><thead><tr><th>Feature</th><th>if-else-if Ladder</th><th>switch-case</th></tr></thead><tbody><tr><td>Types of Checks</td><td>Tests ranges, inequalities (&lt;, &gt;, &lt;=, &gt;=), and compound conditions (&amp;&amp;, ||).</td><td>Tests ONLY exact equality (==) against constant case labels.</td></tr><tr><td>Allowed Data Types</td><td>Works with ALL data types (int, double, float, char, boolean, String).</td><td>Works ONLY with byte, short, int, char, and String (NO float, double, or boolean!).</td></tr><tr><td>Fall-Through</td><td>No fall-through; only the first true branch executes.</td><td>Falls through into subsequent cases unless terminated by break.</td></tr><tr><td>Default Fallback</td><td>Final else block.</td><td>Optional default: case (runs when no case matches).</td></tr></tbody></table></section>
+      </article>
+      <aside>
+        <h2>More in Program Coding (Track A): Java Decision Control &amp; Practice</h2>
+        <ul><li><a href="/notes/class-8/icse-class-8-java-relational-logical-operators-conditions/">1. Relational &amp; Logical Operators: Writing Correct Java Conditions</a></li><li><a href="/notes/class-8/icse-class-8-java-if-else-if-ladder-nested-if-ternary-operator/">2. if, if-else, if-else-if Ladder, Nested if &amp; Ternary Operator (? :)</a></li><li><a href="/notes/class-8/icse-class-8-java-switch-case-break-default-fall-through/">3. The switch-case Statement, break, default &amp; Fall-Through</a></li><li><a href="/notes/class-8/icse-class-8-java-programs-slab-billing-triangle-leap-year-menu/">4. Classic Class 8 Java Programs (Slab Billing, Triangle, Leap Year &amp; Menu)</a></li><li><a href="/notes/class-8/icse-class-8-java-conditionals-mcqs-dry-runs-solved/">5. Complete Practice Bank (Dry Runs, Conversions &amp; 15 Exam MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-8/icse-class-8-java-switch-case-break-default-fall-through/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

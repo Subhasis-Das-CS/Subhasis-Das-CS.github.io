@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2. Matrix Geometry &amp; Index Conditions (Diagonals, Triangles, Boundary) — Two-Dimensional (2D) Arrays (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 2. Matrix Geometry &amp; Index Conditions (Diagonals, Triangles, Boundary) under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-arrays2d-geometry/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="2. Matrix Geometry &amp; Index Conditions (Diagonals, Triangles, Boundary) — Two-Dimensional (2D) Arrays (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 2. Matrix Geometry &amp; Index Conditions (Diagonals, Triangles, Boundary) under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-arrays2d-geometry/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="2. Matrix Geometry &amp; Index Conditions (Diagonals, Triangles, Boundary) — Two-Dimensional (2D) Arrays (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 2. Matrix Geometry &amp; Index Conditions (Diagonals, Triangles, Boundary) under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"2. Matrix Geometry & Index Conditions (Diagonals, Triangles, Boundary)","description":"Study 2. Matrix Geometry & Index Conditions (Diagonals, Triangles, Boundary) under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-arrays2d-geometry/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"2. Matrix Geometry & Index Conditions (Diagonals, Triangles, Boundary)","item":"https://piandpixels.in/notes/class-10/c10-arrays2d-geometry/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>Two-Dimensional (2D) Arrays</span>
+      </nav>
+      <article>
+        <h1>2. Matrix Geometry &amp; Index Conditions (Diagonals, Triangles, Boundary) — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on Two-Dimensional (2D) Arrays: 2. Matrix Geometry &amp; Index Conditions (Diagonals, Triangles, Boundary) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Visual Index Map of a Square n × n Matrix</h2>
+<p>Memorizing the relationship between row index i and column index j makes every ICSE 2D array question straightforward. Here is a 4 × 4 matrix (n = 4, last index = n - 1 = 3):</p>
+<figure><figcaption>Index Coordinates (i, j) for n = 4</figcaption><pre><code>          Col 0    Col 1    Col 2    Col 3
+Row 0 -&gt;  (0,0)    (0,1)    (0,2)    (0,3)
+Row 1 -&gt;  (1,0)    (1,1)    (1,2)    (1,3)
+Row 2 -&gt;  (2,0)    (2,1)    (2,2)    (2,3)
+Row 3 -&gt;  (3,0)    (3,1)    (3,2)    (3,3)
+
+Primary (Left) Diagonal (i == j):         (0,0), (1,1), (2,2), (3,3)
+Secondary (Right) Diagonal (i + j == 3):  (0,3), (1,2), (2,1), (3,0)
+Four Corners:                             (0,0), (0,3), (3,0), (3,3)
+Inner (Non-Boundary) Elements:            (1,1), (1,2), (2,1), (2,2)</code></pre></figure></section>
+<section><h2>Master Table of Matrix Conditions (Square N × N &amp; Rectangular R × C)</h2>
+<table><thead><tr><th>Matrix Region</th><th>Condition (Square n × n)</th><th>Condition (Rectangular R × C)</th></tr></thead><tbody><tr><td>Primary (Left / Main) Diagonal</td><td>i == j</td><td>Square matrices only (or up to min(R, C))</td></tr><tr><td>Secondary (Right) Diagonal</td><td>i + j == n - 1</td><td>Square matrices only</td></tr><tr><td>Upper Primary Triangle (incl. diagonal)</td><td>i &lt;= j  (strictly above: i &lt; j)</td><td>i &lt;= j</td></tr><tr><td>Lower Primary Triangle (incl. diagonal)</td><td>i &gt;= j  (strictly below: i &gt; j)</td><td>i &gt;= j</td></tr><tr><td>Upper Secondary Triangle (incl. diagonal)</td><td>i + j &lt;= n - 1  (strictly above: i + j &lt; n - 1)</td><td>Square matrices only</td></tr><tr><td>Lower Secondary Triangle (incl. diagonal)</td><td>i + j &gt;= n - 1  (strictly below: i + j &gt; n - 1)</td><td>Square matrices only</td></tr><tr><td>Boundary (Border) Elements</td><td>i == 0 || i == n - 1 || j == 0 || j == n - 1</td><td>i == 0 || i == R - 1 || j == 0 || j == C - 1</td></tr><tr><td>Inner (Non-Boundary) Elements</td><td>i &gt; 0 &amp;&amp; i &lt; n - 1 &amp;&amp; j &gt; 0 &amp;&amp; j &lt; n - 1</td><td>i &gt; 0 &amp;&amp; i &lt; R - 1 &amp;&amp; j &gt; 0 &amp;&amp; j &lt; C - 1</td></tr><tr><td>Four Corner Elements</td><td>(i==0 &amp;&amp; j==0) || (i==0 &amp;&amp; j==n-1) || (i==n-1 &amp;&amp; j==0) || (i==n-1 &amp;&amp; j==n-1)</td><td>(i==0 &amp;&amp; j==0) || (i==0 &amp;&amp; j==C-1) || (i==R-1 &amp;&amp; j==0) || (i==R-1 &amp;&amp; j==C-1)</td></tr><tr><td>Middle Element (exists only if R &amp; C are odd)</td><td>a[n / 2][n / 2] (when n % 2 == 1)</td><td>a[R / 2][C / 2] (when R % 2 == 1 &amp;&amp; C % 2 == 1)</td></tr></tbody></table>
+<aside><strong>Quick Trick to Never Confuse i &lt;= j and i &gt;= j:</strong> <p>Test the top-right corner (0, n - 1): here i = 0 is smaller than j = n - 1, so i &lt;= j is ALWAYS the Upper Primary Triangle! Test the bottom-left corner (n - 1, 0): here i &gt; j, so i &gt;= j is ALWAYS the Lower Primary Triangle.</p></aside></section>
+<section><h2>Interactive Drill: Match the Columns (From Test 1 &amp; Test 2 Q2.7)</h2>
+<section><article><h3>Match all 8 Java conditions to their exact matrix region:
+1) i == j
+2) i + j == n - 1
+3) i &lt;= j
+4) i &gt;= j
+5) i + j &lt;= n - 1
+6) i + j &gt;= n - 1
+7) i == 0 || i == n - 1 || j == 0 || j == n - 1
+8) (i==0 &amp;&amp; j==0) || (i==0 &amp;&amp; j==n-1) || (i==n-1 &amp;&amp; j==0) || (i==n-1 &amp;&amp; j==n-1)</h3><p>1) Primary (Left) Diagonal
+2) Secondary (Right) Diagonal
+3) Upper Primary Diagonal (including diagonal)
+4) Lower Primary Diagonal (including diagonal)
+5) Upper Secondary Diagonal (including diagonal)
+6) Lower Secondary Diagonal (including diagonal)
+7) Boundary Elements
+8) Corner Elements</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Two-Dimensional (2D) Arrays</h2>
+        <ul><li><a href="/notes/class-10/c10-arrays2d-fundamentals/">1. Fundamentals, Memory Structure, Order, Size &amp; Jagged Arrays</a></li><li><a href="/notes/class-10/c10-arrays2d-geometry/">2. Matrix Geometry &amp; Index Conditions (Diagonals, Triangles, Boundary)</a></li><li><a href="/notes/class-10/c10-arrays2d-core-ops/">3. Core Operations: Row/Col Sums, Diagonals, Boundary, Min/Max &amp; Transpose</a></li><li><a href="/notes/class-10/c10-arrays2d-special-matrices/">4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square</a></li><li><a href="/notes/class-10/c10-arrays2d-transformations/">5. Transformations: Mirror, Row/Diagonal Swap, Sorting, 90° Rotate &amp; Multiplication</a></li><li><a href="/notes/class-10/c10-arrays2d-mcqs/">6. Complete MCQ Bank (20 Board-Style Questions)</a></li><li><a href="/notes/class-10/c10-arrays2d-output-errors/">7. Find Output &amp; Find Errors (All 22 Solved Snippets)</a></li><li><a href="/notes/class-10/c10-arrays2d-worksheet/">8. Complete Practice Worksheet (All 20 Core + 13 Revision Questions)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-arrays2d-geometry/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ISC Class 12 Combinational Logic PYQs (2017–2024) &amp; 20 MCQs | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Model solutions for ISC 2017, 2019, and 2020 Computer Science Theory Paper hardware questions plus 20 exam-style MCQs on Encoders, Decoders, Multiplexers, and Universal Gates." />
+    <meta name="keywords" content="ISC 2017 Q6a 8:1 MUX, ISC 2019 Q5a 3 to 8 Decoder, ISC 2020 Q5a Octal Encoder, ISC Hardware MCQs, ISC Class 12 Computer Science, Octal to Binary Encoder 8x3, 3 to 8 Decoder circuit truth table, 4 to 1 and 8 to 1 Multiplexer MUX, XOR gate using NOR gates ISC, Encoder vs Decoder vs Multiplexer, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-combinational-hardware-pyqs-solved-mcqs/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="ISC Class 12 Combinational Logic PYQs (2017–2024) &amp; 20 MCQs | Pi &amp; Pixels" />
+    <meta property="og:description" content="Model solutions for ISC 2017, 2019, and 2020 Computer Science Theory Paper hardware questions plus 20 exam-style MCQs on Encoders, Decoders, Multiplexers, and Universal Gates." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-combinational-hardware-pyqs-solved-mcqs/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ISC Class 12 Combinational Logic PYQs (2017–2024) &amp; 20 MCQs | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Model solutions for ISC 2017, 2019, and 2020 Computer Science Theory Paper hardware questions plus 20 exam-style MCQs on Encoders, Decoders, Multiplexers, and Universal Gates." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"ISC Class 12 Combinational Logic Hardware — Solved Board PYQs & 20 MCQs","description":"Model solutions for ISC 2017, 2019, and 2020 Computer Science Theory Paper hardware questions plus 20 exam-style MCQs on Encoders, Decoders, Multiplexers, and Universal Gates.","url":"https://piandpixels.in/notes/class-12/isc-class-12-combinational-hardware-pyqs-solved-mcqs/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"6. Complete Practice Bank (ISC Board PYQs 2017–2024 Solved + 20 MCQs)","item":"https://piandpixels.in/notes/class-12/isc-class-12-combinational-hardware-pyqs-solved-mcqs/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Combinational Logic Hardware (Encoders, Decoders &amp; Multiplexers)</span>
+      </nav>
+      <article>
+        <h1>ISC Class 12 Combinational Logic Hardware — Solved Board PYQs &amp; 20 MCQs</h1>
+        <p>Model solutions for ISC 2017, 2019, and 2020 Computer Science Theory Paper hardware questions plus 20 exam-style MCQs on Encoders, Decoders, Multiplexers, and Universal Gates.</p>
+        <section><h2>Part A: Official ISC Class 12 Board PYQs (Solved Model Answers)</h2>
+<section><article><h3>PYQ 1 (ISC 2020 Q5a [5 Marks]): Draw the logic circuit diagram for an octal-to-binary encoder and explain its working when a particular digit is pressed. Also state the difference between encoders and decoders.</h3><p>• Circuit: $8 \times 3$ Encoder with $8$ inputs ($D_0$–$D_7$) and $3$ four-input OR gates producing $X = D_4+D_5+D_6+D_7$, $Y = D_2+D_3+D_6+D_7$, and $Z = D_1+D_3+D_5+D_7$ (see diagram below).
+• Working (e.g., when octal digit $6$ is pressed): $D_6 = 1$ and all other inputs $= 0$. Since $D_6$ feeds OR gates $X$ and $Y$ (not $Z$), the outputs become $X = 1, Y = 1, Z = 0 \implies (110)_2 = 6_8$.
+• Encoder vs Decoder: An Encoder converts $2^n$ active input lines into an $n$-bit binary code using OR gates, whereas a Decoder performs the reverse — converting an $n$-bit binary code into $1$ active output among $2^n$ lines using NOT and AND gates.</p></article>
+<article><h3>PYQ 2 (ISC 2019 Q5a [5 Marks]): How is a decoder different from a multiplexer? Write the truth table and draw the logic circuit diagram for a $3$-to-$8$ decoder and explain its working.</h3><p>• Decoder vs Multiplexer: A Decoder has $n$ inputs and $2^n$ outputs (no select lines) and activates one output line per binary input, whereas a Multiplexer has $2^n$ data inputs, $n$ select lines, and strictly $1$ single output line that forwards the selected input.
+• Working of $3 \times 8$ Decoder: Takes $3$ binary inputs $(A, B, C)$ and their complements via $3$ NOT gates into $8$ three-input AND gates ($D_0 = A&#39;B&#39;C&#39;$ through $D_7 = ABC$). For any input combination — e.g., $(0, 1, 1)_2 = 3_{10}$ — only AND gate $D_3 = A&#39;BC$ receives all $1$s and outputs $1$, while all other $7$ outputs remain $0$.</p></article>
+<article><h3>PYQ 3 (ISC 2017 Q6a [5 Marks]): What is a Multiplexer? How is it different from a decoder? Draw the circuit diagram for an $8:1$ Multiplexer and explain its working.</h3><p>• Definition: A Multiplexer (Data Selector) is a combinational circuit that selects one of $2^n$ data input lines using $n$ select lines and channels it to a single output line $Y$.
+• Working of $8:1$ MUX: Has $8$ data lines ($I_0$–$I_7$), $3$ select lines ($S_2, S_1, S_0$), $3$ NOT gates, $8$ four-input AND gates, and $1$ eight-input OR gate. When $(S_2, S_1, S_0) = (1, 0, 1)_2 = 5$, only AND gate $5$ is enabled with $(1, 1, 1, I_5)$, outputting $I_5$ through the final OR gate while all other AND gates output $0$.</p></article>
+<article><h3>PYQ 4 (ISC 2020 Q5b [3 Marks]): Draw the circuit of a two-input XOR gate with the help of NOR gates ONLY.</h3><p>Requires $5$ two-input NOR gates: $G_1 = \overline{A+B}$, $G_2 = \overline{A+G_1} = A&#39;B$, $G_3 = \overline{B+G_1} = AB&#39;$, $G_4 = \overline{G_2+G_3} = A \odot B$ (XNOR), and $G_5 = \overline{G_4+G_4} = A \oplus B$ (XOR). Refer to the right-hand panel below.</p></article>
+<article><h3>PYQ 5 (ISC 2024 Q1(ii) [1 Mark]): When a sequence of OR, NOT, NOR gates are connected in series (output of OR $\to$ NOT $\to$ tied-input NOR), the equivalent logic gate obtained is:
+(a) AND   (b) NOT   (c) OR   (d) XOR</h3><p>Correct Option: (c) OR! Trace step-by-step: OR produces $(A + B)$ $\to$ NOT produces $(A + B)&#39;$ $\to$ tied-input NOR acts as another NOT, producing $((A + B)&#39;)&#39; = A + B$ (Involution Law)!</p></article></section></section>
+<section><h2>Part B: 20 ISC Board-Style MCQs (Combinational Logic Hardware)</h2>
+<section><article><h3>MCQ 1. A combinational circuit that selects one of many data inputs and routes it to a single output is called:
+(a) Encoder   (b) Decoder   (c) Multiplexer (MUX)   (d) Half Adder</h3><p>Correct Option: (c) Multiplexer (MUX).</p></article>
+<article><h3>MCQ 2. How many input lines and output lines does an Octal-to-Binary Encoder have?
+(a) $3$ inputs, $8$ outputs   (b) $8$ inputs, $3$ outputs   (c) $4$ inputs, $2$ outputs   (d) $8$ inputs, $1$ output</h3><p>Correct Option: (b) $8$ inputs ($D_0$–$D_7$), $3$ outputs ($X, Y, Z$).</p></article>
+<article><h3>MCQ 3. Which basic logic gates are used to construct a standard $8 \times 3$ Octal-to-Binary Encoder?
+(a) AND gates only   (b) OR gates only   (c) XOR gates only   (d) NOT gates only</h3><p>Correct Option: (b) OR gates only ($3$ four-input OR gates).</p></article>
+<article><h3>MCQ 4. In an $8 \times 3$ Octal-to-Binary Encoder, which input line is NOT connected to any OR gate?
+(a) $D_7$   (b) $D_4$   (c) $D_1$   (d) $D_0$</h3><p>Correct Option: (d) $D_0$ (activating $D_0$ keeps all three OR gates at $000_2$).</p></article>
+<article><h3>MCQ 5. In an $8 \times 3$ Octal-to-Binary Encoder, the LSB output $Z$ equals:
+(a) $D_4 + D_5 + D_6 + D_7$   (b) $D_2 + D_3 + D_6 + D_7$   (c) $D_1 + D_3 + D_5 + D_7$   (d) $D_0 + D_2 + D_4 + D_6$</h3><p>Correct Option: (c) $D_1 + D_3 + D_5 + D_7$ (all odd octal digits have LSB $= 1$).</p></article>
+<article><h3>MCQ 6. A $3$-to-$8$ active-high Decoder has how many AND gates and NOT gates?
+(a) $3$ AND, $8$ NOT   (b) $8$ AND, $3$ NOT   (c) $8$ OR, $3$ NOT   (d) $4$ AND, $2$ NOT</h3><p>Correct Option: (b) $8$ three-input AND gates and $3$ NOT gates.</p></article>
+<article><h3>MCQ 7. Each output line $D_i$ of an active-high $n \times 2^n$ Decoder directly corresponds to:
+(a) Maxterm $M_i$   (b) Minterm $m_i$   (c) Carry bit   (d) Select line</h3><p>Correct Option: (b) Minterm $m_i$.</p></article>
+<article><h3>MCQ 8. If input $(A, B, C) = (1, 1, 0)$ is applied to a $3 \times 8$ active-high Decoder, which output line becomes $1$?
+(a) $D_3$   (b) $D_5$   (c) $D_6$   (d) $D_7$</h3><p>Correct Option: (c) $D_6$ (since $110_2 = 6_{10}$).</p></article>
+<article><h3>MCQ 9. How many select lines are required for a $16:1$ Multiplexer?
+(a) $2$   (b) $3$   (c) $4$   (d) $8$</h3><p>Correct Option: (c) $4$ (since $16 = 2^4$).</p></article>
+<article><h3>MCQ 10. How many select lines are required for an $8:1$ Multiplexer?
+(a) $2$   (b) $3$   (c) $4$   (d) $8$</h3><p>Correct Option: (b) $3$ (since $8 = 2^3$).</p></article>
+<article><h3>MCQ 11. In a $4:1$ MUX with inputs $I_0=0, I_1=1, I_2=0, I_3=1$ and select lines $S_1=1, S_0=0$, what is the output $Y$?
+(a) $0$   (b) $1$   (c) Undefined   (d) $S_1$</h3><p>Correct Option: (a) $0$ (select $10_2 = 2$ chooses $I_2 = 0$).</p></article>
+<article><h3>MCQ 12. Another common name for a Multiplexer is:
+(a) Data Distributor   (b) Data Selector   (c) Binary Adder   (d) Priority Inverter</h3><p>Correct Option: (b) Data Selector.</p></article>
+<article><h3>MCQ 13. What is the minimum number of $2$-input NAND gates required to build a $2$-input XOR gate?
+(a) $2$   (b) $3$   (c) $4$   (d) $5$</h3><p>Correct Option: (c) $4$ NAND gates.</p></article>
+<article><h3>MCQ 14. What is the minimum number of $2$-input NOR gates required to build a $2$-input XOR gate?
+(a) $3$   (b) $4$   (c) $5$   (d) $6$</h3><p>Correct Option: (c) $5$ NOR gates ($4$ NOR gates produce XNOR, plus $1$ NOR inverter for XOR).</p></article>
+<article><h3>MCQ 15. What is the minimum number of $2$-input NOR gates required to build a $2$-input XNOR gate?
+(a) $2$   (b) $3$   (c) $4$   (d) $5$</h3><p>Correct Option: (c) $4$ NOR gates.</p></article>
+<article><h3>MCQ 16. Which circuit performs the exact inverse operation of an Encoder?
+(a) Multiplexer   (b) Decoder   (c) Full Adder   (d) Comparator</h3><p>Correct Option: (b) Decoder.</p></article>
+<article><h3>MCQ 17. To implement a $3$-variable canonical SOP function $F(A, B, C) = \sum(0, 3, 5, 7)$ using a $3 \times 8$ Decoder, you connect outputs $D_0, D_3, D_5, D_7$ to:
+(a) One AND gate   (b) One OR gate   (c) One NOT gate   (d) One XOR gate</h3><p>Correct Option: (b) One $4$-input OR gate.</p></article>
+<article><h3>MCQ 18. A single $4:1$ Multiplexer can directly implement ANY Boolean function of up to how many variables (with $1$ inverter available)?
+(a) $2$ variables   (b) $3$ variables   (c) $5$ variables   (d) $6$ variables</h3><p>Correct Option: (b) $3$ variables ($2$ variables on select lines $S_1, S_0$, and $3$rd variable on data pins).</p></article>
+<article><h3>MCQ 19. Which statement is TRUE about combinational logic circuits?
+(a) Output depends on both present and past inputs   (b) They require clock pulses and flip-flops   (c) Output depends ONLY on the present inputs   (d) They cannot use universal gates</h3><p>Correct Option: (c) Output depends ONLY on the present inputs (memoryless).</p></article>
+<article><h3>MCQ 20. How many $4:1$ Multiplexers are needed (minimum) to build an $8:1$ Multiplexer (along with one $2:1$ MUX at the output)?
+(a) $1$   (b) $2$   (c) $3$   (d) $4$</h3><p>Correct Option: (b) Two $4:1$ MUXes (handling $I_0$–$I_3$ and $I_4$–$I_7$ using $S_1, S_0$) feeding one $2:1$ MUX controlled by $S_2$.</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Combinational Logic Hardware (Encoders, Decoders &amp; Multiplexers)</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-binary-encoders-4x2-octal-to-binary-8x3/">1. Combinational Circuits &amp; Binary Encoders (4×2 &amp; Octal-to-Binary 8×3)</a></li><li><a href="/notes/class-12/isc-class-12-binary-decoders-2x4-3x8-boolean-function-implementation/">2. Binary Decoders (2×4 &amp; 3×8 Binary-to-Octal) &amp; Realizing Functions With Decoders</a></li><li><a href="/notes/class-12/isc-class-12-multiplexers-4-to-1-8-to-1-mux-boolean-implementation/">3. Multiplexers (Data Selectors): 4:1 MUX, 8:1 MUX &amp; Implementing Functions via MUX</a></li><li><a href="/notes/class-12/isc-class-12-difference-encoder-decoder-multiplexer/">4. High-Frequency ISC Comparisons: Encoder vs Decoder vs Multiplexer</a></li><li><a href="/notes/class-12/isc-class-12-xor-xnor-using-nand-nor-universal-gates/">5. Universal Gate Realizations: XOR &amp; XNOR Using ONLY NAND / ONLY NOR (ISC 2020 Q5b)</a></li><li><a href="/notes/class-12/isc-class-12-combinational-hardware-pyqs-solved-mcqs/">6. Complete Practice Bank (ISC Board PYQs 2017–2024 Solved + 20 MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-combinational-hardware-pyqs-solved-mcqs/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Java if, if-else, if-else-if Ladder, Nested if &amp; Ternary (? :) | Class 8</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Visual control-flow diagrams and syntax rules for if, if-else, if-else-if ladder, nested if, and converting if-else to the ternary operator (? :)." />
+    <meta name="keywords" content="if else if ladder Java, Nested if Java Class 8, Ternary operator Java, ICSE Class 8 Java if else, switch case fall through Java Class 8, Slab billing Java program ICSE, if else to ternary conversion Java, Relational and logical operators Java, ICSE Class 8, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-8/icse-class-8-java-if-else-if-ladder-nested-if-ternary-operator/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Java if, if-else, if-else-if Ladder, Nested if &amp; Ternary (? :) | Class 8" />
+    <meta property="og:description" content="Visual control-flow diagrams and syntax rules for if, if-else, if-else-if ladder, nested if, and converting if-else to the ternary operator (? :)." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-8/icse-class-8-java-if-else-if-ladder-nested-if-ternary-operator/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Java if, if-else, if-else-if Ladder, Nested if &amp; Ternary (? :) | Class 8" />
+    <meta name="twitter:description" content="Visual control-flow diagrams and syntax rules for if, if-else, if-else-if ladder, nested if, and converting if-else to the ternary operator (? :)." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Decision Control in Java: if-else, Multi-Way Ladder, Nested if & Ternary","description":"Visual control-flow diagrams and syntax rules for if, if-else, if-else-if ladder, nested if, and converting if-else to the ternary operator (? :).","url":"https://piandpixels.in/notes/class-8/icse-class-8-java-if-else-if-ladder-nested-if-ternary-operator/","educationalLevel":"ICSE Class 8","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 8 (ICSE)","item":"https://piandpixels.in/notes/class-8/"},{"@type":"ListItem","position":4,"name":"2. if, if-else, if-else-if Ladder, Nested if & Ternary Operator (? :)","item":"https://piandpixels.in/notes/class-8/icse-class-8-java-if-else-if-ladder-nested-if-ternary-operator/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-8/">Class 8 (ICSE)</a> &rsaquo;
+        <span>Program Coding (Track A): Java Decision Control &amp; Practice</span>
+      </nav>
+      <article>
+        <h1>Decision Control in Java: if-else, Multi-Way Ladder, Nested if &amp; Ternary</h1>
+        <p>Visual control-flow diagrams and syntax rules for if, if-else, if-else-if ladder, nested if, and converting if-else to the ternary operator (? :).</p>
+        <section><h2>Visualizing if-else vs. if-else-if Ladder</h2>
+<table><thead><tr><th>Construct</th><th>When to Use</th><th>Key Syntax Rule</th></tr></thead><tbody><tr><td>Simple if</td><td>Run a block ONLY when a condition is true (do nothing if false).</td><td>if (cond) { ... } — never put a semicolon ; right after if (cond)!</td></tr><tr><td>if-else</td><td>Choose between exactly two mutually exclusive paths.</td><td>else never takes a condition of its own.</td></tr><tr><td>if-else-if Ladder</td><td>Choose one path from 3 or more mutually exclusive ranges (e.g., grades or tax slabs).</td><td>Evaluated top-to-bottom; the FIRST true condition runs and skips all remaining branches.</td></tr><tr><td>Nested if</td><td>An if statement placed INSIDE another if or else block.</td><td>Used when a second test depends on the first test succeeding (e.g., positive AND even).</td></tr></tbody></table></section>
+<section><h2>The Ternary (Conditional) Operator (? :)</h2>
+<p>The ternary operator (condition ? value_if_true : value_if_false) is a compact one-line replacement for a simple if-else statement that assigns or returns a value.</p>
+<figure><figcaption>Converting if-else ↔ Ternary Operator (? :)</figcaption><pre><code>// Standard if-else:
+int max;
+if (a &gt; b)
+    max = a;
+else
+    max = b;
+
+// Equivalent Ternary Statement:
+int max = (a &gt; b) ? a : b;
+
+// Example 2: Pass / Fail status
+String result = (marks &gt;= 40) ? &quot;Pass&quot; : &quot;Fail&quot;;</code></pre></figure>
+<aside><strong>Watch Out for the Stray Semicolon Trap!:</strong> <p>Writing if (x &gt; 10); { System.out.println(&quot;Big&quot;); } terminates the if statement immediately with an empty body — so &quot;Big&quot; prints ALWAYS even if x is 2!</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Program Coding (Track A): Java Decision Control &amp; Practice</h2>
+        <ul><li><a href="/notes/class-8/icse-class-8-java-relational-logical-operators-conditions/">1. Relational &amp; Logical Operators: Writing Correct Java Conditions</a></li><li><a href="/notes/class-8/icse-class-8-java-if-else-if-ladder-nested-if-ternary-operator/">2. if, if-else, if-else-if Ladder, Nested if &amp; Ternary Operator (? :)</a></li><li><a href="/notes/class-8/icse-class-8-java-switch-case-break-default-fall-through/">3. The switch-case Statement, break, default &amp; Fall-Through</a></li><li><a href="/notes/class-8/icse-class-8-java-programs-slab-billing-triangle-leap-year-menu/">4. Classic Class 8 Java Programs (Slab Billing, Triangle, Leap Year &amp; Menu)</a></li><li><a href="/notes/class-8/icse-class-8-java-conditionals-mcqs-dry-runs-solved/">5. Complete Practice Bank (Dry Runs, Conversions &amp; 15 Exam MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-8/icse-class-8-java-if-else-if-ladder-nested-if-ternary-operator/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

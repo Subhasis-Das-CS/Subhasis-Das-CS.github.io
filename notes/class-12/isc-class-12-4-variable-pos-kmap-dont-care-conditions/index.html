@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>4-Variable POS K-Map &amp; Don’t Care Conditions | ISC Class 12 CS Notes</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Visual guide to minimizing Product of Sums (POS) Boolean expressions using 4-variable K-Maps, converting SOP to POS on K-Maps, and handling Don’t Care conditions." />
+    <meta name="keywords" content="POS K-Map, 4-variable POS Karnaugh Map, Dont Care conditions K-Map, ISC Class 12 POS, ISC Class 12 Computer Science, Karnaugh Map K-Map, Canonical SOP and POS, Minterms and Maxterms, 4-variable K-Map solved examples, Boolean Algebra ISC Class 12, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-4-variable-pos-kmap-dont-care-conditions/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="4-Variable POS K-Map &amp; Don’t Care Conditions | ISC Class 12 CS Notes" />
+    <meta property="og:description" content="Visual guide to minimizing Product of Sums (POS) Boolean expressions using 4-variable K-Maps, converting SOP to POS on K-Maps, and handling Don’t Care conditions." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-4-variable-pos-kmap-dont-care-conditions/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="4-Variable POS K-Map &amp; Don’t Care Conditions | ISC Class 12 CS Notes" />
+    <meta name="twitter:description" content="Visual guide to minimizing Product of Sums (POS) Boolean expressions using 4-variable K-Maps, converting SOP to POS on K-Maps, and handling Don’t Care conditions." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"4-Variable POS Karnaugh Map Minimization & Don’t Care Conditions (d)","description":"Visual guide to minimizing Product of Sums (POS) Boolean expressions using 4-variable K-Maps, converting SOP to POS on K-Maps, and handling Don’t Care conditions.","url":"https://piandpixels.in/notes/class-12/isc-class-12-4-variable-pos-kmap-dont-care-conditions/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"5. 4-Variable POS K-Map Minimization & Don’t Care Conditions (d / X)","item":"https://piandpixels.in/notes/class-12/isc-class-12-4-variable-pos-kmap-dont-care-conditions/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Boolean Algebra, Canonical SOP/POS &amp; Karnaugh Maps (K-Maps)</span>
+      </nav>
+      <article>
+        <h1>4-Variable POS Karnaugh Map Minimization &amp; Don’t Care Conditions (d)</h1>
+        <p>Visual guide to minimizing Product of Sums (POS) Boolean expressions using 4-variable K-Maps, converting SOP to POS on K-Maps, and handling Don’t Care conditions.</p>
+        <section><h2>Standard 4-Variable POS K-Map Layout (Remember: 0 = Letter, 1 = Prime!)</h2>
+<p>For POS K-Maps, plot 0s at every Maxterm index Π(...), group adjacent 0s into Octets/Quads/Pairs, OR together the constant literals inside each group (0 = uncomplemented, 1 = complemented), and multiply (AND) all sum terms together.</p></section>
+<section><h2>Solved POS Problems (Worksheet Section E Q2 &amp; Q5)</h2>
+<p>In Worksheet E5, the problem gives SOP indices Σ(5, 6, 7, 8, 9, 12, 13, 14, 15) and asks for POS minimization — so first take the complement set inside {0..15} to obtain F(A, B, C, D) = Π(0, 1, 2, 3, 4, 10, 11).</p></section>
+<section><h2>Don’t Care Conditions — d(...) / X (Worksheet Section E Q4)</h2>
+<p>In digital hardware (such as BCD 0–9 circuits where binary 10–15 never occur), certain input combinations are impossible or their output does not matter. These are called Don’t Care conditions, denoted by d(...) and marked as X on the K-Map.</p>
+<ul><li>Golden Rule of Don’t Cares: Treat an X as 1 (in SOP) or 0 (in POS) ONLY IF it helps enlarge a group covering mandatory 1s/0s!</li><li>NEVER form a group made EXCLUSIVELY of Don’t Cares, and leave unused X cells uncovered.</li></ul></section>
+      </article>
+      <aside>
+        <h2>More in Boolean Algebra, Canonical SOP/POS &amp; Karnaugh Maps (K-Maps)</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-canonical-cardinal-sop-pos-minterms-maxterms/">1. Canonical vs Cardinal Forms: Minterms, Maxterms, SOP (Σ) &amp; POS (Π)</a></li><li><a href="/notes/class-12/isc-class-12-convert-canonical-sop-pos-interconversion/">2. Converting Any Expression to Canonical SOP/POS &amp; SOP ↔ POS Interconversion</a></li><li><a href="/notes/class-12/isc-class-12-karnaugh-map-gray-code-rules-3-variable/">3. Karnaugh Maps (K-Maps) Fundamentals: Gray Code, Grouping Rules &amp; 3-Variable K-Maps</a></li><li><a href="/notes/class-12/isc-class-12-4-variable-sop-kmap-minimization-examples/">4. 4-Variable SOP K-Map Minimization (Octets, Quads, 4-Corner Rolling &amp; Redundant Groups)</a></li><li><a href="/notes/class-12/isc-class-12-4-variable-pos-kmap-dont-care-conditions/">5. 4-Variable POS K-Map Minimization &amp; Don’t Care Conditions (d / X)</a></li><li><a href="/notes/class-12/isc-class-12-kmap-word-problems-truth-table-logic-circuit/">6. ISC 10-Mark Board Problems: Word Problem → Truth Table → K-Map → Logic Circuit</a></li><li><a href="/notes/class-12/isc-class-12-boolean-kmap-worksheet-solutions-mcqs/">7. Complete Practice Bank (ISC Worksheet Sections A–F Solved + 20 Board MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-4-variable-pos-kmap-dont-care-conditions/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

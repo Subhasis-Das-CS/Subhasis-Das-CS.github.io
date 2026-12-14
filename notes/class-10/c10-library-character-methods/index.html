@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3. Character Class Methods, Special Characters &amp; ASCII Codes — Library Classes (Wrapper Classes) (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 3. Character Class Methods, Special Characters &amp; ASCII Codes under Library Classes (Wrapper Classes) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-library-character-methods/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="3. Character Class Methods, Special Characters &amp; ASCII Codes — Library Classes (Wrapper Classes) (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 3. Character Class Methods, Special Characters &amp; ASCII Codes under Library Classes (Wrapper Classes) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-library-character-methods/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="3. Character Class Methods, Special Characters &amp; ASCII Codes — Library Classes (Wrapper Classes) (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 3. Character Class Methods, Special Characters &amp; ASCII Codes under Library Classes (Wrapper Classes) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"3. Character Class Methods, Special Characters & ASCII Codes","description":"Study 3. Character Class Methods, Special Characters & ASCII Codes under Library Classes (Wrapper Classes) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-library-character-methods/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"3. Character Class Methods, Special Characters & ASCII Codes","item":"https://piandpixels.in/notes/class-10/c10-library-character-methods/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>Library Classes (Wrapper Classes)</span>
+      </nav>
+      <article>
+        <h1>3. Character Class Methods, Special Characters &amp; ASCII Codes — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on Library Classes (Wrapper Classes): 3. Character Class Methods, Special Characters &amp; ASCII Codes by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>All 8 ICSE Syllabus Character Class Methods</h2>
+<p>All 8 Character methods are static methods inside java.lang.Character — so you always invoke them using the class name Character.methodName(ch) without creating an object.</p>
+<table><thead><tr><th>Method Prototype</th><th>Return Type</th><th>Purpose</th><th>Examples &amp; Output</th></tr></thead><tbody><tr><td>Character.isLetter(char ch)</td><td>boolean</td><td>Checks if ch is an alphabet (A–Z or a–z).</td><td>isLetter(&#39;a&#39;) → true | isLetter(&#39;1&#39;) → false</td></tr><tr><td>Character.isDigit(char ch)</td><td>boolean</td><td>Checks if ch is a digit (0–9).</td><td>isDigit(&#39;5&#39;) → true | isDigit(&#39;A&#39;) → false</td></tr><tr><td>Character.isLetterOrDigit(char ch)</td><td>boolean</td><td>Checks if ch is either a letter or a digit (alphanumeric).</td><td>isLetterOrDigit(&#39;a&#39;) → true | isLetterOrDigit(&#39;7&#39;) → true | isLetterOrDigit(&#39;#&#39;) → false</td></tr><tr><td>Character.isUpperCase(char ch)</td><td>boolean</td><td>Checks if ch is an uppercase letter (A–Z).</td><td>isUpperCase(&#39;A&#39;) → true | isUpperCase(&#39;a&#39;) → false | isUpperCase(&#39;5&#39;) → false</td></tr><tr><td>Character.isLowerCase(char ch)</td><td>boolean</td><td>Checks if ch is a lowercase letter (a–z).</td><td>isLowerCase(&#39;z&#39;) → true | isLowerCase(&#39;Z&#39;) → false</td></tr><tr><td>Character.isWhitespace(char ch)</td><td>boolean</td><td>Checks if ch is a whitespace (space &#39; &#39;, tab &#39;\t&#39;, newline &#39;\n&#39;).</td><td>isWhitespace(&#39; &#39;) → true | isWhitespace(&#39;\t&#39;) → true | isWhitespace(&#39;A&#39;) → false</td></tr><tr><td>Character.toUpperCase(char ch)</td><td>char</td><td>Converts a lowercase letter to uppercase; returns non-lowercase characters unchanged.</td><td>toUpperCase(&#39;a&#39;) → &#39;A&#39; | toUpperCase(&#39;B&#39;) → &#39;B&#39; | toUpperCase(&#39;5&#39;) → &#39;5&#39;</td></tr><tr><td>Character.toLowerCase(char ch)</td><td>char</td><td>Converts an uppercase letter to lowercase; returns non-uppercase characters unchanged.</td><td>toLowerCase(&#39;Z&#39;) → &#39;z&#39; | toLowerCase(&#39;m&#39;) → &#39;m&#39; | toLowerCase(&#39;@&#39;) → &#39;@&#39;</td></tr></tbody></table>
+<aside><strong>Watch the Exact Spelling &amp; Capitalization!:</strong> <p>In MCQs, wrong options try to trick you with: isDigitOrLetter() (WRONG — it is isLetterOrDigit), isWhiteSpace() (WRONG — lowercase s: isWhitespace), char.isLowerCase() (WRONG — must use Character, not char), or islowercase() (WRONG — camelCase: isLowerCase).</p></aside></section>
+<section><h2>ICSE 2-Mark Distinction: isUpperCase() vs toUpperCase()</h2>
+<table><thead><tr><th>Feature</th><th>Character.isUpperCase(char ch)</th><th>Character.toUpperCase(char ch)</th></tr></thead><tbody><tr><td>Purpose</td><td>Tests/checks whether the given character is in uppercase.</td><td>Converts a lowercase character into its uppercase equivalent.</td></tr><tr><td>Return Type</td><td>boolean (true or false)</td><td>char (uppercase character, or original char if not lowercase)</td></tr><tr><td>Example</td><td>Character.isUpperCase(&#39;a&#39;) → false</td><td>Character.toUpperCase(&#39;a&#39;) → &#39;A&#39;</td></tr></tbody></table></section>
+<section><h2>Detecting Special Characters &amp; ASCII Quick Reference</h2>
+<p>Java does not have a built-in Character.isSpecialChar() method. To check if a character ch is a special symbol (like #, @, %, $, !, ?), check that it is NEITHER a letter/digit NOR whitespace:</p>
+<table><thead><tr><th>Character Group</th><th>ASCII Decimal Range</th><th>Key Facts</th></tr></thead><tbody><tr><td>Uppercase Letters (A – Z)</td><td>65 – 90</td><td>&#39;A&#39; = 65, &#39;Z&#39; = 90</td></tr><tr><td>Lowercase Letters (a – z)</td><td>97 – 122</td><td>&#39;a&#39; = 97, &#39;z&#39; = 122 (lowercase = uppercase + 32)</td></tr><tr><td>Digits (&#39;0&#39; – &#39;9&#39;)</td><td>48 – 57</td><td>&#39;0&#39; = 48, &#39;9&#39; = 57 (numeric value = ch - &#39;0&#39; or ch - 48)</td></tr><tr><td>Space (&#39; &#39;)</td><td>32</td><td>Whitespace character</td></tr></tbody></table>
+<figure><figcaption>Checking Special Characters &amp; ASCII Case Conversion</figcaption><pre><code>char ch = &#39;#&#39;;
+
+// Standard ICSE Special Character Condition
+boolean isAlnum = Character.isLetterOrDigit(ch); // false
+boolean isSpace = Character.isWhitespace(ch);    // false
+if (!(isAlnum || isSpace)) {
+    System.out.println(ch + &quot; is a Special Character&quot;);
+}
+
+// Equivalent using De Morgan&#39;s Law:
+if (!Character.isLetterOrDigit(ch) &amp;&amp; !Character.isWhitespace(ch)) {
+    System.out.println(&quot;Confirmed Special Character!&quot;);
+}
+
+// ASCII Case Relationship (Difference between &#39;a&#39; and &#39;A&#39; is always 32)
+char lower = &#39;a&#39;;                      // ASCII 97
+char upper = (char) (lower - 32);      // 97 - 32 = 65 -&gt; &#39;A&#39;
+System.out.println(upper);             // A</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Library Classes (Wrapper Classes)</h2>
+        <ul><li><a href="/notes/class-10/c10-library-packages-composite/">1. Java Library Classes, Packages &amp; Primitive vs Composite Types</a></li><li><a href="/notes/class-10/c10-library-wrapper-autoboxing/">2. Wrapper Classes, Boxing, Autoboxing &amp; Unboxing</a></li><li><a href="/notes/class-10/c10-library-character-methods/">3. Character Class Methods, Special Characters &amp; ASCII Codes</a></li><li><a href="/notes/class-10/c10-library-conversions-exceptions/">4. String ↔ Primitive Conversions (parseXxx, valueOf, toString) &amp; Exceptions</a></li><li><a href="/notes/class-10/c10-library-theory-mcqs/">5. Theory Q&amp;A &amp; Complete MCQ Bank (20 Board-Style Questions)</a></li><li><a href="/notes/class-10/c10-library-output-errors/">6. Find Output &amp; Find Errors (18 Solved Snippets)</a></li><li><a href="/notes/class-10/c10-library-programs/">7. Complete Programming Bank (8 Solved Board-Style Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-library-character-methods/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

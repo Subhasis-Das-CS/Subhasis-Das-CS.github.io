@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>6. Recursive Output Tracing &amp; Dry-Run Drills (All 8 Drive Board Snippets) — Recursion (Recurrence Relations &amp; ISC Programs) (ISC Class 11) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 6. Recursive Output Tracing &amp; Dry-Run Drills (All 8 Drive Board Snippets) under Recursion (Recurrence Relations &amp; ISC Programs) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ISC Class 11, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-11/c11-recursion-dry-run-snippets/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="6. Recursive Output Tracing &amp; Dry-Run Drills (All 8 Drive Board Snippets) — Recursion (Recurrence Relations &amp; ISC Programs) (ISC Class 11) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 6. Recursive Output Tracing &amp; Dry-Run Drills (All 8 Drive Board Snippets) under Recursion (Recurrence Relations &amp; ISC Programs) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-11/c11-recursion-dry-run-snippets/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="6. Recursive Output Tracing &amp; Dry-Run Drills (All 8 Drive Board Snippets) — Recursion (Recurrence Relations &amp; ISC Programs) (ISC Class 11) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 6. Recursive Output Tracing &amp; Dry-Run Drills (All 8 Drive Board Snippets) under Recursion (Recurrence Relations &amp; ISC Programs) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"6. Recursive Output Tracing & Dry-Run Drills (All 8 Drive Board Snippets)","description":"Study 6. Recursive Output Tracing & Dry-Run Drills (All 8 Drive Board Snippets) under Recursion (Recurrence Relations & ISC Programs) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-11/c11-recursion-dry-run-snippets/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"6. Recursive Output Tracing & Dry-Run Drills (All 8 Drive Board Snippets)","item":"https://piandpixels.in/notes/class-11/c11-recursion-dry-run-snippets/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-11/">Class 11 (ISC)</a> &rsaquo;
+        <span>Recursion (Recurrence Relations &amp; ISC Programs)</span>
+      </nav>
+      <article>
+        <h1>6. Recursive Output Tracing &amp; Dry-Run Drills (All 8 Drive Board Snippets) — Class 11 (ISC) | Pi &amp; Pixels</h1>
+        <p>Complete Class 11 (ISC) notes on Recursion (Recurrence Relations &amp; ISC Programs): 6. Recursive Output Tracing &amp; Dry-Run Drills (All 8 Drive Board Snippets) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Set A: All 5 Snippets from Drive Recursion Snippet Test</h2>
+<section><article><h3>Snippet 1 (Infinite Recursion Trap):
+public static int mystery(int n) {
+    if (n == 0) return 1;
+    return n * mystery(n - 2);
+}
+What happens when mystery(5) is called? What if mystery(6) is called?</h3><p>With the original base case (n == 0): odd input n = 5 traces 5 → 3 → 1 → -1 → -3 → ... skipping 0 completely and throwing StackOverflowError! Even input mystery(6) returns 6 × 4 × 2 × 1 = 48. Changing the base case to n &lt;= 0 makes mystery(5) = 5 × 3 × 1 = 15.</p></article>
+<article><h3>Snippet 2 (Fibonacci-Like Series):
+public static int series(int n) {
+    if (n &lt;= 1) return n;
+    return series(n - 1) + series(n - 2) + 1;
+}
+Find output of series(5).</h3><p>S(0) = 0, S(1) = 1 → S(2) = 2 → S(3) = 4 → S(4) = 7 → S(5) = 12.</p></article>
+<article><h3>Snippet 3 (Recursive String Reversal):
+public static String reverse(String s) {
+    if (s.length() &lt;= 1) return s;
+    return reverse(s.substring(1)) + s.charAt(0);
+}
+Find output of reverse(&quot;recursion&quot;).</h3><p>Peels off the first character on every frame and appends it on the right during stack unwinding, reversing the entire String:</p></article>
+<article><h3>Snippet 4 (Array Recursion):
+public static int sumArray(int[] arr, int n) {
+    if (n &lt; 0) return 0;
+    return arr[n] + sumArray(arr, n - 1);
+}
+Output for arr = {1, 2, 3, 4, 5}, n = arr.length - 1?</h3><p>A[4] + A[3] + A[2] + A[1] + A[0] + 0 = 5 + 4 + 3 + 2 + 1 + 0 = 15.</p></article>
+<article><h3>Snippet 5 (Nested Recursion — McCarthy 91 Function):
+public static int nested(int n) {
+    if (n &gt; 100) return n - 10;
+    return nested(nested(n + 11));
+}
+Trace nested(95).</h3><p>M(95) = M(M(106)) = M(96) = M(97) = M(98) = M(99) = M(100) = M(M(111)) = M(101) = 101 − 10 = 91.</p></article></section></section>
+<section><h2>Set B: 3 ISC Board Dry-Run Questions (fun1/fun2, someFun &amp; jolly)</h2>
+<section><article><h3>ISC Board Drill 1 (char[] Swap Recursion):
+void fun1(char s[], int x) {
+    System.out.println(s);
+    if (x &lt; s.length / 2) {
+        char temp = s[x]; s[x] = s[s.length - x - 1]; s[s.length - x - 1] = temp;
+        fun1(s, x + 1);
+    }
+}
+void fun2(String n) { char c[] = n.toCharArray(); fun1(c, 0); }
+(i) Output of fun1({&#39;J&#39;,&#39;U&#39;,&#39;N&#39;,&#39;E&#39;}, 1)?   (ii) Output of fun2(&quot;SCROLL&quot;)?   (iii) What does fun1() do?</h3><p>(i) For &quot;JUNE&quot;, length/2 = 2: x=1 prints JUNE &amp; swaps index 1,2 → x=2 prints JNUE &amp; stops.
+(ii) For &quot;SCROLL&quot;, length/2 = 3: prints SCROLL → swaps 0,5 (LCROLS) → swaps 1,4 (LLROCS) → swaps 2,3 (LLORCS) &amp; stops.
+(iii) Apart from recursion, fun1() reverses the character array from index x inward by swapping symmetric ends (displaying each intermediate state).</p></article>
+<article><h3>ISC Board Drill 2 (someFun):
+void someFun(int x, int y) {
+    if (x &gt; 1) {
+        if (x % y == 0) { System.out.print(y + &quot; &quot;); someFun(x / y, y); }
+        else someFun(x, y + 1);
+    }
+}
+(i) Output of someFun(24, 2)?   (ii) Output of someFun(84, 2)?   (iii) What does someFun() perform?</h3><p>(i) 24→12(2)→6(2)→3(2)→1(3) → Output: 2 2 2 3
+(ii) 84→42(2)→21(2)→7(3)→1(7) → Output: 2 2 3 7
+(iii) Prints all prime factors (prime factorization) of x in ascending order.</p></article>
+<article><h3>ISC Board Drill 3 (ISC 2024 — jolly):
+int jolly(int[] x, int n, int m) {
+    if (n &lt; 0) return m;
+    else if (n &lt; x.length) m = (x[n] &gt; m) ? x[n] : m;
+    return jolly(x, n - 1, m);
+}
+(a) Output for x = {6, 3, 4, 7, 1}, n = 4, m = 0?   (b) What does jolly() perform?</h3><p>(a) Dry run: n=4 (m=1) → n=3 (m=7) → n=2 (m=7) → n=1 (m=7) → n=0 (m=7) → n=-1 returns 7.
+(b) Finds and returns the largest element in the integer array x[].</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Recursion (Recurrence Relations &amp; ISC Programs)</h2>
+        <ul><li><a href="/notes/class-11/c11-recursion-theory-stack/">1. Recursion Theory: Base Case, Call Stack, Types &amp; Recursion vs Iteration</a></li><li><a href="/notes/class-11/c11-recursion-lecture-part1/">2. Lecture Masterclass Part 1: Recurrence Relations (Sum, Factorial, Power, Series &amp; Fibonacci)</a></li><li><a href="/notes/class-11/c11-recursion-lecture-part2/">3. Lecture Masterclass Part 2: Digits, Palindromes, √n Prime &amp; Base Conversions</a></li><li><a href="/notes/class-11/c11-recursion-isc-programs-a/">4. ISC Board Recursion Programs — Set A (Perni, Emirp, Happy, Combination, SeriesSum)</a></li><li><a href="/notes/class-11/c11-recursion-isc-programs-b/">5. ISC Board Recursion Programs — Set B (ArmNum, DeciOct, NumDude, Binary Search &amp; Tower of Hanoi)</a></li><li><a href="/notes/class-11/c11-recursion-dry-run-snippets/">6. Recursive Output Tracing &amp; Dry-Run Drills (All 8 Drive Board Snippets)</a></li><li><a href="/notes/class-11/c11-recursion-mcqs/">7. Complete Practice Bank (15 ISC Board MCQs &amp; Theory Questions)</a></li><li><a href="/notes/class-11/c11-recursion-80-question-bank/">8. Complete 80-Question Recursion Practice Bank (All 13 Categories)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-11/c11-recursion-dry-run-snippets/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

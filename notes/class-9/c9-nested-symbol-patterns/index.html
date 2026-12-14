@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2. Symbol &amp; Star Patterns (Independent, Dependent, Mixed &amp; Index Map Method) — Nested Loops, Patterns &amp; Nested-Loop Programming (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 2. Symbol &amp; Star Patterns (Independent, Dependent, Mixed &amp; Index Map Method) under Nested Loops, Patterns &amp; Nested-Loop Programming for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-nested-symbol-patterns/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="2. Symbol &amp; Star Patterns (Independent, Dependent, Mixed &amp; Index Map Method) — Nested Loops, Patterns &amp; Nested-Loop Programming (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 2. Symbol &amp; Star Patterns (Independent, Dependent, Mixed &amp; Index Map Method) under Nested Loops, Patterns &amp; Nested-Loop Programming for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-nested-symbol-patterns/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="2. Symbol &amp; Star Patterns (Independent, Dependent, Mixed &amp; Index Map Method) — Nested Loops, Patterns &amp; Nested-Loop Programming (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 2. Symbol &amp; Star Patterns (Independent, Dependent, Mixed &amp; Index Map Method) under Nested Loops, Patterns &amp; Nested-Loop Programming for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"2. Symbol & Star Patterns (Independent, Dependent, Mixed & Index Map Method)","description":"Study 2. Symbol & Star Patterns (Independent, Dependent, Mixed & Index Map Method) under Nested Loops, Patterns & Nested-Loop Programming for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-nested-symbol-patterns/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"2. Symbol & Star Patterns (Independent, Dependent, Mixed & Index Map Method)","item":"https://piandpixels.in/notes/class-9/c9-nested-symbol-patterns/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Nested Loops, Patterns &amp; Nested-Loop Programming</span>
+      </nav>
+      <article>
+        <h1>2. Symbol &amp; Star Patterns (Independent, Dependent, Mixed &amp; Index Map Method) — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Nested Loops, Patterns &amp; Nested-Loop Programming: 2. Symbol &amp; Star Patterns (Independent, Dependent, Mixed &amp; Index Map Method) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>1. Independent Loop Symbol Patterns (Rectangles &amp; Grids)</h2>
+<ol><li>Count the number of rows (R) and run the outer loop (i) R times.</li><li>Count the number of columns (C) per row and run the inner loop (j) C times.</li><li>Print the symbol inside the inner loop using System.out.print() (NO line break).</li><li>Move to the next line in the outer loop using System.out.println().</li></ol>
+<figure><figcaption>Independent Symbol Grids (Constant, Alternating Columns &amp; Alternating Rows)</figcaption><pre><code>// 1. Solid 4 x 5 Star Rectangle
+for (int i = 1; i &lt;= 4; i++) {
+    for (int j = 1; j &lt;= 5; j++) System.out.print(&quot;* &quot;);
+    System.out.println();
+}
+
+// 2. Column-Alternating Pattern (Worksheet Q1: A B A B A  /  * # * # *)
+//    Depends on j (column index): odd j -&gt; &#39;A&#39;, even j -&gt; &#39;B&#39;
+for (int i = 1; i &lt;= 4; i++) {
+    for (int j = 1; j &lt;= 5; j++) {
+        System.out.print((j % 2 == 1) ? &quot;A &quot; : &quot;B &quot;);
+    }
+    System.out.println();
+}
+
+// 3. Row-Alternating Pattern (Worksheet Q1: * * * * * / @ @ @ @ @)
+//    Depends on i (row index): odd i -&gt; &#39;*&#39;, even i -&gt; &#39;@&#39;
+for (int i = 1; i &lt;= 4; i++) {
+    for (int j = 1; j &lt;= 5; j++) {
+        System.out.print((i % 2 == 1) ? &quot;* &quot; : &quot;@ &quot;);
+    }
+    System.out.println();
+}</code></pre></figure></section>
+<section><h2>2. Dependent Loop Symbol Patterns (Your 5-Step Recipe)</h2>
+<ol><li>Count the number of symbols on each line and write down that sequence (e.g., 1, 2, 3, 4, 5  or  1, 3, 5, 7  or  9, 7, 5, 3, 1).</li><li>Turn that sequence into the outer loop (control variable i).</li><li>Write an inner loop (j = 1 to i) that runs exactly i times.</li><li>Print the symbol inside the inner loop without changing the line (using j % 2 for column alternation or i % 2 for row alternation).</li><li>Call System.out.println(); in the outer loop to move to the next row.</li></ol>
+<figure><figcaption>Core Dependent Symbol Patterns (From Class Notes &amp; Homework)</figcaption><pre><code>// Example 1: Standard Right Triangle (1, 2, 3, 4, 5)
+for (int i = 1; i &lt;= 5; i++) {
+    for (int j = 1; j &lt;= i; j++) System.out.print(&quot;* &quot;);
+    System.out.println();
+}
+
+// Example 2: Odd-Count Triangle (1, 3, 5, 7)
+for (int i = 1; i &lt;= 7; i += 2) {
+    for (int j = 1; j &lt;= i; j++) System.out.print(&quot;* &quot;);
+    System.out.println();
+}
+
+// Example 3 (Depends on j): * / * # / * # * / * # * # / * # * # *
+for (int i = 1; i &lt;= 5; i++) {
+    for (int j = 1; j &lt;= i; j++) {
+        System.out.print((j % 2 == 0) ? &quot;# &quot; : &quot;* &quot;);
+    }
+    System.out.println();
+}
+
+// Example 3.1 (Depends on i): * / # # / * * * / # # # # / * * * * *
+for (int i = 1; i &lt;= 5; i++) {
+    for (int j = 1; j &lt;= i; j++) {
+        System.out.print((i % 2 == 0) ? &quot;# &quot; : &quot;* &quot;);
+    }
+    System.out.println();
+}</code></pre></figure></section>
+<section><h2>3. Mixed Dependent Patterns (Two Inner Loops: Spaces + Symbols / Pyramids / Diamonds)</h2>
+<p>Whenever a row has TWO distinct horizontal zones — such as leading spaces followed by stars, or @ symbols followed by # symbols (like Worksheet Section 3) — place TWO sequential inner loops inside the same outer loop! The first inner loop prints the left part (spaces or first symbol), and the second inner loop prints the right part.</p>
+<figure><figcaption>Right-Aligned Triangle, Centered Pyramid, Diamond &amp; Mixed @/# Grid</figcaption><pre><code>// 1. Mixed Dependent Split (@ decreasing 5..1, # increasing 1..5)
+//    @ @ @ @ @ #
+//    @ @ @ @ # #
+//    @ @ @ # # #
+//    @ @ # # # #
+//    @ # # # # #
+for (int i = 1; i &lt;= 5; i++) {
+    for (int s = 1; s &lt;= 6 - i; s++) System.out.print(&quot;@ &quot;);
+    for (int j = 1; j &lt;= i; j++)     System.out.print(&quot;# &quot;);
+    System.out.println();
+}
+
+// 2. Centered Star Pyramid (n = 5 rows -&gt; spaces: n - i, stars: 2*i - 1)
+int n = 5;
+for (int i = 1; i &lt;= n; i++) {
+    for (int s = 1; s &lt;= n - i; s++)     System.out.print(&quot;  &quot;);
+    for (int j = 1; j &lt;= 2 * i - 1; j++) System.out.print(&quot;* &quot;);
+    System.out.println();
+}
+
+// 3. Full Diamond Pattern (Upper pyramid 1..n + Lower inverted pyramid n-1..1)
+for (int i = 1; i &lt;= n; i++) {
+    for (int s = 1; s &lt;= n - i; s++)     System.out.print(&quot;  &quot;);
+    for (int j = 1; j &lt;= 2 * i - 1; j++) System.out.print(&quot;* &quot;);
+    System.out.println();
+}
+for (int i = n - 1; i &gt;= 1; i--) {
+    for (int s = 1; s &lt;= n - i; s++)     System.out.print(&quot;  &quot;);
+    for (int j = 1; j &lt;= 2 * i - 1; j++) System.out.print(&quot;* &quot;);
+    System.out.println();
+}</code></pre></figure></section>
+<section><h2>4. The Index Map Method (Hollow Shapes, X, +, Z &amp; Custom Grids)</h2>
+<p>From your Symbol Pattern Worksheet (Section 4): Instead of counting spaces manually, imagine the entire pattern as an R × C coordinate grid of (i, j) cells (1-indexed from 1..N). Write ONE independent nested loop over all (i, j) cells and use an if-condition on (i, j) to decide whether to print a symbol or a space!</p>
+<table><thead><tr><th>Shape (N × N Grid, i &amp; j from 1 to N)</th><th>Exact Index Map Condition (Print * if true, else space)</th></tr></thead><tbody><tr><td>Hollow Square (Border Only)</td><td>i == 1 || i == N || j == 1 || j == N</td></tr><tr><td>X Pattern (Both Diagonals)</td><td>i == j || i + j == N + 1</td></tr><tr><td>Hollow Box with Both Diagonals</td><td>i == 1 || i == N || j == 1 || j == N || i == j || i + j == N + 1</td></tr><tr><td>Plus (+) Pattern (Odd N, mid = N/2 + 1)</td><td>i == (N / 2 + 1) || j == (N / 2 + 1)</td></tr><tr><td>Hollow Right Triangle (Left)</td><td>j == 1 || i == N || i == j</td></tr><tr><td>Z Pattern</td><td>i == 1 || i == N || i + j == N + 1</td></tr><tr><td>Checkerboard (* and #)</td><td>if ((i + j) % 2 == 0) print(&quot;* &quot;) else print(&quot;# &quot;)</td></tr></tbody></table>
+<figure><figcaption>IndexMapPatterns.java (Hollow Square, X Pattern &amp; Checkerboard)</figcaption><pre><code>class IndexMapPatterns {
+    public static void main(String[] args) {
+        int N = 5;
+
+        // 1. Hollow Square using Index Map
+        System.out.println(&quot;--- Hollow Square ---&quot;);
+        for (int i = 1; i &lt;= N; i++) {
+            for (int j = 1; j &lt;= N; j++) {
+                if (i == 1 || i == N || j == 1 || j == N) System.out.print(&quot;* &quot;);
+                else System.out.print(&quot;  &quot;);
+            }
+            System.out.println();
+        }
+
+        // 2. X Pattern using Index Map
+        System.out.println(&quot;--- X Pattern ---&quot;);
+        for (int i = 1; i &lt;= N; i++) {
+            for (int j = 1; j &lt;= N; j++) {
+                if (i == j || i + j == N + 1) System.out.print(&quot;* &quot;);
+                else System.out.print(&quot;  &quot;);
+            }
+            System.out.println();
+        }
+
+        // 3. Two-Row Band / Half-Split Grid (Worksheet Sec 4: top rows *, bottom rows #)
+        System.out.println(&quot;--- Split Grid ---&quot;);
+        for (int i = 1; i &lt;= 4; i++) {
+            for (int j = 1; j &lt;= 6; j++) {
+                if (i &lt;= 2) System.out.print(&quot;* &quot;);
+                else System.out.print(&quot;# &quot;);
+            }
+            System.out.println();
+        }
+    }
+}</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Nested Loops, Patterns &amp; Nested-Loop Programming</h2>
+        <ul><li><a href="/notes/class-9/c9-nested-fundamentals-labelling/">1. Structure, Execution Count, Dependent vs Independent &amp; Labelling</a></li><li><a href="/notes/class-9/c9-nested-symbol-patterns/">2. Symbol &amp; Star Patterns (Independent, Dependent, Mixed &amp; Index Map Method)</a></li><li><a href="/notes/class-9/c9-nested-number-char-patterns/">3. Number &amp; Character Patterns (All 4 Dependent Types, Floyd’s, Pascal’s &amp; Alphabets)</a></li><li><a href="/notes/class-9/c9-nested-series-sigma-pi/">4. Mathematical Nested Series (Sigma Σ &amp; Pi Π Notation to Nested Loops)</a></li><li><a href="/notes/class-9/c9-nested-loop-programming/">5. Nested Loop Programming (Ranges, Primes, Special Numbers, Tables &amp; Triplets)</a></li><li><a href="/notes/class-9/c9-nested-mcqs-theory/">6. Complete MCQ Bank &amp; Theory Q&amp;A (16 Board Questions)</a></li><li><a href="/notes/class-9/c9-nested-output-drills/">7. Solved Output &amp; Error Drills (All 16 Drive Nested-Loop Snippets)</a></li><li><a href="/notes/class-9/c9-nested-complete-worksheet/">8. Complete Pattern Exam &amp; Homework Solutions (All Drive Worksheets)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-nested-symbol-patterns/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

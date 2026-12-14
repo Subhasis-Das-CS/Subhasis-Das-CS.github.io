@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>7. Solved Inheritance Programming Bank (4 Complete Exam Programs) — Inheritance, Encapsulation &amp; Scope (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 7. Solved Inheritance Programming Bank (4 Complete Exam Programs) under Inheritance, Encapsulation &amp; Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-inheritance-programs/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="7. Solved Inheritance Programming Bank (4 Complete Exam Programs) — Inheritance, Encapsulation &amp; Scope (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 7. Solved Inheritance Programming Bank (4 Complete Exam Programs) under Inheritance, Encapsulation &amp; Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-inheritance-programs/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="7. Solved Inheritance Programming Bank (4 Complete Exam Programs) — Inheritance, Encapsulation &amp; Scope (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 7. Solved Inheritance Programming Bank (4 Complete Exam Programs) under Inheritance, Encapsulation &amp; Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"7. Solved Inheritance Programming Bank (4 Complete Exam Programs)","description":"Study 7. Solved Inheritance Programming Bank (4 Complete Exam Programs) under Inheritance, Encapsulation & Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-inheritance-programs/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"7. Solved Inheritance Programming Bank (4 Complete Exam Programs)","item":"https://piandpixels.in/notes/class-10/c10-inheritance-programs/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>Inheritance, Encapsulation &amp; Scope</span>
+      </nav>
+      <article>
+        <h1>7. Solved Inheritance Programming Bank (4 Complete Exam Programs) — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on Inheritance, Encapsulation &amp; Scope: 7. Solved Inheritance Programming Bank (4 Complete Exam Programs) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Program 1: Employee → Manager (From Java Programming Examination Q7)</h2>
+<p>Superclass Employee has protected String name, protected double salary, Employee(String n, double s), and void display(). Define subclass Manager with data member double bonus, a constructor to initialize all inherited and own data members, and void showTotalIncome() to display details and salary + bonus.</p>
+<section><article><h3>Show Complete Java Solution for Subclass Manager</h3><p>Calls super(n, s) as the very first line of Manager’s constructor, then accesses protected salary directly.</p></article></section></section>
+<section><h2>Program 2: Student → Result (From Java Programming Examination Q8)</h2>
+<p>Superclass Student has protected String name, protected int roll, Student(String n, int r), and void display(). Define subclass Result with int marks, constructor initializing inherited and own data members, and void showResult() displaying details, marks, and &quot;PASS&quot; if marks &gt;= 40 else &quot;FAIL&quot;.</p>
+<section><article><h3>Show Complete Java Solution for Subclass Result</h3><p>Calls super(n, r) to initialize name and roll, and calls super.display() inside showResult().</p></article></section></section>
+<section><h2>Program 3: Employee → OvertimePay (Bonus Calculation &amp; Overriding show())</h2>
+<p>Superclass Employee stores int empCode and double basicPay, initialized via Employee(int c, double b), with void show(). Define subclass OvertimePay with int hrs, double rate, double grossPay, a parameterized constructor, void calculate() where grossPay = basicPay + (hrs * rate) plus an extra 10% of basicPay if hrs &gt; 25, and overridden void show().</p>
+<section><article><h3>Show Complete Java Solution for Subclass OvertimePay</h3><p>Demonstrates super(c, b) constructor chaining plus method overriding of show() using super.show().</p></article></section></section>
+<section><h2>Program 4: MeterReading → PowerBill (Tiered Tariff + Surcharge + Fixed Rent)</h2>
+<p>Superclass MeterReading stores String consumerName, long meterNo, int units with constructor MeterReading(String n, long m, int u) and void printBill(). Define subclass PowerBill with double surcharge, double netBill, constructor PowerBill(...), void computeBill() using the slab table below, and overridden void printBill().</p>
+<table><thead><tr><th>Units Consumed</th><th>Rate per Unit (Rs.)</th></tr></thead><tbody><tr><td>First 100 units</td><td>Rs. 4.50</td></tr><tr><td>Next 200 units (101 – 300)</td><td>Rs. 6.00</td></tr><tr><td>Above 300 units</td><td>Rs. 7.50</td></tr><tr><td>Surcharge &amp; Fixed Rent</td><td>5% surcharge if calculated charge &gt; Rs. 2000; + Rs. 120.0 fixed meter rent</td></tr></tbody></table>
+<section><article><h3>Show Complete Java Solution for Subclass PowerBill</h3><p>Uses progressive slab calculation, checks charge &gt; 2000 for 5% surcharge, adds Rs. 120.0 meter rent, and overrides printBill().</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Inheritance, Encapsulation &amp; Scope</h2>
+        <ul><li><a href="/notes/class-10/c10-inheritance-fundamentals/">1. Introduction to Inheritance, Terminology &amp; IS-A Relationship</a></li><li><a href="/notes/class-10/c10-inheritance-types/">2. Five Types of Inheritance &amp; Why Java Disallows Multiple Class Inheritance</a></li><li><a href="/notes/class-10/c10-inheritance-super-overriding/">3. The super Keyword, Constructor Chaining &amp; Method Overriding</a></li><li><a href="/notes/class-10/c10-encapsulation-access-specifiers/">4. Encapsulation &amp; Access Specifiers (public, protected, default, private)</a></li><li><a href="/notes/class-10/c10-variable-types-scope/">5. Variable Types, Four Scopes &amp; Lifetimes (Local, Block, Instance, Static)</a></li><li><a href="/notes/class-10/c10-inheritance-mcqs-theory/">6. Complete MCQ Bank (30 Board MCQs), Theory Q&amp;A &amp; Error Drills</a></li><li><a href="/notes/class-10/c10-inheritance-programs/">7. Solved Inheritance Programming Bank (4 Complete Exam Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-inheritance-programs/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

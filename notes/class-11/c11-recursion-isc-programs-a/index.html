@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>4. ISC Board Recursion Programs — Set A (Perni, Emirp, Happy, Combination, SeriesSum) — Recursion (Recurrence Relations &amp; ISC Programs) (ISC Class 11) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 4. ISC Board Recursion Programs — Set A (Perni, Emirp, Happy, Combination, SeriesSum) under Recursion (Recurrence Relations &amp; ISC Programs) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ISC Class 11, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-11/c11-recursion-isc-programs-a/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="4. ISC Board Recursion Programs — Set A (Perni, Emirp, Happy, Combination, SeriesSum) — Recursion (Recurrence Relations &amp; ISC Programs) (ISC Class 11) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 4. ISC Board Recursion Programs — Set A (Perni, Emirp, Happy, Combination, SeriesSum) under Recursion (Recurrence Relations &amp; ISC Programs) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-11/c11-recursion-isc-programs-a/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="4. ISC Board Recursion Programs — Set A (Perni, Emirp, Happy, Combination, SeriesSum) — Recursion (Recurrence Relations &amp; ISC Programs) (ISC Class 11) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 4. ISC Board Recursion Programs — Set A (Perni, Emirp, Happy, Combination, SeriesSum) under Recursion (Recurrence Relations &amp; ISC Programs) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"4. ISC Board Recursion Programs — Set A (Perni, Emirp, Happy, Combination, SeriesSum)","description":"Study 4. ISC Board Recursion Programs — Set A (Perni, Emirp, Happy, Combination, SeriesSum) under Recursion (Recurrence Relations & ISC Programs) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-11/c11-recursion-isc-programs-a/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"4. ISC Board Recursion Programs — Set A (Perni, Emirp, Happy, Combination, SeriesSum)","item":"https://piandpixels.in/notes/class-11/c11-recursion-isc-programs-a/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-11/">Class 11 (ISC)</a> &rsaquo;
+        <span>Recursion (Recurrence Relations &amp; ISC Programs)</span>
+      </nav>
+      <article>
+        <h1>4. ISC Board Recursion Programs — Set A (Perni, Emirp, Happy, Combination, SeriesSum) — Class 11 (ISC) | Pi &amp; Pixels</h1>
+        <p>Complete Class 11 (ISC) notes on Recursion (Recurrence Relations &amp; ISC Programs): 4. ISC Board Recursion Programs — Set A (Perni, Emirp, Happy, Combination, SeriesSum) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Question 1: Perni (Pernicious Binary Number — Recursive countOne)</h2>
+<p>A Pernicious Number (as defined in ISC) is a binary number having at least 2 digits and a PRIME number of 1s (e.g., 101 has two 1s → Pernicious; 10110 has three 1s → Pernicious; 1111 has four 1s → NOT Pernicious).</p>
+<section><article><h3>Show Complete Java Solution for Perni (Class 11 Recursion Q1)</h3><p>Checks binary validity (0s/1s only), minimum 2 digits, counts 1s recursively via countOne(k), and tests whether that count is prime.</p></article></section></section>
+<section><h2>Question 2: Emirp (Prime Forwards &amp; Backwards — Instance Divisor f)</h2>
+<p>An Emirp Number is prime both forwards and backwards (e.g., 13 and 31). Class Emirp maintains instance divisor f = 2 and tests both n and its reverse using recursive isprime(int x).</p>
+<section><article><h3>Show Complete Java Solution for Emirp (Class 11 Recursion Q2)</h3><p>Reset instance variable f = 2 before calling isprime(rev) so the second check does not reuse the final divisor left over from checking n.</p></article></section></section>
+<section><h2>Question 3: Happy (Eventual Sum of Squared Digits = 1)</h2>
+<p>A Happy Number eventually reduces to 1 under repeated application of the sum-of-squared-digits function Q(x) (e.g., 28 → 68 → 100 → 1). Every unhappy number enters the cycle containing 4.</p>
+<section><article><h3>Show Complete Java Solution for Happy (Class 11 Recursion Q3)</h3><p>Looping while (temp != 1 &amp;&amp; temp != 4) handles all positive integers accurately, including single-digit happy numbers like 7.</p></article></section></section>
+<section><h2>Questions 4 &amp; 5: Combination C(n, k) &amp; SeriesSum</h2>
+<section><article><h3>Show Complete Java Solution for Combination &amp; SeriesSum (Class 11 Recursion Q4 &amp; Q5)</h3><p>Both invoke recursive factorial and power helpers cleanly inside compute() and calculate().</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Recursion (Recurrence Relations &amp; ISC Programs)</h2>
+        <ul><li><a href="/notes/class-11/c11-recursion-theory-stack/">1. Recursion Theory: Base Case, Call Stack, Types &amp; Recursion vs Iteration</a></li><li><a href="/notes/class-11/c11-recursion-lecture-part1/">2. Lecture Masterclass Part 1: Recurrence Relations (Sum, Factorial, Power, Series &amp; Fibonacci)</a></li><li><a href="/notes/class-11/c11-recursion-lecture-part2/">3. Lecture Masterclass Part 2: Digits, Palindromes, √n Prime &amp; Base Conversions</a></li><li><a href="/notes/class-11/c11-recursion-isc-programs-a/">4. ISC Board Recursion Programs — Set A (Perni, Emirp, Happy, Combination, SeriesSum)</a></li><li><a href="/notes/class-11/c11-recursion-isc-programs-b/">5. ISC Board Recursion Programs — Set B (ArmNum, DeciOct, NumDude, Binary Search &amp; Tower of Hanoi)</a></li><li><a href="/notes/class-11/c11-recursion-dry-run-snippets/">6. Recursive Output Tracing &amp; Dry-Run Drills (All 8 Drive Board Snippets)</a></li><li><a href="/notes/class-11/c11-recursion-mcqs/">7. Complete Practice Bank (15 ISC Board MCQs &amp; Theory Questions)</a></li><li><a href="/notes/class-11/c11-recursion-80-question-bank/">8. Complete 80-Question Recursion Practice Bank (All 13 Categories)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-11/c11-recursion-isc-programs-a/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Positional Number Systems, Radix &amp; Memory Units | ISC Class 11 CS</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Understand positional weights, radix/base validity rules, MSB/LSB, Hex-Octal-Binary reference tables, and binary memory units for ISC Class 11 Computer Science." />
+    <meta name="keywords" content="ISC Class 11 Computer Science, Number Systems Conversion, 1s and 2s Complement Subtraction, IEEE 754 Single Double Precision, ASCII ISCII Unicode, ISC Class 11, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-11/isc-class-11-positional-number-systems-radix-memory-units/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Positional Number Systems, Radix &amp; Memory Units | ISC Class 11 CS" />
+    <meta property="og:description" content="Understand positional weights, radix/base validity rules, MSB/LSB, Hex-Octal-Binary reference tables, and binary memory units for ISC Class 11 Computer Science." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-11/isc-class-11-positional-number-systems-radix-memory-units/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Positional Number Systems, Radix &amp; Memory Units | ISC Class 11 CS" />
+    <meta name="twitter:description" content="Understand positional weights, radix/base validity rules, MSB/LSB, Hex-Octal-Binary reference tables, and binary memory units for ISC Class 11 Computer Science." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Positional Number Systems, Radix/Base & Binary Memory Units","description":"Understand positional weights, radix/base validity rules, MSB/LSB, Hex-Octal-Binary reference tables, and binary memory units for ISC Class 11 Computer Science.","url":"https://piandpixels.in/notes/class-11/isc-class-11-positional-number-systems-radix-memory-units/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"1. Positional Number Systems, Radix/Base, Memory Units & Observations","item":"https://piandpixels.in/notes/class-11/isc-class-11-positional-number-systems-radix-memory-units/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-11/">Class 11 (ISC)</a> &rsaquo;
+        <span>Numbers, Complements, IEEE 754 &amp; Encodings</span>
+      </nav>
+      <article>
+        <h1>Positional Number Systems, Radix/Base &amp; Binary Memory Units</h1>
+        <p>Understand positional weights, radix/base validity rules, MSB/LSB, Hex-Octal-Binary reference tables, and binary memory units for ISC Class 11 Computer Science.</p>
+        <section><h2>What is a Positional Number System?</h2>
+<p>A number system is a systematic method of representing quantities using a finite set of symbols (digits) and positional weights. The value of any digit depends both on the digit itself and on its position relative to the radix point (decimal/binary point).</p>
+<p>The Radix (or Base), denoted by $r$, is the total number of unique digits/symbols used in a number system. Every valid digit $d_i$ in base $r$ strictly satisfies $0 \le d_i &lt; r$.</p>
+<ul><li>Integer part positions ($i \ge 0$) carry non-negative weights: $r^0, r^1, r^2, \dots, r^n$.</li><li>Fractional part positions ($i &lt; 0$) carry negative weights: $r^{-1}, r^{-2}, \dots, r^{-m}$.</li></ul></section>
+<section><h2>The Four Standard Computer Number Systems</h2>
+<table><thead><tr><th>Number System</th><th>Base ($r$)</th><th>Unique Symbols Used</th><th>Positional Weights</th><th>Binary Grouping</th></tr></thead><tbody><tr><td>Binary</td><td>$2$</td><td>$0, 1$</td><td>$\dots, 2^2, 2^1, 2^0 \;.; 2^{-1}, 2^{-2}, \dots$</td><td>$1$ bit $= 1$ binary digit</td></tr><tr><td>Octal</td><td>$8$</td><td>$0, 1, 2, 3, 4, 5, 6, 7$</td><td>$\dots, 8^2, 8^1, 8^0 \;.; 8^{-1}, 8^{-2}, \dots$</td><td>$8 = 2^3 \implies 1$ octal digit $= 3$ bits</td></tr><tr><td>Decimal</td><td>$10$</td><td>$0, 1, 2, 3, 4, 5, 6, 7, 8, 9$</td><td>$\dots, 10^2, 10^1, 10^0 \;.; 10^{-1}, 10^{-2}, \dots$</td><td>Human base-$10$ system</td></tr><tr><td>Hexadecimal</td><td>$16$</td><td>$0$–$9$, $A(10), B(11), C(12), D(13), E(14), F(15)$</td><td>$\dots, 16^2, 16^1, 16^0 \;.; 16^{-1}, 16^{-2}, \dots$</td><td>$16 = 2^4 \implies 1$ hex digit $= 4$ bits ($1$ nibble)</td></tr></tbody></table>
+<aside><strong>Quick Base-Validity Check (Common 1-Mark ISC Question):</strong> <p>Is $(482)_8$ a valid octal number? NO — because octal digits can only be $0$ to $7$ (every digit must satisfy $0 \le d_i &lt; r$). Similarly, $(12G)_{16}$ is invalid because Hexadecimal stops at $F = 15$.</p></aside></section>
+<section><h2>Hexadecimal $\leftrightarrow$ Decimal $\leftrightarrow$ 4-Bit Binary &amp; Octal $\leftrightarrow$ 3-Bit Binary Reference Table</h2>
+<table><thead><tr><th>Decimal</th><th>4-Bit Binary</th><th>Hexadecimal</th><th>Octal (3-Bit for $0$–$7$)</th></tr></thead><tbody><tr><td>$0$</td><td>$0000$</td><td>$0$</td><td>$0\;(000)$</td></tr><tr><td>$1$</td><td>$0001$</td><td>$1$</td><td>$1\;(001)$</td></tr><tr><td>$2$</td><td>$0010$</td><td>$2$</td><td>$2\;(010)$</td></tr><tr><td>$3$</td><td>$0011$</td><td>$3$</td><td>$3\;(011)$</td></tr><tr><td>$4$</td><td>$0100$</td><td>$4$</td><td>$4\;(100)$</td></tr><tr><td>$5$</td><td>$0101$</td><td>$5$</td><td>$5\;(101)$</td></tr><tr><td>$6$</td><td>$0110$</td><td>$6$</td><td>$6\;(110)$</td></tr><tr><td>$7$</td><td>$0111$</td><td>$7$</td><td>$7\;(111)$</td></tr><tr><td>$8$</td><td>$1000$</td><td>$8$</td><td>$10$</td></tr><tr><td>$9$</td><td>$1001$</td><td>$9$</td><td>$11$</td></tr><tr><td>$10$</td><td>$1010$</td><td>$A$</td><td>$12$</td></tr><tr><td>$11$</td><td>$1011$</td><td>$B$</td><td>$13$</td></tr><tr><td>$12$</td><td>$1100$</td><td>$C$</td><td>$14$</td></tr><tr><td>$13$</td><td>$1101$</td><td>$D$</td><td>$15$</td></tr><tr><td>$14$</td><td>$1110$</td><td>$E$</td><td>$16$</td></tr><tr><td>$15$</td><td>$1111$</td><td>$F$</td><td>$17$</td></tr></tbody></table></section>
+<section><h2>Binary Memory Units &amp; Mathematical Observations</h2>
+<ul><li>Total Distinct Numbers with $n$ Digits in Base $r$: $r^n$ (Example: $4$ binary bits give $2^4 = 16$ combinations: $0000$ to $1111$).</li><li>Maximum Unsigned Value with $n$ Digits in Base $r$: $r^n - 1$ (Example: Largest $8$-bit unsigned binary number $= 2^8 - 1 = 255$).</li><li>MSB vs LSB: The leftmost bit is the Most Significant Bit (MSB, highest weight); the rightmost bit is the Least Significant Bit (LSB, lowest weight).</li></ul>
+<table><thead><tr><th>Unit</th><th>Equivalent Value</th><th>Power of $2$</th></tr></thead><tbody><tr><td>Bit ($b$)</td><td>Smallest memory unit $\in \{0, 1\}$</td><td>$1$ bit</td></tr><tr><td>Nibble</td><td>$4$ bits (represents $1$ Hex digit, e.g., $1010_2$)</td><td>$2^2$ bits</td></tr><tr><td>Byte ($B$)</td><td>$8$ bits ($2$ nibbles, e.g., $11001010_2$)</td><td>$2^3$ bits</td></tr><tr><td>Kilobyte (KB)</td><td>$1024$ Bytes</td><td>$2^{10}$ Bytes</td></tr><tr><td>Megabyte (MB)</td><td>$1024$ KB</td><td>$2^{20}$ Bytes</td></tr><tr><td>Gigabyte (GB)</td><td>$1024$ MB</td><td>$2^{30}$ Bytes</td></tr><tr><td>Terabyte (TB)</td><td>$1024$ GB</td><td>$2^{40}$ Bytes</td></tr></tbody></table></section>
+      </article>
+      <aside>
+        <h2>More in Numbers, Complements, IEEE 754 &amp; Encodings</h2>
+        <ul><li><a href="/notes/class-11/isc-class-11-positional-number-systems-radix-memory-units/">1. Positional Number Systems, Radix/Base, Memory Units &amp; Observations</a></li><li><a href="/notes/class-11/isc-class-11-base-conversions-binary-octal-decimal-hexadecimal/">2. Base Conversions (Integer &amp; Fractional — All 12 Directions)</a></li><li><a href="/notes/class-11/isc-class-11-radix-complements-1s-2s-8s-16s-signed-range/">3. Radix Complements (1’s, 2’s, 7’s, 8’s, 15’s, 16’s) &amp; Signed Binary Range</a></li><li><a href="/notes/class-11/isc-class-11-binary-octal-hex-arithmetic-complement-subtraction/">4. Binary, Octal &amp; Hex Arithmetic + 1’s &amp; 2’s Complement Subtraction</a></li><li><a href="/notes/class-11/isc-class-11-ieee-754-floating-point-half-single-double-precision/">5. Floating-Point Normalization &amp; IEEE 754 (Half, Single, Double, Subnormals &amp; Special Cases)</a></li><li><a href="/notes/class-11/isc-class-11-character-encodings-ascii-iscii-unicode/">6. Character Encodings: ASCII, ISCII &amp; Unicode (UTF-8, UTF-16, UTF-32)</a></li><li><a href="/notes/class-11/isc-class-11-number-systems-solved-exercises-mcqs/">7. Complete Solved Exercise Bank (All 42 Exercises + Test Q1–Q10 + MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-11/isc-class-11-positional-number-systems-radix-memory-units/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

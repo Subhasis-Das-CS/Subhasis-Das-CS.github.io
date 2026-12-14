@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2. Exception Handling: Hierarchy, Checked vs Unchecked &amp; 5 Keywords — OOP, Exception Handling &amp; Object Passing (ISC Class 11) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 2. Exception Handling: Hierarchy, Checked vs Unchecked &amp; 5 Keywords under OOP, Exception Handling &amp; Object Passing for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ISC Class 11, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-11/c11-exceptions-fundamentals/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="2. Exception Handling: Hierarchy, Checked vs Unchecked &amp; 5 Keywords — OOP, Exception Handling &amp; Object Passing (ISC Class 11) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 2. Exception Handling: Hierarchy, Checked vs Unchecked &amp; 5 Keywords under OOP, Exception Handling &amp; Object Passing for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-11/c11-exceptions-fundamentals/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="2. Exception Handling: Hierarchy, Checked vs Unchecked &amp; 5 Keywords — OOP, Exception Handling &amp; Object Passing (ISC Class 11) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 2. Exception Handling: Hierarchy, Checked vs Unchecked &amp; 5 Keywords under OOP, Exception Handling &amp; Object Passing for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"2. Exception Handling: Hierarchy, Checked vs Unchecked & 5 Keywords","description":"Study 2. Exception Handling: Hierarchy, Checked vs Unchecked & 5 Keywords under OOP, Exception Handling & Object Passing for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-11/c11-exceptions-fundamentals/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"2. Exception Handling: Hierarchy, Checked vs Unchecked & 5 Keywords","item":"https://piandpixels.in/notes/class-11/c11-exceptions-fundamentals/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-11/">Class 11 (ISC)</a> &rsaquo;
+        <span>OOP, Exception Handling &amp; Object Passing</span>
+      </nav>
+      <article>
+        <h1>2. Exception Handling: Hierarchy, Checked vs Unchecked &amp; 5 Keywords — Class 11 (ISC) | Pi &amp; Pixels</h1>
+        <p>Complete Class 11 (ISC) notes on OOP, Exception Handling &amp; Object Passing: 2. Exception Handling: Hierarchy, Checked vs Unchecked &amp; 5 Keywords by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>What is an Exception &amp; Exception Handling?</h2>
+<p>An Exception is an abnormal event (runtime error) that disrupts the normal flow of a Java program during execution — such as dividing an integer by zero (ArithmeticException), reading past the end of an array (ArrayIndexOutOfBoundsException), or failing to open a missing file (IOException).</p>
+<p>Exception Handling is Java’s built-in object-oriented mechanism to detect and gracefully recover from runtime errors so that the normal flow of the application is maintained instead of crashing abruptly.</p>
+<figure><figcaption>Java Exception Class Hierarchy (java.lang.Throwable)</figcaption><pre><code>                      java.lang.Object
+                             |
+                    java.lang.Throwable
+                     /               \
+                    /                 \
+         java.lang.Exception      java.lang.Error (Irrecoverable)
+          /              \         ├── OutOfMemoryError
+         /                \        ├── StackOverflowError
+   Checked Exceptions   RuntimeException (Unchecked)
+   (Compile-Time)       (Run-Time)
+   ├── IOException      ├── ArithmeticException
+   ├── FileNotFoundEx.  ├── NullPointerException
+   ├── EOFException     ├── ArrayIndexOutOfBoundsException
+   └── SQLException     ├── StringIndexOutOfBoundsException
+                        ├── NumberFormatException
+                        └── InputMismatchException</code></pre></figure></section>
+<section><h2>Three Categories of Throwable (Oracle / ISC Classification)</h2>
+<table><thead><tr><th>Category</th><th>Definition &amp; Inheritance</th><th>When Checked</th><th>Common Examples</th></tr></thead><tbody><tr><td>1. Checked Exception</td><td>Classes that inherit directly from Exception (excluding RuntimeException and Error). Must be either caught with try-catch or declared with throws.</td><td>Checked at COMPILE-TIME by javac.</td><td>IOException, FileNotFoundException, EOFException, SQLException, ClassNotFoundException</td></tr><tr><td>2. Unchecked Exception</td><td>Classes that inherit from RuntimeException. Typically caused by programming bugs; compiler does not force handling.</td><td>Checked at RUN-TIME by JVM.</td><td>ArithmeticException, NullPointerException, ArrayIndexOutOfBoundsException, StringIndexOutOfBoundsException, NumberFormatException</td></tr><tr><td>3. Error</td><td>Serious, irrecoverable system/JVM failures that user applications should not attempt to catch.</td><td>Unchecked (Run-Time).</td><td>OutOfMemoryError, StackOverflowError, VirtualMachineError, AssertionError</td></tr></tbody></table></section>
+<section><h2>The Five Keywords of Exception Handling in Java</h2>
+<table><thead><tr><th>Keyword</th><th>Role &amp; Rules</th></tr></thead><tbody><tr><td>try</td><td>Encloses the risky code block that might raise an exception. Cannot be used alone — MUST be followed by at least one catch block, a finally block, or both.</td></tr><tr><td>catch</td><td>Follows a try block and handles a specific exception type if thrown. Cannot exist alone without a preceding try block. Multiple catch blocks are allowed.</td></tr><tr><td>finally</td><td>Optional cleanup block following try/catch. Executes ALWAYS — whether an exception occurs, is caught, or is NOT caught (ideal for closing files/scanners).</td></tr><tr><td>throw</td><td>Used INSIDE a method body to explicitly create and throw a single exception object (e.g., throw new ArithmeticException(&quot;Invalid&quot;);).</td></tr><tr><td>throws</td><td>Used in a method header/signature to declare one or more exception classes that the method might propagate to its caller (e.g., void read() throws IOException).</td></tr></tbody></table></section>
+<section><h2>Common Java Exceptions &amp; Their Causes (Quick Exam Reference)</h2>
+<table><thead><tr><th>Exception Class</th><th>Typical Cause in Java</th></tr></thead><tbody><tr><td>ArithmeticException</td><td>Integer division or modulo by zero (e.g., 100 / 0 or 10 % 0). Note: double 10.0 / 0.0 yields Infinity, not an exception!</td></tr><tr><td>NullPointerException</td><td>Invoking a method or accessing a field on a null object reference (e.g., String s = null; s.length();).</td></tr><tr><td>ArrayIndexOutOfBoundsException</td><td>Accessing an array index &lt; 0 or &gt;= arr.length.</td></tr><tr><td>StringIndexOutOfBoundsException</td><td>Accessing a String index &lt; 0 or &gt;= str.length() in charAt() or substring().</td></tr><tr><td>NumberFormatException</td><td>Passing a non-numeric String to Integer.parseInt() or Double.parseDouble() (e.g., Integer.parseInt(&quot;12A&quot;)).</td></tr><tr><td>InputMismatchException</td><td>Entering text like &quot;abc&quot; when Scanner expects sc.nextInt().</td></tr><tr><td>IOException / FileNotFoundException / EOFException</td><td>Input/output failures while reading or writing files (checked exceptions in java.io).</td></tr></tbody></table></section>
+      </article>
+      <aside>
+        <h2>More in OOP, Exception Handling &amp; Object Passing</h2>
+        <ul><li><a href="/notes/class-11/c11-oop-architecture-design/">1. ISC OOP Review: JVM, Static vs Non-Static, this &amp; Class-Design Blueprint</a></li><li><a href="/notes/class-11/c11-exceptions-fundamentals/">2. Exception Handling: Hierarchy, Checked vs Unchecked &amp; 5 Keywords</a></li><li><a href="/notes/class-11/c11-exceptions-code-throw-throws/">3. try-catch, Multiple catch, finally &amp; throw vs throws (Worked Code)</a></li><li><a href="/notes/class-11/c11-object-passing-reference/">4. Object Passing &amp; Returning Objects (Call by Reference Concepts)</a></li><li><a href="/notes/class-11/c11-object-passing-set-a/">5. Solved Object-Passing Programs — Set A (TimeCalc, TransMat, Distance, MixString, PrimeDigits)</a></li><li><a href="/notes/class-11/c11-object-passing-set-b/">6. Solved Object-Passing Programs — Set B (MergeArray, SeriesSum, VowelShift, MatAdd, Complex)</a></li><li><a href="/notes/class-11/c11-isc-number-programs-solved/">7. ISC Class-Design Number Programs (10 Flagship Board-Style Solutions)</a></li><li><a href="/notes/class-11/c11-oop-exceptions-practice/">8. Complete 29-Program ISC Checklist, 15 MCQs &amp; Output/Error Drills</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-11/c11-exceptions-fundamentals/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

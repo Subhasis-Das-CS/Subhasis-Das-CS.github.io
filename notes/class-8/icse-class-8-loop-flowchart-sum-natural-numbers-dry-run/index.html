@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loop Flowchart (Sum of 1 to N) &amp; Dry-Run Trace Table | ICSE Class 8</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Understand how loops work in flowcharts using counter and accumulator variables, upward feedback arrows, and a step-by-step dry-run trace table for Sum of 1 to N." />
+    <meta name="keywords" content="Loop flowchart Class 8, Counter and accumulator flowchart, Sum of first N natural numbers flowchart, ICSE Class 8 Algorithms and Flowcharts, Flowchart symbols and shapes, Algorithm characteristics finiteness definiteness, Even Odd flowchart Class 8, Loop flowchart sum of N numbers, ICSE Class 8, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-8/icse-class-8-loop-flowchart-sum-natural-numbers-dry-run/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Loop Flowchart (Sum of 1 to N) &amp; Dry-Run Trace Table | ICSE Class 8" />
+    <meta property="og:description" content="Understand how loops work in flowcharts using counter and accumulator variables, upward feedback arrows, and a step-by-step dry-run trace table for Sum of 1 to N." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-8/icse-class-8-loop-flowchart-sum-natural-numbers-dry-run/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Loop Flowchart (Sum of 1 to N) &amp; Dry-Run Trace Table | ICSE Class 8" />
+    <meta name="twitter:description" content="Understand how loops work in flowcharts using counter and accumulator variables, upward feedback arrows, and a step-by-step dry-run trace table for Sum of 1 to N." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Repetition (Loop) Flowcharts: Counters, Accumulators & Dry-Run Tracing","description":"Understand how loops work in flowcharts using counter and accumulator variables, upward feedback arrows, and a step-by-step dry-run trace table for Sum of 1 to N.","url":"https://piandpixels.in/notes/class-8/icse-class-8-loop-flowchart-sum-natural-numbers-dry-run/","educationalLevel":"ICSE Class 8","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 8 (ICSE)","item":"https://piandpixels.in/notes/class-8/"},{"@type":"ListItem","position":4,"name":"4. Looping (Repetition) Flowcharts & Dry-Run Trace Table","item":"https://piandpixels.in/notes/class-8/icse-class-8-loop-flowchart-sum-natural-numbers-dry-run/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-8/">Class 8 (ICSE)</a> &rsaquo;
+        <span>Algorithms &amp; Flowcharts</span>
+      </nav>
+      <article>
+        <h1>Repetition (Loop) Flowcharts: Counters, Accumulators &amp; Dry-Run Tracing</h1>
+        <p>Understand how loops work in flowcharts using counter and accumulator variables, upward feedback arrows, and a step-by-step dry-run trace table for Sum of 1 to N.</p>
+        <section><h2>How Loops Work in a Flowchart (Counter + Accumulator)</h2>
+<p>When a set of steps must repeat multiple times, we use a Loop Flowchart. Every standard loop relies on three parts: (1) Initialization (setting starting values like i = 1, Sum = 0), (2) a Condition in a Diamond box (Is i &lt;= N?), and (3) an Update step (i = i + 1) followed by an arrow looping back to the condition.</p>
+<ul><li>Counter Variable (i): Counts how many times the loop has run (1, 2, 3, ..., N).</li><li>Accumulator Variable (Sum): Stores the running total across iterations (Sum = Sum + i).</li></ul>
+<ol><li>START</li><li>Input N</li><li>Set i = 1 and Sum = 0</li><li>Check: Is i &lt;= N? If NO, jump to Step 7</li><li>Calculate Sum = Sum + i and increment i = i + 1</li><li>Repeat from Step 4</li><li>Print Sum</li><li>STOP</li></ol></section>
+<section><h2>Dry-Run Trace Table (Example: Input N = 4)</h2>
+<table><thead><tr><th>Iteration</th><th>Value of i</th><th>Condition (i &lt;= 4?)</th><th>Action (Sum = Sum + i)</th><th>New i (i = i + 1)</th></tr></thead><tbody><tr><td>Start</td><td>1</td><td>—</td><td>Sum = 0 (initialized)</td><td>1</td></tr><tr><td>Pass 1</td><td>1</td><td>1 &lt;= 4 (YES)</td><td>Sum = 0 + 1 = 1</td><td>2</td></tr><tr><td>Pass 2</td><td>2</td><td>2 &lt;= 4 (YES)</td><td>Sum = 1 + 2 = 3</td><td>3</td></tr><tr><td>Pass 3</td><td>3</td><td>3 &lt;= 4 (YES)</td><td>Sum = 3 + 3 = 6</td><td>4</td></tr><tr><td>Pass 4</td><td>4</td><td>4 &lt;= 4 (YES)</td><td>Sum = 6 + 4 = 10</td><td>5</td></tr><tr><td>Exit</td><td>5</td><td>5 &lt;= 4 (NO)</td><td>Loop ends → Print Sum = 10</td><td>—</td></tr></tbody></table></section>
+      </article>
+      <aside>
+        <h2>More in Algorithms &amp; Flowcharts</h2>
+        <ul><li><a href="/notes/class-8/icse-class-8-algorithm-definition-characteristics-rules/">1. What Is an Algorithm? Characteristics &amp; Rules for Writing</a></li><li><a href="/notes/class-8/icse-class-8-flowchart-symbols-shapes-meaning-rules/">2. Flowcharts: Standard ANSI Symbols, Shape Descriptions &amp; Drawing Rules</a></li><li><a href="/notes/class-8/icse-class-8-sequential-decision-flowchart-examples/">3. Worked Examples: Sequential &amp; Decision (Branching) Flowcharts</a></li><li><a href="/notes/class-8/icse-class-8-loop-flowchart-sum-natural-numbers-dry-run/">4. Looping (Repetition) Flowcharts &amp; Dry-Run Trace Table</a></li><li><a href="/notes/class-8/icse-class-8-algorithms-flowcharts-mcqs-saqs-solved/">5. Complete Practice Bank (Solved SAQs &amp; 12 Exam MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-8/icse-class-8-loop-flowchart-sum-natural-numbers-dry-run/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

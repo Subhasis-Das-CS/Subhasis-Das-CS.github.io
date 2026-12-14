@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3. Sequences, Series (Fibonacci, Pell, Factorials) &amp; 20 State-Tracking Series — Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 3. Sequences, Series (Fibonacci, Pell, Factorials) &amp; 20 State-Tracking Series under Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-iter-sequences-series/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="3. Sequences, Series (Fibonacci, Pell, Factorials) &amp; 20 State-Tracking Series — Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 3. Sequences, Series (Fibonacci, Pell, Factorials) &amp; 20 State-Tracking Series under Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-iter-sequences-series/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="3. Sequences, Series (Fibonacci, Pell, Factorials) &amp; 20 State-Tracking Series — Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 3. Sequences, Series (Fibonacci, Pell, Factorials) &amp; 20 State-Tracking Series under Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"3. Sequences, Series (Fibonacci, Pell, Factorials) & 20 State-Tracking Series","description":"Study 3. Sequences, Series (Fibonacci, Pell, Factorials) & 20 State-Tracking Series under Iterative Constructs (Loops, Sequences, Series & Special Numbers) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-iter-sequences-series/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"3. Sequences, Series (Fibonacci, Pell, Factorials) & 20 State-Tracking Series","item":"https://piandpixels.in/notes/class-9/c9-iter-sequences-series/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers)</span>
+      </nav>
+      <article>
+        <h1>3. Sequences, Series (Fibonacci, Pell, Factorials) &amp; 20 State-Tracking Series — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers): 3. Sequences, Series (Fibonacci, Pell, Factorials) &amp; 20 State-Tracking Series by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Sequence vs Series (The Golden Rule of Printing)</h2>
+<table><thead><tr><th>Concept</th><th>Definition</th><th>Where to Put System.out.println()</th></tr></thead><tbody><tr><td>Sequence</td><td>An ordered list of terms following a specific rule or pattern (e.g., 1, 2, 4, 8, 16, 32, 64).</td><td>INSIDE the loop block (prints every term).</td></tr><tr><td>Series</td><td>The SUM of the terms of a sequence (e.g., S = 1 + 2 + 3 + 4 + 5 or S = 1/1 + 1/3 + 1/5 + ...).</td><td>OUTSIDE the loop block (accumulates in s inside the loop, prints total s once after the loop).</td></tr></tbody></table>
+<aside><strong>Fractional Series Integer Division Trap!:</strong> <p>Never write &quot;int s = 0; s += 1 / i;&quot; for a fractional series like 1/1 + 1/3 + 1/5 + ... + 1/13! In Java, integer division 1 / 3 evaluates to 0, so s would end up as just 1! Always declare &quot;double s = 0.0;&quot; and write &quot;s += 1.0 / i;&quot;.</p></aside></section>
+<section><h2>1. Essential Sequences (Powers, Cubes, Squares, Fibonacci &amp; Pell)</h2>
+<figure><figcaption>ClassicSequences.java (From Class Notes, Factors Sheet &amp; Tests)</figcaption><pre><code>// 1. Powers of 2: 1, 2, 4, 8, 16, 32, 64 -&gt; 2^i for i in [0, 6]
+for (int i = 0; i &lt;= 6; i++) {
+    System.out.print((int) Math.pow(2, i) + (i &lt; 6 ? &quot;, &quot; : &quot;
+&quot;));
+}
+
+// 2. Cubes + 1: 2, 9, 28, 65, 126 -&gt; i^3 + 1 for i in [1, 5]
+for (int i = 1; i &lt;= 5; i++) {
+    System.out.print((i * i * i + 1) + &quot; &quot;);
+}
+System.out.println();
+
+// 3. Squares - 1: 0, 3, 8, 15, 24, ..., 99 -&gt; i^2 - 1 for i in [1, 10]
+for (int i = 1; i &lt;= 10; i++) {
+    System.out.print((i * i - 1) + &quot; &quot;);
+}
+System.out.println();
+
+// 4. Squares + 1: 2, 5, 10, 17, 26, ..., 101 -&gt; i^2 + 1 for i in [1, 10]
+for (int i = 1; i &lt;= 10; i++) {
+    System.out.print((i * i + 1) + &quot; &quot;);
+}
+System.out.println();
+
+// 5. Fibonacci Sequence (n terms): 0 1 1 2 3 5 8 13 ... (each term = sum of previous 2)
+int n = 8, n1 = 0, n2 = 1;
+System.out.print(&quot;Fibonacci: &quot;);
+for (int i = 1; i &lt;= n; i++) {
+    System.out.print(n1 + &quot; &quot;);
+    int next = n1 + n2;
+    n1 = n2;
+    n2 = next;
+}
+System.out.println();
+
+// 6. Pell Series (n terms): 0 1 2 5 12 29 ... (next = secondLast + 2 * last)
+int p1 = 0, p2 = 1;
+System.out.print(&quot;Pell: &quot;);
+for (int i = 1; i &lt;= 6; i++) {
+    System.out.print(p1 + &quot; &quot;);
+    int next = p1 + 2 * p2;
+    p1 = p2;
+    p2 = next;
+}</code></pre></figure></section>
+<section><h2>2. Essential Series (Fractional, Alternating, Running Sum &amp; Factorial Series)</h2>
+<figure><figcaption>ClassicSeries.java (From Notes, Exam on For Loop &amp; Pattern/Series Test)</figcaption><pre><code>int n = 5;
+double x = 2.0, a = 3.0;
+
+// 1. Odd Reciprocal Series: S = 1/1 + 1/3 + 1/5 + ... + 1/13
+double s1 = 0.0;
+for (int i = 1; i &lt;= 13; i += 2) s1 += 1.0 / i;
+
+// 2. Alternating Harmonic Series: S = 1 - 1/2 + 1/3 - 1/4 + ... +/- 1/n
+double s2 = 0.0;
+for (int i = 1; i &lt;= n; i++) {
+    s2 += (i % 2 == 1) ? (1.0 / i) : -(1.0 / i);
+}
+
+// 3. Running-Sum Series: S = 1 + (1+2) + (1+2+3) + ... + (1+2+...+n)
+int s3 = 0, termSum = 0;
+for (int i = 1; i &lt;= n; i++) {
+    termSum += i; // Running inner sum avoids nested loops!
+    s3 += termSum;
+}
+
+// 4. Ratio-of-Sums Alternating Series (Test on Loops Q1-ii):
+//    S = (1+2)/(2+3) - (2+3)/(3+4) + (3+4)/(4+5) - ... up to n terms
+double s4 = 0.0;
+for (int i = 1; i &lt;= n; i++) {
+    double term = (double) (i + (i + 1)) / ((i + 1) + (i + 2));
+    s4 += (i % 2 == 1) ? term : -term;
+}
+
+// 5. Power-over-Denominator Series: S = 1 + x/2 + x^2/3 + x^3/4 + ... up to n terms
+double s5 = 0.0;
+for (int i = 1; i &lt;= n; i++) {
+    s5 += Math.pow(x, i - 1) / i;
+}
+
+// 6. Factorial Series (Exam on For Loop Q24 — running factorial f avoids inner loop!):
+//    (a) S = 1 + 3/2! + 5/3! + 7/4! + ... + (2n-1)/n!
+//    (b) S = a - a/2! + a/3! - a/4! + ... up to n terms
+double sa = 0.0, sb = 0.0;
+long fact = 1;
+for (int i = 1; i &lt;= n; i++) {
+    fact *= i; // i! maintained incrementally in O(1) per iteration!
+    sa += (2.0 * i - 1) / fact;
+    sb += (i % 2 == 1) ? (a / fact) : -(a / fact);
+}
+System.out.println(&quot;s1=&quot; + s1 + &quot; | s2=&quot; + s2 + &quot; | s3=&quot; + s3 + &quot; | s4=&quot; + s4);</code></pre></figure></section>
+<section><h2>3. Applied Mathematics: 20 Iterative State-Tracking Series Challenges</h2>
+<p>From your Applied Mathematics in Programming sheet — master maintaining running multipliers, roots, dual variables (x, y), and alternating signs inside a single clean loop without calling Math.pow() repeatedly:</p>
+<ul><li>Category 1 (Power &amp; Root):  (1) S = x/√2 − x³/√4 + x⁵/√6 − x⁷/√8 + ...   (2) S = 2x² + 4x⁴ + 6x⁶ + 8x⁸ + ...   (3) S = x²/√(1+2) − x⁴/√(2+3) + x⁶/√(3+4) − ...   (4) S = 1 − √2/x² + √3/x⁴ − √4/x⁶ + ...   (5) S = 1x/2 + 3x²/4 + 5x³/6 + 7x⁴/8 + ...</li><li>Category 2 (Dual Variable x &amp; y):  (1) S = x/y² − x²/y⁴ + x³/y⁶ − ...   (2) S = x/y + x²/y³ + x³/y⁵ + ...   (3) S = (x+1)/√y − (x²+2)/√y² + (x³+3)/√y³ − ...   (4) S = 1x/2y + 3x²/4y² + 5x³/6y³ + ...   (5) S = x/y − y²/x² + x³/y³ − y⁴/x⁴ + ...</li><li>Category 3 (Logic Breakers):  (1) S = x/(1²+1) − x³/(2²+2) + x⁵/(3²+3) − ...   (2) S = 2x/√(y+1) + 4x²/√(y²+2) + 6x³/√(y³+3) + ...   (3) S = x + x² − x³ − x⁴ + x⁵ + x⁶ − ... (sign flips every 2 terms!)   (4) S = x^N/1 − x^(N−1)/2 + x^(N−2)/3 − ...   (5) S = x√2/(y²+1) − x³√4/(y⁴+3) + x⁵√6/(y⁶+5) − ...</li><li>Category 4 (Capstone):  (1) S = (x+y) − (x²+y²) + (x³+y³) − ...   (2) S = x/1² + x²/3² + x³/5² + ...   (3) S = (1·x)/√2 + (2·x²)/√4 + (3·x³)/√8 + (4·x⁴)/√16 + ...   (4) S = √x/y − √(x³)/y³ + √(x⁵)/y⁵ − ...   (5) S = x²/(y√1) − x⁴/(y²√3) + x⁶/(y³√5) − ...</li></ul>
+<section><article><h3>Show Reference Solutions for 3 Tricky State-Tracking Series (Cat 1 #1, Cat 3 #3, Cat 4 #5)</h3><p>Notice how Cat 3 #3 flips sign every TWO terms using ((i - 1) / 2) % 2 == 0 (for i=1,2 → +; i=3,4 → −; i=5,6 → +), and running accumulators track powers cleanly!</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers)</h2>
+        <ul><li><a href="/notes/class-9/c9-iter-fundamentals/">1. Loop Fundamentals: Entry vs Exit Controlled, Syntax, Iterations &amp; Traps</a></li><li><a href="/notes/class-9/c9-iter-jump-statements/">2. Jump Statements: break, continue &amp; return</a></li><li><a href="/notes/class-9/c9-iter-sequences-series/">3. Sequences, Series (Fibonacci, Pell, Factorials) &amp; 20 State-Tracking Series</a></li><li><a href="/notes/class-9/c9-iter-special-numbers/">4. Factors, Primes, Digit Extraction &amp; All 13 Classic Special Numbers</a></li><li><a href="/notes/class-9/c9-iter-mcqs-theory/">5. Complete MCQ Bank &amp; Theory Q&amp;A (From Class 9 Loop Exams)</a></li><li><a href="/notes/class-9/c9-iter-snippets-level1/">6. Solved Loop Snippets — Level 1 (24 Core for, while &amp; do-while Drills)</a></li><li><a href="/notes/class-9/c9-iter-snippets-level2/">7. Solved Loop Snippets — Level 2 (37 Hard Drills + Final Boss)</a></li><li><a href="/notes/class-9/c9-iter-programming-bank/">8. Complete Programming Bank (All 9 Solved Class 9 Loop Exam Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-iter-sequences-series/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

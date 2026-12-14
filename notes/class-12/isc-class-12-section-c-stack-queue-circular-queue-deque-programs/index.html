@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ISC Section C Stack, Queue, Circular Queue &amp; Deque Programs Solved | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Exact 5-mark ISC Section C solutions for WordPile (Stack), CrateRack (Stack), PrintSpooler (Linear Queue), CircularQueue (front=rear=0), and linear-array Deque (ISC Holder/RingGame pattern)." />
+    <meta name="keywords" content="WordPile ISC Java, CrateRack ISC Stack, PrintSpooler ISC Queue, CircularQueue front=0 rear=0 ISC, ISC Class 12 Computer Science, Stack LIFO Java ISC Section C, Linear Queue vs Circular Queue, Double Ended Queue Deque Java ISC, WordPile CrateRack PrintSpooler ISC, Circular Queue modulo wrap around, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-section-c-stack-queue-circular-queue-deque-programs/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="ISC Section C Stack, Queue, Circular Queue &amp; Deque Programs Solved | Pi &amp; Pixels" />
+    <meta property="og:description" content="Exact 5-mark ISC Section C solutions for WordPile (Stack), CrateRack (Stack), PrintSpooler (Linear Queue), CircularQueue (front=rear=0), and linear-array Deque (ISC Holder/RingGame pattern)." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-section-c-stack-queue-circular-queue-deque-programs/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ISC Section C Stack, Queue, Circular Queue &amp; Deque Programs Solved | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Exact 5-mark ISC Section C solutions for WordPile (Stack), CrateRack (Stack), PrintSpooler (Linear Queue), CircularQueue (front=rear=0), and linear-array Deque (ISC Holder/RingGame pattern)." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"ISC Class 12 Section C Data Structure Programs — 5 Complete Model Solutions","description":"Exact 5-mark ISC Section C solutions for WordPile (Stack), CrateRack (Stack), PrintSpooler (Linear Queue), CircularQueue (front=rear=0), and linear-array Deque (ISC Holder/RingGame pattern).","url":"https://piandpixels.in/notes/class-12/isc-class-12-section-c-stack-queue-circular-queue-deque-programs/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"5. ISC Section C Class-Design Masterclass (WordPile, CrateRack, PrintSpooler, CircularQueue & Deque)","item":"https://piandpixels.in/notes/class-12/isc-class-12-section-c-stack-queue-circular-queue-deque-programs/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Linear Data Structures: Stacks, Queues, Circular Queues &amp; Deques</span>
+      </nav>
+      <article>
+        <h1>ISC Class 12 Section C Data Structure Programs — 5 Complete Model Solutions</h1>
+        <p>Exact 5-mark ISC Section C solutions for WordPile (Stack), CrateRack (Stack), PrintSpooler (Linear Queue), CircularQueue (front=rear=0), and linear-array Deque (ISC Holder/RingGame pattern).</p>
+        <section><h2>Program 1 (Section C Paper Q1 — 5 Marks): class WordPile (String Stack)</h2>
+<p>WordPile holds up to cap words (String w[], int cap, int top). Write WordPile(int c) initializing cap = c, top = -1, void pushWord(String v) printing &quot;WordPile is full&quot; on overflow, and String popWord() returning &quot;\\&quot; (two backslashes) on underflow. (b) Name the entity and its principle.</p>
+<section><article><h3>Show Complete 5-Mark Solution — WordPile (Parts a &amp; b)</h3><p>(b) Entity: Stack. Operating Principle: LIFO (Last-In, First-Out). Note: In Java, returning two backslashes requires escaping each backslash as &quot;\\&quot;.</p></article></section></section>
+<section><h2>Program 2 (Section C Paper Q2 — 5 Marks): class CrateRack (double Stack)</h2>
+<p>CrateRack stores industrial crate weights (double wt[], int size, int top). Specify CrateRack(int s), void loadCrate(double x) printing &quot;RACK OVERFLOW&quot; if full, and double unloadCrate() returning -99.99 if empty. (b) State underflow boundary condition and one system memory management application.</p>
+<section><article><h3>Show Complete 5-Mark Solution — CrateRack (Parts a &amp; b)</h3><p>(b) Underflow boundary condition: top == -1. Application in system memory management: Maintaining the Call Stack (Activation Records / Stack Frames) during function calls and recursion.</p></article></section></section>
+<section><h2>Program 3 (Section C Paper Q3 — 5 Marks): class PrintSpooler (Linear Queue, front = 0, rear = 0)</h2>
+<p>PrintSpooler holds integer print job IDs (int job[], int capacity, int front, int rear) with PrintSpooler(int max) initializing capacity = max, front = 0, rear = 0. Specify constructor, void addJob(int id) printing &quot;SPOOLER FULL&quot; on overflow, and int executeJob() returning -999 on underflow.</p>
+<section><article><h3>Show Complete 5-Mark Solution — PrintSpooler (Convention B: front = 0, rear = 0)</h3><p>Because front and rear both start at 0, rear points to the NEXT free slot: empty when front == rear, full when rear == capacity!</p></article></section></section>
+<section><h2>Program 4 (Section C Paper Q4 — 5 Marks): class CircularQueue (front = 0, rear = 0 Convention)</h2>
+<p>CircularQueue has int que[], int lim, int front, int rear initialized by CircularQueue(int l) with lim = l, front = 0, rear = 0. Specify void insert(int val) (displaying &quot;QUEUE OVERFLOW&quot; if full) and int delete() (returning -9999 if empty). (b) How does it overcome linear queue memory wastage?</p>
+<section><article><h3>Show Complete 5-Mark Solution — CircularQueue (Convention B: front = 0, rear = 0)</h3><p>(a) With front = 0 and rear = 0 (no separate count variable), one slot is kept as a sentinel to distinguish Full from Empty: Empty when front == rear, Full when (rear + 1) % lim == front.
+(b) It wraps rear back from index lim - 1 to index 0 using modulo arithmetic, reusing all memory slots vacated by previous deletions at the front.</p></article></section></section>
+<section><h2>Program 5 (Classic ISC Board Deque Pattern): class DeQueue (Linear Front/Rear Pointer Style)</h2>
+<p>Many ISC Board papers define a Deque (e.g., DeQueue / Diary / Shelf) with int arr[], int lim, int front, int rear initialized to front = 0, rear = 0 (non-circular linear shift-free style where addFront inserts at --front if front &gt; 0 and addRear inserts at rear++ if rear &lt; lim). Here is the exact ISC Board model solution:</p>
+<section><article><h3>Show Complete ISC Board Linear-Pointer DeQueue Class (addFront, addRear, popFront, popRear)</h3><p>Notice how cleanly front &gt; 0 guards addFront and rear &lt; lim guards addRear, while front == rear checks underflow for both deletions:</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Linear Data Structures: Stacks, Queues, Circular Queues &amp; Deques</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-stack-lifo-push-pop-peek-java/">1. Stacks (LIFO): Operations, Overflow/Underflow, Algorithms &amp; Applications</a></li><li><a href="/notes/class-12/isc-class-12-linear-queue-fifo-enqueue-dequeue-false-overflow/">2. Simple Linear Queues (FIFO), Both ISC Pointer Conventions &amp; False Overflow</a></li><li><a href="/notes/class-12/isc-class-12-circular-queue-modulo-wrap-around-java/">3. Circular Queues: Modulo Wrap-Around, Eliminating Wastage &amp; Both Conventions</a></li><li><a href="/notes/class-12/isc-class-12-double-ended-queue-deque-java-operations/">4. Double-Ended Queues (Deques): All 4 Operations, Wrap-Around &amp; Restricted Variants</a></li><li><a href="/notes/class-12/isc-class-12-section-c-stack-queue-circular-queue-deque-programs/">5. ISC Section C Class-Design Masterclass (WordPile, CrateRack, PrintSpooler, CircularQueue &amp; Deque)</a></li><li><a href="/notes/class-12/isc-class-12-stack-queue-circular-queue-deque-mcqs/">6. Complete Practice Bank (20 Board &amp; Drive Exam MCQs + 4 Dry-Run Traces)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-section-c-stack-queue-circular-queue-deque-programs/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

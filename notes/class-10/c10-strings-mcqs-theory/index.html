@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>4. Theory Q&amp;A &amp; Complete MCQ Bank (25 Board-Style Questions) — String Handling (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 4. Theory Q&amp;A &amp; Complete MCQ Bank (25 Board-Style Questions) under String Handling for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-strings-mcqs-theory/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="4. Theory Q&amp;A &amp; Complete MCQ Bank (25 Board-Style Questions) — String Handling (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 4. Theory Q&amp;A &amp; Complete MCQ Bank (25 Board-Style Questions) under String Handling for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-strings-mcqs-theory/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="4. Theory Q&amp;A &amp; Complete MCQ Bank (25 Board-Style Questions) — String Handling (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 4. Theory Q&amp;A &amp; Complete MCQ Bank (25 Board-Style Questions) under String Handling for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"4. Theory Q&A & Complete MCQ Bank (25 Board-Style Questions)","description":"Study 4. Theory Q&A & Complete MCQ Bank (25 Board-Style Questions) under String Handling for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-strings-mcqs-theory/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"4. Theory Q&A & Complete MCQ Bank (25 Board-Style Questions)","item":"https://piandpixels.in/notes/class-10/c10-strings-mcqs-theory/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>String Handling</span>
+      </nav>
+      <article>
+        <h1>4. Theory Q&amp;A &amp; Complete MCQ Bank (25 Board-Style Questions) — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on String Handling: 4. Theory Q&amp;A &amp; Complete MCQ Bank (25 Board-Style Questions) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Part A: Essential Theory &amp; Quick-Statement Q&amp;A</h2>
+<section><article><h3>1. Why is String called immutable in Java? Give an example.</h3><p>Once a String object is created, its value cannot be changed. Methods like toUpperCase() or replace() return a brand-new String object without altering the original String. Example: String s = &quot;hello&quot;; s.toUpperCase(); still keeps s as &quot;hello&quot;.</p></article>
+<article><h3>2. Can we compare two Strings using == in Java? Why or why not?</h3><p>No (for content comparison). The == operator checks whether two reference variables point to the exact same memory address, NOT whether their characters match. Always use s1.equals(s2) or s1.equalsIgnoreCase(s2) to compare String contents.</p></article>
+<article><h3>3. Distinguish between length and length().</h3><p>length is a final property/field used to find the number of elements in an array (e.g., arr.length). length() is a String class method used to find the number of characters in a String (e.g., str.length()).</p></article>
+<article><h3>4. State the purpose and return type of: (i) indexOf()  (ii) compareTo()  (iii) replace(char, char)  (iv) endsWith()  (v) startsWith()  (vi) trim()</h3><p>(i) indexOf(): first index of char/substring → int
+(ii) compareTo(): lexicographical comparison → int
+(iii) replace(char, char): replaces all occurrences of a char → String
+(iv) endsWith(): checks suffix → boolean
+(v) startsWith(): checks prefix → boolean
+(vi) trim(): removes leading &amp; trailing spaces → String.</p></article>
+<article><h3>5. Write single Java statements for each:
+a) Extract the second letter of a word stored in wd.
+b) Check if the second letter of a String wd is uppercase.
+c) Find out the longer String between s1 and s2.</h3><p>a) char ch = wd.charAt(1);
+b) boolean b = Character.isUpperCase(wd.charAt(1));
+c) String longer = (s1.length() &gt; s2.length()) ? s1 : s2;</p></article>
+<article><h3>6. Write statements to: (a) store number 275 as a String, (b) convert that String to a numeric value, (c) update the number by adding 1000.</h3><p>a) String s = &quot;275&quot;; (or String s = Integer.toString(275);)
+b) int n = Integer.parseInt(s);
+c) n = n + 1000; // n becomes 1275</p></article>
+<article><h3>7. Write the function prototype for:
+(a) check() receiving char ch and int n and returning true/false.
+(b) PosChar() receiving a character and returning an integer.</h3><p>(a) boolean check(char ch, int n)
+(b) int PosChar(char ch)</p></article></section></section>
+<section><h2>Part B: 18 Practice MCQs (From Test on String Handling 2025 &amp; Board Papers)</h2>
+<section><article><h3>MCQ 1. The String class belongs to which package?
+(a) java.lang   (b) java.io   (c) java.String   (d) java.characters</h3><p>Correct Option: (a) java.lang.</p></article>
+<article><h3>MCQ 2. String s = &quot;Hello&quot;; boolean b = s.equals(s.toUpperCase()); Value of b?
+(a) true   (b) false   (c) Error   (d) null</h3><p>Correct Option: (b) false. &quot;Hello&quot;.equals(&quot;HELLO&quot;) is case-sensitive, so it returns false.</p></article>
+<article><h3>MCQ 3. Which String function NEVER returns a negative value?
+(a) indexOf()   (b) compareTo()   (c) length()   (d) lastIndexOf()</h3><p>Correct Option: (c) length() (always &gt;= 0; indexOf/lastIndexOf can return -1, and compareTo can return any negative int).</p></article>
+<article><h3>MCQ 4. String s = &quot;computer&quot;; s.toUpperCase(); System.out.println(s); prints:
+(a) computer   (b) COMPUTER   (c) Compile-time error   (d) Runtime error</h3><p>Correct Option: (a) computer — Strings are immutable; s.toUpperCase() does not modify s unless reassigned (s = s.toUpperCase()).</p></article>
+<article><h3>MCQ 5. System.out.println(&quot;The exam is knocking at the door&quot;.indexOf(&quot;is&quot;)); prints:
+(a) 8   (b) 9   (c) 10   (d) 11</h3><p>Correct Option: (b) 9. Count carefully: 0:T 1:h 2:e 3:space 4:e 5:x 6:a 7:m 8:space 9:i 10:s.</p></article>
+<article><h3>MCQ 6. System.out.println(&quot;JAVA&quot;.indexOf(&quot;Java&quot;.charAt(&quot;Java&quot;.length()))); results in:
+(a) A   (b) 3   (c) Throws StringIndexOutOfBoundsException   (d) -1</h3><p>Correct Option: (c) Throws StringIndexOutOfBoundsException, because &quot;Java&quot;.length() is 4 and valid indices are 0..3.</p></article>
+<article><h3>MCQ 7. What does &quot; &quot;.isEmpty() return vs &quot; &quot;.isBlank()?
+(a) true, true   (b) false, true   (c) true, false   (d) false, false</h3><p>Correct Option: (b) false, true. A single space has length 1 (not empty), but contains only whitespace (blank).</p></article>
+<article><h3>MCQ 8. What is the return type of &quot;JAVA&quot;.substring(1, 3)?
+(a) char   (b) String   (c) int   (d) char[]</h3><p>Correct Option: (b) String (returns &quot;AV&quot;).</p></article>
+<article><h3>MCQ 9. What does &quot;APPLE&quot;.compareTo(&quot;APPLEJUICE&quot;) return?
+(a) 5   (b) -5   (c) 0   (d) -1</h3><p>Correct Option: (b) -5. No character mismatch occurs, so it returns left.length() − right.length() = 5 − 10 = -5.</p></article>
+<article><h3>MCQ 10. What does &quot;ALPHABET&quot;.compareTo(&quot;ALPHABAT&quot;) return?
+(a) 4   (b) -4   (c) 0   (d) 1</h3><p>Correct Option: (a) 4. First mismatch is &#39;E&#39; (69) vs &#39;A&#39; (65) → 69 − 65 = 4.</p></article>
+<article><h3>MCQ 11. What does &quot;DEDICATE&quot;.compareTo(&quot;DEVOTE&quot;) return?
+(a) 18   (b) -18   (c) 2   (d) -2</h3><p>Correct Option: (b) -18. First mismatch at index 2 is &#39;D&#39; (68) vs &#39;V&#39; (86) → 68 − 86 = -18.</p></article>
+<article><h3>MCQ 12. What is stored in res: double res = Math.pow(&quot;345&quot;.indexOf(&#39;5&#39;), 3);
+(a) 125.0   (b) 8.0   (c) 27.0   (d) 8</h3><p>Correct Option: (b) 8.0. &quot;345&quot;.indexOf(&#39;5&#39;) is 2, and Math.pow(2, 3) returns double 8.0.</p></article>
+<article><h3>MCQ 13. What does &quot;ACHIEVEMENT&quot;.replace(&#39;E&#39;, &#39;A&#39;) return?
+(a) ACHIAVAMANT   (b) ACHIAVEMENT   (c) ACHIEVEMANT   (d) achiavamant</h3><p>Correct Option: (a) ACHIAVAMANT (replaces ALL occurrences of &#39;E&#39; with &#39;A&#39;).</p></article>
+<article><h3>MCQ 14. System.out.println(&quot;four:&quot; + 4 + 2); and System.out.println(&quot;Four:&quot; + (2 + 2)); output:
+(a) four:6 and Four:4   (b) four:42 and Four:4   (c) four:42 and Four:22   (d) Error</h3><p>Correct Option: (b) four:42 and Four:4. Without parentheses, left-to-right concatenation turns 4 and 2 into text; parentheses force arithmetic addition first.</p></article>
+<article><h3>MCQ 15. Which method removes leading and trailing blank spaces from a String?
+(a) stripAll()   (b) remove()   (c) trim()   (d) clean()</h3><p>Correct Option: (c) trim().</p></article>
+<article><h3>MCQ 16. What is the length of s.substring(a, b) (assuming valid indices)?
+(a) b - a + 1   (b) b - a   (c) b - a - 1   (d) a + b</h3><p>Correct Option: (b) b - a (because a is inclusive and b is exclusive).</p></article>
+<article><h3>MCQ 17. int k = &quot;Hello&quot;.charAt(&quot;Hello&quot;.indexOf(&#39;h&#39;)); causes:
+(a) Prints 72   (b) Prints -1   (c) Compile-Time Error   (d) Runtime Error (StringIndexOutOfBoundsException)</h3><p>Correct Option: (d) Runtime Error (StringIndexOutOfBoundsException)! Lowercase &#39;h&#39; is not in &quot;Hello&quot;, so indexOf(&#39;h&#39;) returns -1, and charAt(-1) crashes at runtime.</p></article>
+<article><h3>MCQ 18. String x[] = {&quot;Artificial Intelligence&quot;, &quot;IOT&quot;, &quot;Machine Learning&quot;, &quot;Big Data&quot;}; What do x[3] and x.length print?
+(a) Big Data and 4   (b) Machine Learning and 4   (c) Big Data and 8   (d) Error</h3><p>Correct Option: (a) Big Data and 4.</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in String Handling</h2>
+        <ul><li><a href="/notes/class-10/c10-strings-fundamentals/">1. Fundamentals, 4 Declaration Ways, Immutability &amp; Exceptions</a></li><li><a href="/notes/class-10/c10-strings-methods-reference/">2. Complete String Methods Reference (All 22 Methods by Return Type)</a></li><li><a href="/notes/class-10/c10-strings-core-algorithms/">3. Core String Algorithms (Word Extraction, Palindrome, Piglatin, Cipher &amp; Patterns)</a></li><li><a href="/notes/class-10/c10-strings-mcqs-theory/">4. Theory Q&amp;A &amp; Complete MCQ Bank (25 Board-Style Questions)</a></li><li><a href="/notes/class-10/c10-strings-snippets-level1/">5. Find Output Drills — Level 1 (24 Core &amp; Exam Snippets)</a></li><li><a href="/notes/class-10/c10-strings-snippets-level2/">6. Find Output Drills — Level 2 (41 Advanced Chaining &amp; Trap Snippets)</a></li><li><a href="/notes/class-10/c10-strings-programs-char-level/">7. Solved Programs: Character, Vowel, Name Initials, Duplicates &amp; Validation</a></li><li><a href="/notes/class-10/c10-strings-programs-word-level/">8. Solved Programs: Word Extraction, Sentence Manipulation &amp; Sorting Words</a></li><li><a href="/notes/class-10/c10-strings-complete-worksheet/">9. Complete 51-Question String Practice Worksheet</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-strings-mcqs-theory/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

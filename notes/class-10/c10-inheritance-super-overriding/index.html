@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3. The super Keyword, Constructor Chaining &amp; Method Overriding — Inheritance, Encapsulation &amp; Scope (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 3. The super Keyword, Constructor Chaining &amp; Method Overriding under Inheritance, Encapsulation &amp; Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-inheritance-super-overriding/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="3. The super Keyword, Constructor Chaining &amp; Method Overriding — Inheritance, Encapsulation &amp; Scope (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 3. The super Keyword, Constructor Chaining &amp; Method Overriding under Inheritance, Encapsulation &amp; Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-inheritance-super-overriding/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="3. The super Keyword, Constructor Chaining &amp; Method Overriding — Inheritance, Encapsulation &amp; Scope (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 3. The super Keyword, Constructor Chaining &amp; Method Overriding under Inheritance, Encapsulation &amp; Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"3. The super Keyword, Constructor Chaining & Method Overriding","description":"Study 3. The super Keyword, Constructor Chaining & Method Overriding under Inheritance, Encapsulation & Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-inheritance-super-overriding/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"3. The super Keyword, Constructor Chaining & Method Overriding","item":"https://piandpixels.in/notes/class-10/c10-inheritance-super-overriding/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>Inheritance, Encapsulation &amp; Scope</span>
+      </nav>
+      <article>
+        <h1>3. The super Keyword, Constructor Chaining &amp; Method Overriding — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on Inheritance, Encapsulation &amp; Scope: 3. The super Keyword, Constructor Chaining &amp; Method Overriding by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Three Uses of the &quot;super&quot; Keyword</h2>
+<p>Just as &quot;this&quot; refers to the current class object, the &quot;super&quot; keyword refers to the immediate parent (superclass) object.</p>
+<ol><li>Access Superclass Variable (super.varName): Differentiates a parent class field when a subclass declares a field with the exact same name (field hiding).</li><li>Invoke Superclass Method (super.methodName()): Calls the parent class’s version of a method that has been overridden in the subclass.</li><li>Invoke Superclass Constructor (super(args)): Calls a matching constructor of the immediate parent class. MUST be the very first statement inside the subclass constructor!</li></ol>
+<aside><strong>Implicit super() Rule (Frequently Tested in MCQs!):</strong> <p>If a subclass does not define a constructor (or its constructor does not explicitly call super(...)), the Java compiler automatically inserts a hidden &quot;super();&quot; call as the first line to invoke the parent class’s no-argument constructor. Therefore, the superclass constructor ALWAYS executes BEFORE the subclass constructor.</p></aside></section>
+<section><h2>Method Overriding (Run-Time Polymorphism)</h2>
+<p>When a subclass redefines a method that already exists in its superclass — keeping the exact same method name, parameter list (signature), and compatible return type — it is called Method Overriding. It implements Run-Time Polymorphism (Dynamic Method Dispatch).</p>
+<ul><li>@Override Annotation: Commonly placed directly above an overridden method so the compiler verifies you matched the superclass signature accurately.</li><li>Which Methods CAN Be Overridden: Only inherited non-static, non-final, non-private instance methods.</li><li>Which Methods CANNOT Be Overridden: Constructors (not inherited), private methods (not visible to subclass), final methods (explicitly locked), and static methods (redefining a static method in a subclass is method hiding, not overriding).</li></ul>
+<figure><figcaption>Demonstrating super(), super.display(), super.x &amp; @Override</figcaption><pre><code>class Parent {
+    protected int x = 10;
+
+    Parent(int val) {
+        this.x = val;
+        System.out.println(&quot;Parent constructor called&quot;);
+    }
+
+    void display() {
+        System.out.println(&quot;Parent display(): x = &quot; + x);
+    }
+}
+
+class Child extends Parent {
+    int x = 50; // Hides Parent&#39;s x
+
+    Child(int parentVal, int childVal) {
+        super(parentVal); // MUST be the very first line!
+        this.x = childVal;
+        System.out.println(&quot;Child constructor called&quot;);
+    }
+
+    @Override
+    void display() {
+        super.display(); // Calls Parent&#39;s display() first
+        System.out.println(&quot;Child x = &quot; + this.x + &quot;, Parent x = &quot; + super.x);
+    }
+
+    public static void main(String[] args) {
+        Child c = new Child(100, 250);
+        c.display();
+    }
+}</code></pre></figure></section>
+<section><h2>Method Overloading vs Method Overriding (Essential Comparison)</h2>
+<table><thead><tr><th>Basis of Difference</th><th>Method Overloading</th><th>Method Overriding</th></tr></thead><tbody><tr><td>Where It Happens</td><td>Within the SAME class (or between superclass &amp; subclass with different parameters).</td><td>Always between a Superclass and its Subclass (requires Inheritance).</td></tr><tr><td>Method Signature</td><td>Same method name, DIFFERENT parameter list (count, type, or order).</td><td>Exact SAME method name AND exact SAME parameter list.</td></tr><tr><td>Polymorphism Type</td><td>Compile-Time Polymorphism (Static Binding).</td><td>Run-Time Polymorphism (Dynamic Binding).</td></tr><tr><td>Return Type</td><td>Can be same or different (return type alone cannot overload).</td><td>Must be the same (or a subclass/covariant return type).</td></tr><tr><td>static / private / final Methods</td><td>CAN be overloaded.</td><td>CANNOT be overridden.</td></tr></tbody></table></section>
+      </article>
+      <aside>
+        <h2>More in Inheritance, Encapsulation &amp; Scope</h2>
+        <ul><li><a href="/notes/class-10/c10-inheritance-fundamentals/">1. Introduction to Inheritance, Terminology &amp; IS-A Relationship</a></li><li><a href="/notes/class-10/c10-inheritance-types/">2. Five Types of Inheritance &amp; Why Java Disallows Multiple Class Inheritance</a></li><li><a href="/notes/class-10/c10-inheritance-super-overriding/">3. The super Keyword, Constructor Chaining &amp; Method Overriding</a></li><li><a href="/notes/class-10/c10-encapsulation-access-specifiers/">4. Encapsulation &amp; Access Specifiers (public, protected, default, private)</a></li><li><a href="/notes/class-10/c10-variable-types-scope/">5. Variable Types, Four Scopes &amp; Lifetimes (Local, Block, Instance, Static)</a></li><li><a href="/notes/class-10/c10-inheritance-mcqs-theory/">6. Complete MCQ Bank (30 Board MCQs), Theory Q&amp;A &amp; Error Drills</a></li><li><a href="/notes/class-10/c10-inheritance-programs/">7. Solved Inheritance Programming Bank (4 Complete Exam Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-inheritance-super-overriding/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

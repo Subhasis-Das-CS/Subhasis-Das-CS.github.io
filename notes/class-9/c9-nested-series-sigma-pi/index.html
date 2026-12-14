@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>4. Mathematical Nested Series (Sigma Σ &amp; Pi Π Notation to Nested Loops) — Nested Loops, Patterns &amp; Nested-Loop Programming (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 4. Mathematical Nested Series (Sigma Σ &amp; Pi Π Notation to Nested Loops) under Nested Loops, Patterns &amp; Nested-Loop Programming for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-nested-series-sigma-pi/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="4. Mathematical Nested Series (Sigma Σ &amp; Pi Π Notation to Nested Loops) — Nested Loops, Patterns &amp; Nested-Loop Programming (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 4. Mathematical Nested Series (Sigma Σ &amp; Pi Π Notation to Nested Loops) under Nested Loops, Patterns &amp; Nested-Loop Programming for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-nested-series-sigma-pi/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="4. Mathematical Nested Series (Sigma Σ &amp; Pi Π Notation to Nested Loops) — Nested Loops, Patterns &amp; Nested-Loop Programming (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 4. Mathematical Nested Series (Sigma Σ &amp; Pi Π Notation to Nested Loops) under Nested Loops, Patterns &amp; Nested-Loop Programming for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"4. Mathematical Nested Series (Sigma Σ & Pi Π Notation to Nested Loops)","description":"Study 4. Mathematical Nested Series (Sigma Σ & Pi Π Notation to Nested Loops) under Nested Loops, Patterns & Nested-Loop Programming for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-nested-series-sigma-pi/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"4. Mathematical Nested Series (Sigma Σ & Pi Π Notation to Nested Loops)","item":"https://piandpixels.in/notes/class-9/c9-nested-series-sigma-pi/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Nested Loops, Patterns &amp; Nested-Loop Programming</span>
+      </nav>
+      <article>
+        <h1>4. Mathematical Nested Series (Sigma Σ &amp; Pi Π Notation to Nested Loops) — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Nested Loops, Patterns &amp; Nested-Loop Programming: 4. Mathematical Nested Series (Sigma Σ &amp; Pi Π Notation to Nested Loops) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Understanding Sigma (Σ) and Pi (Π) Notation (From Class Notes)</h2>
+<p>To convert complex multi-term series cleanly into nested loops, express each inner term and the outer sum using two standard mathematical symbols: Capital Sigma (Σ) for summation (+) and Capital Pi (Π) for product (×).</p>
+<table><thead><tr><th>Symbol</th><th>Meaning</th><th>Accumulator Init</th><th>Examples &amp; Java Single-Loop Equivalent</th></tr></thead><tbody><tr><td>Σ (Capital Sigma)</td><td>Summation (adds terms from lower limit to upper limit)</td><td>int s = 0; (or double s = 0.0;)</td><td>Σ(i=1..n) i = 1+2+...+n  →  s += i;
+Σ(i=1..n) i² = 1²+2²+...+n²  →  s += i*i;
+Σ(i=1..n) 2i = 2+4+...+2n  →  s += 2*i;
+Σ(i=1..n) (2i-1) = 1+3+...+(2n-1)  →  s += 2*i - 1;</td></tr><tr><td>Π (Capital Pi)</td><td>Product (multiplies terms from lower limit to upper limit)</td><td>int p = 1; (or long p = 1;)</td><td>Π(i=1..n) i = 1×2×...×n = n!  →  p *= i;
+Π(i=1..n) 2i = 2×4×...×2n  →  p *= 2*i;</td></tr></tbody></table></section>
+<section><h2>5-Step Method to Convert Any Nested Series Into Code</h2>
+<ol><li>Look at the operator INSIDE each bracketed term: &quot;+&quot; means inner loop is a Sum (s1 = 0, s1 += j); &quot;×&quot; (or factorial !) means inner loop is a Product (p = 1, p *= j).</li><li>Identify the lower limit (usually constant, like 1) and the upper limit (varies from term to term → call it i).</li><li>Observe the range of i across all terms (e.g., 1 to n, or 2 to n) — that becomes your OUTER loop.</li><li>Reset the inner accumulator (s1 = 0 or p = 1) INSIDE the outer loop right before the inner loop starts!</li><li>Combine the term into the outer sum s (use double and 1.0 / ... whenever there is division!).</li></ol>
+<aside><strong>Critical Double-Division Rule for Fractional Nested Series!:</strong> <p>In fractional series like S = 1/1 + 1/(1+2) + 1/(1+2+3) + ... or S = 1/1! + 1/2! + ... + 1/n!, NEVER write &quot;int s = 0; int term = 1 / s1;&quot; — integer division makes 1 / 3 = 0! Always use &quot;double s = 0.0;&quot; and &quot;1.0 / s1&quot; or &quot;(double) s1 / p&quot;.</p></aside></section>
+<section><h2>All 6 Classic Nested Series Solved (From Notes &amp; Test on Patterns/Series)</h2>
+<figure><figcaption>NestedSeriesSuite.java</figcaption><pre><code>class NestedSeriesSuite {
+    public static void main(String[] args) {
+        int n = 5;
+        double x = 2.0;
+
+        // Series 1: S = 1 + (1+2) + (1+2+3) + ... + (1+2+...+n)  [Σ(i=1..n) Σ(j=1..i) j]
+        int s1 = 0;
+        for (int i = 1; i &lt;= n; i++) {
+            int innerSum = 0;
+            for (int j = 1; j &lt;= i; j++) innerSum += j;
+            s1 += innerSum;
+        }
+        System.out.println(&quot;Series 1 = &quot; + s1); // 35
+
+        // Series 2: S = (1*2) + (1*2*3) + ... + (1*2*...*n)  [Σ(i=2..n) Π(j=1..i) j]
+        long s2 = 0;
+        for (int i = 2; i &lt;= n; i++) {
+            long p = 1;
+            for (int j = 1; j &lt;= i; j++) p *= j;
+            s2 += p;
+        }
+        System.out.println(&quot;Series 2 = &quot; + s2); // 2 + 6 + 24 + 120 = 152
+
+        // Series 3: S = 1/1 + 1/(1+2) + 1/(1+2+3) + ... + 1/(1+2+...+n)
+        double s3 = 0.0;
+        for (int i = 1; i &lt;= n; i++) {
+            int innerSum = 0;
+            for (int j = 1; j &lt;= i; j++) innerSum += j;
+            s3 += 1.0 / innerSum;
+        }
+        System.out.println(&quot;Series 3 = &quot; + s3);
+
+        // Series 4: S = 1/1! + 1/2! + 1/3! + ... + 1/n!
+        double s4 = 0.0;
+        for (int i = 1; i &lt;= n; i++) {
+            long p = 1;
+            for (int j = 1; j &lt;= i; j++) p *= j;
+            s4 += 1.0 / p;
+        }
+        System.out.println(&quot;Series 4 = &quot; + s4);
+
+        // Series 5: S = 1/1 + (1+2)/(1*2) + (1+2+3)/(1*2*3) + ... + (1+..+n)/(1*..*n)
+        double s5 = 0.0;
+        for (int i = 1; i &lt;= n; i++) {
+            int innerSum = 0;
+            long p = 1;
+            for (int j = 1; j &lt;= i; j++) {
+                innerSum += j;
+                p *= j;
+            }
+            s5 += (double) innerSum / p;
+        }
+        System.out.println(&quot;Series 5 = &quot; + s5);
+
+        // Series 6 (From Test on Patterns Q6-b): S = x/2! + x^2/3! + x^3/4! + ... + x^n/(n+1)!
+        double s6 = 0.0;
+        for (int i = 1; i &lt;= n; i++) {
+            long fact = 1;
+            for (int j = 1; j &lt;= i + 1; j++) fact *= j;
+            s6 += Math.pow(x, i) / fact;
+        }
+        System.out.println(&quot;Series 6 = &quot; + s6);
+    }
+}</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Nested Loops, Patterns &amp; Nested-Loop Programming</h2>
+        <ul><li><a href="/notes/class-9/c9-nested-fundamentals-labelling/">1. Structure, Execution Count, Dependent vs Independent &amp; Labelling</a></li><li><a href="/notes/class-9/c9-nested-symbol-patterns/">2. Symbol &amp; Star Patterns (Independent, Dependent, Mixed &amp; Index Map Method)</a></li><li><a href="/notes/class-9/c9-nested-number-char-patterns/">3. Number &amp; Character Patterns (All 4 Dependent Types, Floyd’s, Pascal’s &amp; Alphabets)</a></li><li><a href="/notes/class-9/c9-nested-series-sigma-pi/">4. Mathematical Nested Series (Sigma Σ &amp; Pi Π Notation to Nested Loops)</a></li><li><a href="/notes/class-9/c9-nested-loop-programming/">5. Nested Loop Programming (Ranges, Primes, Special Numbers, Tables &amp; Triplets)</a></li><li><a href="/notes/class-9/c9-nested-mcqs-theory/">6. Complete MCQ Bank &amp; Theory Q&amp;A (16 Board Questions)</a></li><li><a href="/notes/class-9/c9-nested-output-drills/">7. Solved Output &amp; Error Drills (All 16 Drive Nested-Loop Snippets)</a></li><li><a href="/notes/class-9/c9-nested-complete-worksheet/">8. Complete Pattern Exam &amp; Homework Solutions (All Drive Worksheets)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-nested-series-sigma-pi/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

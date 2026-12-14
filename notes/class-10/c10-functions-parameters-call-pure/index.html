@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3. Formal vs Actual Parameters, Call by Value/Reference &amp; Pure/Impure — User-Defined Methods (Functions) (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 3. Formal vs Actual Parameters, Call by Value/Reference &amp; Pure/Impure under User-Defined Methods (Functions) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-functions-parameters-call-pure/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="3. Formal vs Actual Parameters, Call by Value/Reference &amp; Pure/Impure — User-Defined Methods (Functions) (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 3. Formal vs Actual Parameters, Call by Value/Reference &amp; Pure/Impure under User-Defined Methods (Functions) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-functions-parameters-call-pure/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="3. Formal vs Actual Parameters, Call by Value/Reference &amp; Pure/Impure — User-Defined Methods (Functions) (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 3. Formal vs Actual Parameters, Call by Value/Reference &amp; Pure/Impure under User-Defined Methods (Functions) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"3. Formal vs Actual Parameters, Call by Value/Reference & Pure/Impure","description":"Study 3. Formal vs Actual Parameters, Call by Value/Reference & Pure/Impure under User-Defined Methods (Functions) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-functions-parameters-call-pure/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"3. Formal vs Actual Parameters, Call by Value/Reference & Pure/Impure","item":"https://piandpixels.in/notes/class-10/c10-functions-parameters-call-pure/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>User-Defined Methods (Functions)</span>
+      </nav>
+      <article>
+        <h1>3. Formal vs Actual Parameters, Call by Value/Reference &amp; Pure/Impure — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on User-Defined Methods (Functions): 3. Formal vs Actual Parameters, Call by Value/Reference &amp; Pure/Impure by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Parameterized vs Non-Parameterized Functions</h2>
+<ul><li>Non-Parameterized Function: Takes no arguments in its parentheses — e.g., void greet() { System.out.println(&quot;Hello&quot;); }.</li><li>Parameterized Function: Accepts input values inside parentheses so the same logic works on different data — e.g., void sum(int a, int b).</li></ul>
+<table><thead><tr><th>Basis</th><th>Formal Parameters</th><th>Actual Parameters (Arguments)</th></tr></thead><tbody><tr><td>Where Found</td><td>In the function header / definition.</td><td>In the function call statement.</td></tr><tr><td>Role</td><td>Act as local placeholder variables receiving incoming values.</td><td>Real values, variables, or expressions passed into the function.</td></tr><tr><td>Syntax Rule</td><td>Must specify data types for every parameter (e.g., int a, int b).</td><td>Do NOT include data types (e.g., obj.sum(5, k)).</td></tr><tr><td>Example</td><td>void show(int a) -&gt; &quot;a&quot; is formal.</td><td>obj.show(10); or obj.show(k); -&gt; &quot;10&quot; and &quot;k&quot; are actual.</td></tr></tbody></table></section>
+<section><h2>Call by Value vs Call by Reference</h2>
+<table><thead><tr><th>Feature</th><th>Call by Value (Pass by Value)</th><th>Call by Reference (Pass by Reference)</th></tr></thead><tbody><tr><td>What is Passed?</td><td>A copy of the actual parameter’s value.</td><td>The memory reference (address) of the actual object/array.</td></tr><tr><td>Effect of Changes</td><td>Changes made to formal parameters inside the method do NOT affect the actual parameters.</td><td>Changes made to object fields or array elements inside the method REFLECT on the original object/array.</td></tr><tr><td>Data Types in Java</td><td>Used for ALL primitive types (byte, short, char, int, long, float, double, boolean).</td><td>Used for non-primitive reference types (Objects and Arrays).</td></tr><tr><td>Purity Tendency</td><td>Usually associated with Pure Functions.</td><td>Usually associated with Impure Functions when object state is modified.</td></tr></tbody></table>
+<figure><figcaption>Call by Value vs Call by Reference in Java</figcaption><pre><code>class CallDemo {
+    int a;
+
+    // 1. Call by Value (primitive int) — Pure function
+    void tryModifyPrimitive(int x) {
+        x = x + 100; // Only modifies local copy x
+    }
+
+    // 2. Call by Reference (object passed as parameter) — Impure function
+    void changeObject(CallDemo obj) {
+        obj.a = 50;  // Modifies the original object&#39;s field in Heap!
+    }
+
+    public static void main(String[] args) {
+        CallDemo ob = new CallDemo();
+
+        // Testing Call by Value
+        int num = 10;
+        ob.tryModifyPrimitive(num);
+        System.out.println(&quot;After Call by Value, num = &quot; + num); // Still 10
+
+        // Testing Call by Reference
+        ob.a = 10;
+        System.out.println(&quot;Before Call by Reference, ob.a = &quot; + ob.a); // 10
+        ob.changeObject(ob);
+        System.out.println(&quot;After Call by Reference, ob.a = &quot; + ob.a);  // 50
+    }
+}</code></pre></figure>
+<aside><strong>Important ICSE Rule:</strong> <p>Java does NOT support Call by Reference for primitive data types, but supports passing object references (and arrays) so methods can modify the state of the passed object.</p></aside></section>
+<section><h2>Pure Functions vs Impure Functions</h2>
+<table><thead><tr><th>Basis</th><th>Pure Function</th><th>Impure Function</th></tr></thead><tbody><tr><td>Object State</td><td>Does NOT modify the state (instance variables) of the object.</td><td>Modifies the state (instance variables) of the object or causes side effects.</td></tr><tr><td>Output Predictability</td><td>Depends only on its input parameters and local variables; always returns the same output for the same input.</td><td>Behavior/output may change across calls because it mutates shared state.</td></tr><tr><td>Example</td><td>int square(int x) { return x * x; }</td><td>void change(Program obj) { obj.a = 50; }  or  void increment() { count++; }</td></tr></tbody></table></section>
+      </article>
+      <aside>
+        <h2>More in User-Defined Methods (Functions)</h2>
+        <ul><li><a href="/notes/class-10/c10-functions-memory-variables/">1. Syntax, Memory Allocation, Variables &amp; Variable Shadowing</a></li><li><a href="/notes/class-10/c10-functions-return-types/">2. Return Types, void, Type Promotion, Nested Calls &amp; Recursion</a></li><li><a href="/notes/class-10/c10-functions-parameters-call-pure/">3. Formal vs Actual Parameters, Call by Value/Reference &amp; Pure/Impure</a></li><li><a href="/notes/class-10/c10-functions-overloading-signature/">4. Method Prototype, Method Signature &amp; Function Overloading</a></li><li><a href="/notes/class-10/c10-functions-theory-mcqs/">5. Theory Q&amp;A, Fill-in-the-Blanks &amp; 20 Practice MCQs</a></li><li><a href="/notes/class-10/c10-functions-output-errors/">6. Find Output, Prototypes &amp; Find Errors (Solved Snippets)</a></li><li><a href="/notes/class-10/c10-functions-programming-bank/">7. Complete Programming Bank (Class Design, Overloading &amp; Exam Programs)</a></li><li><a href="/notes/class-10/c10-functions-advanced-challenges/">8. Advanced Function Challenges (8 High-Order Problems)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-functions-parameters-call-pure/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

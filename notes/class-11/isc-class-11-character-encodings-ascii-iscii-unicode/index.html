@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ASCII, ISCII &amp; Unicode (UTF-8, UTF-16, UTF-32) | ISC Class 11 CS</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Compare ASCII, ISCII, and Unicode (UTF-8, UTF-16, UTF-32) with bit widths, code point ranges, and ISC Specimen Paper answers." />
+    <meta name="keywords" content="ISC Class 11 Computer Science, Number Systems Conversion, 1s and 2s Complement Subtraction, IEEE 754 Single Double Precision, ASCII ISCII Unicode, ISC Class 11, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-11/isc-class-11-character-encodings-ascii-iscii-unicode/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="ASCII, ISCII &amp; Unicode (UTF-8, UTF-16, UTF-32) | ISC Class 11 CS" />
+    <meta property="og:description" content="Compare ASCII, ISCII, and Unicode (UTF-8, UTF-16, UTF-32) with bit widths, code point ranges, and ISC Specimen Paper answers." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-11/isc-class-11-character-encodings-ascii-iscii-unicode/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ASCII, ISCII &amp; Unicode (UTF-8, UTF-16, UTF-32) | ISC Class 11 CS" />
+    <meta name="twitter:description" content="Compare ASCII, ISCII, and Unicode (UTF-8, UTF-16, UTF-32) with bit widths, code point ranges, and ISC Specimen Paper answers." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Character Encodings: ASCII, ISCII & Unicode Explained","description":"Compare ASCII, ISCII, and Unicode (UTF-8, UTF-16, UTF-32) with bit widths, code point ranges, and ISC Specimen Paper answers.","url":"https://piandpixels.in/notes/class-11/isc-class-11-character-encodings-ascii-iscii-unicode/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"6. Character Encodings: ASCII, ISCII & Unicode (UTF-8, UTF-16, UTF-32)","item":"https://piandpixels.in/notes/class-11/isc-class-11-character-encodings-ascii-iscii-unicode/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-11/">Class 11 (ISC)</a> &rsaquo;
+        <span>Numbers, Complements, IEEE 754 &amp; Encodings</span>
+      </nav>
+      <article>
+        <h1>Character Encodings: ASCII, ISCII &amp; Unicode Explained</h1>
+        <p>Compare ASCII, ISCII, and Unicode (UTF-8, UTF-16, UTF-32) with bit widths, code point ranges, and ISC Specimen Paper answers.</p>
+        <section><h2>Why Character Encoding Schemes Exist</h2>
+<p>Computers store everything internally as binary $0$s and $1$s. A character encoding scheme assigns a unique numeric code (code point) to every letter, digit, punctuation mark, and control signal so text can be stored, processed, and exchanged reliably across devices.</p>
+<table><thead><tr><th>Feature</th><th>ASCII</th><th>ISCII</th><th>Unicode</th></tr></thead><tbody><tr><td>Full Form</td><td>American Standard Code for Information Interchange</td><td>Indian Script Code for Information Interchange</td><td>Universal Coded Character Set</td></tr><tr><td>Bit Width</td><td>$7$-bit (Standard); $8$-bit (Extended ASCII)</td><td>$8$-bit encoding</td><td>Variable / Multi-byte (UTF-8, UTF-16, UTF-32; Java `char` uses $16$-bit UTF-16)</td></tr><tr><td>Characters Supported</td><td>$2^7 = 128$ chars ($0$–$127$); Extended: $2^8 = 256$ ($0$–$255$)</td><td>$256$ code points ($0$–$127$ ASCII $+$ $128$–$255$ Indic)</td><td>$1{,}114{,}112$ code points ($160{,}755+$ assigned characters globally)</td></tr><tr><td>Scripts / Languages</td><td>English alphabets, digits, basic symbols &amp; control codes ONLY.</td><td>English (lower half $0$–$127$) $+$ $10$ Indian Brahmi-derived scripts (Devanagari, Bengali, Gujarati, Gurmukhi, Tamil, Telugu, Kannada, Malayalam, Oriya, Assamese).</td><td>Nearly all living &amp; historic writing systems worldwide $+$ mathematical symbols &amp; emojis.</td></tr><tr><td>Standardized By</td><td>ANSI (USA, 1963)</td><td>BIS — Bureau of Indian Standards (1991)</td><td>Unicode Consortium (superset of ASCII)</td></tr></tbody></table></section>
+<section><h2>Unicode Transformation Formats (UTF-8, UTF-16, UTF-32) &amp; ISC Key Points</h2>
+<ul><li>Backward Compatibility: The first $128$ code points of Unicode (`U+0000` to `U+007F`) are IDENTICAL to $7$-bit ASCII (e.g., `&#39;A&#39;` $= 65 = \text{0x0041}$, `&#39;a&#39;` $= 97 = \text{0x0061}$, `&#39;0&#39;` $= 48 = \text{0x0030}$, Space $= 32 = \text{0x0020}$).</li><li>UTF-8: Variable-length encoding ($1$ to $4$ bytes per character). ASCII characters take just $1$ byte — dominant encoding on the Web (HTML, JSON, Linux).</li><li>UTF-16: Uses $2$ bytes ($16$ bits) for all Basic Multilingual Plane characters (and $4$ bytes via surrogate pairs for rare symbols/emojis). Used internally by Java’s `char` and `String`!</li><li>UTF-32: Fixed-length $4$ bytes ($32$ bits) per character — fastest random indexing, highest memory usage.</li><li>ISCII Significance: Allowed a single phonetic keyboard layout (INSCRIPT) to type seamlessly across Indian regional scripts before Unicode absorbed Indic scripts into dedicated code blocks (e.g., Devanagari `U+0900`–`U+097F`, Bengali `U+0980`–`U+09FF`).</li></ul>
+<aside><strong>ISC Specimen Paper Q1(c): Differentiate Between ASCII and Unicode:</strong> <p>1) ASCII is a $7$-bit code representing $128$ characters limited mainly to English, whereas Unicode is a universal multi-byte encoding ($16$-bit UTF-16 in Java) representing characters from virtually all world languages.
+2) ASCII uses decimal codes $0$–$127$, whereas Unicode uses hexadecimal code points (`U+0000` to `U+10FFFF`) and is a superset of ASCII.</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Numbers, Complements, IEEE 754 &amp; Encodings</h2>
+        <ul><li><a href="/notes/class-11/isc-class-11-positional-number-systems-radix-memory-units/">1. Positional Number Systems, Radix/Base, Memory Units &amp; Observations</a></li><li><a href="/notes/class-11/isc-class-11-base-conversions-binary-octal-decimal-hexadecimal/">2. Base Conversions (Integer &amp; Fractional — All 12 Directions)</a></li><li><a href="/notes/class-11/isc-class-11-radix-complements-1s-2s-8s-16s-signed-range/">3. Radix Complements (1’s, 2’s, 7’s, 8’s, 15’s, 16’s) &amp; Signed Binary Range</a></li><li><a href="/notes/class-11/isc-class-11-binary-octal-hex-arithmetic-complement-subtraction/">4. Binary, Octal &amp; Hex Arithmetic + 1’s &amp; 2’s Complement Subtraction</a></li><li><a href="/notes/class-11/isc-class-11-ieee-754-floating-point-half-single-double-precision/">5. Floating-Point Normalization &amp; IEEE 754 (Half, Single, Double, Subnormals &amp; Special Cases)</a></li><li><a href="/notes/class-11/isc-class-11-character-encodings-ascii-iscii-unicode/">6. Character Encodings: ASCII, ISCII &amp; Unicode (UTF-8, UTF-16, UTF-32)</a></li><li><a href="/notes/class-11/isc-class-11-number-systems-solved-exercises-mcqs/">7. Complete Solved Exercise Bank (All 42 Exercises + Test Q1–Q10 + MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-11/isc-class-11-character-encodings-ascii-iscii-unicode/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

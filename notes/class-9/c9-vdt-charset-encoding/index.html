@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1. Character Set, Delimiters, ASCII, Extended ASCII &amp; Unicode — Values, Data Types &amp; Tokens (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 1. Character Set, Delimiters, ASCII, Extended ASCII &amp; Unicode under Values, Data Types &amp; Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-vdt-charset-encoding/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="1. Character Set, Delimiters, ASCII, Extended ASCII &amp; Unicode — Values, Data Types &amp; Tokens (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 1. Character Set, Delimiters, ASCII, Extended ASCII &amp; Unicode under Values, Data Types &amp; Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-vdt-charset-encoding/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="1. Character Set, Delimiters, ASCII, Extended ASCII &amp; Unicode — Values, Data Types &amp; Tokens (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 1. Character Set, Delimiters, ASCII, Extended ASCII &amp; Unicode under Values, Data Types &amp; Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"1. Character Set, Delimiters, ASCII, Extended ASCII & Unicode","description":"Study 1. Character Set, Delimiters, ASCII, Extended ASCII & Unicode under Values, Data Types & Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-vdt-charset-encoding/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"1. Character Set, Delimiters, ASCII, Extended ASCII & Unicode","item":"https://piandpixels.in/notes/class-9/c9-vdt-charset-encoding/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Values, Data Types &amp; Tokens</span>
+      </nav>
+      <article>
+        <h1>1. Character Set, Delimiters, ASCII, Extended ASCII &amp; Unicode — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Values, Data Types &amp; Tokens: 1. Character Set, Delimiters, ASCII, Extended ASCII &amp; Unicode by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Java Character Set</h2>
+<p>A character set is the complete set of valid characters (letters, digits, and symbols) that a programming language recognizes and uses to construct tokens and statements.</p>
+<p>Java uses the 16-bit UTF-16 Unicode encoding scheme for its char data type, meaning every character is stored in 16 bits (2 bytes) and Java supports characters from virtually all world languages.</p>
+<ul><li>Alphabets (Letters): Uppercase A–Z and lowercase a–z.</li><li>Digits: 0–9.</li><li>Special Characters: ! @ # $ % ^ &amp; * ( ) _ + - = { } [ ] ; : &#39; &quot; , . / ? \ | ~ `</li><li>Whitespace Characters: Blank space, horizontal tab (\t), newline (\n), carriage return (\r), form feed (\f).</li></ul></section>
+<section><h2>Delimiters in Java</h2>
+<p>A delimiter is a symbol or character used to separate tokens (words, values, operators, or statements) in a Java program and define boundaries between different code elements.</p>
+<ul><li>Whitespace delimiters: space, tab, newline.</li><li>Punctuation &amp; separator delimiters: comma (,), semicolon (;), dot (.), question mark (?).</li><li>Grouping delimiters: parentheses (), curly braces {}, square brackets [].</li><li>Operator delimiters: +, -, *, /, %, &amp;, !, =, etc.</li><li>Special characters that are NOT delimiters: Underscore (_) and Dollar sign ($) — because they are valid parts of identifiers/variable names rather than token separators!</li></ul></section>
+<section><h2>Character Encoding Schemes: ASCII vs Extended ASCII vs Unicode</h2>
+<p>Earlier character encoding schemes such as ISO-8859 and 7-bit ASCII had limited character capacity and lacked multilingual compatibility. Unicode replaced these older schemes to provide one universal character representation system across languages and platforms.</p>
+<table><thead><tr><th>Feature</th><th>Standard ASCII</th><th>Extended ASCII</th><th>Unicode (Java UTF-16)</th></tr></thead><tbody><tr><td>Full Form</td><td>American Standard Code for Information Interchange</td><td>8-bit Extension of ASCII</td><td>Universal Coded Character Set</td></tr><tr><td>Bit Size</td><td>7-bit encoding</td><td>8-bit encoding</td><td>16-bit (in Java char; supports UTF-8, UTF-16, UTF-32)</td></tr><tr><td>Total Characters</td><td>128 characters</td><td>256 characters</td><td>65,536 in BMP (160,755+ total assigned characters in Unicode standard)</td></tr><tr><td>Numeric Range</td><td>0 to 127 (Decimal)</td><td>0 to 255 (Decimal: 0–127 standard + 128–255 extra symbols)</td><td>0x0000 to 0xFFFF (Hexadecimal in Java char)</td></tr><tr><td>Number System Used</td><td>Decimal / Binary</td><td>Decimal / Binary</td><td>Hexadecimal (e.g., &#39;\u0041&#39; for &#39;A&#39;)</td></tr><tr><td>Language Support</td><td>English letters, digits, basic symbols &amp; control chars</td><td>English + extra graphical/foreign Latin symbols</td><td>Multilingual — supports almost all global scripts &amp; emojis</td></tr></tbody></table></section>
+<section><h2>Essential ASCII Values Table (Must Memorize for ICSE!)</h2>
+<table><thead><tr><th>Character Group</th><th>ASCII Decimal Range</th><th>Key Reference Points</th></tr></thead><tbody><tr><td>Uppercase Letters (&#39;A&#39; to &#39;Z&#39;)</td><td>65 to 90</td><td>&#39;A&#39; = 65, &#39;B&#39; = 66, &#39;E&#39; = 69, &#39;Z&#39; = 90</td></tr><tr><td>Lowercase Letters (&#39;a&#39; to &#39;z&#39;)</td><td>97 to 122</td><td>&#39;a&#39; = 97, &#39;b&#39; = 98, &#39;z&#39; = 122  (Lowercase = Uppercase + 32)</td></tr><tr><td>Digits (&#39;0&#39; to &#39;9&#39;)</td><td>48 to 57</td><td>&#39;0&#39; = 48, &#39;5&#39; = 53, &#39;9&#39; = 57</td></tr><tr><td>Blank Space (&#39; &#39;)</td><td>32</td><td>Single space character</td></tr></tbody></table>
+<aside><strong>Fast ASCII Calculation Trick:</strong> <p>Memorize just four starting numbers: Space = 32, &#39;0&#39; = 48, &#39;A&#39; = 65, &#39;a&#39; = 97. From those, you can find any letter or digit instantly — e.g., &#39;E&#39; is the 5th letter → 65 + 4 = 69; &#39;a&#39; - &#39;A&#39; is always 32.</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Values, Data Types &amp; Tokens</h2>
+        <ul><li><a href="/notes/class-9/c9-vdt-charset-encoding/">1. Character Set, Delimiters, ASCII, Extended ASCII &amp; Unicode</a></li><li><a href="/notes/class-9/c9-vdt-escape-sequences/">2. Escape Sequences (All 9 Non-Graphic Characters &amp; Output Tracing)</a></li><li><a href="/notes/class-9/c9-vdt-tokens/">3. Tokens in Java: Keywords, Identifiers, Literals, Separators &amp; Punctuators</a></li><li><a href="/notes/class-9/c9-vdt-datatypes-packages/">4. Data Types Hierarchy, Sizes, Ranges, Default Values &amp; Java Packages</a></li><li><a href="/notes/class-9/c9-vdt-variables-expressions/">5. Variable Declaration, Initialization, Pure/Impure Expressions &amp; Statements</a></li><li><a href="/notes/class-9/c9-vdt-type-conversion/">6. Type Conversion (Implicit &amp; Explicit), Type Promotion &amp; char Arithmetic</a></li><li><a href="/notes/class-9/c9-vdt-practice-bank/">7. Complete Practice Bank (25 MCQs, 10 T/F, 10 Blanks, Outputs &amp; 25 SAQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-vdt-charset-encoding/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

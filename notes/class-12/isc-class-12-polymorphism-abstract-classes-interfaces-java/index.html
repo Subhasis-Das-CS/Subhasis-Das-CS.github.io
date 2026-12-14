@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Polymorphism, Abstract Classes vs Interfaces in Java | ISC Class 12 CS</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Visual comparison of Compile-Time vs Run-Time Polymorphism, abstract class syntax, Java interface rules, and ISC Board comparison tables." />
+    <meta name="keywords" content="Dynamic Method Dispatch Java, Abstract class vs Interface ISC, Overloading vs Overriding, implements keyword Java, ISC Class 12 Computer Science, Java Inheritance notes, super keyword constructor chaining, Abstract class vs Interface Java, Method Overloading vs Overriding, ISC Section C Inheritance programs, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-polymorphism-abstract-classes-interfaces-java/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Polymorphism, Abstract Classes vs Interfaces in Java | ISC Class 12 CS" />
+    <meta property="og:description" content="Visual comparison of Compile-Time vs Run-Time Polymorphism, abstract class syntax, Java interface rules, and ISC Board comparison tables." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-polymorphism-abstract-classes-interfaces-java/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Polymorphism, Abstract Classes vs Interfaces in Java | ISC Class 12 CS" />
+    <meta name="twitter:description" content="Visual comparison of Compile-Time vs Run-Time Polymorphism, abstract class syntax, Java interface rules, and ISC Board comparison tables." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Polymorphism (Dynamic Dispatch), Abstract Classes & Interfaces — ISC Class 12 Java","description":"Visual comparison of Compile-Time vs Run-Time Polymorphism, abstract class syntax, Java interface rules, and ISC Board comparison tables.","url":"https://piandpixels.in/notes/class-12/isc-class-12-polymorphism-abstract-classes-interfaces-java/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"4. Polymorphism (Overloading vs Overriding), Abstract Classes & Interfaces","item":"https://piandpixels.in/notes/class-12/isc-class-12-polymorphism-abstract-classes-interfaces-java/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Inheritance, Interfaces, Polymorphism &amp; Abstract Classes</span>
+      </nav>
+      <article>
+        <h1>Polymorphism (Dynamic Dispatch), Abstract Classes &amp; Interfaces — ISC Class 12 Java</h1>
+        <p>Visual comparison of Compile-Time vs Run-Time Polymorphism, abstract class syntax, Java interface rules, and ISC Board comparison tables.</p>
+        <section><h2>1. Polymorphism: Compile-Time (Overloading) vs Run-Time (Dynamic Method Dispatch)</h2>
+<p>Polymorphism (&quot;many forms&quot;) allows a single method name or reference type to perform different behaviors depending on context. In Java, Run-Time Polymorphism is achieved via Dynamic Method Dispatch: a superclass reference variable (e.g., Shape ref = new Circle();) holds a subclass object, and the JVM decides at runtime which overridden method to execute based on the ACTUAL object in memory, not the reference type.</p>
+<table><thead><tr><th>Basis of Comparison</th><th>Method Overloading</th><th>Method Overriding</th></tr></thead><tbody><tr><td>Where It Occurs</td><td>Within the SAME class (or inherited + new overload).</td><td>Strictly across Superclass and Subclass (requires inheritance).</td></tr><tr><td>Parameter List</td><td>MUST be different (count, types, or order).</td><td>MUST be IDENTICAL.</td></tr><tr><td>Return Type</td><td>Can be same or different (return type alone cannot overload).</td><td>Must be identical (or covariant subclass).</td></tr><tr><td>Binding Time</td><td>Compile-time (Early / Static Binding).</td><td>Run-time (Late / Dynamic Binding).</td></tr><tr><td>private / static / final</td><td>CAN be overloaded.</td><td>CANNOT be overridden.</td></tr></tbody></table></section>
+<section><h2>2. Abstract Classes vs Interfaces (High-Frequency ISC Theory &amp; Coding Topic)</h2>
+<p>An Abstract Class (declared with the abstract keyword) serves as a partial blueprint: it can contain both abstract methods (no body, ending with ;) and regular concrete methods, plus instance variables and constructors. You CANNOT instantiate an abstract class directly using new — a subclass must extend it and implement every abstract method.</p>
+<p>An Interface (declared with the interface keyword) is a pure behavioral contract implemented by classes using the implements keyword. Every variable in an interface is implicitly public static final (a constant), and every standard method is implicitly public abstract (no body).</p>
+<table><thead><tr><th>Feature</th><th>Abstract Class</th><th>Interface</th></tr></thead><tbody><tr><td>Keyword to Inherit</td><td>extends (a class can extend ONLY ONE abstract class)</td><td>implements (a class can implement MULTIPLE interfaces!)</td></tr><tr><td>Methods Allowed</td><td>Both abstract (no body) AND concrete (with body) methods.</td><td>Traditionally all public abstract (Java 8+ also allows default &amp; static methods).</td></tr><tr><td>Variables / Data Members</td><td>Can have instance variables (private, protected, public, mutable).</td><td>Strictly constants ONLY — implicitly public static final (must be initialized!).</td></tr><tr><td>Constructors</td><td>CAN have constructors (called via super() by subclasses).</td><td>CANNOT have constructors.</td></tr><tr><td>Object Creation (new)</td><td>Cannot be instantiated directly.</td><td>Cannot be instantiated directly.</td></tr><tr><td>Interface-to-Interface</td><td>—</td><td>An interface EXTENDS another interface (interface B extends A).</td></tr></tbody></table>
+<aside><strong>Two Easy Marks Saved on Interface Implementation in Java!:</strong> <p>1) Because every interface method is implicitly public, the implementing class MUST explicitly declare the method as public (writing void area() without public gives a &quot;attempting to assign weaker access privileges&quot; compile error!).
+2) A class can simultaneously extend ONE superclass AND implement multiple interfaces — extends MUST always come BEFORE implements: class SmartPhone extends Phone implements Camera, GPS { ... }</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Inheritance, Interfaces, Polymorphism &amp; Abstract Classes</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-java-inheritance-types-diamond-problem/">1. Inheritance Fundamentals, All 5 Types &amp; The Diamond Problem</a></li><li><a href="/notes/class-12/isc-class-12-java-super-keyword-constructor-chaining-overriding/">2. The super Keyword, Constructor Chaining &amp; Method Overriding</a></li><li><a href="/notes/class-12/isc-class-12-java-access-specifiers-variable-scope/">3. Access Specifiers (Visibility Matrix) &amp; Variable Types / Scopes</a></li><li><a href="/notes/class-12/isc-class-12-polymorphism-abstract-classes-interfaces-java/">4. Polymorphism (Overloading vs Overriding), Abstract Classes &amp; Interfaces</a></li><li><a href="/notes/class-12/isc-class-12-section-c-inheritance-java-programs-solved/">5. ISC Section C Inheritance Programming Masterclass (5 Complete Board Programs)</a></li><li><a href="/notes/class-12/isc-class-12-java-inheritance-mcqs-output-snippets/">6. Complete Practice Bank (All 20 Drive MCQs + 6 ISC Bonus MCQs + 4 Output Snippets)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-polymorphism-abstract-classes-interfaces-java/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

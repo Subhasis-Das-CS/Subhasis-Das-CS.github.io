@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3. try-catch, Multiple catch, finally &amp; throw vs throws (Worked Code) — OOP, Exception Handling &amp; Object Passing (ISC Class 11) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 3. try-catch, Multiple catch, finally &amp; throw vs throws (Worked Code) under OOP, Exception Handling &amp; Object Passing for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ISC Class 11, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-11/c11-exceptions-code-throw-throws/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="3. try-catch, Multiple catch, finally &amp; throw vs throws (Worked Code) — OOP, Exception Handling &amp; Object Passing (ISC Class 11) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 3. try-catch, Multiple catch, finally &amp; throw vs throws (Worked Code) under OOP, Exception Handling &amp; Object Passing for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-11/c11-exceptions-code-throw-throws/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="3. try-catch, Multiple catch, finally &amp; throw vs throws (Worked Code) — OOP, Exception Handling &amp; Object Passing (ISC Class 11) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 3. try-catch, Multiple catch, finally &amp; throw vs throws (Worked Code) under OOP, Exception Handling &amp; Object Passing for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"3. try-catch, Multiple catch, finally & throw vs throws (Worked Code)","description":"Study 3. try-catch, Multiple catch, finally & throw vs throws (Worked Code) under OOP, Exception Handling & Object Passing for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-11/c11-exceptions-code-throw-throws/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"3. try-catch, Multiple catch, finally & throw vs throws (Worked Code)","item":"https://piandpixels.in/notes/class-11/c11-exceptions-code-throw-throws/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-11/">Class 11 (ISC)</a> &rsaquo;
+        <span>OOP, Exception Handling &amp; Object Passing</span>
+      </nav>
+      <article>
+        <h1>3. try-catch, Multiple catch, finally &amp; throw vs throws (Worked Code) — Class 11 (ISC) | Pi &amp; Pixels</h1>
+        <p>Complete Class 11 (ISC) notes on OOP, Exception Handling &amp; Object Passing: 3. try-catch, Multiple catch, finally &amp; throw vs throws (Worked Code) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>1. Basic try-catch &amp; Multiple catch Blocks</h2>
+<p>When an exception occurs inside a try block, Java immediately stops executing the remaining statements inside try and jumps to the FIRST matching catch block. Once handled, execution continues normally with the statements after the try-catch structure.</p>
+<figure><figcaption>JavaException.java &amp; MultipleCatchBlock1.java (From Drive Notes)</figcaption><pre><code>// Example 1: Basic try-catch
+public class JavaException {
+    public static void main(String args[]) {
+        try {
+            int data = 100 / 0; // Raises ArithmeticException
+            System.out.println(&quot;This line is skipped!&quot;);
+        } catch (ArithmeticException e) {
+            System.out.println(e);
+        }
+        System.out.println(&quot;rest of the code...&quot;);
+    }
+}
+
+// Example 2: Multiple catch Blocks (Specific -&gt; General order!)
+public class MultipleCatchBlock1 {
+    public static void main(String[] args) {
+        try {
+            int a[] = new int[5];
+            a[5] = 30 / 0; // RHS (30 / 0) evaluates FIRST -&gt; ArithmeticException!
+        } catch (ArithmeticException e) {
+            System.out.println(&quot;Arithmetic Exception occurs&quot;);
+        } catch (ArrayIndexOutOfBoundsException e) {
+            System.out.println(&quot;ArrayIndexOutOfBounds Exception occurs&quot;);
+        } catch (Exception e) {
+            System.out.println(&quot;Parent Exception occurs&quot;);
+        }
+        System.out.println(&quot;rest of the code&quot;);
+    }
+}</code></pre></figure>
+<aside><strong>Two Subtle Exam Traps in Multiple catch Blocks!:</strong> <p>1) Order Rule: Always place more specific child exceptions (like ArithmeticException) BEFORE parent catch(Exception e). Putting catch(Exception e) first makes all subsequent catch blocks unreachable → COMPILE-TIME ERROR!
+2) Evaluation Order in a[5] = 30 / 0: Java evaluates the right-hand side (30 / 0) BEFORE assigning into a[5], so ArithmeticException fires first — NOT ArrayIndexOutOfBoundsException!</p></aside></section>
+<section><h2>2. The finally Block (Guaranteed Cleanup)</h2>
+<p>The finally block executes regardless of whether the try block succeeds cleanly, throws a caught exception, or throws an uncaught exception. The ONLY cases where finally does NOT execute are if System.exit(0) is called or the JVM crashes fatally.</p>
+<figure><figcaption>TestFinallyBlock.java (From Drive Notes)</figcaption><pre><code>class TestFinallyBlock {
+    public static void main(String args[]) {
+        try {
+            int data = 25 / 5; // No exception thrown here
+            System.out.println(data);
+        } catch (NullPointerException e) {
+            System.out.println(e); // Skipped because no exception occurred
+        } finally {
+            System.out.println(&quot;finally block is always executed&quot;);
+        }
+        System.out.println(&quot;rest of the code...&quot;);
+    }
+}</code></pre></figure></section>
+<section><h2>3. Difference Between throw and throws (High-Frequency 5-Point ISC Table)</h2>
+<table><thead><tr><th>Basis of Difference</th><th>throw</th><th>throws</th></tr></thead><tbody><tr><td>1. Purpose / Definition</td><td>Explicitly throws an exception object inside a method or block of code.</td><td>Declares exceptions in a method header that might occur during execution (does NOT throw by itself).</td></tr><tr><td>2. Exception Propagation</td><td>Mainly used to throw unchecked exceptions directly (throwing a checked exception still requires handling or throws).</td><td>Declares both checked and unchecked exceptions; specifically used to propagate checked exceptions up to the caller.</td></tr><tr><td>3. Syntax</td><td>Followed by an exception OBJECT instance (e.g., throw new ArithmeticException(&quot;msg&quot;);).</td><td>Followed by exception CLASS NAME(s) (e.g., throws IOException, SQLException).</td></tr><tr><td>4. Placement</td><td>Used INSIDE a method or constructor body.</td><td>Used WITH the method or constructor signature/header.</td></tr><tr><td>5. Multiplicity</td><td>Can throw ONLY ONE exception at a time.</td><td>Can declare MULTIPLE comma-separated exception classes (e.g., main() throws IOException, SQLException).</td></tr></tbody></table></section>
+<section><h2>4. Worked Examples: throw vs throws</h2>
+<figure><figcaption>TestThrow.java &amp; TestThrows.java (From Drive Notes)</figcaption><pre><code>// Example A: Using throw to enforce custom validation
+public class TestThrow {
+    public static void checkNum(int num) {
+        if (num &lt; 1) {
+            throw new ArithmeticException(&quot;Number is negative, cannot calculate square&quot;);
+        } else {
+            System.out.println(&quot;Square of &quot; + num + &quot; is &quot; + (num * num));
+        }
+    }
+
+    public static void main(String[] args) {
+        try {
+            checkNum(-3);
+        } catch (ArithmeticException e) {
+            System.out.println(&quot;Caught: &quot; + e.getMessage());
+        }
+        System.out.println(&quot;Rest of the code..&quot;);
+    }
+}
+
+// Example B: Using throws in method header + handling in caller
+public class TestThrows {
+    public static int divideNum(int m, int n) throws ArithmeticException {
+        int div = m / n;
+        return div;
+    }
+
+    public static void main(String[] args) {
+        TestThrows obj = new TestThrows();
+        try {
+            System.out.println(obj.divideNum(45, 0));
+        } catch (ArithmeticException e) {
+            System.out.println(&quot;Number cannot be divided by 0&quot;);
+        }
+        System.out.println(&quot;Rest of the code..&quot;);
+    }
+}</code></pre></figure>
+<aside><strong>What if TestThrow Did NOT Have try-catch in main()?:</strong> <p>If checkNum(-3) is called directly without try-catch, the JVM prints the ArithmeticException stack trace and terminates immediately — so &quot;Rest of the code..&quot; would NEVER execute!</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in OOP, Exception Handling &amp; Object Passing</h2>
+        <ul><li><a href="/notes/class-11/c11-oop-architecture-design/">1. ISC OOP Review: JVM, Static vs Non-Static, this &amp; Class-Design Blueprint</a></li><li><a href="/notes/class-11/c11-exceptions-fundamentals/">2. Exception Handling: Hierarchy, Checked vs Unchecked &amp; 5 Keywords</a></li><li><a href="/notes/class-11/c11-exceptions-code-throw-throws/">3. try-catch, Multiple catch, finally &amp; throw vs throws (Worked Code)</a></li><li><a href="/notes/class-11/c11-object-passing-reference/">4. Object Passing &amp; Returning Objects (Call by Reference Concepts)</a></li><li><a href="/notes/class-11/c11-object-passing-set-a/">5. Solved Object-Passing Programs — Set A (TimeCalc, TransMat, Distance, MixString, PrimeDigits)</a></li><li><a href="/notes/class-11/c11-object-passing-set-b/">6. Solved Object-Passing Programs — Set B (MergeArray, SeriesSum, VowelShift, MatAdd, Complex)</a></li><li><a href="/notes/class-11/c11-isc-number-programs-solved/">7. ISC Class-Design Number Programs (10 Flagship Board-Style Solutions)</a></li><li><a href="/notes/class-11/c11-oop-exceptions-practice/">8. Complete 29-Program ISC Checklist, 15 MCQs &amp; Output/Error Drills</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-11/c11-exceptions-code-throw-throws/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

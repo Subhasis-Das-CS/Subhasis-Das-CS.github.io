@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>7. Solved Loop Snippets — Level 2 (37 Hard Drills + Final Boss) — Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 7. Solved Loop Snippets — Level 2 (37 Hard Drills + Final Boss) under Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-iter-snippets-level2/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="7. Solved Loop Snippets — Level 2 (37 Hard Drills + Final Boss) — Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 7. Solved Loop Snippets — Level 2 (37 Hard Drills + Final Boss) under Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-iter-snippets-level2/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="7. Solved Loop Snippets — Level 2 (37 Hard Drills + Final Boss) — Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 7. Solved Loop Snippets — Level 2 (37 Hard Drills + Final Boss) under Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"7. Solved Loop Snippets — Level 2 (37 Hard Drills + Final Boss)","description":"Study 7. Solved Loop Snippets — Level 2 (37 Hard Drills + Final Boss) under Iterative Constructs (Loops, Sequences, Series & Special Numbers) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-iter-snippets-level2/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"7. Solved Loop Snippets — Level 2 (37 Hard Drills + Final Boss)","item":"https://piandpixels.in/notes/class-9/c9-iter-snippets-level2/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers)</span>
+      </nav>
+      <article>
+        <h1>7. Solved Loop Snippets — Level 2 (37 Hard Drills + Final Boss) — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers): 7. Solved Loop Snippets — Level 2 (37 Hard Drills + Final Boss) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Set A: All 17 Drills from Loop Snippets Sheet (Solved &amp; Error-Checked)</h2>
+<section><article><h3>LS 1 &amp; LS 2 (Conversions + Bug Checks):
+1) int i = 0, x = 0; while (i &lt;= 20) { println(i); x++; i++; } -&gt; Convert to for.
+2) for (int x = 0, c = 0; c &lt;= 10; c = c - 2) x++; -&gt; Note syntax fix &amp; convert to do-while.</h3><p>1) for (int i = 0, x = 0; i &lt;= 20; i++, x++) System.out.println(i);
+2) Note: Original &quot;for (int x=0; int c=0; ...)&quot; has a syntax error (cannot use two semicolons/types in init; use comma: int x = 0, c = 0). Also c = c - 2 makes c go 0, -2, -4... causing an infinite loop since c &lt;= 10 stays true! Do-while conversion:
+int x = 0, c = 0; do { x++; c = c - 2; } while (c &lt;= 10);</p></article>
+<article><h3>LS 3 (Null Loop):
+int m = 2, n = 15;
+for (int i = 1; i &lt; 5; i++); m++; --n;
+System.out.println(&quot;m=&quot; + m); System.out.println(&quot;n=&quot; + n);</h3><p>Null loop terminates at &quot;;&quot;. Both m++ and --n run ONCE after the loop: m=3, n=14.</p></article>
+<article><h3>LS 4 &amp; LS 5 (Rewrite &amp; Output):
+4) int f=1; for (int i=1; i&lt;5; i++) { f*=i; println(f); } -&gt; while
+5) for (int i=5; i&gt;=0; i-=2) { println(i*i); } -&gt; do-while</h3><p>4) while: int f=1, i=1; while (i&lt;5) { f*=i; println(f); i++; }  → Output: 1, 2, 6, 24
+5) do-while: int i=5; do { println(i*i); i-=2; } while (i&gt;=0);  → Output: 25, 9, 1</p></article>
+<article><h3>LS 6 &amp; LS 7:
+6) int n1 = 20, n2 = 30; for (int i = 1; i &lt; n1 - n2; i++) println(n1 - i);
+7) Assuming int a = 0, b = 5: for (int i = 0; i &lt; 6; i++, a++) a += 3; b--; println(&quot;a=&quot; + a + &quot;, b=&quot; + b);</h3><p>6) n1 - n2 = -10. Condition 1 &lt; -10 is FALSE immediately → 0 executions, NO output!
+7) Without braces, ONLY &quot;a += 3;&quot; is inside the loop (6 iterations × (+3 +1) = +24 → a = 24), and b-- runs ONCE outside (b = 4).</p></article>
+<article><h3>LS 8 (Tricky Body Modification):
+for (int i = 15; i &gt; 1; i -= 2) { if (i &gt; 10) System.out.println(i++); else System.out.println(i--); }</h3><p>When i &gt; 10, net change per step is (+1 − 2) = −1. When i &lt;= 10, net change is (−1 − 2) = −3!
+Output (on separate lines): 15, 14, 13, 12, 11, 10, 7, 4</p></article>
+<article><h3>LS 9, LS 10 &amp; LS 11 (Output + Execution Count):
+9) int p = 200; while (true) { if (p &lt; 100) break; p -= 20; } println(p);
+10) int x = 5, y = 50; while (x &lt;= y) { y /= x; println(y); }
+11) int k = 1, i = 2; while (++i &lt; 6) k *= i; println(k);</h3><p>9) Output: 80 | Loop entered 7 times (6 subtractions 200→180→160→140→120→100→80, breaks on 7th).
+10) Output: 10 then 2 | Executed 2 times.
+11) Output: 60 (1×3×4×5) | Executed 3 times.</p></article>
+<article><h3>LS 12 &amp; LS 13 (Postfix Condition Traps):
+12) int i = 1; while (i++ &lt; 3) { i++; print(i + &quot; &quot;); } print(i);
+13) int i = 1; while (i++ &lt; 1) { i++; print(i + &quot; &quot;); } print(i);</h3><p>12) Check 1: 1&lt;3 true (i→2), body i++→3 prints &quot;3 &quot;. Check 2: 3&lt;3 false (i→4), loop ends, prints 4 → Output: 3 4
+13) Check 1: 1&lt;1 false (i→2), body runs 0 times, prints 2 → Output: 2</p></article>
+<article><h3>LS 14 &amp; LS 15 (Find Errors):
+14) while (ctr != 10); { ctr = 1; sum = sum + a; ctr = ctr + 1; }
+15) int x = 50, y = 5; while (x &gt;= y) { Y = x / y; println(y + &quot; &quot;); }</h3><p>14) Two errors: (1) Semicolon after while(ctr != 10); creates an infinite null loop! (2) Resetting ctr = 1 inside the loop would ALSO cause an infinite loop (initialize ctr = 1 BEFORE the loop!).
+15) Compile-time error: uppercase Y is undeclared (case-sensitivity!). Even if fixed to y = x / y, y oscillates 10 → 5 → 10 → 5 forever (infinite loop)!</p></article>
+<article><h3>LS 16 &amp; LS 17 (Output + Execution Count):
+16) int x = 1, i = 1; while (i++ &lt; 5) { if (i == 2) continue; x *= i; } println(x);
+17) int x = 1000, y = 9, z = 5; do { x = x / y; z = z++ + 1; } while (y &lt;= x); println(x); println(z);</h3><p>16) i becomes 2 (skipped), 3 (x=3), 4 (x=12), 5 (x=60). Output: 60 (4 iterations).
+17) Trace: Iter 1: x=111, z=6; Iter 2: x=12, z=7; Iter 3: x=1, z=8 (9&lt;=1 false). Executed 3 times. Output: 1 then 8.</p></article></section></section>
+<section><h2>Set B: Practice Set Drills (Q1 – Q18) + New Level Unlocked (Q19–Q20) + Final Boss</h2>
+<section><article><h3>PS Q1–Q6 (Conversions &amp; Errors):
+1) Convert to while: for (int j = 10; j &gt; 0; j -= 2) println(j);
+2) Convert to do-while: int x = 0; while (x &lt; 15) x += 3;
+3) Rewrite as for &amp; output: int a = 5, b = 12; while (a &lt;= b) { println(&quot;a = &quot; + a); a += 2; b--; }
+5) Fix error: int count = 1; while (count &lt;= 10); { println(count); count++; }
+6) Rewrite as while &amp; output: int m = 4; for (int n = 1; n &lt;= 3; n++) m += n; println(&quot;m = &quot; + m);</h3><p>1) int j = 10; while (j &gt; 0) { println(j); j -= 2; }
+2) int x = 0; do { x += 3; } while (x &lt; 15);
+3) for (int a = 5, b = 12; a &lt;= b; a += 2, b--) println(&quot;a = &quot; + a); → Prints a = 5, a = 7, a = 9 (stops when a=11, b=9).
+5) Remove the semicolon after while (count &lt;= 10) — otherwise infinite null loop!
+6) int m = 4, n = 1; while (n &lt;= 3) { m += n; n++; } println(&quot;m = &quot; + m); → Output: m = 10.</p></article>
+<article><h3>PS Q7–Q10 (Output + Executions):
+7) int a=2, b=8; while (a &lt; b) { a *= 2; b -= 3; println(&quot;a = &quot; + a + &quot;, b = &quot; + b); }
+8) int k=3; for (int i=1; i&lt;=4; i++) { k += i; println(&quot;k = &quot; + k); }
+9) Fix error: int ctr=0; while (ctr != 5) ctr++; { println(&quot;Counter: &quot; + ctr); }
+10) int p=50; while (p &gt;= 5) { p /= 2; println(p); }</h3><p>7) 2 runs → &quot;a = 4, b = 5&quot; then &quot;a = 8, b = 2&quot;.
+8) 4 runs → k = 4, 6, 9, 13.
+9) Logical error: ctr++ is the sole body of while, so { println... } runs only ONCE after loop (prints Counter: 5). Put ctr++ inside the braces!
+10) 4 runs → 25, 12, 6, 3.</p></article>
+<article><h3>PS Q11–Q18 (Output + Executions):
+11) int a=2, b=1; while (b++ &lt; 5) a *= b; println(a);
+12) int x=10; while (--x &gt; 5) print(x + &quot; &quot;); print(x);
+13) int n=3, m=2; while (n-- &gt; 0) { m += n; print(m + &quot; &quot;); } println(n);
+14) int p=4, q=1; while (q++ &lt; p) { p--; print(p + &quot; &quot;); } println(q);
+15) int a=50; while (true) { if (a &lt;= 0) break; a -= 15; } println(a);
+16) int n=300; while (true) { if (n &lt;= 50) break; n -= 60; } println(n);
+17) int a=1; for (int i=1; i&lt;5; i++) { if (i == 3) continue; a *= i; } println(a);
+18) int p=5, k=1; while (k++ &lt; 4) { if (k == 2) continue; p -= k; } println(p);</h3><p>11) 240 (4 runs: 2×2×3×4×5)
+12) 9 8 7 6 5 (4 runs)
+13) 4 5 5 -1 (3 runs)
+14) 3 2 4 (2 runs)
+15) -10 (entered 5 times)
+16) 0 (entered 6 times)
+17) 8 (1×2×4)
+18) -2 (3 runs: skips k=2, subtracts 3 and 4 from 5)</p></article>
+<article><h3>NEW LEVEL UNLOCKED — Q19:
+int a = 1, b = 10;
+for (int i = 1; i &lt;= 4; i++) {
+    while (b-- &gt; 5) {
+        if (b % 2 == 0) continue;
+        a += b;
+        if (a % 3 == 0) break;
+    }
+    a *= i;
+}
+System.out.println(&quot;a = &quot; + a); System.out.println(&quot;b = &quot; + b);</h3><p>Dry Run:
+• i=1: b-- tests 10(b→9, a=10), 9(b→8 skip), 8(b→7, a=17), 7(b→6 skip), 6(b→5, a=22), 5&gt;5 FALSE (b→4!). a *= 1 → 22.
+• i=2: 4&gt;5 FALSE (b→3!). a *= 2 → 44.
+• i=3: 3&gt;5 FALSE (b→2!). a *= 3 → 132.
+• i=4: 2&gt;5 FALSE (b→1!). a *= 4 → 528.
+Notice b-- STILL decrements every time the while condition fails!</p></article>
+<article><h3>NEW LEVEL UNLOCKED — Q20:
+int x = 2, y = 8, z = 1;
+for (int i = 1; i &lt;= 3; i++) {
+    while (x &lt; y) {
+        if (x % 2 != 0) { x += 3; continue; }
+        z += x; x++;
+        if (z % 4 == 0) { z /= 2; break; }
+    }
+    y -= i; x += y;
+}
+System.out.println(&quot;x = &quot; + x + &quot;, y = &quot; + y + &quot;, z = &quot; + z);</h3><p>Dry Run:
+• i=1: x=2(even)→z=3,x=3; x=3(odd)→x=6; x=6(even)→z=9,x=7; x=7(odd)→x=10 (10&lt;8 false). Then y=8-1=7, x=10+7=17.
+• i=2: 17&lt;7 false. y=7-2=5, x=17+5=22.
+• i=3: 22&lt;5 false. y=5-3=2, x=22+2=24.</p></article>
+<article><h3>FINAL BOSS!! Trace result and sum:
+String result = &quot;&quot;; int sum = 0;
+outerLoop: for (int i = 65; i &lt; 70; i++) {
+    int x = i, y = 0;
+    while (x &gt; 60) {
+        if (x % 2 == 0) { x -= 3; continue outerLoop; }
+        char ch = (char) x;
+        y = ch + i;
+        result += Integer.toString(y).charAt(1);
+        if (y % 5 == 0) { sum += y; x -= 2; } else { x -= 4; }
+    }
+    if (result.length() % 2 == 0) continue outerLoop;
+    sum += i;
+}
+System.out.println(&quot;Result: &quot; + result);
+System.out.println(&quot;Sum: &quot; + sum);</h3><p>Step-by-Step Trace:
+• i=65: x=65→y=130(charAt(1)=&#39;3&#39;, sum=130, x=63) → y=128(&#39;2&#39;, x=59). result=&quot;32&quot; (len 2 even → skips +65).
+• i=66: x=66 even → continue outerLoop immediately.
+• i=67: x=67→y=134(&#39;3&#39;, x=63) → y=130(&#39;3&#39;, sum=260, x=61) → y=128(&#39;2&#39;, x=57). result=&quot;32332&quot; (len 5 odd → sum += 67 → 327).
+• i=68: x=68 even → continue outerLoop immediately.
+• i=69: x=69→y=138(&#39;3&#39;, x=65) → y=134(&#39;3&#39;, x=61) → y=130(&#39;3&#39;, sum=457, x=59). result=&quot;32332333&quot; (len 8 even → skips +69).</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers)</h2>
+        <ul><li><a href="/notes/class-9/c9-iter-fundamentals/">1. Loop Fundamentals: Entry vs Exit Controlled, Syntax, Iterations &amp; Traps</a></li><li><a href="/notes/class-9/c9-iter-jump-statements/">2. Jump Statements: break, continue &amp; return</a></li><li><a href="/notes/class-9/c9-iter-sequences-series/">3. Sequences, Series (Fibonacci, Pell, Factorials) &amp; 20 State-Tracking Series</a></li><li><a href="/notes/class-9/c9-iter-special-numbers/">4. Factors, Primes, Digit Extraction &amp; All 13 Classic Special Numbers</a></li><li><a href="/notes/class-9/c9-iter-mcqs-theory/">5. Complete MCQ Bank &amp; Theory Q&amp;A (From Class 9 Loop Exams)</a></li><li><a href="/notes/class-9/c9-iter-snippets-level1/">6. Solved Loop Snippets — Level 1 (24 Core for, while &amp; do-while Drills)</a></li><li><a href="/notes/class-9/c9-iter-snippets-level2/">7. Solved Loop Snippets — Level 2 (37 Hard Drills + Final Boss)</a></li><li><a href="/notes/class-9/c9-iter-programming-bank/">8. Complete Programming Bank (All 9 Solved Class 9 Loop Exam Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-iter-snippets-level2/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

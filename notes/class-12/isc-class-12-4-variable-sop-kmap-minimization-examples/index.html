@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>4-Variable SOP K-Map Minimization &amp; Redundant Groups | ISC Class 12</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Master 4-variable SOP Karnaugh Maps with visual Gray Code cell indices (0–15), roll-over octets, 4-corner quads, and how to detect and eliminate redundant groups." />
+    <meta name="keywords" content="4-variable SOP K-Map, K-Map map rolling, Redundant group K-Map, ISC Class 12 K-Map, ISC Class 12 Computer Science, Karnaugh Map K-Map, Canonical SOP and POS, Minterms and Maxterms, 4-variable K-Map solved examples, Boolean Algebra ISC Class 12, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-4-variable-sop-kmap-minimization-examples/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="4-Variable SOP K-Map Minimization &amp; Redundant Groups | ISC Class 12" />
+    <meta property="og:description" content="Master 4-variable SOP Karnaugh Maps with visual Gray Code cell indices (0–15), roll-over octets, 4-corner quads, and how to detect and eliminate redundant groups." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-4-variable-sop-kmap-minimization-examples/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="4-Variable SOP K-Map Minimization &amp; Redundant Groups | ISC Class 12" />
+    <meta name="twitter:description" content="Master 4-variable SOP Karnaugh Maps with visual Gray Code cell indices (0–15), roll-over octets, 4-corner quads, and how to detect and eliminate redundant groups." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"4-Variable SOP Karnaugh Map Minimization — Octets, Quads, Map Rolling & Redundant Groups","description":"Master 4-variable SOP Karnaugh Maps with visual Gray Code cell indices (0–15), roll-over octets, 4-corner quads, and how to detect and eliminate redundant groups.","url":"https://piandpixels.in/notes/class-12/isc-class-12-4-variable-sop-kmap-minimization-examples/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"4. 4-Variable SOP K-Map Minimization (Octets, Quads, 4-Corner Rolling & Redundant Groups)","item":"https://piandpixels.in/notes/class-12/isc-class-12-4-variable-sop-kmap-minimization-examples/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Boolean Algebra, Canonical SOP/POS &amp; Karnaugh Maps (K-Maps)</span>
+      </nav>
+      <article>
+        <h1>4-Variable SOP Karnaugh Map Minimization — Octets, Quads, Map Rolling &amp; Redundant Groups</h1>
+        <p>Master 4-variable SOP Karnaugh Maps with visual Gray Code cell indices (0–15), roll-over octets, 4-corner quads, and how to detect and eliminate redundant groups.</p>
+        <section><h2>Standard 4-Variable SOP K-Map Grid (Memorize Cell Positions 0–15!)</h2>
+<p>In a 4-variable K-Map, BOTH Row 3/Row 4 (11 before 10) AND Column 3/Column 4 (11 before 10) swap places according to Gray Code. Memorize this exact index layout before plotting any problem:</p></section>
+<section><h2>Solved Problem 1 (Worksheet Section E Q1 — Roll-Over Octet + Overlapping Quad)</h2>
+<p>Reduce F(A, B, C, D) = Σ(0, 1, 2, 3, 4, 5, 8, 9, 10, 11) using a 4-variable SOP K-Map. Notice how Row 00 and Row 10 roll around the top and bottom edges to form an 8-cell Octet!</p></section>
+<section><h2>Solved Problem 2 (Worksheet Section E Q3 — All 3 Map-Rolling Types + 4-Corner Quad)</h2>
+<p>A truth table has output 1 for inputs (A,B,C,D): 0000, 0001, 0010, 0100, 0101, 0110, 1000, 1001, 1010 — i.e., F(A, B, C, D) = Σ(0, 1, 2, 4, 5, 6, 8, 9, 10). This classic problem exercises normal grouping, left–right rolling, top–bottom rolling, AND 4-corner rolling all in one map!</p></section>
+<section><h2>Crucial Board Trap: Identifying &amp; Eliminating a Redundant Group!</h2>
+<p>A Redundant Group is a group whose 1s (or 0s) are EVERY ONE already covered by other essential groups. In the K-Map below, the tempting dashed red central Quad {5, 7, 13, 15} (= BD) MUST BE DROPPED because every one of its four 1s is already covered by the four essential outer Pairs!</p>
+<aside><strong>3-Second Redundancy Check Before Writing Your Final Answer:</strong> <p>After circling all groups, check each group one by one: &quot;Does this group contain AT LEAST ONE cell that no other group covers?&quot; If the answer is NO, erase that group!</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Boolean Algebra, Canonical SOP/POS &amp; Karnaugh Maps (K-Maps)</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-canonical-cardinal-sop-pos-minterms-maxterms/">1. Canonical vs Cardinal Forms: Minterms, Maxterms, SOP (Σ) &amp; POS (Π)</a></li><li><a href="/notes/class-12/isc-class-12-convert-canonical-sop-pos-interconversion/">2. Converting Any Expression to Canonical SOP/POS &amp; SOP ↔ POS Interconversion</a></li><li><a href="/notes/class-12/isc-class-12-karnaugh-map-gray-code-rules-3-variable/">3. Karnaugh Maps (K-Maps) Fundamentals: Gray Code, Grouping Rules &amp; 3-Variable K-Maps</a></li><li><a href="/notes/class-12/isc-class-12-4-variable-sop-kmap-minimization-examples/">4. 4-Variable SOP K-Map Minimization (Octets, Quads, 4-Corner Rolling &amp; Redundant Groups)</a></li><li><a href="/notes/class-12/isc-class-12-4-variable-pos-kmap-dont-care-conditions/">5. 4-Variable POS K-Map Minimization &amp; Don’t Care Conditions (d / X)</a></li><li><a href="/notes/class-12/isc-class-12-kmap-word-problems-truth-table-logic-circuit/">6. ISC 10-Mark Board Problems: Word Problem → Truth Table → K-Map → Logic Circuit</a></li><li><a href="/notes/class-12/isc-class-12-boolean-kmap-worksheet-solutions-mcqs/">7. Complete Practice Bank (ISC Worksheet Sections A–F Solved + 20 Board MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-4-variable-sop-kmap-minimization-examples/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

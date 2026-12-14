@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Karnaugh Map (K-Map) Rules, Gray Code &amp; 3-Variable K-Maps | ISC Class 12</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Understand Gray Code numbering (00, 01, 11, 10), Octet/Quad/Pair elimination rules, and visual solved 3-variable SOP &amp; POS K-Map examples for ISC Class 12." />
+    <meta name="keywords" content="Karnaugh Map rules, Gray code K-Map, 3-variable K-Map, Octet Quad Pair, ISC Class 12 Computer Science, Karnaugh Map K-Map, Canonical SOP and POS, Minterms and Maxterms, 4-variable K-Map solved examples, Boolean Algebra ISC Class 12, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-karnaugh-map-gray-code-rules-3-variable/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Karnaugh Map (K-Map) Rules, Gray Code &amp; 3-Variable K-Maps | ISC Class 12" />
+    <meta property="og:description" content="Understand Gray Code numbering (00, 01, 11, 10), Octet/Quad/Pair elimination rules, and visual solved 3-variable SOP &amp; POS K-Map examples for ISC Class 12." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-karnaugh-map-gray-code-rules-3-variable/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Karnaugh Map (K-Map) Rules, Gray Code &amp; 3-Variable K-Maps | ISC Class 12" />
+    <meta name="twitter:description" content="Understand Gray Code numbering (00, 01, 11, 10), Octet/Quad/Pair elimination rules, and visual solved 3-variable SOP &amp; POS K-Map examples for ISC Class 12." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Karnaugh Maps (K-Maps) Fundamentals, Gray Code Ordering & 3-Variable K-Maps","description":"Understand Gray Code numbering (00, 01, 11, 10), Octet/Quad/Pair elimination rules, and visual solved 3-variable SOP & POS K-Map examples for ISC Class 12.","url":"https://piandpixels.in/notes/class-12/isc-class-12-karnaugh-map-gray-code-rules-3-variable/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"3. Karnaugh Maps (K-Maps) Fundamentals: Gray Code, Grouping Rules & 3-Variable K-Maps","item":"https://piandpixels.in/notes/class-12/isc-class-12-karnaugh-map-gray-code-rules-3-variable/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Boolean Algebra, Canonical SOP/POS &amp; Karnaugh Maps (K-Maps)</span>
+      </nav>
+      <article>
+        <h1>Karnaugh Maps (K-Maps) Fundamentals, Gray Code Ordering &amp; 3-Variable K-Maps</h1>
+        <p>Understand Gray Code numbering (00, 01, 11, 10), Octet/Quad/Pair elimination rules, and visual solved 3-variable SOP &amp; POS K-Map examples for ISC Class 12.</p>
+        <section><h2>Why K-Maps Use Gray Code (00, 01, 11, 10) Instead of Binary Order</h2>
+<p>A Karnaugh Map (K-Map), invented by Maurice Karnaugh, is a graphical grid method for simplifying Boolean expressions systematically without guessing algebraic laws. Each cell corresponds to one row of the truth table (one minterm or maxterm).</p>
+<p>Adjacent rows and columns are ordered in Gray Code: 00 → 01 → 11 → 10 (NOT 00, 01, 10, 11!). In Gray Code, any two neighboring cells — INCLUDING wrap-around edges (top↔bottom, left↔right) — differ in ONLY ONE variable, allowing that variable to cancel out via (X + X&#39;) = 1 or (X · X&#39;) = 0!</p>
+<table><thead><tr><th>Group Size (2^k cells)</th><th>Group Name</th><th>Variables Eliminated (k)</th><th>Remaining Literals in 4-Var Map</th><th>Remaining Literals in 3-Var Map</th></tr></thead><tbody><tr><td>16 cells (2⁴)</td><td>Full Map (16-cell)</td><td>4 variables</td><td>Constant 1 (SOP) or 0 (POS)</td><td>—</td></tr><tr><td>8 cells (2³)</td><td>Octet</td><td>3 variables</td><td>1 literal (e.g., B&#39;)</td><td>Constant 1 (SOP) or 0 (POS)</td></tr><tr><td>4 cells (2²)</td><td>Quad</td><td>2 variables</td><td>2 literals (e.g., A&#39;C&#39;)</td><td>1 literal (e.g., C&#39;)</td></tr><tr><td>2 cells (2¹)</td><td>Pair</td><td>1 variable</td><td>3 literals (e.g., AB&#39;D)</td><td>2 literals (e.g., A&#39;C)</td></tr><tr><td>1 cell (2⁰)</td><td>Single (Isolated)</td><td>0 variables</td><td>4 literals (full minterm/maxterm)</td><td>3 literals</td></tr></tbody></table></section>
+<section><h2>The 7 Golden Rules of K-Map Grouping (ISC Marking Scheme)</h2>
+<ol><li>Plot 1s for SOP (Σ) or 0s for POS (Π) into their exact decimal cell positions.</li><li>Every group MUST be rectangular (horizontal/vertical ONLY — NEVER diagonal!) and contain a power-of-2 count of cells: 16, 8 (Octet), 4 (Quad), 2 (Pair), or 1.</li><li>Always aim for the LARGEST possible valid groups first (Octets before Quads, Quads before Pairs) — larger groups eliminate more variables.</li><li>Map Rolling (Wrap-Around): The top row is adjacent to the bottom row, the leftmost column is adjacent to the rightmost column, and all 4 corners form a valid Quad!</li><li>Overlapping Is Allowed: A cell may belong to multiple groups IF doing so makes a group larger (e.g., turning a Pair into a Quad).</li><li>Drop Redundant Groups: NEVER include a group whose cells are ALREADY 100% covered by other essential groups!</li><li>Check Final Form: For SOP, AND common literals inside each group (1=A, 0=A&#39;) then OR all groups. For POS, OR common literals inside each group (0=A, 1=A&#39;) then AND all groups.</li></ol></section>
+<section><h2>3-Variable K-Map Cell Reference &amp; Visual Solved SOP / POS Examples</h2></section>
+      </article>
+      <aside>
+        <h2>More in Boolean Algebra, Canonical SOP/POS &amp; Karnaugh Maps (K-Maps)</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-canonical-cardinal-sop-pos-minterms-maxterms/">1. Canonical vs Cardinal Forms: Minterms, Maxterms, SOP (Σ) &amp; POS (Π)</a></li><li><a href="/notes/class-12/isc-class-12-convert-canonical-sop-pos-interconversion/">2. Converting Any Expression to Canonical SOP/POS &amp; SOP ↔ POS Interconversion</a></li><li><a href="/notes/class-12/isc-class-12-karnaugh-map-gray-code-rules-3-variable/">3. Karnaugh Maps (K-Maps) Fundamentals: Gray Code, Grouping Rules &amp; 3-Variable K-Maps</a></li><li><a href="/notes/class-12/isc-class-12-4-variable-sop-kmap-minimization-examples/">4. 4-Variable SOP K-Map Minimization (Octets, Quads, 4-Corner Rolling &amp; Redundant Groups)</a></li><li><a href="/notes/class-12/isc-class-12-4-variable-pos-kmap-dont-care-conditions/">5. 4-Variable POS K-Map Minimization &amp; Don’t Care Conditions (d / X)</a></li><li><a href="/notes/class-12/isc-class-12-kmap-word-problems-truth-table-logic-circuit/">6. ISC 10-Mark Board Problems: Word Problem → Truth Table → K-Map → Logic Circuit</a></li><li><a href="/notes/class-12/isc-class-12-boolean-kmap-worksheet-solutions-mcqs/">7. Complete Practice Bank (ISC Worksheet Sections A–F Solved + 20 Board MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-karnaugh-map-gray-code-rules-3-variable/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

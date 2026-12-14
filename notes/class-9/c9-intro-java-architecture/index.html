@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>5. Java Compilation Process, Bytecode, JVM, JRE, JDK, IDE &amp; Features of Java — Introduction to OOP &amp; Java (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 5. Java Compilation Process, Bytecode, JVM, JRE, JDK, IDE &amp; Features of Java under Introduction to OOP &amp; Java for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-intro-java-architecture/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="5. Java Compilation Process, Bytecode, JVM, JRE, JDK, IDE &amp; Features of Java — Introduction to OOP &amp; Java (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 5. Java Compilation Process, Bytecode, JVM, JRE, JDK, IDE &amp; Features of Java under Introduction to OOP &amp; Java for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-intro-java-architecture/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="5. Java Compilation Process, Bytecode, JVM, JRE, JDK, IDE &amp; Features of Java — Introduction to OOP &amp; Java (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 5. Java Compilation Process, Bytecode, JVM, JRE, JDK, IDE &amp; Features of Java under Introduction to OOP &amp; Java for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"5. Java Compilation Process, Bytecode, JVM, JRE, JDK, IDE & Features of Java","description":"Study 5. Java Compilation Process, Bytecode, JVM, JRE, JDK, IDE & Features of Java under Introduction to OOP & Java for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-intro-java-architecture/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"5. Java Compilation Process, Bytecode, JVM, JRE, JDK, IDE & Features of Java","item":"https://piandpixels.in/notes/class-9/c9-intro-java-architecture/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Introduction to OOP &amp; Java</span>
+      </nav>
+      <article>
+        <h1>5. Java Compilation Process, Bytecode, JVM, JRE, JDK, IDE &amp; Features of Java — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Introduction to OOP &amp; Java: 5. Java Compilation Process, Bytecode, JVM, JRE, JDK, IDE &amp; Features of Java by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>How Java Executes Code (The Two-Step Compilation &amp; Interpretation Process)</h2>
+<p>Unlike C/C++ (which compile directly into machine code tied to one OS/CPU), Java uses a unique two-step translation process combining BOTH a compiler and an interpreter. This is what makes Java platform-independent (&quot;Write Once, Run Anywhere&quot; — WORA).</p>
+<ul><li>Step 1 — Compilation: The Java Compiler (javac) checks syntax errors and translates human-readable Source Code (.java) into platform-independent intermediate code called Bytecode (.class).</li><li>Step 2 — Interpretation: The Java Virtual Machine (JVM) acts as an interpreter on the target OS (Windows, macOS, UNIX/Linux), translating the Bytecode (.class) into machine-specific Object Code (binary instructions) for the CPU to execute.</li><li>Key File Extensions: Java Source Code = .java  |  Java Bytecode = .class.</li></ul>
+<figure><figcaption>Java Execution Pipeline (.java -&gt; Bytecode .class -&gt; Machine Code)</figcaption><pre><code>[ Java Source Code ]      (Human-readable file: Program.java)
+         |
+         v  Java Compiler (javac)
+[   Java Bytecode   ]      (Platform-independent intermediate file: Program.class)
+         |
+         v  Java Virtual Machine / JVM (Interpreter + JIT for Windows / Mac / Linux)
+[    Object Code    ]      (Platform-specific Machine Code executed by CPU)</code></pre></figure></section>
+<section><h2>JDK, JRE, JVM &amp; IDE (Full Forms &amp; Relationship)</h2>
+<table><thead><tr><th>Acronym</th><th>Full Form</th><th>Role &amp; Purpose</th></tr></thead><tbody><tr><td>JVM</td><td>Java Virtual Machine</td><td>The Java interpreter that reads Bytecode (.class) and executes it on any platform — powering WORA.</td></tr><tr><td>JRE</td><td>Java Runtime Environment</td><td>Contains the JVM + standard Java class libraries needed to RUN Java applications.</td></tr><tr><td>JDK</td><td>Java Development Kit</td><td>Contains the entire JRE + development tools (javac compiler, debugger) needed to CREATE and compile Java applications.</td></tr><tr><td>IDE</td><td>Integrated Development Environment</td><td>Software providing a code editor, compiler, debugger, and runner in one window. Examples: BlueJ (used in ICSE), Eclipse, IntelliJ IDEA, VS Code.</td></tr></tbody></table>
+<figure><figcaption>How JDK, JRE, and JVM Nest Inside Each Other</figcaption><pre><code>+---------------------------------------------------------------+
+|  JDK  (Java Development Kit)                                  |
+|  Development Tools: javac (compiler), debugger, javadoc       |
+|  +---------------------------------------------------------+  |
+|  |  JRE  (Java Runtime Environment)                        |  |
+|  |  Standard Class Libraries (java.lang, java.util, ...)   |  |
+|  |  +---------------------------------------------------+  |  |
+|  |  |  JVM  (Java Virtual Machine)                      |  |  |
+|  |  |  Interprets Bytecode (.class) -&gt; Machine Code     |  |  |
+|  |  +---------------------------------------------------+  |  |
+|  +---------------------------------------------------------+  |
++---------------------------------------------------------------+</code></pre></figure></section>
+<section><h2>Types of Java Programs &amp; Default Package</h2>
+<ul><li>Stand-Alone Java Applications: Independent programs that run directly on a computer (using the JRE/JVM) and do NOT require a web browser. They always contain a main() method.</li><li>Internet Applets (Web Applications): Small Java programs designed to be embedded inside web pages and executed within a Java-compatible web browser (historic ICSE syllabus concept — modern browsers no longer run applets, but ICSE MCQs still test the distinction!).</li><li>Default Package (java.lang): The java.lang package (containing System, String, Math, Object, and Wrapper classes) is automatically imported into every Java program by default.</li></ul></section>
+<section><h2>Key Features (Characteristics) of Java</h2>
+<ul><li>Platform Independent (WORA — Write Once, Run Anywhere): Compiled Bytecode (.class) runs unchanged on Windows, macOS, Linux, or UNIX via each OS’s JVM.</li><li>Object-Oriented: Everything in Java is organized around classes and objects.</li><li>Both Compiled and Interpreted: Combines the compile-time safety of a compiler (javac) with the portability of an interpreter (JVM).</li><li>Secure: Runs inside the JVM sandbox and avoids direct memory pointer manipulation, preventing unauthorized memory access and virus injection.</li><li>Robust &amp; Reliable: Performs strict compile-time type checking, runtime exception handling, and automatic Garbage Collection (memory management).</li><li>Portable: Strict data type sizes (e.g., int is ALWAYS 4 bytes on every machine) ensure identical behaviour across hardware.</li><li>Case-Sensitive: Uppercase and lowercase letters are treated as completely distinct (e.g., Total, total, and TOTAL are three different identifiers; writing system.out.println instead of System.out.println causes a compile-time error).</li><li>No Explicit Pointers: Unlike C/C++, Java does not expose raw memory pointers to programmers (making it simpler and safer).</li></ul>
+<aside><strong>Common Exam MCQ Trap: What is NOT a Feature of Java?:</strong> <p>Watch for distractors like &quot;Use of Pointers&quot;, &quot;Platform Dependent&quot;, or &quot;Case Insensitive&quot; — all three are FALSE for Java!</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Introduction to OOP &amp; Java</h2>
+        <ul><li><a href="/notes/class-9/c9-intro-languages/">1. Classification of Programming Languages (Low-Level vs High-Level, POP vs OOP)</a></li><li><a href="/notes/class-9/c9-intro-translators/">2. Language Translators (Compiler, Interpreter &amp; Assembler)</a></li><li><a href="/notes/class-9/c9-intro-oop-principles/">3. Four Principles (Pillars) of Object-Oriented Programming</a></li><li><a href="/notes/class-9/c9-intro-objects-classes/">4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program)</a></li><li><a href="/notes/class-9/c9-intro-java-architecture/">5. Java Compilation Process, Bytecode, JVM, JRE, JDK, IDE &amp; Features of Java</a></li><li><a href="/notes/class-9/c9-intro-practice-bank/">6. Complete Practice Bank (30 MCQs, True/False, Fill-in-the-Blanks &amp; Theory Q&amp;A)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-intro-java-architecture/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

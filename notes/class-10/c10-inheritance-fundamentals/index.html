@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1. Introduction to Inheritance, Terminology &amp; IS-A Relationship — Inheritance, Encapsulation &amp; Scope (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 1. Introduction to Inheritance, Terminology &amp; IS-A Relationship under Inheritance, Encapsulation &amp; Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-inheritance-fundamentals/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="1. Introduction to Inheritance, Terminology &amp; IS-A Relationship — Inheritance, Encapsulation &amp; Scope (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 1. Introduction to Inheritance, Terminology &amp; IS-A Relationship under Inheritance, Encapsulation &amp; Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-inheritance-fundamentals/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="1. Introduction to Inheritance, Terminology &amp; IS-A Relationship — Inheritance, Encapsulation &amp; Scope (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 1. Introduction to Inheritance, Terminology &amp; IS-A Relationship under Inheritance, Encapsulation &amp; Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"1. Introduction to Inheritance, Terminology & IS-A Relationship","description":"Study 1. Introduction to Inheritance, Terminology & IS-A Relationship under Inheritance, Encapsulation & Scope for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-inheritance-fundamentals/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"1. Introduction to Inheritance, Terminology & IS-A Relationship","item":"https://piandpixels.in/notes/class-10/c10-inheritance-fundamentals/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>Inheritance, Encapsulation &amp; Scope</span>
+      </nav>
+      <article>
+        <h1>1. Introduction to Inheritance, Terminology &amp; IS-A Relationship — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on Inheritance, Encapsulation &amp; Scope: 1. Introduction to Inheritance, Terminology &amp; IS-A Relationship by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>What is Inheritance in Java?</h2>
+<p>Inheritance is a core pillar of Object-Oriented Programming (OOP) where a new class derives (acquires) the accessible properties (data members) and behaviours (member methods) of an existing class.</p>
+<p>It promotes code reusability, reduces duplication, makes code easier to maintain, and establishes logical hierarchical relationships between classes. In OOP, inheritance represents an &quot;IS-A&quot; relationship (for example, a Car IS-A Vehicle, a Manager IS-A Employee, a Dog IS-A Animal).</p>
+<ul><li>Keyword for Class Inheritance: Java uses the extends keyword — syntax: class SubclassName extends SuperclassName { ... }.</li><li>Root Superclass (java.lang.Object): If a class does NOT explicitly extend any class, Java automatically makes it inherit from java.lang.Object (the default superclass of every Java class).</li><li>What IS Inherited: All accessible data members and methods (public, protected, and package-private default members within the same package).</li><li>What is NOT Inherited: (1) private members of the superclass are NOT directly inherited (though accessible indirectly via public/protected superclass methods), and (2) Constructors are NOT inherited by subclasses (though they are invoked via super()).</li><li>Preventing Inheritance: Declaring a class as final (e.g., final class Utility) prevents any other class from inheriting from it (for example, java.lang.String and java.lang.Math are final classes).</li></ul>
+<table><thead><tr><th>Role</th><th>Alternative Names (All Used in Exams)</th><th>Description</th></tr></thead><tbody><tr><td>Existing Class (Inherited FROM)</td><td>Superclass, Parent Class, Base Class</td><td>The class whose properties and methods are shared with another class.</td></tr><tr><td>New Class (Inheriting)</td><td>Subclass, Child Class, Derived Class</td><td>The class that acquires members from the superclass and can add its own new members or override existing ones.</td></tr></tbody></table></section>
+<section><h2>Basic Inheritance Syntax &amp; Execution Example</h2>
+<figure><figcaption>SingleInheritanceDemo.java</figcaption><pre><code>// Superclass (Base / Parent Class)
+class Vehicle {
+    String brand = &quot;Honda&quot;;
+
+    void startEngine() {
+        System.out.println(brand + &quot; engine started.&quot;);
+    }
+}
+
+// Subclass (Derived / Child Class) inherits from Vehicle
+class Car extends Vehicle {
+    int wheels = 4;
+
+    void showCar() {
+        System.out.println(&quot;Brand: &quot; + brand + &quot;, Wheels: &quot; + wheels);
+    }
+
+    public static void main(String[] args) {
+        Car c = new Car();
+        c.startEngine(); // Inherited method from Vehicle
+        c.showCar();     // Own method of Car
+    }
+}</code></pre></figure>
+<aside><strong>ICSE Class 10 Exam Scope Note:</strong> <p>In the ICSE Class 10 Board Exam, Inheritance is primarily tested through Theory, Diagrams/Types, Access Specifiers, Visibility Rules, Variable Scope, and MCQs (Section A). Knowing extends, super, and Method Overriding (covered in Subtopic 3 &amp; 7) also prepares you seamlessly for ISC Class 11–12!</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Inheritance, Encapsulation &amp; Scope</h2>
+        <ul><li><a href="/notes/class-10/c10-inheritance-fundamentals/">1. Introduction to Inheritance, Terminology &amp; IS-A Relationship</a></li><li><a href="/notes/class-10/c10-inheritance-types/">2. Five Types of Inheritance &amp; Why Java Disallows Multiple Class Inheritance</a></li><li><a href="/notes/class-10/c10-inheritance-super-overriding/">3. The super Keyword, Constructor Chaining &amp; Method Overriding</a></li><li><a href="/notes/class-10/c10-encapsulation-access-specifiers/">4. Encapsulation &amp; Access Specifiers (public, protected, default, private)</a></li><li><a href="/notes/class-10/c10-variable-types-scope/">5. Variable Types, Four Scopes &amp; Lifetimes (Local, Block, Instance, Static)</a></li><li><a href="/notes/class-10/c10-inheritance-mcqs-theory/">6. Complete MCQ Bank (30 Board MCQs), Theory Q&amp;A &amp; Error Drills</a></li><li><a href="/notes/class-10/c10-inheritance-programs/">7. Solved Inheritance Programming Bank (4 Complete Exam Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-inheritance-fundamentals/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

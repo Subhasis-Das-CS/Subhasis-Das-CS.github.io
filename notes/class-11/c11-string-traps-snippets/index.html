@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>6. High-Order String, StringTokenizer &amp; StringBuffer Output Drills (14 Snippets) — Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer) (ISC Class 11) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 6. High-Order String, StringTokenizer &amp; StringBuffer Output Drills (14 Snippets) under Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ISC Class 11, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-11/c11-string-traps-snippets/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="6. High-Order String, StringTokenizer &amp; StringBuffer Output Drills (14 Snippets) — Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer) (ISC Class 11) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 6. High-Order String, StringTokenizer &amp; StringBuffer Output Drills (14 Snippets) under Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-11/c11-string-traps-snippets/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="6. High-Order String, StringTokenizer &amp; StringBuffer Output Drills (14 Snippets) — Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer) (ISC Class 11) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 6. High-Order String, StringTokenizer &amp; StringBuffer Output Drills (14 Snippets) under Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"6. High-Order String, StringTokenizer & StringBuffer Output Drills (14 Snippets)","description":"Study 6. High-Order String, StringTokenizer & StringBuffer Output Drills (14 Snippets) under Arrays (1D & 2D), Insertion Sort & Strings (StringTokenizer) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-11/c11-string-traps-snippets/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"6. High-Order String, StringTokenizer & StringBuffer Output Drills (14 Snippets)","item":"https://piandpixels.in/notes/class-11/c11-string-traps-snippets/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-11/">Class 11 (ISC)</a> &rsaquo;
+        <span>Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer)</span>
+      </nav>
+      <article>
+        <h1>6. High-Order String, StringTokenizer &amp; StringBuffer Output Drills (14 Snippets) — Class 11 (ISC) | Pi &amp; Pixels</h1>
+        <p>Complete Class 11 (ISC) notes on Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer): 6. High-Order String, StringTokenizer &amp; StringBuffer Output Drills (14 Snippets) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Set A: All 10 ISC String Trap Snippets (Solved Step-by-Step)</h2>
+<section><article><h3>Trap 1:
+String str = &quot; Programming &quot;; // 1 leading &amp; 1 trailing space
+int index = str.indexOf(&#39;g&#39;);
+System.out.println(&quot;&quot; + str.trim().charAt(index) + str.length());</h3><p>index = 4 on untrimmed str (0:&#39; &#39;,1:P,2:r,3:o,4:g). On trimmed &quot;Programming&quot;, charAt(4) is &#39;r&#39;! str.length() = 13. Output:</p></article>
+<article><h3>Trap 2:
+String s1 = &quot;Concept&quot;, s2 = &quot; First&quot;;
+boolean result = s1.concat(s2).substring(3, 8).equalsIgnoreCase(s1.substring(3).concat(&quot; F&quot;));
+System.out.println(result);</h3><p>&quot;Concept First&quot;.substring(3, 8) = &quot;cept &quot; (length 5), whereas &quot;cept&quot;.concat(&quot; F&quot;) = &quot;cept F&quot; (length 6) → false.</p></article>
+<article><h3>Trap 3:
+String word = &quot;abracadabra&quot;;
+int start = word.indexOf(&#39;a&#39;, 4);
+System.out.println(word.substring(start, word.length() - 2).indexOf(&quot;cad&quot;));</h3><p>start = 5 → word.substring(5, 9) = &quot;adab&quot; → &quot;cad&quot; is absent → -1.</p></article>
+<article><h3>Trap 4:
+String x = &quot;Logic&quot;, y = &quot;Logid&quot;;
+System.out.println(x.compareTo(y) + x.length() * 2);</h3><p>x.compareTo(y) = &#39;c&#39;(99) - &#39;d&#39;(100) = -1; x.length() * 2 = 10 → -1 + 10 = 9.</p></article>
+<article><h3>Trap 5:
+String path = &quot; /user/local/bin &quot;;
+String clean = path.trim();
+boolean check = clean.startsWith(&quot;/&quot;, clean.indexOf(&#39;u&#39;)) || path.endsWith(&quot;bin&quot;);
+System.out.println(check);</h3><p>clean = &quot;/user/local/bin&quot;; clean.indexOf(&#39;u&#39;) = 1. At offset 1, clean starts with &#39;u&#39;, not &#39;/&#39; (false). Untrimmed path ends with a space, not &quot;bin&quot; (false) → false.</p></article>
+<article><h3>Trap 6:
+String a = &quot;Code&quot;, b = &quot;Logic&quot;;
+System.out.println(a.concat(b).substring(a.length() - 1, b.length() + 2).charAt(2));</h3><p>&quot;CodeLogic&quot;.substring(3, 7) = &quot;eLog&quot; → charAt(2) = o.</p></article>
+<article><h3>Trap 7:
+String str1 = &quot; Java&quot;, str2 = &quot;java &quot;;
+System.out.println((str1.trim().length() + str2.length()) == str1.concat(str2).trim().length());</h3><p>LHS = 4 + 5 = 9. RHS = &quot; Javajava &quot;.trim().length() = &quot;Javajava&quot;.length() = 8 → 9 == 8 → false.</p></article>
+<article><h3>Trap 8:
+String s = &quot;Mississippi&quot;;
+int val1 = s.indexOf(&#39;s&#39;, s.indexOf(&#39;i&#39;) + 2);
+int val2 = s.substring(val1).compareTo(&quot;sippi&quot;);
+System.out.println(val2);</h3><p>s.indexOf(&#39;i&#39;) = 1 → indexOf(&#39;s&#39;, 3) = 3 → &quot;sissippi&quot;.compareTo(&quot;sippi&quot;) → mismatch at index 2: &#39;s&#39;(115) − &#39;p&#39;(112) = 3.</p></article>
+<article><h3>Trap 9:
+String text = &quot;ObjectOriented&quot;;
+boolean isMatch = text.substring(text.indexOf(&#39;O&#39;, 1)).endsWith(text.substring(text.length() - 3));
+System.out.println(isMatch);</h3><p>indexOf(&#39;O&#39;, 1) = 6 → &quot;Oriented&quot;.endsWith(&quot;ted&quot;) → true.</p></article>
+<article><h3>Trap 10:
+String base = &quot; Substrings &quot;;
+String p1 = base.trim().substring(3, 6);
+String p2 = base.substring(base.indexOf(&#39;t&#39;)).trim();
+System.out.println(p1.concat(p2).equalsIgnoreCase(&quot;STRrings&quot;) + &quot;-&quot; + base.charAt(p1.length() + p2.length()));</h3><p>p1 = &quot;str&quot; (len 3), p2 = &quot;trings&quot; (len 6) → &quot;strtrings&quot;.equalsIgnoreCase(&quot;STRrings&quot;) is false; base.charAt(9) = &#39;g&#39; → Output:</p></article></section></section>
+<section><h2>Set B: 4 StringTokenizer &amp; StringBuffer Dry-Run Drills</h2>
+<section><article><h3>ST-1 (The countTokens() Loop Bug!):
+StringTokenizer st = new StringTokenizer(&quot;One Two Three Four&quot;);
+for (int i = 0; i &lt; st.countTokens(); i++) {
+    System.out.print(st.nextToken() + &quot; &quot;);
+}</h3><p>i=0: 0 &lt; 4 prints &quot;One&quot; (remaining 3); i=1: 1 &lt; 3 prints &quot;Two&quot; (remaining 2); i=2: 2 &lt; 2 FALSE (loop ends!). Skips &quot;Three&quot; and &quot;Four&quot;! Output:</p></article>
+<article><h3>ST-2 (Multi-Character Delimiters):
+StringTokenizer st = new StringTokenizer(&quot;2026-11-27:ISC&quot;, &quot;-:&quot;);
+System.out.print(st.countTokens() + &quot; -&gt; &quot;);
+while (st.hasMoreTokens()) System.out.print(st.nextToken() + &quot;/&quot;);</h3><p>Splits on BOTH &#39;-&#39; and &#39;:&#39; into 4 tokens:</p></article>
+<article><h3>ST-3 (returnDelims = true):
+StringTokenizer st = new StringTokenizer(&quot;X*Y&quot;, &quot;*&quot;, true);
+System.out.println(st.countTokens());
+while (st.hasMoreTokens()) System.out.print(&quot;[&quot; + st.nextToken() + &quot;]&quot;);</h3><p>Delimiter &#39;*&#39; is returned as its own token → 3 tokens total:</p></article>
+<article><h3>SB-4 (StringBuffer In-Place Mutation):
+StringBuffer sb = new StringBuffer(&quot;CODE&quot;);
+sb.append(&quot;11&quot;).insert(4, &quot;-&quot;).delete(0, 2).reverse();
+System.out.println(sb);</h3><p>Trace: &quot;CODE&quot; → &quot;CODE11&quot; → &quot;CODE-11&quot; → delete(0,2) removes &quot;CO&quot; → &quot;DE-11&quot; → reverse() → &quot;11-ED&quot;:</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer)</h2>
+        <ul><li><a href="/notes/class-11/c11-insertion-sort/">1. Insertion Sort (Algorithm, Dry Run, Code &amp; Sorting Comparison)</a></li><li><a href="/notes/class-11/c11-1d-array-isc-programs/">2. ISC 1D Array Class-Design Programs (MergeArray, BinArray, PalinList, Intersect, Rearrange)</a></li><li><a href="/notes/class-11/c11-2d-array-isc-programs/">3. ISC 2D Matrix Class-Design Programs (MatMult, Boundary, 90° Rotate, SwapDiag, SortRow, ArrayMax)</a></li><li><a href="/notes/class-11/c11-stringtokenizer-buffer/">4. StringTokenizer, StringBuffer &amp; StringBuilder (ISC Class 11 Additions)</a></li><li><a href="/notes/class-11/c11-string-isc-programs/">5. ISC Class-Design String Programs (WordWise, Sentence Validation, Sorting &amp; Ciphers)</a></li><li><a href="/notes/class-11/c11-string-traps-snippets/">6. High-Order String, StringTokenizer &amp; StringBuffer Output Drills (14 Snippets)</a></li><li><a href="/notes/class-11/c11-arrays-strings-mcqs/">7. Complete Practice Bank (15 ISC MCQs &amp; Dry-Run SAQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-11/c11-string-traps-snippets/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Multiplexers (4:1 MUX &amp; 8:1 MUX) Circuit, Truth Table &amp; Uses | ISC Class 12</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Complete ISC Class 12 guide to 4:1 and 8:1 Multiplexers (MUX) with SVG symbols and gate diagrams, select line equations, ISC 2017 Q6(a), and Boolean implementation using MUX." />
+    <meta name="keywords" content="4:1 Multiplexer, 8:1 Multiplexer ISC 2017, MUX select lines, Data selector circuit, ISC Class 12 Computer Science, Octal to Binary Encoder 8x3, 3 to 8 Decoder circuit truth table, 4 to 1 and 8 to 1 Multiplexer MUX, XOR gate using NOR gates ISC, Encoder vs Decoder vs Multiplexer, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-multiplexers-4-to-1-8-to-1-mux-boolean-implementation/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Multiplexers (4:1 MUX &amp; 8:1 MUX) Circuit, Truth Table &amp; Uses | ISC Class 12" />
+    <meta property="og:description" content="Complete ISC Class 12 guide to 4:1 and 8:1 Multiplexers (MUX) with SVG symbols and gate diagrams, select line equations, ISC 2017 Q6(a), and Boolean implementation using MUX." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-multiplexers-4-to-1-8-to-1-mux-boolean-implementation/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Multiplexers (4:1 MUX &amp; 8:1 MUX) Circuit, Truth Table &amp; Uses | ISC Class 12" />
+    <meta name="twitter:description" content="Complete ISC Class 12 guide to 4:1 and 8:1 Multiplexers (MUX) with SVG symbols and gate diagrams, select line equations, ISC 2017 Q6(a), and Boolean implementation using MUX." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Multiplexers (Data Selectors): 4:1 MUX, 8:1 MUX & Universal Function Implementation","description":"Complete ISC Class 12 guide to 4:1 and 8:1 Multiplexers (MUX) with SVG symbols and gate diagrams, select line equations, ISC 2017 Q6(a), and Boolean implementation using MUX.","url":"https://piandpixels.in/notes/class-12/isc-class-12-multiplexers-4-to-1-8-to-1-mux-boolean-implementation/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"3. Multiplexers (Data Selectors): 4:1 MUX, 8:1 MUX & Implementing Functions via MUX","item":"https://piandpixels.in/notes/class-12/isc-class-12-multiplexers-4-to-1-8-to-1-mux-boolean-implementation/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Combinational Logic Hardware (Encoders, Decoders &amp; Multiplexers)</span>
+      </nav>
+      <article>
+        <h1>Multiplexers (Data Selectors): 4:1 MUX, 8:1 MUX &amp; Universal Function Implementation</h1>
+        <p>Complete ISC Class 12 guide to 4:1 and 8:1 Multiplexers (MUX) with SVG symbols and gate diagrams, select line equations, ISC 2017 Q6(a), and Boolean implementation using MUX.</p>
+        <section><h2>What Is a Multiplexer (MUX / Data Selector)?</h2>
+<p>A Multiplexer (MUX), also called a Data Selector, is a combinational circuit that selects ONE out of $2^n$ input data lines ($I_0, I_1, \dots, I_{2^n - 1}$) and routes it to a SINGLE common output line ($Y$), controlled by $n$ Select (Control) Lines ($S_{n-1}, \dots, S_1, S_0$).</p>
+<p>Role of Select Lines: The $n$-bit binary number placed on the select lines acts like an address/switch — if the select lines hold decimal value $k$, ONLY data input $I_k$ is forwarded to output $Y$.</p>
+<ul><li>Standard Sizes: $2:1$ MUX ($1$ select line), $4:1$ MUX ($2$ select lines), $8:1$ MUX ($3$ select lines), $16:1$ MUX ($4$ select lines).</li><li>Real-World Applications: Sharing a single communication channel across multiple signals (time-division multiplexing), parallel-to-serial data conversion, CPU ALU input routing, and implementing arbitrary Boolean logic functions without extra gates.</li></ul></section>
+<section><h2>1. 4:1 Multiplexer ($4$ Data Inputs, $2$ Select Lines, $1$ Output)</h2>
+<table><thead><tr><th>Select $S_1$</th><th>Select $S_0$</th><th>Selected Output $Y$</th><th>Active Product Term</th></tr></thead><tbody><tr><td>$0$</td><td>$0$</td><td>$I_0$</td><td>$S_1&#39; S_0&#39; I_0$</td></tr><tr><td>$0$</td><td>$1$</td><td>$I_1$</td><td>$S_1&#39; S_0 I_1$</td></tr><tr><td>$1$</td><td>$0$</td><td>$I_2$</td><td>$S_1 S_0&#39; I_2$</td></tr><tr><td>$1$</td><td>$1$</td><td>$I_3$</td><td>$S_1 S_0 I_3$</td></tr></tbody></table></section>
+<section><h2>2. 8:1 Multiplexer ($8$ Data Inputs, $3$ Select Lines — ISC 2017 Q6(a) Classic)</h2>
+<p>An $8:1$ Multiplexer selects one of $8$ data lines ($I_0$ through $I_7$) onto a single output line $Y$ using $3$ select lines ($S_2, S_1, S_0$), constructed from $3$ NOT gates, $8$ four-input AND gates, and $1$ eight-input OR gate.</p>
+<table><thead><tr><th>$S_2$</th><th>$S_1$</th><th>$S_0$</th><th>Output $Y$</th><th>$S_2$</th><th>$S_1$</th><th>$S_0$</th><th>Output $Y$</th></tr></thead><tbody><tr><td>$0$</td><td>$0$</td><td>$0$</td><td>$I_0$</td><td>$1$</td><td>$0$</td><td>$0$</td><td>$I_4$</td></tr><tr><td>$0$</td><td>$0$</td><td>$1$</td><td>$I_1$</td><td>$1$</td><td>$0$</td><td>$1$</td><td>$I_5$</td></tr><tr><td>$0$</td><td>$1$</td><td>$0$</td><td>$I_2$</td><td>$1$</td><td>$1$</td><td>$0$</td><td>$I_6$</td></tr><tr><td>$0$</td><td>$1$</td><td>$1$</td><td>$I_3$</td><td>$1$</td><td>$1$</td><td>$1$</td><td>$I_7$</td></tr></tbody></table></section>
+<section><h2>3. Implementing a $3$-Variable Boolean Function Using a $4:1$ MUX (Smart Technique!)</h2>
+<p>A $2^n : 1$ MUX can implement ANY $(n+1)$-variable Boolean function! Connect the first $n$ variables to the select lines, and express each data input $I_k$ in terms of the remaining variable ($0, 1, C,$ or $C&#39;$).</p></section>
+      </article>
+      <aside>
+        <h2>More in Combinational Logic Hardware (Encoders, Decoders &amp; Multiplexers)</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-binary-encoders-4x2-octal-to-binary-8x3/">1. Combinational Circuits &amp; Binary Encoders (4×2 &amp; Octal-to-Binary 8×3)</a></li><li><a href="/notes/class-12/isc-class-12-binary-decoders-2x4-3x8-boolean-function-implementation/">2. Binary Decoders (2×4 &amp; 3×8 Binary-to-Octal) &amp; Realizing Functions With Decoders</a></li><li><a href="/notes/class-12/isc-class-12-multiplexers-4-to-1-8-to-1-mux-boolean-implementation/">3. Multiplexers (Data Selectors): 4:1 MUX, 8:1 MUX &amp; Implementing Functions via MUX</a></li><li><a href="/notes/class-12/isc-class-12-difference-encoder-decoder-multiplexer/">4. High-Frequency ISC Comparisons: Encoder vs Decoder vs Multiplexer</a></li><li><a href="/notes/class-12/isc-class-12-xor-xnor-using-nand-nor-universal-gates/">5. Universal Gate Realizations: XOR &amp; XNOR Using ONLY NAND / ONLY NOR (ISC 2020 Q5b)</a></li><li><a href="/notes/class-12/isc-class-12-combinational-hardware-pyqs-solved-mcqs/">6. Complete Practice Bank (ISC Board PYQs 2017–2024 Solved + 20 MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-multiplexers-4-to-1-8-to-1-mux-boolean-implementation/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

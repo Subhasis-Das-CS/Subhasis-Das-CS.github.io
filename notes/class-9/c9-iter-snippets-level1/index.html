@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>6. Solved Loop Snippets — Level 1 (24 Core for, while &amp; do-while Drills) — Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 6. Solved Loop Snippets — Level 1 (24 Core for, while &amp; do-while Drills) under Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-iter-snippets-level1/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="6. Solved Loop Snippets — Level 1 (24 Core for, while &amp; do-while Drills) — Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 6. Solved Loop Snippets — Level 1 (24 Core for, while &amp; do-while Drills) under Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-iter-snippets-level1/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="6. Solved Loop Snippets — Level 1 (24 Core for, while &amp; do-while Drills) — Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 6. Solved Loop Snippets — Level 1 (24 Core for, while &amp; do-while Drills) under Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"6. Solved Loop Snippets — Level 1 (24 Core for, while & do-while Drills)","description":"Study 6. Solved Loop Snippets — Level 1 (24 Core for, while & do-while Drills) under Iterative Constructs (Loops, Sequences, Series & Special Numbers) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-iter-snippets-level1/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"6. Solved Loop Snippets — Level 1 (24 Core for, while & do-while Drills)","item":"https://piandpixels.in/notes/class-9/c9-iter-snippets-level1/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers)</span>
+      </nav>
+      <article>
+        <h1>6. Solved Loop Snippets — Level 1 (24 Core for, while &amp; do-while Drills) — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers): 6. Solved Loop Snippets — Level 1 (24 Core for, while &amp; do-while Drills) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Set A: Loop Conversions (From Snippets Class 9)</h2>
+<section><article><h3>Conv 1: Convert to while() and do-while():
+int a = 10;
+for (int i = 1; i &lt; a / 2; i++) { a += i; }</h3><p>Equivalent while and do-while loops (note: i &lt; a / 2 is initially 1 &lt; 5 = true, so do-while is safe here):</p></article>
+<article><h3>Conv 2: Convert to for() and do-while():
+int k = 0;
+while (k &lt;= 50) { System.out.println(&quot;Loop&quot;); k = k + 5; }</h3><p>Equivalent for and do-while loops:</p></article></section></section>
+<section><h2>Set B: All 6 for-Loop Snippets (From Snippets Class 9)</h2>
+<section><article><h3>F1:
+for (int m = 5; m &lt;= 20; m += 5) { if (m % 3 == 0) break; if (m % 5 == 0) System.out.println(m); }</h3><p>m=5 prints 5; m=10 prints 10; m=15 hits (15 % 3 == 0) and breaks! Output:
+5
+10</p></article>
+<article><h3>F2:
+for (int i = 1; i &lt;= 10; i++) { if (i % 3 == 0) continue; System.out.print(i + &quot; &quot;); }</h3><p>Skips 3, 6, 9. Output: 1 2 4 5 7 8 10</p></article>
+<article><h3>F3:
+for (int i = 1; i &lt;= 10; i++) { if (i * i &gt; 30) break; System.out.print(i + &quot; &quot;); }</h3><p>Breaks at i = 6 (36 &gt; 30). Output: 1 2 3 4 5</p></article>
+<article><h3>F4 (Body modifies i!):
+for (int i = 1; i &lt;= 10; i++) { if (i % 2 == 0) i++; System.out.print(i + &quot; &quot;); }</h3><p>Trace carefully! i=1 prints 1; i=2 becomes 3 prints 3 (header i++ -&gt; 4); i=4 becomes 5 prints 5 (header -&gt; 6); i=6 becomes 7 prints 7 (header -&gt; 8); i=8 becomes 9 prints 9 (header -&gt; 10); i=10 becomes 11 prints 11! Output: 1 3 5 7 9 11</p></article>
+<article><h3>F5:
+for (int i = 10; i &gt;= 1; i--) { if (i % 4 == 0) continue; if (i == 5) break; System.out.print(i + &quot; &quot;); }</h3><p>10 prints, 9 prints, 8 skipped, 7 prints, 6 prints, 5 breaks! Output: 10 9 7 6</p></article>
+<article><h3>F6:
+for (int i = 1; ; i++) { if (i % 7 == 0) { System.out.print(&quot;Lucky! &quot;); break; } System.out.print(i + &quot; &quot;); }</h3><p>Prints 1 through 6, then at i = 7 prints &quot;Lucky! &quot; and breaks. Output: 1 2 3 4 5 6 Lucky!</p></article></section></section>
+<section><h2>Set C: All 5 while-Loop &amp; 4 do-while Snippets (From Snippets Class 9)</h2>
+<section><article><h3>W1 &amp; W2:
+1) i=1; while (i&lt;=10) { if (i%3==0) { i++; continue; } print(i + &quot; &quot;); i++; }
+2) i=1; while (true) { if (i*i &gt; 20) break; print(i + &quot; &quot;); i++; }</h3><p>W1: 1 2 4 5 7 8 10
+W2: 1 2 3 4 (breaks at i = 5 since 25 &gt; 20)</p></article>
+<article><h3>W3:
+int i = 1; while (i &lt;= 15) { if (i % 4 == 0) { i += 2; continue; } System.out.print(i + &quot; &quot;); i++; }</h3><p>1 2 3 (4-&gt;6) 6 7 (8-&gt;10) 10 11 (12-&gt;14) 14 15. Output: 1 2 3 6 7 10 11 14 15</p></article>
+<article><h3>W4 &amp; W5:
+4) i=5; while (true) { if (i%7==0) { print(&quot;Found it: &quot; + i); break; } i++; }
+5) i=10; while (i &gt; 0) { if (i%2==0) { i -= 3; continue; } print(i + &quot; &quot;); i--; }</h3><p>W4: Found it: 7
+W5 trace: 10 (even -&gt; 7), 7 prints (7-&gt;6), 6 (even -&gt; 3), 3 prints (3-&gt;2), 2 (even -&gt; -1), loop ends! Output: 7 3</p></article>
+<article><h3>DW1–DW4 (do-while snippets):
+1) i=1; do { if (i==4) { i++; continue; } print(i+&quot; &quot;); i++; } while (i&lt;=6);
+2) i=1; do { if (i==5) break; print(i+&quot; &quot;); i++; } while (i&lt;=10);
+3) i=1; do { if (i%2==0) { i++; continue; } print(i+&quot; &quot;); i++; } while (i&lt;=10);
+4) i=1; do { if (i==3) { i++; continue; } if (i==6) break; print(i+&quot; &quot;); i++; } while (i&lt;=10);</h3><p>DW1: 1 2 3 5 6
+DW2: 1 2 3 4
+DW3: 1 3 5 7 9
+DW4: 1 2 4 5</p></article>
+<article><h3>Test on Loops (Section B — Non-Nested Q1, Q2, Q3, Q6, Q7):
+1) for (int i=1; i&lt;=5; i+=2) print(i+&quot; &quot;);
+2) int x=5; while (x&gt;0) x=x-2; print(x+&quot; &quot;);  (NOTE: no braces!)
+3) int n=10; do { print(n+&quot; &quot;); n+=5; } while (n&lt;20);
+6) for (int i=1; i&lt;=6; i++) { if (i==4) continue; print(i+&quot; &quot;); }
+7) int a=1; while (a&lt;=10) { if (a==5) break; print(a+&quot; &quot;); a++; }</h3><p>1) 1 3 5
+2) -1  (Careful! Without braces, print is OUTSIDE the while loop! x goes 5→3→1→-1, then prints -1 once!)
+3) 10 15
+6) 1 2 3 5 6
+7) 1 2 3 4</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers)</h2>
+        <ul><li><a href="/notes/class-9/c9-iter-fundamentals/">1. Loop Fundamentals: Entry vs Exit Controlled, Syntax, Iterations &amp; Traps</a></li><li><a href="/notes/class-9/c9-iter-jump-statements/">2. Jump Statements: break, continue &amp; return</a></li><li><a href="/notes/class-9/c9-iter-sequences-series/">3. Sequences, Series (Fibonacci, Pell, Factorials) &amp; 20 State-Tracking Series</a></li><li><a href="/notes/class-9/c9-iter-special-numbers/">4. Factors, Primes, Digit Extraction &amp; All 13 Classic Special Numbers</a></li><li><a href="/notes/class-9/c9-iter-mcqs-theory/">5. Complete MCQ Bank &amp; Theory Q&amp;A (From Class 9 Loop Exams)</a></li><li><a href="/notes/class-9/c9-iter-snippets-level1/">6. Solved Loop Snippets — Level 1 (24 Core for, while &amp; do-while Drills)</a></li><li><a href="/notes/class-9/c9-iter-snippets-level2/">7. Solved Loop Snippets — Level 2 (37 Hard Drills + Final Boss)</a></li><li><a href="/notes/class-9/c9-iter-programming-bank/">8. Complete Programming Bank (All 9 Solved Class 9 Loop Exam Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-iter-snippets-level1/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

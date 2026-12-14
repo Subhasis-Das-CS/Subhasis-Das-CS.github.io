@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulas, Functions &amp; Cell Referencing ($A$1) | ICSE Class 8</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Learn how every formula starts with =, how built-in functions work, and how relative (A1), absolute ($A$1), and mixed ($A1 / A$1) references behave when copied." />
+    <meta name="keywords" content="Absolute cell reference dollar sign, Relative cell reference, SUM AVERAGE COUNT COUNTA, ICSE Class 8 Spreadsheets, Relative vs Absolute cell reference, Excel functions SUM AVERAGE MAX MIN COUNT, Spreadsheet charts Column Bar Pie Line, Formula vs Function spreadsheet, ICSE Class 8, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-8/icse-class-8-formulas-functions-relative-absolute-mixed-referencing/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Formulas, Functions &amp; Cell Referencing ($A$1) | ICSE Class 8" />
+    <meta property="og:description" content="Learn how every formula starts with =, how built-in functions work, and how relative (A1), absolute ($A$1), and mixed ($A1 / A$1) references behave when copied." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-8/icse-class-8-formulas-functions-relative-absolute-mixed-referencing/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Formulas, Functions &amp; Cell Referencing ($A$1) | ICSE Class 8" />
+    <meta name="twitter:description" content="Learn how every formula starts with =, how built-in functions work, and how relative (A1), absolute ($A$1), and mixed ($A1 / A$1) references behave when copied." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Spreadsheet Formulas, Functions & Cell Referencing: Relative, Absolute & Mixed","description":"Learn how every formula starts with =, how built-in functions work, and how relative (A1), absolute ($A$1), and mixed ($A1 / A$1) references behave when copied.","url":"https://piandpixels.in/notes/class-8/icse-class-8-formulas-functions-relative-absolute-mixed-referencing/","educationalLevel":"ICSE Class 8","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 8 (ICSE)","item":"https://piandpixels.in/notes/class-8/"},{"@type":"ListItem","position":4,"name":"2. Formulas, Built-In Functions & Cell Referencing (Relative, Absolute, Mixed)","item":"https://piandpixels.in/notes/class-8/icse-class-8-formulas-functions-relative-absolute-mixed-referencing/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-8/">Class 8 (ICSE)</a> &rsaquo;
+        <span>Spreadsheets: Formulas, Functions &amp; Charts</span>
+      </nav>
+      <article>
+        <h1>Spreadsheet Formulas, Functions &amp; Cell Referencing: Relative, Absolute &amp; Mixed</h1>
+        <p>Learn how every formula starts with =, how built-in functions work, and how relative (A1), absolute ($A$1), and mixed ($A1 / A$1) references behave when copied.</p>
+        <section><h2>Formulas vs. Functions</h2>
+<p>Every formula and function in a spreadsheet must begin with an equals sign (=). Without =, the spreadsheet treats the entry as plain text.</p>
+<ul><li>Formula: A custom expression written by the user using cell addresses and arithmetic operators (+, -, *, /, ^), such as =B2*C2 or =(D2+E2+F2)/3.</li><li>Function: A predefined, built-in shortcut formula that performs common calculations on a range or list of arguments, such as =SUM(B2:B10) or =AVERAGE(B2:B10).</li><li>Operator Precedence: Parentheses () execute first, then exponentiation (^), then multiplication (*) and division (/), and finally addition (+) and subtraction (-).</li></ul></section>
+<section><h2>Common Built-In Spreadsheet Functions</h2>
+<table><thead><tr><th>Function</th><th>Purpose</th><th>Example</th></tr></thead><tbody><tr><td>SUM(range)</td><td>Adds all numeric values in the specified range.</td><td>=SUM(B2:B6)</td></tr><tr><td>AVERAGE(range)</td><td>Calculates the arithmetic mean of numeric values in the range.</td><td>=AVERAGE(B2:B6)</td></tr><tr><td>MAX(range)</td><td>Returns the largest numeric value in the range.</td><td>=MAX(B2:B6)</td></tr><tr><td>MIN(range)</td><td>Returns the smallest numeric value in the range.</td><td>=MIN(B2:B6)</td></tr><tr><td>COUNT(range)</td><td>Counts only cells containing numeric values (ignores blanks &amp; text).</td><td>=COUNT(B2:B6)</td></tr><tr><td>COUNTA(range)</td><td>Counts all non-empty cells (numbers, text, etc.), ignoring only blank cells.</td><td>=COUNTA(A2:A6)</td></tr></tbody></table></section>
+<section><h2>Cell Referencing: Relative vs. Absolute vs. Mixed</h2>
+<table><thead><tr><th>Reference Type</th><th>Syntax</th><th>Behavior When Copied / Auto-Filled to Another Cell</th></tr></thead><tbody><tr><td>Relative Reference</td><td>A1</td><td>Both column and row adjust relative to the new position (e.g., copying =B2+C2 down 1 row becomes =B3+C3).</td></tr><tr><td>Absolute Reference</td><td>$A$1</td><td>Both column and row stay locked (fixed) regardless of where the formula is copied (e.g., a fixed tax/discount rate in $C$1).</td></tr><tr><td>Mixed Reference</td><td>$A1 or A$1</td><td>Locks only one part: $A1 locks Column A while Row 1 shifts; A$1 locks Row 1 while Column A shifts.</td></tr></tbody></table>
+<aside><strong>Exam Rule on the Dollar Sign ($):</strong> <p>The $ symbol in a cell reference does NOT mean currency—it locks the coordinate immediately following it (column letter or row number).</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Spreadsheets: Formulas, Functions &amp; Charts</h2>
+        <ul><li><a href="/notes/class-8/icse-class-8-spreadsheet-workbook-worksheet-cell-range/">1. Workbook, Worksheet, Cells &amp; Cell Ranges</a></li><li><a href="/notes/class-8/icse-class-8-formulas-functions-relative-absolute-mixed-referencing/">2. Formulas, Built-In Functions &amp; Cell Referencing (Relative, Absolute, Mixed)</a></li><li><a href="/notes/class-8/icse-class-8-spreadsheet-charts-column-bar-pie-line/">3. Charts: Types, Uses &amp; Key Chart Elements</a></li><li><a href="/notes/class-8/icse-class-8-spreadsheets-mcqs-short-answers-solved/">4. Practice Questions &amp; Answers (Spreadsheets)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-8/icse-class-8-formulas-functions-relative-absolute-mixed-referencing/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

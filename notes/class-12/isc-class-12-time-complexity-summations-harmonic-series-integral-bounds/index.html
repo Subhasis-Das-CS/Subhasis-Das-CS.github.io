@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Time Complexity Using Summations &amp; Integrals (Harmonic, Stirling, Power) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Learn how to turn dependent nested loops into summations and evaluate them tightly using Riemann integral bounds, Harmonic Series H_n, Stirling’s log(n!) approximation, and geometric series." />
+    <meta name="keywords" content="Integral bounds summation time complexity, Harmonic series O(n log n), Stirling approximation log n factorial, Nested loop summation complexity, ISC Class 12 Computer Science, Time Complexity Big O notation, Summations and Integrals time complexity, Master Theorem recurrence relations, Infix to Postfix conversion stack Java, Postfix expression evaluation ISC, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-time-complexity-summations-harmonic-series-integral-bounds/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Time Complexity Using Summations &amp; Integrals (Harmonic, Stirling, Power) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Learn how to turn dependent nested loops into summations and evaluate them tightly using Riemann integral bounds, Harmonic Series H_n, Stirling’s log(n!) approximation, and geometric series." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-time-complexity-summations-harmonic-series-integral-bounds/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Time Complexity Using Summations &amp; Integrals (Harmonic, Stirling, Power) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Learn how to turn dependent nested loops into summations and evaluate them tightly using Riemann integral bounds, Harmonic Series H_n, Stirling’s log(n!) approximation, and geometric series." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Using Summations, Harmonic Series & Calculus Integrals to Derive Exact Time Complexity","description":"Learn how to turn dependent nested loops into summations and evaluate them tightly using Riemann integral bounds, Harmonic Series H_n, Stirling’s log(n!) approximation, and geometric series.","url":"https://piandpixels.in/notes/class-12/isc-class-12-time-complexity-summations-harmonic-series-integral-bounds/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"2. Mathematical Toolkit: Summations, Harmonic Series & Integral Bounds (Calculus Method)","item":"https://piandpixels.in/notes/class-12/isc-class-12-time-complexity-summations-harmonic-series-integral-bounds/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Computational Complexity (Big-O, Summations &amp; Integrals) &amp; Polish Expressions</span>
+      </nav>
+      <article>
+        <h1>Using Summations, Harmonic Series &amp; Calculus Integrals to Derive Exact Time Complexity</h1>
+        <p>Learn how to turn dependent nested loops into summations and evaluate them tightly using Riemann integral bounds, Harmonic Series H_n, Stirling’s log(n!) approximation, and geometric series.</p>
+        <section><h2>1. Essential Summation Identities for Algorithm Analysis</h2>
+<p>Whenever an inner loop’s bound depends on the outer loop variable (such as j &lt;= i, j += i, or j*j &lt;= i), you CANNOT simply multiply the two loop counts! Instead, express the total execution count as an exact nested summation $\sum$ and simplify it using algebraic series or calculus integral bounds.</p>
+<table><thead><tr><th>Series Name</th><th>Exact Summation / Asymptotic Closed Form</th><th>Asymptotic Class</th></tr></thead><tbody><tr><td>Arithmetic Series</td><td>$\sum_{i=1}^{n} i = \frac{n(n+1)}{2} = \frac{1}{2}n^2 + \frac{1}{2}n$</td><td>$\Theta(n^2)$</td></tr><tr><td>Sum of Squares</td><td>$\sum_{i=1}^{n} i^2 = \frac{n(n+1)(2n+1)}{6} = \frac{1}{3}n^3 + O(n^2)$</td><td>$\Theta(n^3)$</td></tr><tr><td>General $p$-th Power ($p &gt; -1$)</td><td>$\sum_{i=1}^{n} i^p \approx \int_0^n x^p\,dx = \frac{n^{p+1}}{p+1}$</td><td>$\Theta(n^{p+1})$</td></tr><tr><td>Harmonic Series ($H_n$)</td><td>$H_n = \sum_{i=1}^{n} \frac{1}{i} = \ln n + \gamma + O(1/n) \quad (\gamma \approx 0.5772)$</td><td>$\Theta(\log n)$</td></tr><tr><td>Log-Factorial (Stirling’s Bound)</td><td>$\sum_{i=1}^{n} \ln i = \ln(n!) = n\ln n - n + \Theta(\log n)$</td><td>$\Theta(n \log n)$</td></tr><tr><td>Geometric Series ($r &gt; 1$)</td><td>$\sum_{k=0}^{m} r^k = \frac{r^{m+1} - 1}{r - 1}$ (dominated by LAST term $r^m$!)</td><td>$\Theta(r^m)$</td></tr><tr><td>Decreasing Geometric ($0 &lt; r &lt; 1$)</td><td>$\sum_{k=0}^{\infty} r^k = \frac{1}{1 - r}$ (dominated by FIRST term!)</td><td>$\Theta(1)$</td></tr><tr><td>Arithmetico-Geometric</td><td>$\sum_{k=1}^{\infty} k \cdot r^k = \frac{r}{(1 - r)^2}$ (for $|r| &lt; 1$; e.g. $r=\frac{1}{2} \implies 2$)</td><td>$\Theta(1)$</td></tr></tbody></table></section>
+<section><h2>2. The Calculus Integral Bounding Theorem (Turning $\sum$ Into $\int$)</h2>
+<p>When a summation $\sum_{i=a}^{b} f(i)$ has no neat elementary formula (such as $\sum \sqrt{i}$, $\sum \frac{1}{i}$, $\sum \ln i$, or $\sum \frac{1}{i \ln i}$), treat each term $f(i)$ as the area of a width-$1$ rectangle and sandwich the sum between two continuous definite integrals!</p></section>
+<section><h2>3. Six Classic Problem Discussions Requiring Summations &amp; Calculus Integration</h2>
+<section><article><h3>Problem 1 (Harmonic / Sieve-Like Loop — Looks $O(n^2)$ But Is Actually $O(n \log n)$!):
+for (int i = 1; i &lt;= n; i++)
+    for (int j = 1; j &lt;= n; j += i)
+        count++;</h3><p>For each fixed $i$, the inner loop steps by $+i$ up to $n$, executing $\lfloor n/i \rfloor$ times. Summing over $i = 1 \dots n$ yields $n$ times the Harmonic Series $H_n$, bounded via $\int \frac{1}{x}\,dx = \ln x$:</p></article>
+<article><h3>Problem 2 (Triangular Logarithmic Loop — Integration by Parts &amp; Stirling’s Bound):
+for (int i = 1; i &lt;= n; i++)
+    for (int j = 1; j &lt;= i; j *= 2)
+        count++;</h3><p>For each outer $i$, the inner loop doubles $j$ until $2^k &gt; i$, running $\lfloor \log_2 i \rfloor + 1$ times. Evaluate $\sum_{i=1}^{n} \ln i$ via Integration by Parts ($\int \ln x\,dx = x\ln x - x$):</p></article>
+<article><h3>Problem 3 (Fractional Power / Square-Root Dependent Loop — Power Rule Integration):
+for (int i = 1; i &lt;= n; i++)
+    for (int j = 1; j * j &lt;= i; j++)
+        count++;</h3><p>For each $i$, the inner loop stops when $j^2 &gt; i$, running $\lfloor \sqrt{i} \rfloor$ times. Since $f(x) = x^{1/2}$ is monotonically increasing, apply the integral bound directly:</p></article>
+<article><h3>Problem 4 (Triple Dependent Triangular Loop — Nested Summation &amp; Polynomial Integration):
+for (int i = 1; i &lt;= n; i++)
+    for (int j = 1; j &lt;= i; j++)
+        for (int k = 1; k &lt;= j; k++)
+            count++;</h3><p>Work from the innermost summation outward — or use continuous integration as a fast sanity check:</p></article>
+<article><h3>Problem 5 (Geometric Decay Trap — Outer Halves $i$, Inner Runs $i$ Times!):
+for (int i = n; i &gt;= 1; i /= 2)
+    for (int j = 1; j &lt;= i; j++)
+        count++;</h3><p>CAUTION: A naive &quot;outer $\times$ inner&quot; guess says $O(n \log n)$ — which is WRONG! Because $i$ takes values $n, n/2, n/4, \dots, 1$, the total work is a strictly decaying geometric series summing to just $2n$:</p></article>
+<article><h3>Problem 6 (Double-Logarithmic Loop &amp; Prime-Reciprocal / $u$-Substitution Integral):
+(a) for (long i = 2; i &lt;= n; i = i * i) count++;
+(b) Bound the summation $S(n) = \sum_{i=2}^{n} \frac{1}{i \ln i}$ using calculus substitution.</h3><p>In (a), squaring repeatedly gives $2, 2^2, 2^4, 2^8, \dots, 2^{2^k} \le n$. In (b), let $u = \ln x \implies du = \frac{dx}{x}$:</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Computational Complexity (Big-O, Summations &amp; Integrals) &amp; Polish Expressions</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-asymptotic-notations-big-o-omega-theta-space-complexity/">1. Asymptotic Analysis Deep-Dive (O, Ω, Θ), Limit Test, Cases &amp; Space Complexity</a></li><li><a href="/notes/class-12/isc-class-12-time-complexity-summations-harmonic-series-integral-bounds/">2. Mathematical Toolkit: Summations, Harmonic Series &amp; Integral Bounds (Calculus Method)</a></li><li><a href="/notes/class-12/isc-class-12-20-loop-time-complexity-questions-solved/">3. Complete Loop Analysis Drill: All 20 Drive Worksheet Loops Solved Step-by-Step</a></li><li><a href="/notes/class-12/isc-class-12-recurrence-relations-master-theorem-solved-examples/">4. Recurrence Relations, Recursion Trees &amp; The Master Theorem (10 Solved Problems)</a></li><li><a href="/notes/class-12/isc-class-12-infix-prefix-postfix-conversion-stack-algorithm/">5. Infix, Prefix &amp; Postfix Notations: Precedence, Associativity &amp; Conversions</a></li><li><a href="/notes/class-12/isc-class-12-postfix-prefix-evaluation-java-stack-program/">6. Evaluating Postfix &amp; Prefix Expressions + Complete Java Implementation</a></li><li><a href="/notes/class-12/isc-class-12-complexity-infix-postfix-pyqs-mcqs/">7. Complete Practice Bank (ISC Board PYQs Solved + 20 Board-Style MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-time-complexity-summations-harmonic-series-integral-bounds/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

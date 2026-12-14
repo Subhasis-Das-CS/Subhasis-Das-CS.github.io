@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2. Tautology, Contradiction, Conditional Variants &amp; Syllogisms (Inference Laws) — Propositional Logic, Boolean Algebra &amp; Logic Hardware (ISC Class 11) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Complete ISC Class 11 Computer Science notes on Propositional Logic, Truth Tables, Syllogisms, Boolean Algebra Laws, Algebraic Simplification, Universal NAND/NOR Gates, Half &amp; Full Adders, and 45 solved MCQs." />
+    <meta name="keywords" content="ISC Class 11 Computer Science, Propositional Logic, Boolean Algebra Laws, Syllogisms Modus Ponens Modus Tollens, Universal Gates NAND NOR, Half Adder Full Adder, ISC Class 11, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-11/c11-logic-tautology-syllogisms/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="2. Tautology, Contradiction, Conditional Variants &amp; Syllogisms (Inference Laws) — Propositional Logic, Boolean Algebra &amp; Logic Hardware (ISC Class 11) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Complete ISC Class 11 Computer Science notes on Propositional Logic, Truth Tables, Syllogisms, Boolean Algebra Laws, Algebraic Simplification, Universal NAND/NOR Gates, Half &amp; Full Adders, and 45 solved MCQs." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-11/c11-logic-tautology-syllogisms/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="2. Tautology, Contradiction, Conditional Variants &amp; Syllogisms (Inference Laws) — Propositional Logic, Boolean Algebra &amp; Logic Hardware (ISC Class 11) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Complete ISC Class 11 Computer Science notes on Propositional Logic, Truth Tables, Syllogisms, Boolean Algebra Laws, Algebraic Simplification, Universal NAND/NOR Gates, Half &amp; Full Adders, and 45 solved MCQs." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"2. Tautology, Contradiction, Conditional Variants & Syllogisms (Inference Laws)","description":"Complete ISC Class 11 Computer Science notes on Propositional Logic, Truth Tables, Syllogisms, Boolean Algebra Laws, Algebraic Simplification, Universal NAND/NOR Gates, Half & Full Adders, and 45 solved MCQs.","url":"https://piandpixels.in/notes/class-11/c11-logic-tautology-syllogisms/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"2. Tautology, Contradiction, Conditional Variants & Syllogisms (Inference Laws)","item":"https://piandpixels.in/notes/class-11/c11-logic-tautology-syllogisms/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-11/">Class 11 (ISC)</a> &rsaquo;
+        <span>Propositional Logic, Boolean Algebra &amp; Logic Hardware</span>
+      </nav>
+      <article>
+        <h1>2. Tautology, Contradiction, Conditional Variants &amp; Syllogisms (Inference Laws) — Class 11 (ISC) | Pi &amp; Pixels</h1>
+        <p>Complete Class 11 (ISC) notes on Propositional Logic, Boolean Algebra &amp; Logic Hardware: 2. Tautology, Contradiction, Conditional Variants &amp; Syllogisms (Inference Laws) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>1. Classifying Compound Propositions (Final Truth Table Column)</h2>
+<ul><li>Logical Equivalence ($A \equiv B$): Two compound propositions $A$ and $B$ are logically equivalent if and only if they have identical final truth table columns — equivalently, $A \Leftrightarrow B$ is a Tautology.</li></ul>
+<table><thead><tr><th>Category</th><th>Definition</th><th>Final Column Pattern</th><th>Classic Examples</th></tr></thead><tbody><tr><td>Tautology</td><td>A compound proposition that is ALWAYS TRUE ($1$) for every possible assignment of truth values to its variables.</td><td>All $1$s ($T, T, T, \dots$)</td><td>$p \lor \neg p,\quad p \Rightarrow p,\quad (p \land q) \Rightarrow p$</td></tr><tr><td>Contradiction (Fallacy)</td><td>A compound proposition that is ALWAYS FALSE ($0$) for every possible assignment of truth values.</td><td>All $0$s ($F, F, F, \dots$)</td><td>$p \land \neg p,\quad p \Leftrightarrow \neg p,\quad (p \lor q) \land \neg p \land \neg q$</td></tr><tr><td>Contingency</td><td>A compound proposition that is TRUE for some combinations and FALSE for others (neither tautology nor contradiction).</td><td>Mix of $1$s and $0$s</td><td>$p \land q,\quad p \Rightarrow q,\quad (p \lor q) \Rightarrow (p \land q)$</td></tr></tbody></table></section>
+<section><h2>2. Converse, Inverse &amp; Contrapositive of an Implication ($p \Rightarrow q$)</h2>
+<ul><li>Worked English Example (Test Q31): &quot;If a number is divisible by 4 ($p$), then it is even ($q$).&quot;</li><li>Converse ($q \Rightarrow p$): &quot;If a number is even, then it is divisible by 4.&quot;</li><li>Inverse ($\neg p \Rightarrow \neg q$): &quot;If a number is not divisible by 4, then it is not even.&quot;</li><li>Contrapositive ($\neg q \Rightarrow \neg p$): &quot;If a number is not even, then it is not divisible by 4.&quot;</li></ul>
+<table><thead><tr><th>Variant</th><th>Symbolic Form</th><th>Rule</th><th>Logical Equivalence</th></tr></thead><tbody><tr><td>Original Implication</td><td>$p \Rightarrow q$</td><td>&quot;If $p$, then $q<div id="root"></div>quot;</td><td>Logically equivalent to its Contrapositive ($\neg q \Rightarrow \neg p$).</td></tr><tr><td>Converse</td><td>$q \Rightarrow p$</td><td>Swap antecedent and consequent</td><td>Logically equivalent to the Inverse ($\neg p \Rightarrow \neg q$).</td></tr><tr><td>Inverse</td><td>$\neg p \Rightarrow \neg q$</td><td>Negate both sides without swapping</td><td>Logically equivalent to the Converse ($q \Rightarrow p$).</td></tr><tr><td>Contrapositive</td><td>$\neg q \Rightarrow \neg p$</td><td>Swap AND negate both sides</td><td>Logically equivalent to the Original ($p \Rightarrow q$)!</td></tr></tbody></table></section>
+<section><h2>3. Rules of Inference (Syllogisms — Valid Deductive Arguments)</h2>
+<p>A Syllogism (Rule of Inference) is a valid deductive argument where a Conclusion $C$ follows logically from given Premises $P_1, P_2$. An argument is valid if and only if $(P_1 \land P_2) \Rightarrow C$ is a Tautology.</p>
+<table><thead><tr><th>Rule of Inference</th><th>Premises $\rightarrow$ Conclusion</th><th>Tautology Form (Proof Target)</th><th>Intuition</th></tr></thead><tbody><tr><td>Modus Ponens (Law of Detachment)</td><td>$p \Rightarrow q,\; p \;\therefore\; q$</td><td>$[p \land (p \Rightarrow q)] \Rightarrow q$</td><td>If $p$ guarantees $q$, and $p$ holds, then $q$ must hold.</td></tr><tr><td>Modus Tollens (Law of Contraposition)</td><td>$p \Rightarrow q,\; \neg q \;\therefore\; \neg p$</td><td>$[\neg q \land (p \Rightarrow q)] \Rightarrow \neg p$</td><td>If $p$ guarantees $q$, and $q$ is false, then $p$ must be false.</td></tr><tr><td>Hypothetical Syllogism (Chain Rule)</td><td>$p \Rightarrow q,\; q \Rightarrow r \;\therefore\; p \Rightarrow r$</td><td>$[(p \Rightarrow q) \land (q \Rightarrow r)] \Rightarrow (p \Rightarrow r)$</td><td>Implications chain transitively from $p$ through $q$ to $r$.</td></tr><tr><td>Disjunctive Syllogism</td><td>$p \lor q,\; \neg p \;\therefore\; q$</td><td>$[(p \lor q) \land \neg p] \Rightarrow q$</td><td>If at least one of $p$ or $q$ is true, and $p$ is false, $q$ must be true.</td></tr></tbody></table></section>
+<section><h2>Solved Truth Table &amp; Algebraic Verification Drills (All 8 Worksheet Qs + Test Q2, Q12, Q32)</h2>
+<section><article><h3>1. Classify all 8 expressions from Worksheet Part 3 using truth tables:
+(1) $(p \land q) \Rightarrow p$   (2) $(p \lor q) \land \neg p \land \neg q$   (3) $p \Rightarrow (q \Rightarrow p)$   (4) $(p \Rightarrow q) \Leftrightarrow (\neg q \Rightarrow \neg p)$
+(5) $(p \lor q) \Rightarrow (p \land q)$   (6) Modus Ponens   (7) Modus Tollens   (8) Disjunctive Syllogism</h3><p>(1) Tautology (all $1$s)
+(2) Contradiction (all $0$s — since $\neg p \land \neg q \equiv \neg(p \lor q)$, so $X \land \neg X \equiv 0$!)
+(3) Tautology (all $1$s)
+(4) Tautology (proves an implication is logically equivalent to its contrapositive!)
+(5) Contingency (True at $00$ &amp; $11$; False at $01$ &amp; $10$)
+(6) Tautology (establishes Modus Ponens!)
+(7) Tautology (establishes Modus Tollens!)
+(8) Tautology (establishes Disjunctive Syllogism!)</p></article>
+<article><h3>2. Prove $A \Rightarrow B \equiv A&#39; + B$ (Class 11 Logic Test Q12) and prove Hypothetical Syllogism $[(p \Rightarrow q) \land (q \Rightarrow r)] \Rightarrow (p \Rightarrow r)$ is a Tautology (Test Q2).</h3><p>Both truth tables confirm identical columns / all $1$s in the final column:</p></article>
+<article><h3>3. Prove algebraically using $p \Rightarrow q \equiv \neg p \lor q$ that $p \Leftrightarrow q \equiv (\neg p \lor q) \land (\neg q \lor p)$ (Test Q32).</h3><p>Substitute the implication identity directly into both sides of the biconditional definition:</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Propositional Logic, Boolean Algebra &amp; Logic Hardware</h2>
+        <ul><li><a href="/notes/class-11/c11-logic-propositions-connectives/">1. Propositions, WFF, Logical Connectives &amp; Sentence Translation</a></li><li><a href="/notes/class-11/c11-logic-tautology-syllogisms/">2. Tautology, Contradiction, Conditional Variants &amp; Syllogisms (Inference Laws)</a></li><li><a href="/notes/class-11/c11-logic-boolean-laws-duality/">3. Boolean Algebra Laws, Principle of Duality, Complement &amp; LHS = RHS Proofs</a></li><li><a href="/notes/class-11/c11-logic-algebraic-simplification/">4. Algebraic Simplification Masterclass (15 Solved Exam &amp; Worksheet Problems)</a></li><li><a href="/notes/class-11/c11-logic-gates-universal/">5. Logic Gates: Basic, XOR/XNOR &amp; Universal Gates (NAND-Only &amp; NOR-Only)</a></li><li><a href="/notes/class-11/c11-logic-adders-hardware/">6. Hardware Circuits: Half Adder, Full Adder, Subtractors, Comparators &amp; CNOT</a></li><li><a href="/notes/class-11/c11-logic-mcq-bank/">7. Complete MCQ Bank (45 Board-Style Questions from Drive Worksheets &amp; Tests)</a></li><li><a href="/notes/class-11/c11-logic-applied-design-bank/">8. Applied Design Bank (10 ISC Real-World Scenarios + 20 Combinational Problems)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-11/c11-logic-tautology-syllogisms/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Difference Between Encoder, Decoder &amp; Multiplexer (MUX) | ISC Class 12 CS</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Side-by-side ISC exam-ready comparison tables contrasting Encoder, Decoder, and Multiplexer on inputs, outputs, select lines, logic gates, and applications." />
+    <meta name="keywords" content="Encoder vs Decoder, Decoder vs Multiplexer, Encoder vs Multiplexer, ISC 2 mark comparison, ISC Class 12 Computer Science, Octal to Binary Encoder 8x3, 3 to 8 Decoder circuit truth table, 4 to 1 and 8 to 1 Multiplexer MUX, XOR gate using NOR gates ISC, Encoder vs Decoder vs Multiplexer, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-difference-encoder-decoder-multiplexer/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Difference Between Encoder, Decoder &amp; Multiplexer (MUX) | ISC Class 12 CS" />
+    <meta property="og:description" content="Side-by-side ISC exam-ready comparison tables contrasting Encoder, Decoder, and Multiplexer on inputs, outputs, select lines, logic gates, and applications." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-difference-encoder-decoder-multiplexer/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Difference Between Encoder, Decoder &amp; Multiplexer (MUX) | ISC Class 12 CS" />
+    <meta name="twitter:description" content="Side-by-side ISC exam-ready comparison tables contrasting Encoder, Decoder, and Multiplexer on inputs, outputs, select lines, logic gates, and applications." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Master Comparison: Encoder vs Decoder vs Multiplexer (ISC Board Exam Answers)","description":"Side-by-side ISC exam-ready comparison tables contrasting Encoder, Decoder, and Multiplexer on inputs, outputs, select lines, logic gates, and applications.","url":"https://piandpixels.in/notes/class-12/isc-class-12-difference-encoder-decoder-multiplexer/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"4. High-Frequency ISC Comparisons: Encoder vs Decoder vs Multiplexer","item":"https://piandpixels.in/notes/class-12/isc-class-12-difference-encoder-decoder-multiplexer/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Combinational Logic Hardware (Encoders, Decoders &amp; Multiplexers)</span>
+      </nav>
+      <article>
+        <h1>Master Comparison: Encoder vs Decoder vs Multiplexer (ISC Board Exam Answers)</h1>
+        <p>Side-by-side ISC exam-ready comparison tables contrasting Encoder, Decoder, and Multiplexer on inputs, outputs, select lines, logic gates, and applications.</p>
+        <section><h2>All-in-One Master Comparison Table (Covers ISC 2017, 2019, 2020 &amp; Mock Papers)</h2>
+<p>ISC Section A and Part I Question 2 frequently ask you to differentiate between any two of **Encoder**, **Decoder**, and **Multiplexer**. Memorize this compact 6-row table to score full marks on any pairing:</p>
+<table><thead><tr><th>Basis of Difference</th><th>Encoder ($2^n \times n$)</th><th>Decoder ($n \times 2^n$)</th><th>Multiplexer / MUX ($2^n : 1$)</th></tr></thead><tbody><tr><td>Primary Function</td><td>Converts an active input signal (e.g., octal/decimal key) into an $n$-bit binary code.</td><td>Converts an $n$-bit coded binary input into one unique active output line among $2^n$ lines.</td><td>Selects ONE of $2^n$ data inputs and routes it onto a SINGLE output line.</td></tr><tr><td>Number of Inputs</td><td>At most $2^n$ data input lines (only $1$ active at a time).</td><td>$n$ coded binary input lines.</td><td>$2^n$ data input lines $+$ $n$ select (control) lines.</td></tr><tr><td>Number of Outputs</td><td>$n$ coded binary output lines.</td><td>At most $2^n$ output lines (only $1$ active at a time).</td><td>Strictly $1$ single output line ($Y$).</td></tr><tr><td>Select / Control Lines</td><td>None.</td><td>None (inputs themselves select the output line; may have an Enable pin).</td><td>Yes — requires $n$ select lines ($S_{n-1} \dots S_0$).</td></tr><tr><td>Core Logic Gates Used</td><td>OR gates only.</td><td>NOT gates and AND gates.</td><td>NOT gates, AND gates, and one final OR gate.</td></tr><tr><td>Typical Applications</td><td>Keyboards, keypads, octal/decimal-to-binary conversion.</td><td>Memory address decoding, CPU opcode decoding, 7-segment displays.</td><td>Data routing, channel sharing, parallel-to-serial conversion.</td></tr></tbody></table>
+<aside><strong>Common ISC Trap: Don’t Confuse a Multiplexer With an Encoder!:</strong> <p>Both an $8 \times 3$ Encoder and an $8:1$ Multiplexer have $8$ data input lines — BUT an Encoder outputs a **$3$-bit binary code** (no select lines, OR gates only), whereas an $8:1$ Multiplexer outputs **only $1$ selected data line** controlled by **$3$ select lines** ($S_2, S_1, S_0$)!</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Combinational Logic Hardware (Encoders, Decoders &amp; Multiplexers)</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-binary-encoders-4x2-octal-to-binary-8x3/">1. Combinational Circuits &amp; Binary Encoders (4×2 &amp; Octal-to-Binary 8×3)</a></li><li><a href="/notes/class-12/isc-class-12-binary-decoders-2x4-3x8-boolean-function-implementation/">2. Binary Decoders (2×4 &amp; 3×8 Binary-to-Octal) &amp; Realizing Functions With Decoders</a></li><li><a href="/notes/class-12/isc-class-12-multiplexers-4-to-1-8-to-1-mux-boolean-implementation/">3. Multiplexers (Data Selectors): 4:1 MUX, 8:1 MUX &amp; Implementing Functions via MUX</a></li><li><a href="/notes/class-12/isc-class-12-difference-encoder-decoder-multiplexer/">4. High-Frequency ISC Comparisons: Encoder vs Decoder vs Multiplexer</a></li><li><a href="/notes/class-12/isc-class-12-xor-xnor-using-nand-nor-universal-gates/">5. Universal Gate Realizations: XOR &amp; XNOR Using ONLY NAND / ONLY NOR (ISC 2020 Q5b)</a></li><li><a href="/notes/class-12/isc-class-12-combinational-hardware-pyqs-solved-mcqs/">6. Complete Practice Bank (ISC Board PYQs 2017–2024 Solved + 20 MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-difference-encoder-decoder-multiplexer/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

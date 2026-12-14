@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Python Loops: for with range(), while, break &amp; continue | ICSE Class 8</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Master Python for loops using range(start, stop, step), while loops, break vs continue, and classic loop programs (Sum of 1 to N, Multiplication Table, Factorial)." />
+    <meta name="keywords" content="Python for loop range(), Python while loop Class 8, break vs continue Python, ICSE Class 8 Python programming, Interactive mode vs Script mode Python, Python floor division // and exponent **, Python if elif else indentation, Python for loop range Class 8, Python Strings and Lists basics, ICSE Class 8, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-8/icse-class-8-python-for-loop-range-while-loop-break-continue/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Python Loops: for with range(), while, break &amp; continue | ICSE Class 8" />
+    <meta property="og:description" content="Master Python for loops using range(start, stop, step), while loops, break vs continue, and classic loop programs (Sum of 1 to N, Multiplication Table, Factorial)." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-8/icse-class-8-python-for-loop-range-while-loop-break-continue/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python Loops: for with range(), while, break &amp; continue | ICSE Class 8" />
+    <meta name="twitter:description" content="Master Python for loops using range(start, stop, step), while loops, break vs continue, and classic loop programs (Sum of 1 to N, Multiplication Table, Factorial)." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Iteration in Python: for Loops, range(), while Loops & Loop Control","description":"Master Python for loops using range(start, stop, step), while loops, break vs continue, and classic loop programs (Sum of 1 to N, Multiplication Table, Factorial).","url":"https://piandpixels.in/notes/class-8/icse-class-8-python-for-loop-range-while-loop-break-continue/","educationalLevel":"ICSE Class 8","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 8 (ICSE)","item":"https://piandpixels.in/notes/class-8/"},{"@type":"ListItem","position":4,"name":"4. Loops in Python: for With range(), while, break & continue","item":"https://piandpixels.in/notes/class-8/icse-class-8-python-for-loop-range-while-loop-break-continue/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-8/">Class 8 (ICSE)</a> &rsaquo;
+        <span>Program Coding (Track B): Python Fundamentals &amp; Control Flow</span>
+      </nav>
+      <article>
+        <h1>Iteration in Python: for Loops, range(), while Loops &amp; Loop Control</h1>
+        <p>Master Python for loops using range(start, stop, step), while loops, break vs continue, and classic loop programs (Sum of 1 to N, Multiplication Table, Factorial).</p>
+        <section><h2>for Loop With range() vs. while Loop</h2>
+<ul><li>for loop (Count-Controlled): Used when you know how many times to repeat, using range(stop), range(start, stop), or range(start, stop, step). Remember: stop is NEVER included!</li><li>while loop (Condition-Controlled): Repeats as long as a condition stays True. Always update the loop variable inside the body to avoid an infinite loop.</li><li>break: Immediately exits the loop completely.</li><li>continue: Skips only the remaining lines of the current iteration and jumps to the next pass.</li></ul>
+<figure><figcaption>Classic Class 8 Python Loop Programs</figcaption><pre><code># 1. Sum of first N natural numbers (1 + 2 + ... + N)
+n = int(input(&quot;Enter N: &quot;))
+total = 0
+for i in range(1, n + 1):
+    total += i
+print(&quot;Sum =&quot;, total)
+
+# 2. Multiplication Table of a number using while loop
+num = int(input(&quot;Enter table number: &quot;))
+i = 1
+while i &lt;= 10:
+    print(num, &quot;x&quot;, i, &quot;=&quot;, num * i)
+    i += 1
+
+# 3. Factorial of N (e.g., 5! = 120)
+fact = 1
+for k in range(1, n + 1):
+    fact *= k
+print(&quot;Factorial =&quot;, fact)</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Program Coding (Track B): Python Fundamentals &amp; Control Flow</h2>
+        <ul><li><a href="/notes/class-8/icse-class-8-python-idle-interactive-script-mode-input-print/">1. Intro to Python: IDLE Modes, Dynamic Typing, input() &amp; print()</a></li><li><a href="/notes/class-8/icse-class-8-python-operators-floor-division-exponent-logical/">2. Python Operators: Division (/ vs //), Exponent (**) &amp; Logical Words</a></li><li><a href="/notes/class-8/icse-class-8-python-if-elif-else-indentation-slab-billing/">3. Indentation &amp; Decision Control (if, elif, else + Parallel Class 8 Programs)</a></li><li><a href="/notes/class-8/icse-class-8-python-for-loop-range-while-loop-break-continue/">4. Loops in Python: for With range(), while, break &amp; continue</a></li><li><a href="/notes/class-8/icse-class-8-python-strings-lists-indexing-slicing-methods/">5. Introduction to Python Strings &amp; Lists (Indexing, Slicing &amp; Methods)</a></li><li><a href="/notes/class-8/icse-class-8-python-mcqs-output-questions-solved/">6. Complete Practice Bank (Output Dry Runs &amp; 15 Exam MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-8/icse-class-8-python-for-loop-range-while-loop-break-continue/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

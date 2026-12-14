@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3. Input Using Scanner Class &amp; Comments in Java — Operators, Input (Scanner), Math Library &amp; Errors (ICSE Class 8) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 3. Input Using Scanner Class &amp; Comments in Java under Operators, Input (Scanner), Math Library &amp; Errors for ICSE Class 8 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 8, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-8/c9-input-scanner-comments/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="3. Input Using Scanner Class &amp; Comments in Java — Operators, Input (Scanner), Math Library &amp; Errors (ICSE Class 8) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 3. Input Using Scanner Class &amp; Comments in Java under Operators, Input (Scanner), Math Library &amp; Errors for ICSE Class 8 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-8/c9-input-scanner-comments/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="3. Input Using Scanner Class &amp; Comments in Java — Operators, Input (Scanner), Math Library &amp; Errors (ICSE Class 8) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 3. Input Using Scanner Class &amp; Comments in Java under Operators, Input (Scanner), Math Library &amp; Errors for ICSE Class 8 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"3. Input Using Scanner Class & Comments in Java","description":"Study 3. Input Using Scanner Class & Comments in Java under Operators, Input (Scanner), Math Library & Errors for ICSE Class 8 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-8/c9-input-scanner-comments/","educationalLevel":"ICSE Class 8","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 8 (ICSE)","item":"https://piandpixels.in/notes/class-8/"},{"@type":"ListItem","position":4,"name":"3. Input Using Scanner Class & Comments in Java","item":"https://piandpixels.in/notes/class-8/c9-input-scanner-comments/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-8/">Class 8 (ICSE)</a> &rsaquo;
+        <span>Operators, Input (Scanner), Math Library &amp; Errors</span>
+      </nav>
+      <article>
+        <h1>3. Input Using Scanner Class &amp; Comments in Java — Class 8 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 8 (ICSE) notes on Operators, Input (Scanner), Math Library &amp; Errors: 3. Input Using Scanner Class &amp; Comments in Java by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Importing &amp; Instantiating the Scanner Class</h2>
+<p>To accept keyboard input from the user at runtime, Java provides the Scanner class located inside the java.util package. Because java.util is NOT imported automatically (unlike java.lang), you must import it at the very top of your program using the import keyword.</p>
+<p>All input methods of Scanner are non-static, which means you MUST create an object of the Scanner class first and access its methods through a reference variable (commonly named sc).</p>
+<ul><li>Single-class import: import java.util.Scanner;</li><li>Wildcard import (all classes in java.util): import java.util.*;</li><li>General Object Creation Syntax: ClassName referenceName = new ConstructorName(args);  (Constructor name always matches class name.)</li><li>Scanner Object Creation: Scanner sc = new Scanner(System.in);  — allocates a Scanner object reading from the keyboard stream (System.in) and links it to the reference variable sc.</li></ul>
+<figure><figcaption>How the Scanner Object Looks in Memory</figcaption><pre><code>Reference Variable       Heap Memory (Scanner Object)
+                          +----------------------------------------+
+   sc  -----------------&gt; |  nextByte()   nextShort()   nextInt()  |
+                          |  nextLong()   nextFloat()   nextDouble()|
+                          |  next()       nextLine()               |
+                          +----------------------------------------+</code></pre></figure></section>
+<section><h2>All Scanner Input Methods (Complete ICSE Reference)</h2>
+<table><thead><tr><th>Target Data Type</th><th>Scanner Method Call</th><th>Example Statement</th></tr></thead><tbody><tr><td>byte</td><td>sc.nextByte()</td><td>byte b = sc.nextByte();</td></tr><tr><td>short</td><td>sc.nextShort()</td><td>short s = sc.nextShort();</td></tr><tr><td>int</td><td>sc.nextInt()</td><td>int a = sc.nextInt();</td></tr><tr><td>long</td><td>sc.nextLong()</td><td>long phone = sc.nextLong();</td></tr><tr><td>float</td><td>sc.nextFloat()</td><td>float f = sc.nextFloat();</td></tr><tr><td>double</td><td>sc.nextDouble()</td><td>double d = sc.nextDouble();</td></tr><tr><td>String (Single Word)</td><td>sc.next()</td><td>String word = sc.next();  // stops at first space</td></tr><tr><td>String (Full Line / Sentence)</td><td>sc.nextLine()</td><td>String line = sc.nextLine();  // reads spaces too</td></tr><tr><td>char (Single Character)</td><td>sc.next().charAt(0)</td><td>char ch = sc.next().charAt(0);</td></tr></tbody></table>
+<aside><strong>Classic Scanner Bug: nextLine() After nextInt() / nextDouble():</strong> <p>When you call sc.nextInt() and press Enter, nextInt() reads ONLY the digits and leaves the newline character (\n) sitting in the input buffer. If you immediately call sc.nextLine(), it reads that leftover blank newline and skips your input! Fix: Always place an extra &quot;sc.nextLine();&quot; right after nextInt() / nextDouble() before reading a full sentence.</p></aside></section>
+<section><h2>Complete Example Program Using Scanner</h2>
+<figure><figcaption>SumOfNumbers.java (From Class Notes)</figcaption><pre><code>import java.util.Scanner; // Importing Scanner class from java.util package
+
+class SumOfNumbers {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in); // Creating object of Scanner class
+
+        System.out.println(&quot;Enter two numbers:&quot;);
+        int a = sc.nextInt(); // Taking inputs through reference variable sc
+        int b = sc.nextInt();
+
+        int s = a + b;
+        System.out.println(&quot;Result: &quot; + s);
+    }
+}</code></pre></figure></section>
+<section><h2>Comments in Java (All Three Types)</h2>
+<p>Comments are non-executable explanatory notes written inside source code to make programs easier to read and maintain. The Java compiler completely ignores comments when generating bytecode.</p>
+<table><thead><tr><th>Comment Type</th><th>Syntax</th><th>Example</th></tr></thead><tbody><tr><td>Single-Line Comment</td><td>// ...</td><td>// Calculates the area of a circle</td></tr><tr><td>Multi-Line (Block) Comment</td><td>/* ... */</td><td>/* This block spans
+   multiple lines */</td></tr><tr><td>Documentation (Javadoc) Comment</td><td>/** ... */</td><td>/** Generates HTML API documentation */</td></tr></tbody></table></section>
+      </article>
+      <aside>
+        <h2>More in Operators, Input (Scanner), Math Library &amp; Errors</h2>
+        <ul><li><a href="/notes/class-8/c9-op-types-precedence/">1. Operators in Java: Arithmetic, Relational, Logical, Unary &amp; Precedence</a></li><li><a href="/notes/class-8/c9-op-conditions-modular/">2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic</a></li><li><a href="/notes/class-8/c9-input-scanner-comments/">3. Input Using Scanner Class &amp; Comments in Java</a></li><li><a href="/notes/class-8/c9-math-library/">4. Math Library Functions, Constants &amp; Math.random() Range Formula</a></li><li><a href="/notes/class-8/c9-errors-types-drills/">5. Types of Errors in Java (Compilation, Runtime &amp; Logical — 16 Solved Drills)</a></li><li><a href="/notes/class-8/c9-op-math-snippets/">6. Solved Output &amp; Expression Drills (Arithmetic, Math &amp; Test 1 SAQs)</a></li><li><a href="/notes/class-8/c9-op-input-math-practice/">7. Practice MCQs &amp; Solved Scanner / Math Programs</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-8/c9-input-scanner-comments/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ISC Class 12 10-Mark K-Map Word Problems &amp; Logic Circuits | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Full solved 10-mark ISC Class 12 Section A word problems covering 16-row truth tables, visual SOP/POS K-Map minimization, and Basic / NAND-only / NOR-only gate circuits." />
+    <meta name="keywords" content="ISC 10 mark K-Map question, Truth table to K-Map, NAND only circuit, NOR only circuit, ISC Class 12 Computer Science, Karnaugh Map K-Map, Canonical SOP and POS, Minterms and Maxterms, 4-variable K-Map solved examples, Boolean Algebra ISC Class 12, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-kmap-word-problems-truth-table-logic-circuit/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="ISC Class 12 10-Mark K-Map Word Problems &amp; Logic Circuits | Pi &amp; Pixels" />
+    <meta property="og:description" content="Full solved 10-mark ISC Class 12 Section A word problems covering 16-row truth tables, visual SOP/POS K-Map minimization, and Basic / NAND-only / NOR-only gate circuits." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-kmap-word-problems-truth-table-logic-circuit/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ISC Class 12 10-Mark K-Map Word Problems &amp; Logic Circuits | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Full solved 10-mark ISC Class 12 Section A word problems covering 16-row truth tables, visual SOP/POS K-Map minimization, and Basic / NAND-only / NOR-only gate circuits." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"ISC Class 12 10-Mark Board Problems: Real-World Scenario to K-Map & Logic Gate Circuit","description":"Full solved 10-mark ISC Class 12 Section A word problems covering 16-row truth tables, visual SOP/POS K-Map minimization, and Basic / NAND-only / NOR-only gate circuits.","url":"https://piandpixels.in/notes/class-12/isc-class-12-kmap-word-problems-truth-table-logic-circuit/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"6. ISC 10-Mark Board Problems: Word Problem → Truth Table → K-Map → Logic Circuit","item":"https://piandpixels.in/notes/class-12/isc-class-12-kmap-word-problems-truth-table-logic-circuit/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Boolean Algebra, Canonical SOP/POS &amp; Karnaugh Maps (K-Maps)</span>
+      </nav>
+      <article>
+        <h1>ISC Class 12 10-Mark Board Problems: Real-World Scenario to K-Map &amp; Logic Gate Circuit</h1>
+        <p>Full solved 10-mark ISC Class 12 Section A word problems covering 16-row truth tables, visual SOP/POS K-Map minimization, and Basic / NAND-only / NOR-only gate circuits.</p>
+        <section><h2>ISC Section A 10-Mark Question Blueprint</h2>
+<ol><li>Part (a) [5 Marks]: Carefully read every approval/alarm criterion, construct the complete 16-row truth table (0000 to 1111) with output column X, and list the SOP expression Σ(...) (or POS Π(...)).</li><li>Part (b) [5 Marks]: Plot the 4-variable K-Map with proper Gray Code labels, clearly name every Octet/Quad/Pair and its cell numbers, write the final reduced expression, and draw the required logic gate diagram (Basic Gates, NAND-only, or NOR-only).</li></ol></section>
+<section><h2>Board Problem 1 (SOP + NAND-Only): Automated Exam Hall Verification System</h2>
+<p>An automated exam hall gate opens (X = 1) for a candidate based on 4 binary inputs (1 = YES, 0 = NO): I (Valid Student ID), A (Admit Card present), U (Proper Uniform), L (Arrived Late). The gate opens if ANY of the following criteria is met:</p>
+<ul><li>Criterion 1: Candidate has a Valid ID AND Admit Card (regardless of uniform or lateness).</li><li>Criterion 2: Candidate has Admit Card, Proper Uniform, AND is NOT Late.</li><li>Criterion 3: Candidate has Valid ID, Proper Uniform, AND is NOT Late.</li><li>Criterion 4: Candidate has NEITHER Valid ID NOR Admit Card, but wears Proper Uniform AND is NOT Late (temporary verification pass).</li></ul>
+<section><article><h3>Show Complete 10-Mark Solution (Truth Table, Visual K-Map Reduction &amp; 3-Gate NAND-Only Circuit)</h3><p>Checking all 16 combinations yields X = 1 at indices 2, 6, 10, 12, 13, 14, 15. On the K-Map below, Row 11 forms Quad IA and Column 10 forms Quad UL&#39;, collapsing the entire system to X = I·A + U·L&#39;!</p></article></section></section>
+<section><h2>Board Problem 2 (Classic ISC POS + NOR-Only): F(A, B, C, D) = Π(0, 1, 2, 3, 5, 7, 8, 9, 10, 11)</h2>
+<section><article><h3>Show Complete Visual POS K-Map Reduction &amp; NOR-Only Circuit Blueprint</h3><p>Forms one Top–Bottom Roll-Over Octet (Rows 00 &amp; 10) and one Quad (Cols 01 &amp; 11 of Rows 00 &amp; 01), reducing to just two sum terms: B · (A + D&#39;)!</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Boolean Algebra, Canonical SOP/POS &amp; Karnaugh Maps (K-Maps)</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-canonical-cardinal-sop-pos-minterms-maxterms/">1. Canonical vs Cardinal Forms: Minterms, Maxterms, SOP (Σ) &amp; POS (Π)</a></li><li><a href="/notes/class-12/isc-class-12-convert-canonical-sop-pos-interconversion/">2. Converting Any Expression to Canonical SOP/POS &amp; SOP ↔ POS Interconversion</a></li><li><a href="/notes/class-12/isc-class-12-karnaugh-map-gray-code-rules-3-variable/">3. Karnaugh Maps (K-Maps) Fundamentals: Gray Code, Grouping Rules &amp; 3-Variable K-Maps</a></li><li><a href="/notes/class-12/isc-class-12-4-variable-sop-kmap-minimization-examples/">4. 4-Variable SOP K-Map Minimization (Octets, Quads, 4-Corner Rolling &amp; Redundant Groups)</a></li><li><a href="/notes/class-12/isc-class-12-4-variable-pos-kmap-dont-care-conditions/">5. 4-Variable POS K-Map Minimization &amp; Don’t Care Conditions (d / X)</a></li><li><a href="/notes/class-12/isc-class-12-kmap-word-problems-truth-table-logic-circuit/">6. ISC 10-Mark Board Problems: Word Problem → Truth Table → K-Map → Logic Circuit</a></li><li><a href="/notes/class-12/isc-class-12-boolean-kmap-worksheet-solutions-mcqs/">7. Complete Practice Bank (ISC Worksheet Sections A–F Solved + 20 Board MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-kmap-word-problems-truth-table-logic-circuit/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

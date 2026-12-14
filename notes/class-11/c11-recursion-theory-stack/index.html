@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1. Recursion Theory: Base Case, Call Stack, Types &amp; Recursion vs Iteration — Recursion (Recurrence Relations &amp; ISC Programs) (ISC Class 11) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 1. Recursion Theory: Base Case, Call Stack, Types &amp; Recursion vs Iteration under Recursion (Recurrence Relations &amp; ISC Programs) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ISC Class 11, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-11/c11-recursion-theory-stack/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="1. Recursion Theory: Base Case, Call Stack, Types &amp; Recursion vs Iteration — Recursion (Recurrence Relations &amp; ISC Programs) (ISC Class 11) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 1. Recursion Theory: Base Case, Call Stack, Types &amp; Recursion vs Iteration under Recursion (Recurrence Relations &amp; ISC Programs) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-11/c11-recursion-theory-stack/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="1. Recursion Theory: Base Case, Call Stack, Types &amp; Recursion vs Iteration — Recursion (Recurrence Relations &amp; ISC Programs) (ISC Class 11) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 1. Recursion Theory: Base Case, Call Stack, Types &amp; Recursion vs Iteration under Recursion (Recurrence Relations &amp; ISC Programs) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"1. Recursion Theory: Base Case, Call Stack, Types & Recursion vs Iteration","description":"Study 1. Recursion Theory: Base Case, Call Stack, Types & Recursion vs Iteration under Recursion (Recurrence Relations & ISC Programs) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-11/c11-recursion-theory-stack/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"1. Recursion Theory: Base Case, Call Stack, Types & Recursion vs Iteration","item":"https://piandpixels.in/notes/class-11/c11-recursion-theory-stack/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-11/">Class 11 (ISC)</a> &rsaquo;
+        <span>Recursion (Recurrence Relations &amp; ISC Programs)</span>
+      </nav>
+      <article>
+        <h1>1. Recursion Theory: Base Case, Call Stack, Types &amp; Recursion vs Iteration — Class 11 (ISC) | Pi &amp; Pixels</h1>
+        <p>Complete Class 11 (ISC) notes on Recursion (Recurrence Relations &amp; ISC Programs): 1. Recursion Theory: Base Case, Call Stack, Types &amp; Recursion vs Iteration by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>What is Recursion in Java?</h2>
+<p>Recursion is a programming technique in which a method calls itself — either directly or indirectly — to solve a problem by breaking it down into smaller sub-problems of the exact same type until a stopping condition (base case) is met.</p>
+<p>Every recursive algorithm is modeled formally as a piecewise mathematical Recurrence Relation: defining a function f(n) directly at its base case(s) and expressing f(n) in terms of f applied to strictly smaller inputs.</p>
+<aside><strong>Full Companion Lecture Video (Subhasis Sir — 1 hr 3 min):</strong> <p>Watch the complete live class &quot;Recursion ISC | JAVA (Recursion with Recurrence Relations)&quot; at: https://youtu.be/NVbuFYrKRdg — every mathematical derivation, dry run, and Java function from the lecture is covered in Subtopics 2 &amp; 3 below.</p></aside></section>
+<section><h2>Two Essential Components of Every Recursive Method</h2>
+<ol><li>Base Case (Stopping Condition): The simplest input whose value is known directly without further recursion (for example, n = 0 returning 0 for additive recurrences or 1 for multiplicative recurrences). Prevents infinite recursion and StackOverflowError.</li><li>Recursive Case (Inductive Step): Expresses the current problem in terms of one or more strictly smaller instances of the same function, guaranteeing convergence toward the base case.</li></ol></section>
+<section><h2>How Recursion Works in JVM Memory (Call Stack &amp; Stack Unwinding)</h2>
+<p>Every time a recursive method calls itself, the JVM pushes a new Stack Frame (holding its own copy of parameters, local variables, and return address) onto the Call Stack (following the LIFO — Last-In, First-Out principle).</p>
+<p>Once the base case is reached, calls stop stacking and begin returning values in reverse order — popping frames off the stack one by one. This return phase is called Stack Unwinding (Backtracking).</p>
+<figure><figcaption>Call Stack Growth &amp; Unwinding Trace for sum(5) = 15</figcaption><pre><code>PUSHING FRAMES (Winding Down)            POPPING FRAMES (Stack Unwinding)
+sum(5) = 5 + sum(4)                      5 + 10 = 15  &lt;-- Final Return!
+  sum(4) = 4 + sum(3)                    4 + 6  = 10
+    sum(3) = 3 + sum(2)                  3 + 3  = 6
+      sum(2) = 2 + sum(1)                2 + 1  = 3
+        sum(1) = 1 + sum(0)              1 + 0  = 1
+          sum(0) --&gt; BASE CASE returns 0 ----------------^</code></pre></figure></section>
+<section><h2>Four Types of Recursion &amp; Choosing void vs Returning Methods</h2>
+<ul><li>When to use a Returning Recursive Method (int, double, boolean, String): Whenever you need a single final accumulated value (sum, factorial, power, palindrome check, reverse, base conversion).</li><li>When to use a void Recursive Method: Whenever there is no single accumulated return value — e.g., printing sequences/patterns directly or mutating an array in-place.</li><li>Tail-Call Optimization in Java: The JVM does NOT perform automatic tail-call optimization — excessively deep recursion will still throw StackOverflowError.</li></ul>
+<table><thead><tr><th>Type of Recursion</th><th>Definition</th><th>Example</th></tr></thead><tbody><tr><td>1. Direct Recursion</td><td>A method calls itself directly inside its own body.</td><td>fact(n) calls fact(n - 1).</td></tr><tr><td>2. Indirect Recursion</td><td>Method A calls Method B, and Method B calls Method A (mutual recursion).</td><td>isEven(n) calls isOdd(n - 1), and isOdd(n) calls isEven(n - 1).</td></tr><tr><td>3. Tail Recursion</td><td>The recursive call is the VERY LAST operation executed before returning — no pending computation remains after the call returns.</td><td>return reverse(n / 10, r * 10 + n % 10);</td></tr><tr><td>4. Non-Tail (Head) Recursion</td><td>Additional computation remains AFTER the recursive call returns (during stack unwinding).</td><td>return n * fact(n - 1);</td></tr></tbody></table></section>
+<section><h2>Recursion vs Iteration (ISC 2-Mark Table)</h2>
+<table><thead><tr><th>Basis of Difference</th><th>Recursion</th><th>Iteration (Loops)</th></tr></thead><tbody><tr><td>Mechanism</td><td>Method calls itself repeatedly.</td><td>Repeats a block using for, while, or do-while.</td></tr><tr><td>Termination</td><td>Controlled by a Base Case.</td><td>Controlled by a loop test condition.</td></tr><tr><td>Memory Usage</td><td>High — each call allocates a new Stack Frame on the Call Stack.</td><td>Low — reuses the same local variables in O(1) stack space.</td></tr><tr><td>Speed / Overhead</td><td>Slower due to repeated method call/return overhead.</td><td>Faster (no stack frame push/pop overhead).</td></tr><tr><td>Infinite Failure Mode</td><td>Throws StackOverflowError once stack memory fills.</td><td>Runs endlessly (infinite loop) without stack overflow.</td></tr><tr><td>Best Suited For</td><td>Naturally recursive / hierarchical problems (Fibonacci, Trees, Tower of Hanoi, Divide &amp; Conquer).</td><td>Simple linear counting and large input ranges where speed/memory matter.</td></tr></tbody></table></section>
+      </article>
+      <aside>
+        <h2>More in Recursion (Recurrence Relations &amp; ISC Programs)</h2>
+        <ul><li><a href="/notes/class-11/c11-recursion-theory-stack/">1. Recursion Theory: Base Case, Call Stack, Types &amp; Recursion vs Iteration</a></li><li><a href="/notes/class-11/c11-recursion-lecture-part1/">2. Lecture Masterclass Part 1: Recurrence Relations (Sum, Factorial, Power, Series &amp; Fibonacci)</a></li><li><a href="/notes/class-11/c11-recursion-lecture-part2/">3. Lecture Masterclass Part 2: Digits, Palindromes, √n Prime &amp; Base Conversions</a></li><li><a href="/notes/class-11/c11-recursion-isc-programs-a/">4. ISC Board Recursion Programs — Set A (Perni, Emirp, Happy, Combination, SeriesSum)</a></li><li><a href="/notes/class-11/c11-recursion-isc-programs-b/">5. ISC Board Recursion Programs — Set B (ArmNum, DeciOct, NumDude, Binary Search &amp; Tower of Hanoi)</a></li><li><a href="/notes/class-11/c11-recursion-dry-run-snippets/">6. Recursive Output Tracing &amp; Dry-Run Drills (All 8 Drive Board Snippets)</a></li><li><a href="/notes/class-11/c11-recursion-mcqs/">7. Complete Practice Bank (15 ISC Board MCQs &amp; Theory Questions)</a></li><li><a href="/notes/class-11/c11-recursion-80-question-bank/">8. Complete 80-Question Recursion Practice Bank (All 13 Categories)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-11/c11-recursion-theory-stack/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

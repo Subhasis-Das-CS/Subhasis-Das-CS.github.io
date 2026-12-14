@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Booting Process, POST, Cold vs Warm Booting &amp; MS-DOS Files | ICSE Class 8</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Visual diagram and complete explanation of Cold Booting, Warm Booting (Ctrl+Alt+Del), Power-On Self-Test (POST), and MS-DOS hidden system files IO.SYS, MSDOS.SYS, and COMMAND.COM." />
+    <meta name="keywords" content="Cold booting vs Warm booting, POST Power On Self Test, MS-DOS hidden files IO.SYS MSDOS.SYS, Ctrl Alt Del warm boot, ICSE Class 8 Computer Studies, Operating System functions and types, CUI vs GUI difference Class 8, WIMP full form GUI, ICSE Class 8, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-8/icse-class-8-booting-cold-warm-post-msdos-hidden-files/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Booting Process, POST, Cold vs Warm Booting &amp; MS-DOS Files | ICSE Class 8" />
+    <meta property="og:description" content="Visual diagram and complete explanation of Cold Booting, Warm Booting (Ctrl+Alt+Del), Power-On Self-Test (POST), and MS-DOS hidden system files IO.SYS, MSDOS.SYS, and COMMAND.COM." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-8/icse-class-8-booting-cold-warm-post-msdos-hidden-files/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Booting Process, POST, Cold vs Warm Booting &amp; MS-DOS Files | ICSE Class 8" />
+    <meta name="twitter:description" content="Visual diagram and complete explanation of Cold Booting, Warm Booting (Ctrl+Alt+Del), Power-On Self-Test (POST), and MS-DOS hidden system files IO.SYS, MSDOS.SYS, and COMMAND.COM." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Computer Booting Process: BIOS, POST, Cold vs Warm Booting & MS-DOS System Files","description":"Visual diagram and complete explanation of Cold Booting, Warm Booting (Ctrl+Alt+Del), Power-On Self-Test (POST), and MS-DOS hidden system files IO.SYS, MSDOS.SYS, and COMMAND.COM.","url":"https://piandpixels.in/notes/class-8/icse-class-8-booting-cold-warm-post-msdos-hidden-files/","educationalLevel":"ICSE Class 8","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 8 (ICSE)","item":"https://piandpixels.in/notes/class-8/"},{"@type":"ListItem","position":4,"name":"3. Booting Process: POST, Cold vs Warm Booting & Booting in MS-DOS","item":"https://piandpixels.in/notes/class-8/icse-class-8-booting-cold-warm-post-msdos-hidden-files/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-8/">Class 8 (ICSE)</a> &rsaquo;
+        <span>Operating System (OS) &amp; Graphical User Interface (GUI)</span>
+      </nav>
+      <article>
+        <h1>Computer Booting Process: BIOS, POST, Cold vs Warm Booting &amp; MS-DOS System Files</h1>
+        <p>Visual diagram and complete explanation of Cold Booting, Warm Booting (Ctrl+Alt+Del), Power-On Self-Test (POST), and MS-DOS hidden system files IO.SYS, MSDOS.SYS, and COMMAND.COM.</p>
+        <section><h2>What Is Booting? Step-by-Step Startup Sequence</h2>
+<p>Booting (short for Bootstrapping) is the automatic startup process of loading the Operating System from secondary storage (Hard Disk / SSD) into the computer’s main memory (RAM) so the computer becomes ready to accept user commands.</p>
+<ol><li>Power ON / Trigger: Switching on the power supply sends electricity to the motherboard and CPU.</li><li>BIOS / UEFI &amp; POST: The CPU executes startup firmware stored permanently in ROM (BIOS — Basic Input/Output System), which runs POST (Power-On Self-Test) to verify that RAM, keyboard, display, and drives are working properly.</li><li>Bootstrap Loader: Once POST succeeds, BIOS locates the bootable drive and runs the Bootstrap Loader, which copies core OS files from the disk into RAM.</li><li>System Ready: The OS takes control of the hardware and displays the Desktop (in GUI) or Command Prompt C:\&gt; (in CUI).</li></ol></section>
+<section><h2>Cold Booting vs Warm Booting (Must-Know Comparison Table)</h2>
+<table><thead><tr><th>Feature</th><th>Cold Booting (Hard Boot)</th><th>Warm Booting (Soft Boot)</th></tr></thead><tbody><tr><td>Definition</td><td>Starting a computer from a completely powered-OFF state.</td><td>Restarting a computer that is ALREADY powered ON (without cutting power).</td></tr><tr><td>How Triggered</td><td>Pressing the main physical Power ON switch on the CPU/laptop.</td><td>Clicking Restart in the OS menu OR pressing the shortcut key Ctrl + Alt + Del (or Reset button).</td></tr><tr><td>Hardware Self-Test (POST)</td><td>Runs the FULL Power-On Self-Test (POST) from scratch.</td><td>Skips or performs only a shortened POST check.</td></tr><tr><td>Speed &amp; When Used</td><td>Slower; used when turning the computer on for the first time.</td><td>Faster; used when the system hangs/freezes or after installing software updates.</td></tr></tbody></table></section>
+<section><h2>MS-DOS &amp; The MS-DOS Booting Process (UT1 Test SAQ Q10!)</h2>
+<p>MS-DOS (Microsoft Disk Operating System) is a classic single-user, single-tasking, CUI-based (command-line) operating system introduced in 1981. Users interact with it exclusively by typing text commands (such as DIR, COPY, CLS, MD, RD, DEL) at the C:\&gt; prompt.</p>
+<p>During booting in MS-DOS, the bootstrap loader copies THREE essential system files from disk into RAM in exact order:</p>
+<ul><li>1. IO.SYS (Hidden System File): Manages basic low-level input/output communication with hardware devices (keyboard, monitor, disk drives) and works alongside ROM BIOS.</li><li>2. MSDOS.SYS (Hidden System File): Forms the core kernel of MS-DOS — handles file management, memory management, and program execution.</li><li>3. COMMAND.COM (Visible Command Interpreter): Displays the C:\&gt; command prompt, reads commands typed by the user, executes internal DOS commands (like DIR, CLS, DATE), and loads external programs.</li></ul>
+<aside><strong>UT1 Exam MCQ Alert — Hidden Files of MS-DOS!:</strong> <p>The two HIDDEN system files of MS-DOS are IO.SYS and MSDOS.SYS (COMMAND.COM is visible, not hidden).</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Operating System (OS) &amp; Graphical User Interface (GUI)</h2>
+        <ul><li><a href="/notes/class-8/icse-class-8-operating-system-definition-functions/">1. What Is an Operating System? Need, Architecture &amp; Core Functions</a></li><li><a href="/notes/class-8/icse-class-8-types-of-operating-systems-examples/">2. Classification of Operating Systems (Single-User, Multi-User, Time-Sharing &amp; Real-Time)</a></li><li><a href="/notes/class-8/icse-class-8-booting-cold-warm-post-msdos-hidden-files/">3. Booting Process: POST, Cold vs Warm Booting &amp; Booting in MS-DOS</a></li><li><a href="/notes/class-8/icse-class-8-cui-vs-gui-wimp-advantages/">4. User Interfaces: CUI vs GUI &amp; The WIMP Paradigm</a></li><li><a href="/notes/class-8/icse-class-8-operating-system-gui-mcqs-saqs-solved/">5. Complete Practice Bank (All UT1 Test OS SAQs &amp; 15 Exam MCQs Solved)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-8/icse-class-8-booting-cold-warm-post-msdos-hidden-files/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2. Escape Sequences (All 9 Non-Graphic Characters &amp; Output Tracing) — Values, Data Types &amp; Tokens (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 2. Escape Sequences (All 9 Non-Graphic Characters &amp; Output Tracing) under Values, Data Types &amp; Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-vdt-escape-sequences/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="2. Escape Sequences (All 9 Non-Graphic Characters &amp; Output Tracing) — Values, Data Types &amp; Tokens (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 2. Escape Sequences (All 9 Non-Graphic Characters &amp; Output Tracing) under Values, Data Types &amp; Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-vdt-escape-sequences/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="2. Escape Sequences (All 9 Non-Graphic Characters &amp; Output Tracing) — Values, Data Types &amp; Tokens (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 2. Escape Sequences (All 9 Non-Graphic Characters &amp; Output Tracing) under Values, Data Types &amp; Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"2. Escape Sequences (All 9 Non-Graphic Characters & Output Tracing)","description":"Study 2. Escape Sequences (All 9 Non-Graphic Characters & Output Tracing) under Values, Data Types & Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-vdt-escape-sequences/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"2. Escape Sequences (All 9 Non-Graphic Characters & Output Tracing)","item":"https://piandpixels.in/notes/class-9/c9-vdt-escape-sequences/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Values, Data Types &amp; Tokens</span>
+      </nav>
+      <article>
+        <h1>2. Escape Sequences (All 9 Non-Graphic Characters &amp; Output Tracing) — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Values, Data Types &amp; Tokens: 2. Escape Sequences (All 9 Non-Graphic Characters &amp; Output Tracing) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>What are Escape Sequences?</h2>
+<p>Escape sequences (also called non-graphic characters) are special two-character combinations beginning with a backslash (\) used inside character literals or String literals to represent actions (like a new line or tab) or symbols that cannot be typed directly (like quotes or a literal backslash).</p>
+<p>Even though an escape sequence is written with two symbols (like &#39;\t&#39; or &#39;\n&#39;), Java treats it as ONE single char occupying 2 bytes (16 bits) in memory.</p>
+<table><thead><tr><th>Escape Sequence</th><th>Name</th><th>Action / Meaning</th></tr></thead><tbody><tr><td>\n</td><td>Newline (Line Feed)</td><td>Moves the cursor to the start of the next line.</td></tr><tr><td>\t</td><td>Horizontal Tab</td><td>Inserts a horizontal tab space between items.</td></tr><tr><td>\r</td><td>Carriage Return</td><td>Moves the cursor back to the beginning of the CURRENT line and overwrites characters from index 0.</td></tr><tr><td>\b</td><td>Backspace</td><td>Moves the cursor one position left, erasing the preceding character.</td></tr><tr><td>\f</td><td>Form Feed</td><td>Advances to the next page (page break in printers).</td></tr><tr><td>\&#39;</td><td>Single Quote</td><td>Prints a literal single quote (&#39;).</td></tr><tr><td>\&quot;</td><td>Double Quote</td><td>Prints a literal double quote (&quot;) inside a String.</td></tr><tr><td>\\</td><td>Backslash</td><td>Prints a single literal backslash (\).</td></tr><tr><td>\0</td><td>Null Character</td><td>Represents the null character (ASCII 0).</td></tr></tbody></table></section>
+<section><h2>Worked Examples with Exact Outputs (Master \r and \b!)</h2>
+<figure><figcaption>EscapeSequenceDemo.java</figcaption><pre><code>class EscapeSequenceDemo {
+    public static void main(String[] args) {
+        // 1. Newline (\n)
+        System.out.println(&quot;Hello\nWorld&quot;);
+
+        // 2. Horizontal Tab (\t)
+        System.out.println(&quot;Java\tProgramming&quot;);
+
+        // 3. Carriage Return (\r): &quot;Yo&quot; overwrites &quot;He&quot; of &quot;Hello&quot; -&gt; &quot;Yollo&quot;
+        System.out.println(&quot;Hello\rYo&quot;);
+
+        // 4. Backspace (\b): erases &#39;D&#39; before printing &#39;E&#39; -&gt; &quot;ABCE&quot;
+        System.out.println(&quot;ABCD\bE&quot;);
+
+        // 5. Single Quote (\&#39;) &amp; Double Quote (\&quot;)
+        System.out.println(&quot;He said, \&#39;Hello\&#39; to me.&quot;);
+        System.out.println(&quot;She said, \&quot;Java is OOP!\&quot;&quot;);
+
+        // 6. Backslash (\\)
+        System.out.println(&quot;\\Documents&quot;);
+
+        // 7. Null Character (\0)
+        System.out.println(&quot;Java\0Programming&quot;);
+    }
+}</code></pre></figure>
+<aside><strong>How to Trace Carriage Return (\r) in Exams:</strong> <p>In &quot;Hello\rko&quot;, Java first prints &quot;Hello&quot;, then \r returns the cursor to the start of the SAME line, and &quot;ko&quot; overwrites the first two letters (&quot;He&quot;), producing &quot;kollo&quot;!</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Values, Data Types &amp; Tokens</h2>
+        <ul><li><a href="/notes/class-9/c9-vdt-charset-encoding/">1. Character Set, Delimiters, ASCII, Extended ASCII &amp; Unicode</a></li><li><a href="/notes/class-9/c9-vdt-escape-sequences/">2. Escape Sequences (All 9 Non-Graphic Characters &amp; Output Tracing)</a></li><li><a href="/notes/class-9/c9-vdt-tokens/">3. Tokens in Java: Keywords, Identifiers, Literals, Separators &amp; Punctuators</a></li><li><a href="/notes/class-9/c9-vdt-datatypes-packages/">4. Data Types Hierarchy, Sizes, Ranges, Default Values &amp; Java Packages</a></li><li><a href="/notes/class-9/c9-vdt-variables-expressions/">5. Variable Declaration, Initialization, Pure/Impure Expressions &amp; Statements</a></li><li><a href="/notes/class-9/c9-vdt-type-conversion/">6. Type Conversion (Implicit &amp; Explicit), Type Promotion &amp; char Arithmetic</a></li><li><a href="/notes/class-9/c9-vdt-practice-bank/">7. Complete Practice Bank (25 MCQs, 10 T/F, 10 Blanks, Outputs &amp; 25 SAQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-vdt-escape-sequences/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

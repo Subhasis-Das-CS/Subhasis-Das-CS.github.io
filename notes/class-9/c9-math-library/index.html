@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>4. Math Library Functions, Constants &amp; Math.random() Range Formula — Operators, Input (Scanner), Math Library &amp; Errors (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 4. Math Library Functions, Constants &amp; Math.random() Range Formula under Operators, Input (Scanner), Math Library &amp; Errors for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-math-library/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="4. Math Library Functions, Constants &amp; Math.random() Range Formula — Operators, Input (Scanner), Math Library &amp; Errors (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 4. Math Library Functions, Constants &amp; Math.random() Range Formula under Operators, Input (Scanner), Math Library &amp; Errors for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-math-library/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="4. Math Library Functions, Constants &amp; Math.random() Range Formula — Operators, Input (Scanner), Math Library &amp; Errors (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 4. Math Library Functions, Constants &amp; Math.random() Range Formula under Operators, Input (Scanner), Math Library &amp; Errors for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"4. Math Library Functions, Constants & Math.random() Range Formula","description":"Study 4. Math Library Functions, Constants & Math.random() Range Formula under Operators, Input (Scanner), Math Library & Errors for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-math-library/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"4. Math Library Functions, Constants & Math.random() Range Formula","item":"https://piandpixels.in/notes/class-9/c9-math-library/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Operators, Input (Scanner), Math Library &amp; Errors</span>
+      </nav>
+      <article>
+        <h1>4. Math Library Functions, Constants &amp; Math.random() Range Formula — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Operators, Input (Scanner), Math Library &amp; Errors: 4. Math Library Functions, Constants &amp; Math.random() Range Formula by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>About the java.lang.Math Class</h2>
+<ul><li>Package: Belongs to java.lang, which is imported automatically by default — NO import statement needed.</li><li>Static Methods: ALL methods in Math are static, so you NEVER create a Math object — call them directly with the class name (e.g., Math.sqrt(49)).</li><li>Return Type Warning: Almost all Math methods return double. Storing a double result directly into an int or float variable causes a compile-time lossy conversion error unless you explicitly cast it.</li></ul></section>
+<section><h2>Complete ICSE Math Library Functions Table (12 Functions + 2 Constants)</h2>
+<table><thead><tr><th>Operation</th><th>Function</th><th>Return Type</th><th>Examples &amp; Exact Results</th></tr></thead><tbody><tr><td>Square Root (√n)</td><td>Math.sqrt(n)</td><td>double</td><td>Math.sqrt(49) → 7.0  |  Math.sqrt(-9) → NaN</td></tr><tr><td>Cube Root (∛n)</td><td>Math.cbrt(n)</td><td>double</td><td>Math.cbrt(125) → 5.0  |  Math.cbrt(-27) → -3.0</td></tr><tr><td>Power (b^e)</td><td>Math.pow(b, e)</td><td>double</td><td>Math.pow(5, 2) → 25.0  |  Math.pow(25, 1.0/2.0) → 5.0</td></tr><tr><td>Maximum of two</td><td>Math.max(a, b)</td><td>Same as larger arg type</td><td>Math.max(10, 5) → 10  |  Math.max(10.0, 5.0) → 10.0</td></tr><tr><td>Minimum of two</td><td>Math.min(a, b)</td><td>Same as larger arg type</td><td>Math.min(10, 5) → 5  |  Math.min(3.5, 2.1) → 2.1</td></tr><tr><td>Absolute Value |a|</td><td>Math.abs(a)</td><td>Same as argument type</td><td>Math.abs(-2.0) → 2.0  |  Math.abs(-7) → 7</td></tr><tr><td>Round Off (nearest integer)</td><td>Math.round(r)</td><td>int (if float) / long (if double)</td><td>Math.round(4.7) → 5  |  Math.round(4.2) → 4  |  Math.round(4.5) → 5  |  Math.round(-4.5) → -4</td></tr><tr><td>Ceiling (nearest higher int)</td><td>Math.ceil(a)</td><td>double</td><td>Math.ceil(2.3) → 3.0  |  Math.ceil(-2.3) → -2.0</td></tr><tr><td>Floor (nearest lower int)</td><td>Math.floor(a)</td><td>double</td><td>Math.floor(4.8) → 4.0  |  Math.floor(-2.3) → -3.0</td></tr><tr><td>rint (round to nearest; .5 → EVEN)</td><td>Math.rint(n)</td><td>double</td><td>Math.rint(4.7) → 5.0  |  Math.rint(4.5) → 4.0  |  Math.rint(5.5) → 6.0</td></tr><tr><td>Exponent (e^n)</td><td>Math.exp(n)</td><td>double</td><td>Math.exp(5) → e⁵ ≈ 148.413</td></tr><tr><td>Natural Log (logₑ a)</td><td>Math.log(a)</td><td>double</td><td>Math.log(Math.E) → 1.0</td></tr><tr><td>Random Real Value</td><td>Math.random()</td><td>double</td><td>Returns x such that 0.0 &lt;= x &lt; 1.0 (1.0 excluded)</td></tr><tr><td>Constants π and e</td><td>Math.PI  &amp;  Math.E</td><td>double</td><td>Math.PI ≈ 3.14159265359  |  Math.E ≈ 2.71828182846</td></tr></tbody></table>
+<aside><strong>Four Famous ICSE Math Class Traps!:</strong> <p>1) Math.pow(25, 1/2) evaluates 1/2 = 0 first → 25^0 = 1.0! Always write Math.pow(25, 1.0/2.0) = 5.0.
+2) Negative ceil &amp; floor: On the number line, -2 is HIGHER than -2.3 and -3 is LOWER than -2.3! So Math.ceil(-2.3) = -2.0 and Math.floor(-2.3) = -3.0.
+3) Math.rint() vs Math.round(): At .5 midpoints, Math.round(4.5) returns long 5, whereas Math.rint(4.5) picks the EVEN side (double 4.0), and Math.rint(5.5) returns double 6.0.
+4) Math.sqrt(negative) does NOT crash — it returns double NaN (Not a Number)!</p></aside></section>
+<section><h2>Nesting Math Methods &amp; Converting Mathematical Expressions to Java</h2>
+<figure><figcaption>MathExpressions.java</figcaption><pre><code>// 1. Nesting Math.max() for 3 numbers:
+int maximum = Math.max(Math.max(a, b), c);
+
+// 2. Discriminant √(b² - 4ac):
+double d1 = Math.sqrt(b * b - 4 * a * c);
+double d2 = Math.pow(b * b - 4 * a * c, 1.0 / 2.0);
+
+// 3. √(x - b * k^10):
+double e1 = Math.sqrt(x - b * Math.pow(k, 10));
+
+// 4. (a^x) / |b|:
+double e2 = Math.pow(a, x) / Math.abs(b);
+
+// 5. |x - y| / √(a² - b²):
+double e3 = Math.abs(x - y) / Math.sqrt(a * a - b * b);</code></pre></figure></section>
+<section><h2>Mastering Math.random() — Generating Random Integers in [min, max]</h2>
+<p>Math.random() generates a pseudo-random double value x in the half-open interval 0.0 &lt;= x &lt; 1.0 (0.0 is possible, 1.0 is NEVER reached).</p>
+<p>To generate a random integer between min and max (BOTH inclusive), memorize this universal formula:</p>
+<figure><figcaption>Universal Random Integer Formula &amp; Common Exam Questions</figcaption><pre><code>// Universal Formula for [min, max] inclusive:
+// int x = (int)(Math.random() * (max - min + 1)) + min;
+
+// 1. Dice roll (1 to 6 inclusive):
+int dice = (int) (Math.random() * 6) + 1;
+
+// 2. Random integer between 25 and 50 (both included) [Test 1 SAQ 3]:
+// max - min + 1 = 50 - 25 + 1 = 26
+int r = (int) (Math.random() * 26) + 25;
+
+// 3. Finding range of: (int)(Math.random() * 13) + 4  [Test 1 SAQ 4]:
+// min = 4, count = 13 -&gt; max = 4 + 13 - 1 = 16 -&gt; integers from 4 to 16 inclusive!
+
+// 4. WHY THIS FAILS [Test 1 SAQ 20]:
+int broken = (int) Math.random() * 6 + 1;
+// Because (int) cast has HIGHER precedence than *, Java casts Math.random()
+// FIRST: (int)(0.something) is ALWAYS 0! Then 0 * 6 + 1 ALWAYS evaluates to 1!
+// Fix: Wrap the multiplication in parentheses: (int)(Math.random() * 6) + 1;</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Operators, Input (Scanner), Math Library &amp; Errors</h2>
+        <ul><li><a href="/notes/class-9/c9-op-types-precedence/">1. Operators in Java: Arithmetic, Relational, Logical, Unary &amp; Precedence</a></li><li><a href="/notes/class-9/c9-op-conditions-modular/">2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic</a></li><li><a href="/notes/class-9/c9-input-scanner-comments/">3. Input Using Scanner Class &amp; Comments in Java</a></li><li><a href="/notes/class-9/c9-math-library/">4. Math Library Functions, Constants &amp; Math.random() Range Formula</a></li><li><a href="/notes/class-9/c9-errors-types-drills/">5. Types of Errors in Java (Compilation, Runtime &amp; Logical — 16 Solved Drills)</a></li><li><a href="/notes/class-9/c9-op-math-snippets/">6. Solved Output &amp; Expression Drills (Arithmetic, Math &amp; Test 1 SAQs)</a></li><li><a href="/notes/class-9/c9-op-input-math-practice/">7. Practice MCQs &amp; Solved Scanner / Math Programs</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-math-library/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

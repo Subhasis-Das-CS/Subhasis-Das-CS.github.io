@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>5. Nested Loop Programming (Ranges, Primes, Special Numbers, Tables &amp; Triplets) — Nested Loops, Patterns &amp; Nested-Loop Programming (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 5. Nested Loop Programming (Ranges, Primes, Special Numbers, Tables &amp; Triplets) under Nested Loops, Patterns &amp; Nested-Loop Programming for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-nested-loop-programming/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="5. Nested Loop Programming (Ranges, Primes, Special Numbers, Tables &amp; Triplets) — Nested Loops, Patterns &amp; Nested-Loop Programming (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 5. Nested Loop Programming (Ranges, Primes, Special Numbers, Tables &amp; Triplets) under Nested Loops, Patterns &amp; Nested-Loop Programming for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-nested-loop-programming/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="5. Nested Loop Programming (Ranges, Primes, Special Numbers, Tables &amp; Triplets) — Nested Loops, Patterns &amp; Nested-Loop Programming (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 5. Nested Loop Programming (Ranges, Primes, Special Numbers, Tables &amp; Triplets) under Nested Loops, Patterns &amp; Nested-Loop Programming for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"5. Nested Loop Programming (Ranges, Primes, Special Numbers, Tables & Triplets)","description":"Study 5. Nested Loop Programming (Ranges, Primes, Special Numbers, Tables & Triplets) under Nested Loops, Patterns & Nested-Loop Programming for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-nested-loop-programming/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"5. Nested Loop Programming (Ranges, Primes, Special Numbers, Tables & Triplets)","item":"https://piandpixels.in/notes/class-9/c9-nested-loop-programming/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Nested Loops, Patterns &amp; Nested-Loop Programming</span>
+      </nav>
+      <article>
+        <h1>5. Nested Loop Programming (Ranges, Primes, Special Numbers, Tables &amp; Triplets) — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Nested Loops, Patterns &amp; Nested-Loop Programming: 5. Nested Loop Programming (Ranges, Primes, Special Numbers, Tables &amp; Triplets) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Beyond Patterns: Where Real Programs Use Nested Loops</h2>
+<p>Nested loops are not just for printing stars and triangles! In real programming and ICSE exams, whenever you need to run a loop-based test (like Prime check, Perfect check, Armstrong check, Factorial, or Digit Frequency) across EVERY number in a range [a, b] — or check all pairs/triplets of numbers — you naturally get a nested loop: the outer loop iterates over candidates, and the inner loop tests each candidate.</p>
+<aside><strong>The #1 Rule of Range-Based Nested Loop Programs:</strong> <p>Whenever you put a counter or accumulator (like factors = 0, sum = 0, rev = 0, fact = 1) inside an outer range loop, ALWAYS reset it INSIDE the outer loop before the inner loop starts — otherwise values from the previous number bleed into the next number!</p></aside></section>
+<section><h2>Programs 1 &amp; 2: Primes in Range [a, b] (Sum &amp; Count) + Twin Prime Pairs</h2>
+<p>Program 1 (From Test on Loops Class 9 Q3): Accept two integers a and b; print all prime numbers between a and b (both inclusive), along with their count and sum.
+Program 2 (Bonus ICSE Favourite): Print all Twin Prime pairs (two prime numbers differing by 2, such as (3, 5), (5, 7), (11, 13)) in [a, b].</p>
+<section><article><h3>Show Complete Solutions: Primes in [a, b] &amp; Twin Primes in [a, b]</h3><p>Outer loop walks num from start to end; inner loop counts factors of num. Notice we reset factors = 0 inside the outer loop every time!</p></article></section></section>
+<section><h2>Programs 3 &amp; 4: Perfect Numbers (1–1000) &amp; Armstrong / Prime-Palindrome Numbers in a Range</h2>
+<p>Program 3: Print all Perfect Numbers between 1 and 1000 (sum of proper divisors == number → 6, 28, 496).
+Program 4: Print all Armstrong Numbers (1–1000) and all Prime-Palindrome Numbers (10–1000) using nested for + while loops.</p>
+<section><article><h3>Show Complete Solutions: Perfect Numbers, Armstrong &amp; Prime-Palindromes in Range</h3><p>Shows combining a for outer loop with an inner for loop (divisors) or an inner while loop (digit extraction).</p></article></section></section>
+<section><h2>Programs 5 &amp; 6: Krishnamurthy (Special) Numbers in Range &amp; Digit Frequency (No Arrays!)</h2>
+<p>Program 5 (3-Level Nested Loop!): Find all Special / Krishnamurthy Numbers between 1 and 50000 (where sum of factorials of digits == number, e.g., 1, 2, 145, 40585).
+Program 6 (Clever Class 9 Technique): Input a positive integer (e.g., 2425024) and print the frequency of EVERY digit 0–9 WITHOUT using arrays — outer loop checks each digit d from 0 to 9, inner while loop scans the number’s digits!</p>
+<section><article><h3>Show Complete Solutions: Krishnamurthy Range &amp; Array-Free Digit Frequency</h3><p>Notice how clean the array-free digit frequency algorithm is: outer loop d = 0..9 guarantees output is automatically sorted from 0 to 9!</p></article></section></section>
+<section><h2>Programs 7 &amp; 8: Multiplication Tables Grid, Factor Table &amp; Pythagorean Triplets</h2>
+<p>Program 7: Accept a and b and print multiplication tables from a to b (1 to 10 each).
+Program 8: Accept N and print all Pythagorean Triplets (a, b, c) satisfying a² + b² = c² with 1 &lt;= a &lt; b &lt; c &lt;= N (e.g., (3, 4, 5), (5, 12, 13), (6, 8, 10)).</p>
+<section><article><h3>Show Complete Solutions: Multiplication Tables Grid &amp; Pythagorean Triplets</h3><p>For Pythagorean Triplets, looping b from a + 1 avoids duplicate permutations like (3,4,5) and (4,3,5)!</p></article></section></section>
+<section><h2>Program 9: First N Prime Numbers &amp; Composite Numbers Menu (ICSE Section B Format)</h2>
+<p>Write a menu-driven program using switch-case and nested loops to:
+(1) Print the FIRST N Prime numbers (e.g., N = 6 → 2, 3, 5, 7, 11, 13 — uses an outer while loop until count == N!).
+(2) Input a and b and print all Composite numbers (integers &gt; 1 with more than 2 factors) between a and b along with their factors.</p>
+<section><article><h3>Show Complete Solution for Menu-Driven First N Primes / Composite Factors</h3><p>Choice 1 shows why outer while + inner for is essential when you want a specific COUNT of matches rather than a fixed upper limit.</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Nested Loops, Patterns &amp; Nested-Loop Programming</h2>
+        <ul><li><a href="/notes/class-9/c9-nested-fundamentals-labelling/">1. Structure, Execution Count, Dependent vs Independent &amp; Labelling</a></li><li><a href="/notes/class-9/c9-nested-symbol-patterns/">2. Symbol &amp; Star Patterns (Independent, Dependent, Mixed &amp; Index Map Method)</a></li><li><a href="/notes/class-9/c9-nested-number-char-patterns/">3. Number &amp; Character Patterns (All 4 Dependent Types, Floyd’s, Pascal’s &amp; Alphabets)</a></li><li><a href="/notes/class-9/c9-nested-series-sigma-pi/">4. Mathematical Nested Series (Sigma Σ &amp; Pi Π Notation to Nested Loops)</a></li><li><a href="/notes/class-9/c9-nested-loop-programming/">5. Nested Loop Programming (Ranges, Primes, Special Numbers, Tables &amp; Triplets)</a></li><li><a href="/notes/class-9/c9-nested-mcqs-theory/">6. Complete MCQ Bank &amp; Theory Q&amp;A (16 Board Questions)</a></li><li><a href="/notes/class-9/c9-nested-output-drills/">7. Solved Output &amp; Error Drills (All 16 Drive Nested-Loop Snippets)</a></li><li><a href="/notes/class-9/c9-nested-complete-worksheet/">8. Complete Pattern Exam &amp; Homework Solutions (All Drive Worksheets)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-nested-loop-programming/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

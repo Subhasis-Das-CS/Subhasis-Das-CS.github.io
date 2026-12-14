@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>6. Find Output &amp; Find Errors (All 37 Solved Snippets) — One-Dimensional (1D) Arrays (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 6. Find Output &amp; Find Errors (All 37 Solved Snippets) under One-Dimensional (1D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-arrays1d-output-errors/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="6. Find Output &amp; Find Errors (All 37 Solved Snippets) — One-Dimensional (1D) Arrays (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 6. Find Output &amp; Find Errors (All 37 Solved Snippets) under One-Dimensional (1D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-arrays1d-output-errors/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="6. Find Output &amp; Find Errors (All 37 Solved Snippets) — One-Dimensional (1D) Arrays (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 6. Find Output &amp; Find Errors (All 37 Solved Snippets) under One-Dimensional (1D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"6. Find Output & Find Errors (All 37 Solved Snippets)","description":"Study 6. Find Output & Find Errors (All 37 Solved Snippets) under One-Dimensional (1D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-arrays1d-output-errors/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"6. Find Output & Find Errors (All 37 Solved Snippets)","item":"https://piandpixels.in/notes/class-10/c10-arrays1d-output-errors/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>One-Dimensional (1D) Arrays</span>
+      </nav>
+      <article>
+        <h1>6. Find Output &amp; Find Errors (All 37 Solved Snippets) — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on One-Dimensional (1D) Arrays: 6. Find Output &amp; Find Errors (All 37 Solved Snippets) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Set A: Revision Snippets (4 Board Drills)</h2>
+<section><article><h3>Rev 1. Find output:
+int a[] = {1, 2, 4, 8, 16, 32};
+for(int i = a.length - 1; i &gt;= 0; i--) System.out.print(a[i] * i);</h3><p>i=5: 32×5=160 | i=4: 16×4=64 | i=3: 8×3=24 | i=2: 4×2=8 | i=1: 2×1=2 | i=0: 1×0=0. Because print() has no space, all numbers join together:</p></article>
+<article><h3>Rev 2. Find size in bytes and bits:
+char ch[] = {&#39;A&#39;, &#39;<div id="root"></div>#39;, &#39;@&#39;, &#39;K&#39;};
+double d[] = {12.3, 45.3, 18.8};
+int a[] = {6, 5, 3, 4, 1};</h3><p>ch[]: 4 × 2 = 8 bytes (64 bits) | d[]: 3 × 8 = 24 bytes (192 bits) | a[]: 5 × 4 = 20 bytes (160 bits).</p></article>
+<article><h3>Rev 3. Find output:
+int a[] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
+for(int i = 0; i &lt; a.length; i = a[i]) System.out.println(a[i]);</h3><p>At i=0, prints a[0]=1 and updates i=1; at i=1 prints 2 and updates i=2; ... at i=9 prints 10 and updates i=10 (loop stops). Prints 1 to 10 on separate lines.</p></article>
+<article><h3>Rev 4. Find output / error:
+int a[] = {2, 4, 6, 8, 10};
+System.out.println(a[a[3]]);</h3><p>Runtime Error: ArrayIndexOutOfBoundsException! Because a[3] is 8, Java tries to access a[8], which is outside valid indices 0..4.</p></article></section></section>
+<section><h2>Set B: Array Snippets Sheet (All 13 Snippets)</h2>
+<section><article><h3>Snippet 1:
+int[] arr = {3, 6, 9, 12, 15};
+for (int i = 0; i &lt; arr.length - 1; i += 2) arr[i] = arr[i] + arr[i + 1];
+(Print all elements)</h3><p>i=0: arr[0] = 3+6 = 9; i=2: arr[2] = 9+12 = 21. Output: 9 6 21 12 15</p></article>
+<article><h3>Snippet 2:
+int[] nums = {2, 4, 6, 8, 10, 12};
+for (int i = 1; i &lt; nums.length - 1; i += 3) { int t = nums[i]; nums[i] = nums[i+1]; nums[i+1] = t; }</h3><p>i=1 swaps indices 1 &amp; 2 (4, 6); i=4 swaps indices 4 &amp; 5 (10, 12). Output: 2 6 4 8 12 10</p></article>
+<article><h3>Snippet 3:
+int[] data = {1, 2, 3, 4, 5, 6, 7}; int sum = 0;
+for (int i = 0; i &lt; data.length; i += 3) sum += data[i]; System.out.println(sum);</h3><p>Indices visited: 0 (1), 3 (4), 6 (7). Sum = 1 + 4 + 7 = 12.</p></article>
+<article><h3>Snippet 4:
+int[] values = {5, 10, 15, 20, 25};
+for (int i = values.length - 1; i &gt; 0; i--) values[i] = values[i - 1];
+values[0] = 0;</h3><p>Shifts every element one position to the right and puts 0 at index 0. Output: 0 5 10 15 20</p></article>
+<article><h3>Snippet 5:
+int[] arr = {7, 14, 21, 28, 35, 42};
+for (int i = 1; i &lt; arr.length; i += 2) arr[i] = 0;</h3><p>Replaces all odd-index elements (1, 3, 5) with 0. Output: 7 0 21 0 35 0</p></article>
+<article><h3>Snippet 6:
+int[] nums = {1, 3, 5, 7, 9, 11};
+for (int i = 0; i &lt; nums.length; i += 2) nums[i] = nums[i] * 2;</h3><p>Doubles all even-index elements (0, 2, 4). Output: 2 3 10 7 18 11</p></article>
+<article><h3>Snippet 7:
+int[] arr = {10, 20, 30, 40, 50, 60};
+for (int i = 0; i &lt; arr.length - 1; i += 2) { int t = arr[i]; arr[i] = arr[i+1]; arr[i+1] = t; }</h3><p>Swaps every adjacent pair: (10,20), (30,40), (50,60). Output: 20 10 40 30 60 50</p></article>
+<article><h3>Snippet 8:
+int[] nums = {1, 1, 1, 1, 1};
+for (int i = 1; i &lt; nums.length; i++) nums[i] = nums[i] + nums[i - 1];</h3><p>Prefix sum: each element adds the updated previous element. Output: 1 2 3 4 5</p></article>
+<article><h3>Snippet 9:
+int[] arr = {9, 8, 7, 6, 5, 4}; int n = arr.length / 2;
+for (int i = 0; i &lt; n / 2; i++) { int t = arr[i]; arr[i] = arr[n - 1 - i]; arr[n - 1 - i] = t; }</h3><p>n = 3, n/2 = 1. Only i=0 runs: swaps arr[0] (9) and arr[2] (7), reversing the first half only. Output: 7 8 9 6 5 4</p></article>
+<article><h3>Snippet 10:
+int[] data = {2, 4, 6, 8, 10};
+for (int i = 1; i &lt; data.length; i += 2) data[i] = data[i] * 2;</h3><p>Doubles odd indices 1 (4→8) and 3 (8→16). Output: 2 8 6 16 10</p></article>
+<article><h3>Snippet 11 (Pass by Reference): Processor.modify(int[] arr) multiplies even indices by 2 on a = {1, 2, 3, 4, 5, 6}.</h3><p>Because arrays are passed by reference, modifying arr changes a directly. Output: 2 2 6 4 10 6</p></article>
+<article><h3>Snippet 12 (Pass by Reference + Enhanced For): Increaser.increase(x) does arr[i]++ on x = {5, 10, 15}.</h3><p>Increments every element in-place. Output: 6 11 16</p></article>
+<article><h3>Snippet 13 (Pass by Reference): Modifier.addValue(a, 5) adds 5 to every element of a = {2, 4, 6}.</h3><p>Output: 7 9 11</p></article></section></section>
+<section><h2>Set C: Test SAQs — Batch 1 (10 Questions)</h2>
+<section><article><h3>1. int[] arr = {2, 4, 6, 8, 10}; int sum = 0; for (int i = 0; i &lt; arr.length; i += 2) sum += arr[i] * 2; System.out.println(sum);</h3><p>i=0: 2×2=4; i=2: 6×2=12; i=4: 10×2=20. Total = 36.</p></article>
+<article><h3>2. int[] arr = {5, 10, 15, 20, 25}; for (int i = 1; i &lt; arr.length; i++) arr[i] = arr[i] + arr[i - 1]; What is arr[2]?</h3><p>arr[1] = 10+5 = 15; arr[2] = 15+15 = 30. Value of arr[2] is 30.</p></article>
+<article><h3>3. int[] arr = new int[6]; arr[0] = 3; for (int i = 1; i &lt; arr.length; i++) arr[i] = arr[i - 1] + 3; System.out.println(arr[5]);</h3><p>Array becomes {3, 6, 9, 12, 15, 18}. Prints arr[5] = 18.</p></article>
+<article><h3>4. int function(int[] arr) finds index of minimum element. If arr = {8, 3, 6, 2, 9}, what is returned?</h3><p>Smallest element is 2 at index 3. Returns 3.</p></article>
+<article><h3>5. int change(int[] arr) { arr[1] = arr[0] * arr[2]; return arr[1]; } called on a = {2, 3, 4}. System.out.println(a[1] + &quot; &quot; + x);</h3><p>arr[1] becomes 2 * 4 = 8 (mutates a[1] via reference) and returns 8 into x. Output: 8 8</p></article>
+<article><h3>6. Product.multiply(a) multiplies all elements of a = {1, 2, 3, 2}.</h3><p>1 × 2 × 3 × 2 = 12.</p></article>
+<article><h3>7. CheckEven.function(a) returns false if any element is odd, else true. Called on a = {2, 4, 6, 8}.</h3><p>All elements are even → prints true.</p></article>
+<article><h3>8. int[] arr = {2, 4, 6, 8, 10}; for (int i = 1; i &lt; arr.length; i++) arr[i] = arr[i] - arr[i - 1]; System.out.println(arr[4]);</h3><p>Careful dry run! i=1: arr[1]=4-2=2 | i=2: arr[2]=6-2=4 | i=3: arr[3]=8-4=4 | i=4: arr[4]=10-4=6. Output: 6.</p></article>
+<article><h3>9. int[] a = {10, 20, 30, 40}; for (int i = a.length - 1; i &gt; 0; i--) a[i - 1] = a[i] / 2; (Print all elements)</h3><p>Backward loop! i=3: a[2]=40/2=20 | i=2: a[1]=20/2=10 | i=1: a[0]=10/2=5. Output: 5 10 20 40</p></article>
+<article><h3>10. Find Errors:
+int arr[5] = {1, 2, 3, 4, 5};
+for (int i = 0; i &lt;= arr.length; i++) System.out.println(arr[i]);</h3><p>Two errors: (1) Compile-time error: int arr[5] = ... cannot specify size inside brackets when initializing; write int arr[] = {1, 2, 3, 4, 5};. (2) Runtime error: i &lt;= arr.length accesses arr[5], causing ArrayIndexOutOfBoundsException; change to i &lt; arr.length.</p></article></section></section>
+<section><h2>Set D: Test SAQs — Batch 2 (10 Questions)</h2>
+<section><article><h3>1. int[] arr = {3, 1, 4, 1, 5, 9}; int result = 0; for (int i = 1; i &lt; arr.length; i += 2) result += arr[i] * arr[i - 1]; System.out.println(result);</h3><p>i=1: 1×3=3 | i=3: 1×4=4 | i=5: 9×5=45. Total = 3 + 4 + 45 = 52.</p></article>
+<article><h3>2. int[] arr = {10, 20, 30, 40, 50}; for (int i = 0; i &lt; arr.length - 1; i++) arr[i + 1] = arr[i] - arr[i + 1]; Value of arr[3]?</h3><p>i=0: arr[1]=10-20=-10 | i=1: arr[2]=-10-30=-40 | i=2: arr[3]=-40-40=-80. Value of arr[3] is -80.</p></article>
+<article><h3>3. int[] arr = new int[5]; arr[0] = 1; for (int i = 1; i &lt; arr.length; i++) arr[i] = arr[i - 1] * 2; System.out.println(arr[4]);</h3><p>Array becomes {1, 2, 4, 8, 16}. Prints arr[4] = 16.</p></article>
+<article><h3>4. int function(int[] arr) updates index if (arr[i] &gt; arr[index]). Called on arr = {5, 10, 7, 10, 3}. Return value?</h3><p>Because it uses strict &gt; (not &gt;=), the second 10 at index 3 does NOT replace index 1. Returns 1.</p></article>
+<article><h3>5. modify(a) sets arr[2] = arr[0] + arr[1] and returns arr[2] on a = {4, 5, 6}. System.out.println(a[2] + &quot; &quot; + x);</h3><p>arr[2] becomes 4 + 5 = 9. Output: 9 9</p></article>
+<article><h3>6. ArraySum.sArray(a) sums a = {1, 2, 3, 4}.</h3><p>1 + 2 + 3 + 4 = 10.</p></article>
+<article><h3>7. ArrayCheck.function(a) returns false if any element &lt;= 0, else true. Called on a = {5, 3, 2, -1}.</h3><p>Encounters -1 &lt;= 0 → prints false.</p></article>
+<article><h3>8. int[] arr = {1, 2, 3, 4, 5}; for (int i = arr.length - 2; i &gt;= 0; i--) arr[i] = arr[i] + arr[i + 1]; System.out.println(arr[3]);</h3><p>Suffix sum: arr[3] = 4 + 5 = 9 (and arr becomes {15, 14, 12, 9, 5}). Prints 9.</p></article>
+<article><h3>9. int[] a = {2, 3, 5, 7, 11}; for (int i = 0; i &lt; a.length - 1; i++) a[i + 1] = a[i + 1] - a[i]; (Print with System.out.print(a[i]))</h3><p>i=0: a[1]=3-2=1 | i=1: a[2]=5-1=4 | i=2: a[3]=7-4=3 | i=3: a[4]=11-3=8. No space in print() → Output: 21438</p></article>
+<article><h3>10. Find Error:
+int a[] = new int[5];
+a = {1, 2, 3, 4, 5};</h3><p>Compile-time Error: Array constants {1, 2, 3, 4, 5} can only be used in initializers at declaration. Fix: Either write &quot;int a[] = {1, 2, 3, 4, 5};&quot; OR &quot;a = new int[]{1, 2, 3, 4, 5};&quot;.</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in One-Dimensional (1D) Arrays</h2>
+        <ul><li><a href="/notes/class-10/c10-arrays1d-fundamentals/">1. Fundamentals, Declaration, Memory Size &amp; Exceptions</a></li><li><a href="/notes/class-10/c10-arrays1d-searching/">2. Searching Algorithms (Linear Search &amp; Binary Search)</a></li><li><a href="/notes/class-10/c10-arrays1d-sorting/">3. Sorting Algorithms (Selection Sort, Bubble Sort &amp; Parallel Arrays)</a></li><li><a href="/notes/class-10/c10-arrays1d-manipulations/">4. Duplicates, Reversal, Insertion, Deletion &amp; Merging</a></li><li><a href="/notes/class-10/c10-arrays1d-mcqs/">5. Complete MCQ Bank (30 Board-Style Questions)</a></li><li><a href="/notes/class-10/c10-arrays1d-output-errors/">6. Find Output &amp; Find Errors (All 37 Solved Snippets)</a></li><li><a href="/notes/class-10/c10-arrays1d-core-programs/">7. Solved Core Programs (Statistics, Frequency, Primes &amp; Student Reports)</a></li><li><a href="/notes/class-10/c10-arrays1d-46-worksheet/">8. Complete 46-Question 1D Array Practice Worksheet</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-arrays1d-output-errors/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

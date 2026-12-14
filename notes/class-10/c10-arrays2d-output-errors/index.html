@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>7. Find Output &amp; Find Errors (All 22 Solved Snippets) — Two-Dimensional (2D) Arrays (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 7. Find Output &amp; Find Errors (All 22 Solved Snippets) under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-arrays2d-output-errors/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="7. Find Output &amp; Find Errors (All 22 Solved Snippets) — Two-Dimensional (2D) Arrays (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 7. Find Output &amp; Find Errors (All 22 Solved Snippets) under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-arrays2d-output-errors/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="7. Find Output &amp; Find Errors (All 22 Solved Snippets) — Two-Dimensional (2D) Arrays (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 7. Find Output &amp; Find Errors (All 22 Solved Snippets) under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"7. Find Output & Find Errors (All 22 Solved Snippets)","description":"Study 7. Find Output & Find Errors (All 22 Solved Snippets) under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-arrays2d-output-errors/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"7. Find Output & Find Errors (All 22 Solved Snippets)","item":"https://piandpixels.in/notes/class-10/c10-arrays2d-output-errors/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>Two-Dimensional (2D) Arrays</span>
+      </nav>
+      <article>
+        <h1>7. Find Output &amp; Find Errors (All 22 Solved Snippets) — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on Two-Dimensional (2D) Arrays: 7. Find Output &amp; Find Errors (All 22 Solved Snippets) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Set A: Test Paper 1 Snippets &amp; SAQs (9 Solved Drills)</h2>
+<section><article><h3>T1-Q1. Find output:
+int[][] m = { {1, 2, 3}, {4, 5, 6}, {7, 8, 9} };
+int sum = 0;
+for (int i = 0; i &lt; m.length; i++) sum += m[i][i] - m[i][m.length - i - 1];
+System.out.println(sum);</h3><p>i=0: m[0][0] - m[0][2] = 1 - 3 = -2
+i=1: m[1][1] - m[1][1] = 5 - 5 = 0
+i=2: m[2][2] - m[2][0] = 9 - 7 = 2
+Total = -2 + 0 + 2 = 0.</p></article>
+<article><h3>T1-Q2. Find output (Jagged Array):
+int[][] arr = { {1, 2, 3}, {4, 5}, {6} };
+int x = 0;
+for (int i = 0; i &lt; arr.length; i++) x += arr[i][0];
+System.out.println(x);</h3><p>Sums the first element of each row: arr[0][0]=1, arr[1][0]=4, arr[2][0]=6 → 1 + 4 + 6 = 11.</p></article>
+<article><h3>T1-Q3. Find output:
+int[][] m = new int[3][3];
+for (int i = 0; i &lt; 3; i++) for (int j = 0; j &lt; 3; j++) m[i][j] = (i + 1) * (j + 1);
+System.out.println(m[1][2] + m[2][1]);</h3><p>m[1][2] = (1 + 1) * (2 + 1) = 2 * 3 = 6.
+m[2][1] = (2 + 1) * (1 + 1) = 3 * 2 = 6.
+Sum = 6 + 6 = 12.</p></article>
+<article><h3>T1-Q4. Find output:
+int[][] mat = new int[3][3]; int k = 7;
+for (int i = 0; i &lt; 3; i++) for (int j = 0; j &lt; 3; j++) mat[i][j] = (i + j) % k;
+System.out.println(mat[2][2] + mat[0][2]);</h3><p>mat[2][2] = (2 + 2) % 7 = 4.
+mat[0][2] = (0 + 2) % 7 = 2.
+Sum = 4 + 2 = 6.</p></article>
+<article><h3>T1-Q5. Find output:
+int[][] m = { {1, 2, 3}, {6, 5, 4}, {7, 8, 9} };
+int sum = 0;
+for (int i = 0; i &lt; 3; i++) sum += m[i][i];
+System.out.println(sum);</h3><p>Primary diagonal sum: m[0][0]=1 + m[1][1]=5 + m[2][2]=9 = 15.</p></article>
+<article><h3>T1-Q6. Find Error:
+int[][] mat = { {1, 2, 3}, {4, 5, 6} };
+int sum = 0;
+for (int i = 0; i &lt; mat[0].length; i++) sum += mat[i][i];</h3><p>Runtime Error: ArrayIndexOutOfBoundsException! The matrix mat has 2 rows (indices 0, 1) and 3 columns (mat[0].length == 3). When i reaches 2, mat[2][2] tries to access non-existent row 2. Fix: use i &lt; mat.length (or ensure the matrix is square).</p></article>
+<article><h3>T1-Q8. Does this logic correctly check if a square n × n array is symmetric? Justify.
+boolean symmetric = true;
+for (int i = 0; i &lt; n; i++) for (int j = 0; j &lt; n; j++) if (arr[i][j] != arr[j][i]) symmetric = false;</h3><p>YES — for a square n × n matrix it is logically correct because it verifies arr[i][j] == arr[j][i] for every pair (i, j) and sets symmetric = false if any mismatch occurs.
+Optimization note: Checking only the upper triangle (j = i + 1 to n - 1) and breaking on the first mismatch does half the work. Also, for a rectangular R × C matrix, you must check R == C first.</p></article>
+<article><h3>T1-Q9. Find output (Jagged Array):
+int[][] arr = { {1, 2, 3}, {4, 5}, {6, 7, 8, 9} };
+int sum = 0;
+for (int i = 0; i &lt; arr.length; i++) sum += arr[i][arr[i].length - 1];
+System.out.println(sum);</h3><p>Sums the LAST element of each row: arr[0][2]=3, arr[1][1]=5, arr[2][3]=9 → 3 + 5 + 9 = 17.</p></article>
+<article><h3>T1-Q10. Find output (Nested Indexing):
+int a[][] = { {1, 2, 3}, {2, 3, 4}, {3, 4, 5}, {4, 5, 6} };
+System.out.println( a[a[0][0]][1] + a[a[2][2] - 2][a[3].length - 1] );</h3><p>Step 1: a[0][0] = 1 → a[1][1] = 3.
+Step 2: a[2][2] = 5 → 5 - 2 = 3; a[3].length = 3 → 3 - 1 = 2 → a[3][2] = 6.
+Step 3: 3 + 6 = 9.</p></article></section></section>
+<section><h2>Set B: Test Paper 2 Snippets (9 Solved Drills)</h2>
+<section><article><h3>T2-Q1. Find output:
+int[][] mat = { {2, 4, 6}, {1, 3, 5}, {0, 2, 4} };
+int sum = 0;
+for (int i = 0; i &lt; mat.length; i++) sum += mat[i][1];
+System.out.println(sum);</h3><p>Sums column 1: 4 + 3 + 2 = 9.</p></article>
+<article><h3>T2-Q2. Find output:
+int[][] a = { {1, 2, 3}, {4, 5, 6}, {7, 8, 9} };
+int s = 0;
+for (int i = 0; i &lt; 3; i++) for (int j = i; j &lt; 3; j++) s += a[i][j];
+System.out.println(s);</h3><p>Sums upper primary triangle (j starts at i):
+i=0: 1+2+3 = 6
+i=1: 5+6 = 11
+i=2: 9 = 9
+Total = 6 + 11 + 9 = 26.</p></article>
+<article><h3>T2-Q3. Find output:
+int[][] a = { {2, 1, 4}, {3, 2, 5}, {6, 7, 2} };
+int product = 1;
+for (int i = 0; i &lt; 3; i++) if (a[i][i] % 2 == 0) product *= a[i][i];
+System.out.println(product);</h3><p>Primary diagonal elements are 2, 2, 2 (all even). Product = 2 × 2 × 2 = 8.</p></article>
+<article><h3>T2-Q4. Find output:
+int[][] m = { {3, 3, 3}, {4, 4, 4}, {5, 5, 5} };
+int total = 0;
+for (int i = 0; i &lt; 3; i++) for (int j = 0; j &lt; 3; j++) if (i==0 || j==0 || i==2 || j==2) total += m[i][j];
+System.out.println(total);</h3><p>Boundary sum (everything except center m[1][1] = 4): Row 0 (9) + Row 1 ends (4+4=8) + Row 2 (15) = 32.</p></article>
+<article><h3>T2-Q5. Find output:
+int[][] m = { {1, 2, 3}, {4, 5, 6}, {7, 8, 9} };
+int sum = 0;
+for (int j = 0; j &lt; m[2].length; j++) sum += m[2][j];
+System.out.println(sum);</h3><p>Sums row 2: 7 + 8 + 9 = 24.</p></article>
+<article><h3>T2-Q6. Find output:
+int[][] a = { {3, 5, 10}, {4, 2, 9}, {7, 4, 8} };
+for (int i = 0; i &lt; 3; i++) { for (int j = 0; j &lt;= i; j++) System.out.print(a[i][j] + &quot; &quot;); System.out.println(); }</h3><p>Prints the lower primary triangle row by row:</p></article>
+<article><h3>T2-Q8. Find output:
+int[][] a = { {5, 3, 8}, {1, 4, 7}, {2, 9, 6} };
+int sum = 0;
+for (int i = 0; i &lt; 3; i++) for (int j = 0; j &lt; 3; j++) if ((i + j) % 2 == 0) sum += a[i][j];
+System.out.println(sum);</h3><p>Cells where (i + j) is even: (0,0)=5, (0,2)=8, (1,1)=4, (2,0)=2, (2,2)=6 → 5 + 8 + 4 + 2 + 6 = 25.</p></article>
+<article><h3>T2-Q9. Find output (Jagged Array):
+int[][] data = { {10}, {5, 15}, {2, 4, 6}, {1, 3, 5, 7} };
+int total = 0;
+for (int i = 0; i &lt; data.length; i++) total += data[i][data[i].length - 1];
+System.out.println(total);</h3><p>Last element of each row: 10 + 15 + 6 + 7 = 38.</p></article>
+<article><h3>T2-Q10. Find output (Nested Indexing):
+int[][] a = { {2, 1, 0}, {3, 5, 7}, {1, 4, 6}, {0, 2, 8} };
+System.out.println( a[a[1][0]][0] + a[a[2][1] - 2][a[0].length - 1] );</h3><p>Step 1: a[1][0] = 3 → a[3][0] = 0.
+Step 2: a[2][1] = 4 → 4 - 2 = 2; a[0].length = 3 → 3 - 1 = 2 → a[2][2] = 6.
+Step 3: 0 + 6 = 6.</p></article></section></section>
+<section><h2>Set C: Revision Snippets &amp; Full Syllabus Test Drills (4 Solved Drills)</h2>
+<section><article><h3>Rev 1. Find output:
+int a[][] = { {1, 2, 3}, {4, 5, 6}, {7, 8, 9} };
+int s = 0;
+for (int i = 0; i &lt; 3; i++) for (int j = i; j &lt; 3; j++) s += a[i][j];
+System.out.println(&quot;Sum=&quot; + s);</h3><p>Upper primary triangle sum: (1+2+3) + (5+6) + 9 = 26.</p></article>
+<article><h3>Rev 2. Find output:
+int a[][] = { {1, 2, 3}, {4, 5, 6}, {7, 8, 9} };
+int n = 3, s = 0, s1 = 0;
+for (int i = 0; i &lt; 3; i++) for (int j = 0; j &lt; 3; j++) { if (i==0 || i==n-1 || j==0 || j==n-1) s += a[i][j]; s1 += a[i][j]; }
+System.out.println(s1 - s);</h3><p>s1 (total sum) = 45, s (boundary sum) = 40. s1 - s = 45 - 40 = 5 (the inner non-boundary element a[1][1]).</p></article>
+<article><h3>Rev 3. Find output:
+int a[][] = { {1, 2, 3}, {4, 5, 6}, {7, 8, 9} };
+for (int i = 0; i &lt; 3; i++) for (int j = 0; j &lt; 3; j++) System.out.println(a[j][i]);</h3><p>Because indices are swapped as a[j][i], elements print column by column (transpose order), each on a new line: 1, 4, 7, 2, 5, 8, 3, 6, 9.</p></article>
+<article><h3>Full Test Q2(vi). int x[][] = { {1, 2, 4}, {2, 3, 4}, {4, 5, 6}, {5, 6, 7} };
+a) What is the order of the array?
+b) What is the value of x[0][2] + x[3][0]?</h3><p>a) Order is 4 × 3 (4 rows, 3 columns).
+b) x[0][2] = 4 and x[3][0] = 5 → 4 + 5 = 9.</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Two-Dimensional (2D) Arrays</h2>
+        <ul><li><a href="/notes/class-10/c10-arrays2d-fundamentals/">1. Fundamentals, Memory Structure, Order, Size &amp; Jagged Arrays</a></li><li><a href="/notes/class-10/c10-arrays2d-geometry/">2. Matrix Geometry &amp; Index Conditions (Diagonals, Triangles, Boundary)</a></li><li><a href="/notes/class-10/c10-arrays2d-core-ops/">3. Core Operations: Row/Col Sums, Diagonals, Boundary, Min/Max &amp; Transpose</a></li><li><a href="/notes/class-10/c10-arrays2d-special-matrices/">4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square</a></li><li><a href="/notes/class-10/c10-arrays2d-transformations/">5. Transformations: Mirror, Row/Diagonal Swap, Sorting, 90° Rotate &amp; Multiplication</a></li><li><a href="/notes/class-10/c10-arrays2d-mcqs/">6. Complete MCQ Bank (20 Board-Style Questions)</a></li><li><a href="/notes/class-10/c10-arrays2d-output-errors/">7. Find Output &amp; Find Errors (All 22 Solved Snippets)</a></li><li><a href="/notes/class-10/c10-arrays2d-worksheet/">8. Complete Practice Worksheet (All 20 Core + 13 Revision Questions)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-arrays2d-output-errors/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

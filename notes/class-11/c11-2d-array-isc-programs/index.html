@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3. ISC 2D Matrix Class-Design Programs (MatMult, Boundary, 90° Rotate, SwapDiag, SortRow, ArrayMax) — Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer) (ISC Class 11) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 3. ISC 2D Matrix Class-Design Programs (MatMult, Boundary, 90° Rotate, SwapDiag, SortRow, ArrayMax) under Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ISC Class 11, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-11/c11-2d-array-isc-programs/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="3. ISC 2D Matrix Class-Design Programs (MatMult, Boundary, 90° Rotate, SwapDiag, SortRow, ArrayMax) — Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer) (ISC Class 11) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 3. ISC 2D Matrix Class-Design Programs (MatMult, Boundary, 90° Rotate, SwapDiag, SortRow, ArrayMax) under Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-11/c11-2d-array-isc-programs/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="3. ISC 2D Matrix Class-Design Programs (MatMult, Boundary, 90° Rotate, SwapDiag, SortRow, ArrayMax) — Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer) (ISC Class 11) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 3. ISC 2D Matrix Class-Design Programs (MatMult, Boundary, 90° Rotate, SwapDiag, SortRow, ArrayMax) under Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"3. ISC 2D Matrix Class-Design Programs (MatMult, Boundary, 90° Rotate, SwapDiag, SortRow, ArrayMax)","description":"Study 3. ISC 2D Matrix Class-Design Programs (MatMult, Boundary, 90° Rotate, SwapDiag, SortRow, ArrayMax) under Arrays (1D & 2D), Insertion Sort & Strings (StringTokenizer) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-11/c11-2d-array-isc-programs/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"3. ISC 2D Matrix Class-Design Programs (MatMult, Boundary, 90° Rotate, SwapDiag, SortRow, ArrayMax)","item":"https://piandpixels.in/notes/class-11/c11-2d-array-isc-programs/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-11/">Class 11 (ISC)</a> &rsaquo;
+        <span>Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer)</span>
+      </nav>
+      <article>
+        <h1>3. ISC 2D Matrix Class-Design Programs (MatMult, Boundary, 90° Rotate, SwapDiag, SortRow, ArrayMax) — Class 11 (ISC) | Pi &amp; Pixels</h1>
+        <p>Complete Class 11 (ISC) notes on Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer): 3. ISC 2D Matrix Class-Design Programs (MatMult, Boundary, 90° Rotate, SwapDiag, SortRow, ArrayMax) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Question 6: MatMult (Matrix Multiplication: m × n by n × p → m × p)</h2>
+<p>Two matrices mat1 (order m × n) and mat2 (order n × p) can be multiplied ONLY when the number of columns of mat1 equals the number of rows of mat2 (n == n). The resulting matrix res has order m × p, where each cell res[i][j] = Σ (k = 0 to n − 1) mat1[i][k] × mat2[k][j].</p>
+<section><article><h3>Show Complete Java Solution for MatMult (Standard Practice Q6)</h3><p>Uses three nested loops: i (0..m-1), j (0..p-1), and dot-product index k (0..n-1).</p></article></section></section>
+<section><h2>Questions 7 &amp; 8: BoundaryElements (Zero Inner Elements) &amp; Rotate (90° Clockwise)</h2>
+<section><article><h3>Show Complete Java Solution for BoundaryElements &amp; Rotate (Standard Practice Q7 &amp; Q8)</h3><p>In Rotate, rotating 90° clockwise in-place takes two crisp steps: (1) Transpose across the main diagonal, then (2) Reverse every row (mirror)! (For 90° anti-clockwise, reverse each row first, then transpose.)</p></article></section></section>
+<section><h2>Questions 9, 10 &amp; 11: SwapDiag, SortRowMat &amp; ArrayMax (Specimen Q9)</h2>
+<section><article><h3>Show Complete Java Solutions for SwapDiag, SortRowMat &amp; ArrayMax</h3><p>SortRowMat demonstrates applying Insertion Sort independently on each row grid[i] in-place!</p></article></section></section>
+<section><h2>Preview: 2D Array Memory Address Formulas (Row-Major &amp; Column-Major)</h2>
+<p>For a 2D array A[Lr..Ur][Lc..Uc] with Base Address B, element size W bytes, total rows R = Ur − Lr + 1, and total columns C = Uc − Lc + 1 (covered in depth in Class 12):</p>
+<ul><li>Row-Major Order: Address(A[i][j]) = B + W × [ C × (i − Lr) + (j − Lc) ]</li><li>Column-Major Order: Address(A[i][j]) = B + W × [ (i − Lr) + R × (j − Lc) ]</li><li>Quick Example: For int M[10][10] (0-based, W = 4 bytes, B = 1840) in Row-Major Order, Address(M[4][8]) = 1840 + 4 × (10 × 4 + 8) = 1840 + 192 = 2032.</li></ul></section>
+      </article>
+      <aside>
+        <h2>More in Arrays (1D &amp; 2D), Insertion Sort &amp; Strings (StringTokenizer)</h2>
+        <ul><li><a href="/notes/class-11/c11-insertion-sort/">1. Insertion Sort (Algorithm, Dry Run, Code &amp; Sorting Comparison)</a></li><li><a href="/notes/class-11/c11-1d-array-isc-programs/">2. ISC 1D Array Class-Design Programs (MergeArray, BinArray, PalinList, Intersect, Rearrange)</a></li><li><a href="/notes/class-11/c11-2d-array-isc-programs/">3. ISC 2D Matrix Class-Design Programs (MatMult, Boundary, 90° Rotate, SwapDiag, SortRow, ArrayMax)</a></li><li><a href="/notes/class-11/c11-stringtokenizer-buffer/">4. StringTokenizer, StringBuffer &amp; StringBuilder (ISC Class 11 Additions)</a></li><li><a href="/notes/class-11/c11-string-isc-programs/">5. ISC Class-Design String Programs (WordWise, Sentence Validation, Sorting &amp; Ciphers)</a></li><li><a href="/notes/class-11/c11-string-traps-snippets/">6. High-Order String, StringTokenizer &amp; StringBuffer Output Drills (14 Snippets)</a></li><li><a href="/notes/class-11/c11-arrays-strings-mcqs/">7. Complete Practice Bank (15 ISC MCQs &amp; Dry-Run SAQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-11/c11-2d-array-isc-programs/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

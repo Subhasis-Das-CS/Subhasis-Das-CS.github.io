@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1. Propositions, WFF, Logical Connectives &amp; Sentence Translation — Propositional Logic, Boolean Algebra &amp; Logic Hardware (ISC Class 11) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Complete ISC Class 11 Computer Science notes on Propositional Logic, Truth Tables, Syllogisms, Boolean Algebra Laws, Algebraic Simplification, Universal NAND/NOR Gates, Half &amp; Full Adders, and 45 solved MCQs." />
+    <meta name="keywords" content="ISC Class 11 Computer Science, Propositional Logic, Boolean Algebra Laws, Syllogisms Modus Ponens Modus Tollens, Universal Gates NAND NOR, Half Adder Full Adder, ISC Class 11, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-11/c11-logic-propositions-connectives/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="1. Propositions, WFF, Logical Connectives &amp; Sentence Translation — Propositional Logic, Boolean Algebra &amp; Logic Hardware (ISC Class 11) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Complete ISC Class 11 Computer Science notes on Propositional Logic, Truth Tables, Syllogisms, Boolean Algebra Laws, Algebraic Simplification, Universal NAND/NOR Gates, Half &amp; Full Adders, and 45 solved MCQs." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-11/c11-logic-propositions-connectives/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="1. Propositions, WFF, Logical Connectives &amp; Sentence Translation — Propositional Logic, Boolean Algebra &amp; Logic Hardware (ISC Class 11) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Complete ISC Class 11 Computer Science notes on Propositional Logic, Truth Tables, Syllogisms, Boolean Algebra Laws, Algebraic Simplification, Universal NAND/NOR Gates, Half &amp; Full Adders, and 45 solved MCQs." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"1. Propositions, WFF, Logical Connectives & Sentence Translation","description":"Complete ISC Class 11 Computer Science notes on Propositional Logic, Truth Tables, Syllogisms, Boolean Algebra Laws, Algebraic Simplification, Universal NAND/NOR Gates, Half & Full Adders, and 45 solved MCQs.","url":"https://piandpixels.in/notes/class-11/c11-logic-propositions-connectives/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"1. Propositions, WFF, Logical Connectives & Sentence Translation","item":"https://piandpixels.in/notes/class-11/c11-logic-propositions-connectives/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-11/">Class 11 (ISC)</a> &rsaquo;
+        <span>Propositional Logic, Boolean Algebra &amp; Logic Hardware</span>
+      </nav>
+      <article>
+        <h1>1. Propositions, WFF, Logical Connectives &amp; Sentence Translation — Class 11 (ISC) | Pi &amp; Pixels</h1>
+        <p>Complete Class 11 (ISC) notes on Propositional Logic, Boolean Algebra &amp; Logic Hardware: 1. Propositions, WFF, Logical Connectives &amp; Sentence Translation by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>What is a Proposition?</h2>
+<p>A Proposition (or Statement) is a declarative sentence that is unambiguously either TRUE ($1$ / $T$) or FALSE ($0$ / $F$), never both at the same time and never neither.</p>
+<p>Commands (imperatives), questions (interrogatives), exclamations, and open sentences with unknown variables (like &quot;$x + 2 = 5<div id="root"></div>quot;) are NOT propositions because no definite truth value can be assigned to them.</p>
+<ul><li>Simple (Atomic) Proposition: Contains only a single statement with no logical connectives (denoted by $p, q, r$).</li><li>Compound Proposition: Built by combining two or more simple propositions using Logical Connectives.</li><li>Well-Formed Formula (WFF): Any syntactically valid propositional expression constructed from atomic variables, connectives, and properly matched parentheses (e.g., $(p \land q) \Rightarrow r$ is a WFF, whereas $p \land \Rightarrow q$ is not).</li><li>Truth Table Rows Formula: For $n$ distinct propositional variables, a truth table always has exactly $2^n$ rows (e.g., $2$ vars $\rightarrow 2^2 = 4$, $3$ vars $\rightarrow 8$, $4$ vars $\rightarrow 16$, $5$ vars $\rightarrow 32$).</li></ul>
+<table><thead><tr><th>Sentence</th><th>Is it a Proposition?</th><th>Reason</th></tr></thead><tbody><tr><td>&quot;$5 + 3 = 8<div id="root"></div>quot;</td><td>Yes ($\text{TRUE}$)</td><td>Declarative fact with a definite truth value.</td></tr><tr><td>&quot;Kolkata is the capital of France.&quot;</td><td>Yes ($\text{FALSE}$)</td><td>Declarative sentence — false statements ARE still propositions!</td></tr><tr><td>&quot;Close the door.&quot; / &quot;Please sit down.&quot;</td><td>No</td><td>Imperative command — has no truth value.</td></tr><tr><td>&quot;How are you?&quot;</td><td>No</td><td>Interrogative question — has no truth value.</td></tr><tr><td>&quot;$x &gt; 10<div id="root"></div>quot;</td><td>No</td><td>Open statement — depends on unknown value of $x$.</td></tr></tbody></table></section>
+<section><h2>The Five Standard Logical Connectives</h2>
+<table><thead><tr><th>Connective</th><th>Symbols</th><th>English Phrases</th><th>Exact Truth Rule</th></tr></thead><tbody><tr><td>Negation (NOT)</td><td>$\neg p,\; \sim p,\; p&#39;$</td><td>not $p$, it is false that $p$, it is not true that $p$</td><td>Reverses truth value ($T \to F,\; F \to T$).</td></tr><tr><td>Conjunction (AND)</td><td>$p \land q,\; p \cdot q$</td><td>$p$ and $q$, $p$ but $q$, $p$ although $q$, both $p$ and $q$</td><td>TRUE only when BOTH $p$ and $q$ are TRUE.</td></tr><tr><td>Disjunction (OR)</td><td>$p \lor q,\; p + q$</td><td>$p$ or $q$, either $p$ or $q$</td><td>FALSE only when BOTH $p$ and $q$ are FALSE.</td></tr><tr><td>Implication (Conditional)</td><td>$p \Rightarrow q,\; p \to q$</td><td>if $p$ then $q$, $p$ implies $q$, $p$ only if $q$, $q$ if $p$, $q$ is implied by $p$</td><td>FALSE ONLY when $p = T$ and $q = F$ ($T \Rightarrow F = F$); TRUE in all other 3 cases!</td></tr><tr><td>Biconditional (Equivalence)</td><td>$p \Leftrightarrow q,\; p \leftrightarrow q$</td><td>$p$ if and only if (iff) $q$, $p$ is necessary and sufficient for $q$</td><td>TRUE when $p$ and $q$ have the SAME truth value (both $T$ or both $F$).</td></tr></tbody></table></section>
+<section><h2>Master Truth Table &amp; Fundamental Logical Equivalences</h2>
+<table><thead><tr><th>$p$</th><th>$q$</th><th>$\neg p$</th><th>$p \land q$</th><th>$p \lor q$</th><th>$p \Rightarrow q$</th><th>$p \Leftrightarrow q$</th></tr></thead><tbody><tr><td>$0$</td><td>$0$</td><td>$1$</td><td>$0$</td><td>$0$</td><td>$1$</td><td>$1$</td></tr><tr><td>$0$</td><td>$1$</td><td>$1$</td><td>$0$</td><td>$1$</td><td>$1$</td><td>$0$</td></tr><tr><td>$1$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$1$</td><td>$0$</td><td>$0$</td></tr><tr><td>$1$</td><td>$1$</td><td>$0$</td><td>$1$</td><td>$1$</td><td>$1$</td><td>$1$</td></tr></tbody></table>
+<aside><strong>High-Frequency Translation Trap: &quot;$p$ is implied by $q<div id="root"></div>quot; &amp; &quot;$p \leftarrow q<div id="root"></div>quot;:</strong> <p>&quot;$p$ implies $q<div id="root"></div>quot; is written $p \Rightarrow q$.
+&quot;$p$ is implied by $q<div id="root"></div>quot; (or &quot;$q$ implies $p<div id="root"></div>quot;, or &quot;$p$ if $q<div id="root"></div>quot;, or $p \leftarrow q$) reverses the arrow: $q \Rightarrow p$!
+Also remember: &quot;Neither $A$ nor $B<div id="root"></div>quot; translates to $\neg A \land \neg B$ (equivalent by De Morgan’s Law to $\neg(A \lor B)$).</p></aside></section>
+<section><h2>Solved Drill: Translating English Sentences into Symbolic Logic (All 10 Worksheet Qs)</h2>
+<p>Let $P$: &quot;Code compiles&quot;, $Q$: &quot;Program has a bug&quot;, $R$: &quot;Server crashes&quot;, $S$: &quot;User gets an error&quot;.</p>
+<section><article><h3>Translate Sentences 1 – 5:
+1) The code compiles, but the program has a bug.
+2) If the program has a bug, the server crashes.
+3) The server crashes if and only if the code compiles and the program has a bug.
+4) It is not true that the code compiles or the server crashes.
+5) The program having a bug is implied by the server crashing.</h3><p>1) $P \land Q$  (&quot;but&quot; translates to logical AND)
+2) $Q \Rightarrow R$
+3) $R \Leftrightarrow (P \land Q)$
+4) $\neg(P \lor R)$  (equivalently $\neg P \land \neg R$)
+5) $R \Rightarrow Q$  (&quot;$Q$ is implied by $R<div id="root"></div>quot; means $R$ implies $Q$!)</p></article>
+<article><h3>Translate Sentences 6 – 10:
+6) The server crashes implies that the user gets an error.
+7) The code compiles, or if the program has a bug, the server does not crash.
+8) The user getting an error implies that either the server crashed or the program has a bug.
+9) The code compiling is necessary and sufficient for the server not to crash.
+10) Neither does the server crash, nor does the user get an error.</h3><p>6) $R \Rightarrow S$
+7) $P \lor (Q \Rightarrow \neg R)$
+8) $S \Rightarrow (R \lor Q)$
+9) $P \Leftrightarrow \neg R$  (&quot;necessary and sufficient&quot; = biconditional $\Leftrightarrow$)
+10) $\neg R \land \neg S$  (equivalently $\neg(R \lor S)$)</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Propositional Logic, Boolean Algebra &amp; Logic Hardware</h2>
+        <ul><li><a href="/notes/class-11/c11-logic-propositions-connectives/">1. Propositions, WFF, Logical Connectives &amp; Sentence Translation</a></li><li><a href="/notes/class-11/c11-logic-tautology-syllogisms/">2. Tautology, Contradiction, Conditional Variants &amp; Syllogisms (Inference Laws)</a></li><li><a href="/notes/class-11/c11-logic-boolean-laws-duality/">3. Boolean Algebra Laws, Principle of Duality, Complement &amp; LHS = RHS Proofs</a></li><li><a href="/notes/class-11/c11-logic-algebraic-simplification/">4. Algebraic Simplification Masterclass (15 Solved Exam &amp; Worksheet Problems)</a></li><li><a href="/notes/class-11/c11-logic-gates-universal/">5. Logic Gates: Basic, XOR/XNOR &amp; Universal Gates (NAND-Only &amp; NOR-Only)</a></li><li><a href="/notes/class-11/c11-logic-adders-hardware/">6. Hardware Circuits: Half Adder, Full Adder, Subtractors, Comparators &amp; CNOT</a></li><li><a href="/notes/class-11/c11-logic-mcq-bank/">7. Complete MCQ Bank (45 Board-Style Questions from Drive Worksheets &amp; Tests)</a></li><li><a href="/notes/class-11/c11-logic-applied-design-bank/">8. Applied Design Bank (10 ISC Real-World Scenarios + 20 Combinational Problems)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-11/c11-logic-propositions-connectives/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

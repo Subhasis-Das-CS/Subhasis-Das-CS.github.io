@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square — Two-Dimensional (2D) Arrays (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-arrays2d-special-matrices/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square — Two-Dimensional (2D) Arrays (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-arrays2d-special-matrices/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square — Two-Dimensional (2D) Arrays (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular & Magic Square","description":"Study 4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular & Magic Square under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-arrays2d-special-matrices/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular & Magic Square","item":"https://piandpixels.in/notes/class-10/c10-arrays2d-special-matrices/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>Two-Dimensional (2D) Arrays</span>
+      </nav>
+      <article>
+        <h1>4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on Two-Dimensional (2D) Arrays: 4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Quick Reference: All 8 Special Matrix Definitions</h2>
+<table><thead><tr><th>Matrix Type</th><th>Must Be Square?</th><th>Mathematical / Java Condition</th></tr></thead><tbody><tr><td>Symmetric Matrix</td><td>Yes (M × M)</td><td>A = A^T  →  a[i][j] == a[j][i] for all i, j</td></tr><tr><td>Skew-Symmetric Matrix</td><td>Yes (M × M)</td><td>A^T = −A  →  a[i][j] == -a[j][i] for all i, j (forces all diagonal elements to be 0)</td></tr><tr><td>Identity (Unit) Matrix</td><td>Yes (M × M)</td><td>a[i][j] == 1 when i == j, AND a[i][j] == 0 when i != j</td></tr><tr><td>Diagonal Matrix</td><td>Yes (M × M)</td><td>a[i][j] == 0 for ALL non-diagonal positions (i != j)</td></tr><tr><td>Upper Triangular Matrix</td><td>Yes (M × M)</td><td>All elements strictly below primary diagonal are 0: a[i][j] == 0 whenever i &gt; j</td></tr><tr><td>Lower Triangular Matrix</td><td>Yes (M × M)</td><td>All elements strictly above primary diagonal are 0: a[i][j] == 0 whenever i &lt; j</td></tr><tr><td>Sparse Matrix</td><td>No (any R × C)</td><td>Count of 0 elements &gt; Count of non-zero elements (zeros &gt; (R * C) / 2)</td></tr><tr><td>Magic Square</td><td>Yes (M × M)</td><td>Every row sum, every column sum, primary diagonal sum, and secondary diagonal sum are ALL equal</td></tr></tbody></table>
+<aside><strong>SP-Equivalent Matrix (From Test 1 Q3.2):</strong> <p>An R × C matrix is called an SP-Equivalent Matrix if the Sum of all its elements equals the Product of all its elements (e.g., {{1, 2}, {3, 0}} fails since product=0, while {{1, 2}, {1, 4}} has sum=8, product=8!).</p></aside></section>
+<section><h2>1. Symmetric, Skew-Symmetric, Identity &amp; Diagonal Checks</h2>
+<figure><figcaption>SquareMatrixChecks.java</figcaption><pre><code>class SquareMatrixChecks {
+    static boolean isSymmetric(int a[][]) {
+        int n = a.length;
+        if (n != a[0].length) return false; // Must be square!
+        for (int i = 0; i &lt; n; i++) {
+            for (int j = i + 1; j &lt; n; j++) { // Checking above diagonal is sufficient
+                if (a[i][j] != a[j][i]) return false;
+            }
+        }
+        return true;
+    }
+
+    static boolean isSkewSymmetric(int a[][]) {
+        int n = a.length;
+        if (n != a[0].length) return false;
+        for (int i = 0; i &lt; n; i++) {
+            for (int j = 0; j &lt; n; j++) {
+                if (a[i][j] != -a[j][i]) return false; // Also enforces a[i][i] == 0
+            }
+        }
+        return true;
+    }
+
+    static boolean isIdentity(int a[][]) {
+        int n = a.length;
+        if (n != a[0].length) return false;
+        for (int i = 0; i &lt; n; i++) {
+            for (int j = 0; j &lt; n; j++) {
+                if (i == j &amp;&amp; a[i][j] != 1) return false;
+                if (i != j &amp;&amp; a[i][j] != 0) return false;
+            }
+        }
+        return true;
+    }
+
+    static boolean isDiagonal(int a[][]) {
+        int n = a.length;
+        if (n != a[0].length) return false;
+        for (int i = 0; i &lt; n; i++) {
+            for (int j = 0; j &lt; n; j++) {
+                if (i != j &amp;&amp; a[i][j] != 0) return false;
+            }
+        }
+        return true;
+    }
+
+    public static void main(String[] args) {
+        int sym[][] = { {1, 2, 3}, {2, 5, 6}, {3, 6, 9} };
+        int id[][]  = { {1, 0, 0}, {0, 1, 0}, {0, 0, 1} };
+        System.out.println(&quot;Symmetric? &quot; + isSymmetric(sym)); // true
+        System.out.println(&quot;Identity?  &quot; + isIdentity(id));   // true
+        System.out.println(&quot;Diagonal?  &quot; + isDiagonal(id));   // true
+    }
+}</code></pre></figure></section>
+<section><h2>2. Upper/Lower Triangular, Sparse, SP-Equivalent &amp; Magic Square</h2>
+<figure><figcaption>AdvancedMatrixChecks.java</figcaption><pre><code>class AdvancedMatrixChecks {
+    // Upper Triangular, Lower Triangular, or Neither (Revision Q11)
+    static void checkTriangular(int a[][]) {
+        int n = a.length;
+        boolean upper = true, lower = true;
+        for (int i = 0; i &lt; n; i++) {
+            for (int j = 0; j &lt; n; j++) {
+                if (i &gt; j &amp;&amp; a[i][j] != 0) upper = false; // Non-zero below diagonal
+                if (i &lt; j &amp;&amp; a[i][j] != 0) lower = false; // Non-zero above diagonal
+            }
+        }
+        if (upper &amp;&amp; lower) System.out.println(&quot;Both Upper and Lower Triangular (Diagonal Matrix)&quot;);
+        else if (upper) System.out.println(&quot;Upper Triangular Matrix&quot;);
+        else if (lower) System.out.println(&quot;Lower Triangular Matrix&quot;);
+        else System.out.println(&quot;Neither Upper nor Lower Triangular&quot;);
+    }
+
+    // Sparse Matrix (zeros &gt; non-zeros) &amp; SP-Equivalent (sum == product)
+    static void checkSparseAndSP(int a[][]) {
+        int zeros = 0, nonZeros = 0, sum = 0;
+        long prod = 1;
+        for (int i = 0; i &lt; a.length; i++) {
+            for (int j = 0; j &lt; a[i].length; j++) {
+                if (a[i][j] == 0) zeros++;
+                else nonZeros++;
+                sum += a[i][j];
+                prod *= a[i][j];
+            }
+        }
+        System.out.println(zeros &gt; nonZeros ? &quot;Sparse Matrix&quot; : &quot;Not a Sparse Matrix&quot;);
+        System.out.println(sum == prod ? &quot;SP-Equivalent Matrix&quot; : &quot;Not SP-Equivalent&quot;);
+    }
+
+    // Magic Square Check (Q18)
+    static boolean isMagicSquare(int a[][]) {
+        int n = a.length;
+        if (n != a[0].length) return false;
+
+        int target = 0, sld = 0, srd = 0;
+        for (int j = 0; j &lt; n; j++) target += a[0][j]; // Reference sum from Row 0
+
+        for (int i = 0; i &lt; n; i++) {
+            int rowSum = 0, colSum = 0;
+            for (int j = 0; j &lt; n; j++) {
+                rowSum += a[i][j];
+                colSum += a[j][i];
+            }
+            if (rowSum != target || colSum != target) return false;
+            sld += a[i][i];
+            srd += a[i][n - 1 - i];
+        }
+        return (sld == target &amp;&amp; srd == target);
+    }
+
+    public static void main(String[] args) {
+        int magic[][] = { {2, 7, 6}, {9, 5, 1}, {4, 3, 8} };
+        System.out.println(&quot;Magic Square? &quot; + isMagicSquare(magic)); // true (all sums = 15)
+        checkTriangular(new int[][]{{1, 2, 3}, {0, 4, 5}, {0, 0, 6}});
+        checkSparseAndSP(new int[][]{{0, 0, 3}, {0, 5, 0}});
+    }
+}</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Two-Dimensional (2D) Arrays</h2>
+        <ul><li><a href="/notes/class-10/c10-arrays2d-fundamentals/">1. Fundamentals, Memory Structure, Order, Size &amp; Jagged Arrays</a></li><li><a href="/notes/class-10/c10-arrays2d-geometry/">2. Matrix Geometry &amp; Index Conditions (Diagonals, Triangles, Boundary)</a></li><li><a href="/notes/class-10/c10-arrays2d-core-ops/">3. Core Operations: Row/Col Sums, Diagonals, Boundary, Min/Max &amp; Transpose</a></li><li><a href="/notes/class-10/c10-arrays2d-special-matrices/">4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square</a></li><li><a href="/notes/class-10/c10-arrays2d-transformations/">5. Transformations: Mirror, Row/Diagonal Swap, Sorting, 90° Rotate &amp; Multiplication</a></li><li><a href="/notes/class-10/c10-arrays2d-mcqs/">6. Complete MCQ Bank (20 Board-Style Questions)</a></li><li><a href="/notes/class-10/c10-arrays2d-output-errors/">7. Find Output &amp; Find Errors (All 22 Solved Snippets)</a></li><li><a href="/notes/class-10/c10-arrays2d-worksheet/">8. Complete Practice Worksheet (All 20 Core + 13 Revision Questions)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-arrays2d-special-matrices/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

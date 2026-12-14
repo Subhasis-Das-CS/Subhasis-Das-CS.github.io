@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1. Fundamentals, Memory Structure, Order, Size &amp; Jagged Arrays — Two-Dimensional (2D) Arrays (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 1. Fundamentals, Memory Structure, Order, Size &amp; Jagged Arrays under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-arrays2d-fundamentals/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="1. Fundamentals, Memory Structure, Order, Size &amp; Jagged Arrays — Two-Dimensional (2D) Arrays (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 1. Fundamentals, Memory Structure, Order, Size &amp; Jagged Arrays under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-arrays2d-fundamentals/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="1. Fundamentals, Memory Structure, Order, Size &amp; Jagged Arrays — Two-Dimensional (2D) Arrays (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 1. Fundamentals, Memory Structure, Order, Size &amp; Jagged Arrays under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"1. Fundamentals, Memory Structure, Order, Size & Jagged Arrays","description":"Study 1. Fundamentals, Memory Structure, Order, Size & Jagged Arrays under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-arrays2d-fundamentals/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"1. Fundamentals, Memory Structure, Order, Size & Jagged Arrays","item":"https://piandpixels.in/notes/class-10/c10-arrays2d-fundamentals/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>Two-Dimensional (2D) Arrays</span>
+      </nav>
+      <article>
+        <h1>1. Fundamentals, Memory Structure, Order, Size &amp; Jagged Arrays — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on Two-Dimensional (2D) Arrays: 1. Fundamentals, Memory Structure, Order, Size &amp; Jagged Arrays by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>What is a Two-Dimensional (2D) Array?</h2>
+<p>A Two-Dimensional (2D) array — also called a Double-Dimensional Array (DDA) or Matrix — organizes homogeneous elements into a tabular grid of rows and columns. Each element is accessed using two subscripts: a[row][col] (commonly written a[i][j]).</p>
+<p>In Java, a 2D array is NOT stored as one flat static matrix block. Instead, int[][] arr = new int[n][m]; is stored in Heap Memory as an &quot;array of arrays&quot;: one outer array of n reference variables, where each reference points to a separate 1D array of m integers.</p>
+<ul><li>Order (Dimensions): Written as Rows × Columns (R × C). Always state rows first, columns second.</li><li>Row Count: arr.length returns the total number of rows.</li><li>Column Count: arr[i].length returns the number of columns in row i (for a regular R × C matrix, arr[0].length gives the column count).</li><li>Total Elements: For a regular R × C matrix, total elements = R × C.</li><li>Physical Size in Bytes: Total Elements × Size of Data Type in Bytes (int/float: 4B, char/short: 2B, long/double: 8B, byte: 1B). Multiply by 8 for bits.</li><li>Default Values: Uninitialized 2D array slots automatically receive Java default values (0 for int, 0.0 for double, &#39;\u0000&#39; for char, false for boolean, null for String).</li></ul></section>
+<section><h2>Declaration, Initialization &amp; Jagged Arrays</h2>
+<figure><figcaption>Creating Regular &amp; Jagged 2D Arrays in Java</figcaption><pre><code>// 1. Dynamic Allocation (3 rows, 4 columns -&gt; all initialized to 0)
+int[][] mat = new int[3][4];
+// mat.length == 3 (rows), mat[0].length == 4 (columns)
+// Physical size = 3 * 4 * 4 bytes = 48 bytes
+
+// 2. Static Initialization (Order: 3 x 4)
+int a[][] = {
+    { 1,   4,   3,   0 },
+    { 1,   8,  10,  10 },
+    { 100, 200, 300, 400 }
+};
+
+// 3. Single-Column Matrix (Order: 4 x 1, NOT 1 x 4!)
+int colMat[][] = { {2}, {4}, {5}, {6} };
+
+// 4. Jagged Array (rows with different column counts!)
+int[][] jagged = {
+    { 2, 3 },          // jagged[0].length == 2
+    { 5, 6, 7, 8 },    // jagged[1].length == 4
+    { 9, 0, 2 },       // jagged[2].length == 3
+    { 3 }              // jagged[3].length == 1
+};
+// Total elements = 2 + 4 + 3 + 1 = 10 ints -&gt; 10 * 4 = 40 bytes</code></pre></figure></section>
+<section><h2>Standard Input &amp; Matrix Display Template (ICSE Format)</h2>
+<figure><figcaption>MatrixIO.java — Reading &amp; Displaying an R × C Matrix</figcaption><pre><code>import java.util.Scanner;
+
+class MatrixIO {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print(&quot;Enter rows (R) and columns (C): &quot;);
+        int R = sc.nextInt();
+        int C = sc.nextInt();
+
+        int a[][] = new int[R][C];
+
+        // Input using nested loops (outer = rows, inner = columns)
+        System.out.println(&quot;Enter &quot; + (R * C) + &quot; elements:&quot;);
+        for (int i = 0; i &lt; R; i++) {
+            for (int j = 0; j &lt; C; j++) {
+                a[i][j] = sc.nextInt();
+            }
+        }
+
+        // Display in matrix format
+        System.out.println(&quot;Matrix:&quot;);
+        for (int i = 0; i &lt; R; i++) {
+            for (int j = 0; j &lt; C; j++) {
+                System.out.print(a[i][j] + &quot;\t&quot;);
+            }
+            System.out.println();
+        }
+    }
+}</code></pre></figure>
+<aside><strong>Two Runtime Errors to Watch Out For in 2D Arrays:</strong> <p>(1) ArrayIndexOutOfBoundsException: Thrown at runtime when you access an invalid row or column index — e.g., running i &lt; mat[0].length on a 2 × 3 matrix and accessing mat[i][i] crashes at i = 2 because row 2 does not exist. (2) NullPointerException: Thrown at runtime if you allocate rows only (int[][] a = new int[3][];) and access a[0][0] before initializing row 0 (null row).</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Two-Dimensional (2D) Arrays</h2>
+        <ul><li><a href="/notes/class-10/c10-arrays2d-fundamentals/">1. Fundamentals, Memory Structure, Order, Size &amp; Jagged Arrays</a></li><li><a href="/notes/class-10/c10-arrays2d-geometry/">2. Matrix Geometry &amp; Index Conditions (Diagonals, Triangles, Boundary)</a></li><li><a href="/notes/class-10/c10-arrays2d-core-ops/">3. Core Operations: Row/Col Sums, Diagonals, Boundary, Min/Max &amp; Transpose</a></li><li><a href="/notes/class-10/c10-arrays2d-special-matrices/">4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square</a></li><li><a href="/notes/class-10/c10-arrays2d-transformations/">5. Transformations: Mirror, Row/Diagonal Swap, Sorting, 90° Rotate &amp; Multiplication</a></li><li><a href="/notes/class-10/c10-arrays2d-mcqs/">6. Complete MCQ Bank (20 Board-Style Questions)</a></li><li><a href="/notes/class-10/c10-arrays2d-output-errors/">7. Find Output &amp; Find Errors (All 22 Solved Snippets)</a></li><li><a href="/notes/class-10/c10-arrays2d-worksheet/">8. Complete Practice Worksheet (All 20 Core + 13 Revision Questions)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-arrays2d-fundamentals/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LinkedStack, LinkedQueue, Circular &amp; Doubly Linked List Java | ISC Class 12</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Complete Java class implementations for LinkedStack, LinkedQueue, Delete Specific Element, Single-Rear Circular Linked Queue, and Doubly Linked List Palindrome Checker." />
+    <meta name="keywords" content="LinkedStack Java ISC, LinkedQueue Java ISC, Delete node by key Java, Doubly linked list palindrome Java, ISC Class 12 Computer Science, Singly Linked List Java ISC, Doubly Linked List Palindrome Java, LinkedStack LinkedQueue ISC, Binary Tree Preorder Inorder Postorder, Construct Binary Tree from traversals, Binary Tree height max nodes formulas, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-linked-stack-linked-queue-doubly-circular-linked-list-java/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="LinkedStack, LinkedQueue, Circular &amp; Doubly Linked List Java | ISC Class 12" />
+    <meta property="og:description" content="Complete Java class implementations for LinkedStack, LinkedQueue, Delete Specific Element, Single-Rear Circular Linked Queue, and Doubly Linked List Palindrome Checker." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-linked-stack-linked-queue-doubly-circular-linked-list-java/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="LinkedStack, LinkedQueue, Circular &amp; Doubly Linked List Java | ISC Class 12" />
+    <meta name="twitter:description" content="Complete Java class implementations for LinkedStack, LinkedQueue, Delete Specific Element, Single-Rear Circular Linked Queue, and Doubly Linked List Palindrome Checker." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Complete Dynamic Linked List Classes (From Your 10-Page ISC Practice Paper)","description":"Complete Java class implementations for LinkedStack, LinkedQueue, Delete Specific Element, Single-Rear Circular Linked Queue, and Doubly Linked List Palindrome Checker.","url":"https://piandpixels.in/notes/class-12/isc-class-12-linked-stack-linked-queue-doubly-circular-linked-list-java/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"3. Dynamic Linked Classes: LinkedStack, LinkedQueue, Delete Key, Circular & Doubly Linked Lists","item":"https://piandpixels.in/notes/class-12/isc-class-12-linked-stack-linked-queue-doubly-circular-linked-list-java/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Linked Lists &amp; Binary Trees (Traversals, Reconstruction &amp; BST)</span>
+      </nav>
+      <article>
+        <h1>Complete Dynamic Linked List Classes (From Your 10-Page ISC Practice Paper)</h1>
+        <p>Complete Java class implementations for LinkedStack, LinkedQueue, Delete Specific Element, Single-Rear Circular Linked Queue, and Doubly Linked List Palindrome Checker.</p>
+        <section><h2>Visualizing Linked Stack vs Linked Queue Operations</h2></section>
+<section><h2>Flagship Solutions From Your 10-Page ISC Linked List Practice Paper</h2>
+<section><article><h3>Practice Paper Q1 &amp; Q2: Write complete classes LinkedStack (top, push, pop returning -999, display) and LinkedQueue (front, rear, insertQueue, deleteQueue returning 9999).</h3><p>CRITICAL edge case in LinkedQueue.deleteQueue(): when the VERY LAST node is deleted and front becomes null, you MUST ALSO set rear = null!</p></article>
+<article><h3>Practice Paper Q17 (Delete Specific Key) &amp; Q19 (Alternate Node Display): Write SpecificList.deleteNode(int key) and AltList.displayAlternate().</h3><p>In deleteNode(key), always handle TWO distinct cases: (1) key is at the head node (update head = head.link), and (2) key is in the middle/end (keep a trailing prev pointer so prev.link = curr.link bypasses curr).</p></article>
+<article><h3>Practice Paper Q18 (Circular Queue Using Linked List with ONLY rear Pointer): Write enqueue(int v), dequeue() (returns -999 if empty), and display().</h3><p>Brilliant O(1) trick: storing ONLY rear lets you reach the front in $O(1)$ via rear.next! When only 1 node exists, rear.next == rear.</p></article>
+<article><h3>Practice Paper Q7 &amp; Q20 (Doubly Linked List — Insert Front, Delete Front &amp; Two-Pointer Palindrome Checker): Write DList (insertFirst, deleteFirst) and PalinList (insertRear, isPalindrome).</h3><p>In PalinList.isPalindrome(), start l = head and r = tail, moving inward until they meet or cross (l != r &amp;&amp; l.left != r) — verifying palindromes in $O(n)$ time and $O(1)$ extra space!</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Linked Lists &amp; Binary Trees (Traversals, Reconstruction &amp; BST)</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-singly-doubly-linked-list-node-architecture-java/">1. Singly &amp; Doubly Linked Lists: Node Architecture, Pointer Rewiring &amp; Arrays vs Lists</a></li><li><a href="/notes/class-12/isc-class-12-linked-list-traversal-methods-count-sum-max-search-java/">2. Master ISC Section C Pattern: All 15 Linked List Traversal Methods Solved</a></li><li><a href="/notes/class-12/isc-class-12-linked-stack-linked-queue-doubly-circular-linked-list-java/">3. Dynamic Linked Classes: LinkedStack, LinkedQueue, Delete Key, Circular &amp; Doubly Linked Lists</a></li><li><a href="/notes/class-12/isc-class-12-binary-tree-terminology-height-depth-formulas/">4. Binary Trees: Complete Terminology, 4 Tree Types &amp; Mathematical Formulas</a></li><li><a href="/notes/class-12/isc-class-12-binary-tree-traversals-reconstruction-bst-java/">5. Tree Traversals (Preorder, Inorder, Postorder), Tree Reconstruction &amp; BST Operations</a></li><li><a href="/notes/class-12/isc-class-12-linked-list-binary-tree-pyqs-mcqs/">6. Complete Practice Bank (ISC Board Tree PYQs Solved + 20 Linked List &amp; Tree MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-linked-stack-linked-queue-doubly-circular-linked-list-java/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

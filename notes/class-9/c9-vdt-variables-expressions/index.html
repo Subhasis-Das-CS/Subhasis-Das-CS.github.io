@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>5. Variable Declaration, Initialization, Pure/Impure Expressions &amp; Statements — Values, Data Types &amp; Tokens (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 5. Variable Declaration, Initialization, Pure/Impure Expressions &amp; Statements under Values, Data Types &amp; Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-vdt-variables-expressions/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="5. Variable Declaration, Initialization, Pure/Impure Expressions &amp; Statements — Values, Data Types &amp; Tokens (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 5. Variable Declaration, Initialization, Pure/Impure Expressions &amp; Statements under Values, Data Types &amp; Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-vdt-variables-expressions/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="5. Variable Declaration, Initialization, Pure/Impure Expressions &amp; Statements — Values, Data Types &amp; Tokens (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 5. Variable Declaration, Initialization, Pure/Impure Expressions &amp; Statements under Values, Data Types &amp; Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"5. Variable Declaration, Initialization, Pure/Impure Expressions & Statements","description":"Study 5. Variable Declaration, Initialization, Pure/Impure Expressions & Statements under Values, Data Types & Tokens for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-vdt-variables-expressions/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"5. Variable Declaration, Initialization, Pure/Impure Expressions & Statements","item":"https://piandpixels.in/notes/class-9/c9-vdt-variables-expressions/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Values, Data Types &amp; Tokens</span>
+      </nav>
+      <article>
+        <h1>5. Variable Declaration, Initialization, Pure/Impure Expressions &amp; Statements — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Values, Data Types &amp; Tokens: 5. Variable Declaration, Initialization, Pure/Impure Expressions &amp; Statements by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Ways to Declare and Initialize Variables</h2>
+<figure><figcaption>VariableDeclarationAndInit.java</figcaption><pre><code>// 1. Variable Declaration only
+int a, b, c;
+
+// 2. Pre-declaration followed by Assignment (Initialization)
+a = 10;
+b = 20;
+c = 30;
+
+// 3. Combined Declaration and Initialization
+int x = 10, y = 20, z = 30;
+
+// 4. Chained Initialization (assigning same value to multiple variables)
+int p = 10, q, r, s;
+q = r = s = p; // All become 10!
+// RULE: For chained initialization, ALL variables MUST be declared beforehand!
+// int q = r = s = 10; -&gt; COMPILE-TIME ERROR if r and s aren&#39;t already declared.</code></pre></figure></section>
+<section><h2>Static Initialization vs Dynamic Initialization</h2>
+<table><thead><tr><th>Type</th><th>Definition</th><th>Examples</th></tr></thead><tbody><tr><td>Static Initialization</td><td>Directly assigning a fixed constant / literal value to a variable at declaration/compile time.</td><td>int a = 10;
+float f = 1.4f;
+String s = &quot;Java&quot;;</td></tr><tr><td>Dynamic Initialization</td><td>Assigning a value computed at runtime through an expression, formula, method call, or user input.</td><td>int a = 5 + 5;
+double d = 15.6 + 12.5;
+double root = Math.sqrt(25);
+int n = sc.nextInt();</td></tr></tbody></table></section>
+<section><h2>Expression vs Statement (ICSE 2-Mark Comparison)</h2>
+<table><thead><tr><th>Basis</th><th>Expression</th><th>Statement</th></tr></thead><tbody><tr><td>Definition</td><td>A valid combination of variables, literals, and operators that evaluates to a single value.</td><td>A complete executable unit of code performing an action (declaration, assignment, output, loop, etc.).</td></tr><tr><td>Semicolon (;)</td><td>Does NOT end with a semicolon by itself.</td><td>Usually ends with a semicolon (;) or a block { }.</td></tr><tr><td>Examples</td><td>a + b + c,   x * 2 + 5,   a &gt; b</td><td>int k = a + b + c;   System.out.println(k);</td></tr></tbody></table>
+<figure><figcaption>Visual Breakdown of Expression vs Statement</figcaption><pre><code>int k = a + b + c + d;
+        └─────┬─────┘
+          Expression  (evaluates to a single value)
+└──────────┬──────────┘
+       Statement      (complete executable instruction ending with ;)</code></pre></figure></section>
+<section><h2>Pure Expression vs Impure (Mixed-Type) Expression</h2>
+<table><thead><tr><th>Type</th><th>Definition</th><th>Examples</th></tr></thead><tbody><tr><td>Pure Expression</td><td>An expression in which ALL operands belong to the EXACT SAME data type.</td><td>int a = 10, b = 15, c = 20;  →  a + b + c
+12.3 + 15.5 + 0.7 (all double)</td></tr><tr><td>Impure (Mixed) Expression</td><td>An expression involving operands of MORE THAN ONE data type.</td><td>int a = 10; float b = 15.5f; double c = 20.0;  →  a + b + c
+10 + 12.7 + &#39;A&#39; (int + double + char)</td></tr></tbody></table></section>
+      </article>
+      <aside>
+        <h2>More in Values, Data Types &amp; Tokens</h2>
+        <ul><li><a href="/notes/class-9/c9-vdt-charset-encoding/">1. Character Set, Delimiters, ASCII, Extended ASCII &amp; Unicode</a></li><li><a href="/notes/class-9/c9-vdt-escape-sequences/">2. Escape Sequences (All 9 Non-Graphic Characters &amp; Output Tracing)</a></li><li><a href="/notes/class-9/c9-vdt-tokens/">3. Tokens in Java: Keywords, Identifiers, Literals, Separators &amp; Punctuators</a></li><li><a href="/notes/class-9/c9-vdt-datatypes-packages/">4. Data Types Hierarchy, Sizes, Ranges, Default Values &amp; Java Packages</a></li><li><a href="/notes/class-9/c9-vdt-variables-expressions/">5. Variable Declaration, Initialization, Pure/Impure Expressions &amp; Statements</a></li><li><a href="/notes/class-9/c9-vdt-type-conversion/">6. Type Conversion (Implicit &amp; Explicit), Type Promotion &amp; char Arithmetic</a></li><li><a href="/notes/class-9/c9-vdt-practice-bank/">7. Complete Practice Bank (25 MCQs, 10 T/F, 10 Blanks, Outputs &amp; 25 SAQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-vdt-variables-expressions/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

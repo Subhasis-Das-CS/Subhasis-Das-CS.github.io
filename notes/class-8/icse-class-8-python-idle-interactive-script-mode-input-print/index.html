@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Python IDLE Modes, Data Types, input() &amp; print() | ICSE Class 8</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Learn why Python is dynamically typed and interpreted, how Interactive Mode differs from Script Mode, and how to use input() and print() with sep and end." />
+    <meta name="keywords" content="Python IDLE Interactive vs Script, Dynamic typing Python, input() returns str Python, ICSE Class 8 Python programming, Interactive mode vs Script mode Python, Python floor division // and exponent **, Python if elif else indentation, Python for loop range Class 8, Python Strings and Lists basics, ICSE Class 8, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-8/icse-class-8-python-idle-interactive-script-mode-input-print/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Python IDLE Modes, Data Types, input() &amp; print() | ICSE Class 8" />
+    <meta property="og:description" content="Learn why Python is dynamically typed and interpreted, how Interactive Mode differs from Script Mode, and how to use input() and print() with sep and end." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-8/icse-class-8-python-idle-interactive-script-mode-input-print/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python IDLE Modes, Data Types, input() &amp; print() | ICSE Class 8" />
+    <meta name="twitter:description" content="Learn why Python is dynamically typed and interpreted, how Interactive Mode differs from Script Mode, and how to use input() and print() with sep and end." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Getting Started With Python: Interactive vs Script Mode, Data Types & I/O","description":"Learn why Python is dynamically typed and interpreted, how Interactive Mode differs from Script Mode, and how to use input() and print() with sep and end.","url":"https://piandpixels.in/notes/class-8/icse-class-8-python-idle-interactive-script-mode-input-print/","educationalLevel":"ICSE Class 8","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 8 (ICSE)","item":"https://piandpixels.in/notes/class-8/"},{"@type":"ListItem","position":4,"name":"1. Intro to Python: IDLE Modes, Dynamic Typing, input() & print()","item":"https://piandpixels.in/notes/class-8/icse-class-8-python-idle-interactive-script-mode-input-print/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-8/">Class 8 (ICSE)</a> &rsaquo;
+        <span>Program Coding (Track B): Python Fundamentals &amp; Control Flow</span>
+      </nav>
+      <article>
+        <h1>Getting Started With Python: Interactive vs Script Mode, Data Types &amp; I/O</h1>
+        <p>Learn why Python is dynamically typed and interpreted, how Interactive Mode differs from Script Mode, and how to use input() and print() with sep and end.</p>
+        <section><h2>What Makes Python Different?</h2>
+<p>Python (created by Guido van Rossum) is a high-level, interpreted, case-sensitive programming language known for clean, readable syntax. Unlike Java, Python does NOT require semicolons (;) at the end of lines or curly braces { } for blocks — it uses indentation instead.</p>
+<ul><li>Dynamically Typed: You do not declare data types like int x = 10; — simply write x = 10, and Python automatically detects its type (int, float, str, or bool).</li><li>Interactive Mode (&gt;&gt;&gt; prompt): Executes one statement at a time immediately — great for quick testing.</li><li>Script Mode (.py file): Lets you write, save, edit, and run complete multi-line programs using Run → Run Module (F5) in IDLE.</li><li>Comments: Single-line comments start with # (e.g., # Calculate area).</li></ul></section>
+<section><h2>Core Python Data Types &amp; print() Formatting</h2>
+<table><thead><tr><th>Data Type</th><th>Meaning</th><th>Examples</th><th>type() Output</th></tr></thead><tbody><tr><td>int</td><td>Whole numbers (positive, negative, zero)</td><td>10, -45, 0</td><td>&lt;class &#39;int&#39;&gt;</td></tr><tr><td>float</td><td>Numbers with a decimal point</td><td>3.14, -0.5, 5.0</td><td>&lt;class &#39;float&#39;&gt;</td></tr><tr><td>str</td><td>Sequence of characters inside &#39; &#39; or &quot; &quot;</td><td>&#39;A&#39;, &quot;Python&quot;</td><td>&lt;class &#39;str&#39;&gt;</td></tr><tr><td>bool</td><td>Logical truth values (capitalized!)</td><td>True, False</td><td>&lt;class &#39;bool&#39;&gt;</td></tr></tbody></table>
+<figure><figcaption>Using print() With sep and end Parameters</figcaption><pre><code>print(&quot;Pi&quot;, &quot;and&quot;, &quot;Pixels&quot;, sep=&quot;-&quot;)   # Output: Pi-and-Pixels
+print(&quot;Hello&quot;, end=&quot; &quot;)                 # Stays on same line with a space
+print(&quot;Class 8&quot;)                        # Output: Hello Class 8
+
+# input() ALWAYS returns a string -&gt; wrap in int() or float() for numbers
+marks = int(input(&quot;Enter marks: &quot;))
+print(&quot;Double marks =&quot;, marks * 2)</code></pre></figure>
+<aside><strong>Classic Python Trap: True / False Capitalization &amp; input() Addition:</strong> <p>1) Python booleans MUST start with capital letters: True and False (writing true gives NameError).
+2) If a = input() gets &quot;5&quot; and b = input() gets &quot;3&quot;, then a + b produces &quot;53&quot; (string joining!), NOT 8 — wrap with int(input())!</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Program Coding (Track B): Python Fundamentals &amp; Control Flow</h2>
+        <ul><li><a href="/notes/class-8/icse-class-8-python-idle-interactive-script-mode-input-print/">1. Intro to Python: IDLE Modes, Dynamic Typing, input() &amp; print()</a></li><li><a href="/notes/class-8/icse-class-8-python-operators-floor-division-exponent-logical/">2. Python Operators: Division (/ vs //), Exponent (**) &amp; Logical Words</a></li><li><a href="/notes/class-8/icse-class-8-python-if-elif-else-indentation-slab-billing/">3. Indentation &amp; Decision Control (if, elif, else + Parallel Class 8 Programs)</a></li><li><a href="/notes/class-8/icse-class-8-python-for-loop-range-while-loop-break-continue/">4. Loops in Python: for With range(), while, break &amp; continue</a></li><li><a href="/notes/class-8/icse-class-8-python-strings-lists-indexing-slicing-methods/">5. Introduction to Python Strings &amp; Lists (Indexing, Slicing &amp; Methods)</a></li><li><a href="/notes/class-8/icse-class-8-python-mcqs-output-questions-solved/">6. Complete Practice Bank (Output Dry Runs &amp; 15 Exam MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-8/icse-class-8-python-idle-interactive-script-mode-input-print/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

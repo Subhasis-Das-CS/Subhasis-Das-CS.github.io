@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stack (LIFO) Push, Pop, Peek, Overflow &amp; Underflow in Java | ISC Class 12</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Visual guide to array-based Stacks in Java covering top = -1 initialization, push/pop/peek O(1) operations, Overflow/Underflow rules, and real-world system applications." />
+    <meta name="keywords" content="Stack LIFO Java, Stack Overflow Underflow, Push Pop Peek algorithms, JVM Call Stack, ISC Class 12 Computer Science, Stack LIFO Java ISC Section C, Linear Queue vs Circular Queue, Double Ended Queue Deque Java ISC, WordPile CrateRack PrintSpooler ISC, Circular Queue modulo wrap around, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-stack-lifo-push-pop-peek-java/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Stack (LIFO) Push, Pop, Peek, Overflow &amp; Underflow in Java | ISC Class 12" />
+    <meta property="og:description" content="Visual guide to array-based Stacks in Java covering top = -1 initialization, push/pop/peek O(1) operations, Overflow/Underflow rules, and real-world system applications." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-stack-lifo-push-pop-peek-java/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Stack (LIFO) Push, Pop, Peek, Overflow &amp; Underflow in Java | ISC Class 12" />
+    <meta name="twitter:description" content="Visual guide to array-based Stacks in Java covering top = -1 initialization, push/pop/peek O(1) operations, Overflow/Underflow rules, and real-world system applications." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Stacks (LIFO Data Structure): Push, Pop, Peek, Boundary Conditions & Applications","description":"Visual guide to array-based Stacks in Java covering top = -1 initialization, push/pop/peek O(1) operations, Overflow/Underflow rules, and real-world system applications.","url":"https://piandpixels.in/notes/class-12/isc-class-12-stack-lifo-push-pop-peek-java/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"1. Stacks (LIFO): Operations, Overflow/Underflow, Algorithms & Applications","item":"https://piandpixels.in/notes/class-12/isc-class-12-stack-lifo-push-pop-peek-java/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Linear Data Structures: Stacks, Queues, Circular Queues &amp; Deques</span>
+      </nav>
+      <article>
+        <h1>Stacks (LIFO Data Structure): Push, Pop, Peek, Boundary Conditions &amp; Applications</h1>
+        <p>Visual guide to array-based Stacks in Java covering top = -1 initialization, push/pop/peek O(1) operations, Overflow/Underflow rules, and real-world system applications.</p>
+        <section><h2>What Is a Stack? (LIFO — Last-In, First-Out)</h2>
+<p>A Stack is a restricted linear data structure in which ALL insertions (push) and deletions (pop) occur strictly at ONE single end called the TOP. Because the most recently inserted element is always the first one removed, a Stack follows the LIFO (Last-In, First-Out) — equivalently FILO (First-In, Last-Out) — principle.</p>
+<ul><li>System Memory Management (ISC Favorite!): Managing Function Calls &amp; Recursion — every method call pushes an Activation Record (Stack Frame storing local variables, parameters, and return address) onto the JVM Call Stack and pops it upon return.</li><li>Expression Parsing &amp; Evaluation: Converting Infix to Postfix/Prefix and evaluating Postfix/Prefix expressions in $O(n)$ time.</li><li>Undo/Redo &amp; Backtracking: Browser Back history, text editor Undo buffers, matching balanced parentheses { [ ( ) ] }, and Depth-First Search (DFS) / maze backtracking.</li></ul>
+<table><thead><tr><th>Operation / State</th><th>Boundary Condition (0-Based Array of Size cap)</th><th>Exact Java Action</th><th>Time Complexity</th></tr></thead><tbody><tr><td>Empty / Underflow (isEmpty)</td><td>top == -1</td><td>Cannot pop or peek; return sentinel (e.g., -999 or &quot;\\&quot;)</td><td>$O(1)$</td></tr><tr><td>Full / Overflow (isFull)</td><td>top == cap - 1</td><td>Cannot push; print overflow message</td><td>$O(1)$</td></tr><tr><td>push(x)</td><td>Check top == cap - 1 first</td><td>S[++top] = x;  (increment top FIRST, then store)</td><td>$O(1)$</td></tr><tr><td>pop()</td><td>Check top == -1 first</td><td>return S[top--];  (read element FIRST, then decrement top)</td><td>$O(1)$</td></tr><tr><td>peek() / top()</td><td>Check top == -1 first</td><td>return S[top];  (inspect top WITHOUT removing)</td><td>$O(1)$</td></tr><tr><td>Current Element Count</td><td>Always valid</td><td>count = top + 1</td><td>$O(1)$</td></tr></tbody></table></section>
+<section><h2>Complete Array-Based Stack Reference Class (Java)</h2>
+<figure><figcaption>ArrayStack.java (isEmpty, isFull, push, pop, peek &amp; top-to-bottom display)</figcaption><pre><code>class ArrayStack {
+    int[] st;
+    int cap;
+    int top;
+
+    ArrayStack(int c) {
+        cap = c;
+        st = new int[cap];
+        top = -1;
+    }
+
+    boolean isEmpty() {
+        return top == -1;
+    }
+
+    boolean isFull() {
+        return top == cap - 1;
+    }
+
+    void push(int x) {
+        if (isFull()) {
+            System.out.println(&quot;STACK OVERFLOW&quot;);
+        } else {
+            st[++top] = x;
+        }
+    }
+
+    int pop() {
+        if (isEmpty()) {
+            System.out.println(&quot;STACK UNDERFLOW&quot;);
+            return -9999;
+        }
+        return st[top--];
+    }
+
+    int peek() {
+        if (isEmpty()) return -9999;
+        return st[top];
+    }
+
+    void display() {
+        if (isEmpty()) {
+            System.out.println(&quot;Stack is empty&quot;);
+            return;
+        }
+        // Standard ISC convention: print Stack from TOP down to index 0
+        for (int i = top; i &gt;= 0; i--) {
+            System.out.println(st[i]);
+        }
+    }
+}</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Linear Data Structures: Stacks, Queues, Circular Queues &amp; Deques</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-stack-lifo-push-pop-peek-java/">1. Stacks (LIFO): Operations, Overflow/Underflow, Algorithms &amp; Applications</a></li><li><a href="/notes/class-12/isc-class-12-linear-queue-fifo-enqueue-dequeue-false-overflow/">2. Simple Linear Queues (FIFO), Both ISC Pointer Conventions &amp; False Overflow</a></li><li><a href="/notes/class-12/isc-class-12-circular-queue-modulo-wrap-around-java/">3. Circular Queues: Modulo Wrap-Around, Eliminating Wastage &amp; Both Conventions</a></li><li><a href="/notes/class-12/isc-class-12-double-ended-queue-deque-java-operations/">4. Double-Ended Queues (Deques): All 4 Operations, Wrap-Around &amp; Restricted Variants</a></li><li><a href="/notes/class-12/isc-class-12-section-c-stack-queue-circular-queue-deque-programs/">5. ISC Section C Class-Design Masterclass (WordPile, CrateRack, PrintSpooler, CircularQueue &amp; Deque)</a></li><li><a href="/notes/class-12/isc-class-12-stack-queue-circular-queue-deque-mcqs/">6. Complete Practice Bank (20 Board &amp; Drive Exam MCQs + 4 Dry-Run Traces)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-stack-lifo-push-pop-peek-java/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

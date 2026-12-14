@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Binary Encoders (4×2 &amp; 8×3 Octal-to-Binary) | ISC Class 12 CS Notes</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Learn how 4×2 and 8×3 Octal-to-Binary Encoders work with truth tables, Boolean OR equations, SVG circuit diagrams, and ISC 2020 Board exam answers." />
+    <meta name="keywords" content="Octal to Binary Encoder, 8x3 Encoder ISC, 4x2 Encoder truth table, Combinational Circuits, ISC Class 12 Computer Science, Octal to Binary Encoder 8x3, 3 to 8 Decoder circuit truth table, 4 to 1 and 8 to 1 Multiplexer MUX, XOR gate using NOR gates ISC, Encoder vs Decoder vs Multiplexer, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-binary-encoders-4x2-octal-to-binary-8x3/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Binary Encoders (4×2 &amp; 8×3 Octal-to-Binary) | ISC Class 12 CS Notes" />
+    <meta property="og:description" content="Learn how 4×2 and 8×3 Octal-to-Binary Encoders work with truth tables, Boolean OR equations, SVG circuit diagrams, and ISC 2020 Board exam answers." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-binary-encoders-4x2-octal-to-binary-8x3/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Binary Encoders (4×2 &amp; 8×3 Octal-to-Binary) | ISC Class 12 CS Notes" />
+    <meta name="twitter:description" content="Learn how 4×2 and 8×3 Octal-to-Binary Encoders work with truth tables, Boolean OR equations, SVG circuit diagrams, and ISC 2020 Board exam answers." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Combinational Logic Circuits & Binary Encoders (4×2 and 8×3 Octal-to-Binary)","description":"Learn how 4×2 and 8×3 Octal-to-Binary Encoders work with truth tables, Boolean OR equations, SVG circuit diagrams, and ISC 2020 Board exam answers.","url":"https://piandpixels.in/notes/class-12/isc-class-12-binary-encoders-4x2-octal-to-binary-8x3/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"1. Combinational Circuits & Binary Encoders (4×2 & Octal-to-Binary 8×3)","item":"https://piandpixels.in/notes/class-12/isc-class-12-binary-encoders-4x2-octal-to-binary-8x3/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Combinational Logic Hardware (Encoders, Decoders &amp; Multiplexers)</span>
+      </nav>
+      <article>
+        <h1>Combinational Logic Circuits &amp; Binary Encoders (4×2 and 8×3 Octal-to-Binary)</h1>
+        <p>Learn how 4×2 and 8×3 Octal-to-Binary Encoders work with truth tables, Boolean OR equations, SVG circuit diagrams, and ISC 2020 Board exam answers.</p>
+        <section><h2>What Is a Combinational Logic Circuit?</h2>
+<p>A Combinational Logic Circuit is a digital circuit whose output at any instant depends ONLY on the present combination of its input signals — it has NO memory elements (flip-flops) and no feedback loops.</p>
+<p>In ISC Class 12 Computer Hardware, the five flagship combinational building blocks are Half Adders, Full Adders, Encoders, Decoders, and Multiplexers (MUX).</p>
+<ul><li>Encoder: Converts human-readable active input lines (such as decimal/octal keys on a keypad) into compact binary code. Has at most $2^n$ input lines and $n$ output lines ($2^n \times n$).</li><li>Active-Input Assumption: In a standard binary encoder, ONLY ONE input line is active ($1$) at any given time, while all other input lines remain $0$.</li><li>Core Gate Used: An Encoder is constructed purely using OR gates!</li></ul></section>
+<section><h2>1. 4-to-2 Binary Encoder ($4 \times 2$ Encoder)</h2>
+<p>A $4 \times 2$ Encoder accepts $4$ input lines ($D_0, D_1, D_2, D_3$) and produces a $2$-bit binary output ($X, Y$) identifying which input line is HIGH ($1$).</p>
+<table><thead><tr><th>$D_0$</th><th>$D_1$</th><th>$D_2$</th><th>$D_3$</th><th>$X$ (MSB)</th><th>$Y$ (LSB)</th></tr></thead><tbody><tr><td>$1$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td></tr><tr><td>$0$</td><td>$1$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$1$</td></tr><tr><td>$0$</td><td>$0$</td><td>$1$</td><td>$0$</td><td>$1$</td><td>$0$</td></tr><tr><td>$0$</td><td>$0$</td><td>$0$</td><td>$1$</td><td>$1$</td><td>$1$</td></tr></tbody></table></section>
+<section><h2>2. Octal-to-Binary Encoder ($8 \times 3$ Encoder — ISC 2020 Q5(a) Board Classic)</h2>
+<p>An Octal-to-Binary ($8 \times 3$) Encoder accepts $8$ input lines ($D_0$ through $D_7$, representing octal digits $0$ to $7$) and generates the corresponding $3$-bit binary code ($X, Y, Z$) using $3$ four-input OR gates.</p>
+<table><thead><tr><th>Active Octal Input</th><th>$D_0$</th><th>$D_1$</th><th>$D_2$</th><th>$D_3$</th><th>$D_4$</th><th>$D_5$</th><th>$D_6$</th><th>$D_7$</th><th>$X\;(2^2)$</th><th>$Y\;(2^1)$</th><th>$Z\;(2^0)$</th></tr></thead><tbody><tr><td>Octal $0$ ($D_0$)</td><td>$1$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td></tr><tr><td>Octal $1$ ($D_1$)</td><td>$0$</td><td>$1$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$1$</td></tr><tr><td>Octal $2$ ($D_2$)</td><td>$0$</td><td>$0$</td><td>$1$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$1$</td><td>$0$</td></tr><tr><td>Octal $3$ ($D_3$)</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$1$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$1$</td><td>$1$</td></tr><tr><td>Octal $4$ ($D_4$)</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$1$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$1$</td><td>$0$</td><td>$0$</td></tr><tr><td>Octal $5$ ($D_5$)</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$1$</td><td>$0$</td><td>$0$</td><td>$1$</td><td>$0$</td><td>$1$</td></tr><tr><td>Octal $6$ ($D_6$)</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$1$</td><td>$0$</td><td>$1$</td><td>$1$</td><td>$0$</td></tr><tr><td>Octal $7$ ($D_7$)</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$0$</td><td>$1$</td><td>$1$</td><td>$1$</td><td>$1$</td></tr></tbody></table>
+<aside><strong>How to Explain Working in the ISC Exam (e.g., When Digit 5 Is Pressed):</strong> <p>Suppose key $5$ is pressed: input line $D_5 = 1$ while all other lines ($D_0$–$D_4, D_6, D_7$) are $0$. Because $D_5$ is wired ONLY into OR gate $X$ and OR gate $Z$, we get $X = 1$, $Y = 0$, and $Z = 1$ $\implies (101)_2 = 5_8$! Also note why $D_0$ is left unconnected: when $D_0 = 1$ and all other inputs are $0$, all three OR gates naturally output $000_2$.</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Combinational Logic Hardware (Encoders, Decoders &amp; Multiplexers)</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-binary-encoders-4x2-octal-to-binary-8x3/">1. Combinational Circuits &amp; Binary Encoders (4×2 &amp; Octal-to-Binary 8×3)</a></li><li><a href="/notes/class-12/isc-class-12-binary-decoders-2x4-3x8-boolean-function-implementation/">2. Binary Decoders (2×4 &amp; 3×8 Binary-to-Octal) &amp; Realizing Functions With Decoders</a></li><li><a href="/notes/class-12/isc-class-12-multiplexers-4-to-1-8-to-1-mux-boolean-implementation/">3. Multiplexers (Data Selectors): 4:1 MUX, 8:1 MUX &amp; Implementing Functions via MUX</a></li><li><a href="/notes/class-12/isc-class-12-difference-encoder-decoder-multiplexer/">4. High-Frequency ISC Comparisons: Encoder vs Decoder vs Multiplexer</a></li><li><a href="/notes/class-12/isc-class-12-xor-xnor-using-nand-nor-universal-gates/">5. Universal Gate Realizations: XOR &amp; XNOR Using ONLY NAND / ONLY NOR (ISC 2020 Q5b)</a></li><li><a href="/notes/class-12/isc-class-12-combinational-hardware-pyqs-solved-mcqs/">6. Complete Practice Bank (ISC Board PYQs 2017–2024 Solved + 20 MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-binary-encoders-4x2-octal-to-binary-8x3/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

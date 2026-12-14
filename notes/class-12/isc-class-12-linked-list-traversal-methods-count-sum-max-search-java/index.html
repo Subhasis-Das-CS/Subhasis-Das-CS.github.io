@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>15 ISC Linked List Methods Solved (countNodes, findMax, findSum, search) | Class 12 CS</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Complete Java solutions for all 15 ISC Linked List traversal methods: countNodes, findMax, findMin, displayList, countEven, findSum, searchPosition, findLast, findAverage, findSecondLargest, and countOccurrences." />
+    <meta name="keywords" content="ISC Linked List methods, countNodes Node str Java, findSecondLargest linked list, ISC Section C linked list algorithm, ISC Class 12 Computer Science, Singly Linked List Java ISC, Doubly Linked List Palindrome Java, LinkedStack LinkedQueue ISC, Binary Tree Preorder Inorder Postorder, Construct Binary Tree from traversals, Binary Tree height max nodes formulas, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-linked-list-traversal-methods-count-sum-max-search-java/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="15 ISC Linked List Methods Solved (countNodes, findMax, findSum, search) | Class 12 CS" />
+    <meta property="og:description" content="Complete Java solutions for all 15 ISC Linked List traversal methods: countNodes, findMax, findMin, displayList, countEven, findSum, searchPosition, findLast, findAverage, findSecondLargest, and countOccurrences." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-linked-list-traversal-methods-count-sum-max-search-java/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="15 ISC Linked List Methods Solved (countNodes, findMax, findSum, search) | Class 12 CS" />
+    <meta name="twitter:description" content="Complete Java solutions for all 15 ISC Linked List traversal methods: countNodes, findMax, findMin, displayList, countEven, findSum, searchPosition, findLast, findAverage, findSecondLargest, and countOccurrences." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"ISC Section C Linked List Methods — All 15 Standard Traversal & Algorithm Problems Solved","description":"Complete Java solutions for all 15 ISC Linked List traversal methods: countNodes, findMax, findMin, displayList, countEven, findSum, searchPosition, findLast, findAverage, findSecondLargest, and countOccurrences.","url":"https://piandpixels.in/notes/class-12/isc-class-12-linked-list-traversal-methods-count-sum-max-search-java/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"2. Master ISC Section C Pattern: All 15 Linked List Traversal Methods Solved","item":"https://piandpixels.in/notes/class-12/isc-class-12-linked-list-traversal-methods-count-sum-max-search-java/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Linked Lists &amp; Binary Trees (Traversals, Reconstruction &amp; BST)</span>
+      </nav>
+      <article>
+        <h1>ISC Section C Linked List Methods — All 15 Standard Traversal &amp; Algorithm Problems Solved</h1>
+        <p>Complete Java solutions for all 15 ISC Linked List traversal methods: countNodes, findMax, findMin, displayList, countEven, findSum, searchPosition, findLast, findAverage, findSecondLargest, and countOccurrences.</p>
+        <section><h2>Universal ISC Linked List Traversal Skeleton</h2>
+<p>In ISC Class 12 Section C, one of the most scoring 4–5 mark questions gives you an existing Node class (class Node { int n; Node link; }) and asks you to write ONLY ONE standalone method (or algorithm) receiving Node str (the start reference). Almost every single problem follows this exact 5-line traversal loop:</p>
+<figure><figcaption>Universal Traversal Pattern (Memorize!)</figcaption><pre><code>Node ptr = str;           // 1. Copy head reference to a temporary pointer
+while (ptr != null) {     // 2. Loop until ptr reaches null (past the last node)
+    // Process ptr.n      // 3. Access current node&#39;s data field
+    ptr = ptr.link;       // 4. Advance pointer to the next node
+}</code></pre></figure></section>
+<section><h2>Complete Solved Bank: All 15 Worksheet Methods + insertBeg (Java Exam Q1–Q3)</h2>
+<section><article><h3>Group A (Methods 1 – 5): Write Java methods for Node { int n; Node link; }:
+1) int countNodes(Node str)
+2) int findMax(Node str)
+3) int findMin(Node str)
+4) void displayList(Node str)
+5) int countEven(Node str)</h3><p>All 5 methods safely guard against an empty list (str == null) and run in $O(n)$ time and $O(1)$ extra space:</p></article>
+<article><h3>Group B (Methods 6 – 10): Write Java methods for Node { int n; Node link; }:
+6) int findSum(Node str)
+7) void searchPosition(Node str, int b)  [1-based position]
+8) int countOdd(Node str)
+9) boolean isEmpty(Node str)
+10) int findLast(Node str)</h3><p>Notice Method 10 stops when ptr.link == null (NOT ptr == null) so ptr lands directly on the last node!</p></article>
+<article><h3>Group C (Methods 11 – 15 + Exam Q1 insertBeg): Write Java methods:
+11) int countGreater(Node str, int b)
+12) double findAverage(Node str)
+13) boolean searchElement(Node str, int b)
+14) int findSecondLargest(Node str)
+15) int countOccurrences(Node str, int b)
+Bonus (Exam Q1): Node insertBeg(Node start, int x)</h3><p>Watch Method 14 (findSecondLargest): single-pass $O(n)$ tracking max1 and max2 properly handles duplicates by requiring ptr.n &lt; max1!</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Linked Lists &amp; Binary Trees (Traversals, Reconstruction &amp; BST)</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-singly-doubly-linked-list-node-architecture-java/">1. Singly &amp; Doubly Linked Lists: Node Architecture, Pointer Rewiring &amp; Arrays vs Lists</a></li><li><a href="/notes/class-12/isc-class-12-linked-list-traversal-methods-count-sum-max-search-java/">2. Master ISC Section C Pattern: All 15 Linked List Traversal Methods Solved</a></li><li><a href="/notes/class-12/isc-class-12-linked-stack-linked-queue-doubly-circular-linked-list-java/">3. Dynamic Linked Classes: LinkedStack, LinkedQueue, Delete Key, Circular &amp; Doubly Linked Lists</a></li><li><a href="/notes/class-12/isc-class-12-binary-tree-terminology-height-depth-formulas/">4. Binary Trees: Complete Terminology, 4 Tree Types &amp; Mathematical Formulas</a></li><li><a href="/notes/class-12/isc-class-12-binary-tree-traversals-reconstruction-bst-java/">5. Tree Traversals (Preorder, Inorder, Postorder), Tree Reconstruction &amp; BST Operations</a></li><li><a href="/notes/class-12/isc-class-12-linked-list-binary-tree-pyqs-mcqs/">6. Complete Practice Bank (ISC Board Tree PYQs Solved + 20 Linked List &amp; Tree MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-linked-list-traversal-methods-count-sum-max-search-java/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

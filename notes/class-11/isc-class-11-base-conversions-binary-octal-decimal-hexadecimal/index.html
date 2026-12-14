@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Binary, Octal, Decimal &amp; Hexadecimal Conversions | ISC Class 11 CS</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Visual roadmap and worked examples for all 12 integer and fractional conversions among Binary, Octal, Decimal, and Hexadecimal." />
+    <meta name="keywords" content="ISC Class 11 Computer Science, Number Systems Conversion, 1s and 2s Complement Subtraction, IEEE 754 Single Double Precision, ASCII ISCII Unicode, ISC Class 11, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-11/isc-class-11-base-conversions-binary-octal-decimal-hexadecimal/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Binary, Octal, Decimal &amp; Hexadecimal Conversions | ISC Class 11 CS" />
+    <meta property="og:description" content="Visual roadmap and worked examples for all 12 integer and fractional conversions among Binary, Octal, Decimal, and Hexadecimal." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-11/isc-class-11-base-conversions-binary-octal-decimal-hexadecimal/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Binary, Octal, Decimal &amp; Hexadecimal Conversions | ISC Class 11 CS" />
+    <meta name="twitter:description" content="Visual roadmap and worked examples for all 12 integer and fractional conversions among Binary, Octal, Decimal, and Hexadecimal." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Complete Base Conversion Guide (Integer & Fractional — All 12 Directions)","description":"Visual roadmap and worked examples for all 12 integer and fractional conversions among Binary, Octal, Decimal, and Hexadecimal.","url":"https://piandpixels.in/notes/class-11/isc-class-11-base-conversions-binary-octal-decimal-hexadecimal/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"2. Base Conversions (Integer & Fractional — All 12 Directions)","item":"https://piandpixels.in/notes/class-11/isc-class-11-base-conversions-binary-octal-decimal-hexadecimal/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-11/">Class 11 (ISC)</a> &rsaquo;
+        <span>Numbers, Complements, IEEE 754 &amp; Encodings</span>
+      </nav>
+      <article>
+        <h1>Complete Base Conversion Guide (Integer &amp; Fractional — All 12 Directions)</h1>
+        <p>Visual roadmap and worked examples for all 12 integer and fractional conversions among Binary, Octal, Decimal, and Hexadecimal.</p>
+        <section><h2>Master Conversion Roadmap (All 12 Directions at a Glance)</h2></section>
+<section><h2>1. Any Base ($2, 8, 16$) $\rightarrow$ Decimal (Base $10$): Positional Expansion</h2>
+<p>Multiply each integer digit by $r^0, r^1, r^2, \dots$ moving left from the radix point, and multiply each fractional digit by $r^{-1}, r^{-2}, r^{-3}, \dots$ moving right from the radix point. Sum all terms.</p></section>
+<section><h2>2. Decimal (Base $10$) $\rightarrow$ Any Base ($2, 8, 16$): Divide Integer / Multiply Fraction</h2>
+<ol><li>Integer Part: Repeatedly divide the integer part by target base $r$, recording remainders until quotient is $0$. Read remainders from BOTTOM to TOP (last remainder $=$ MSB).</li><li>Fractional Part: Repeatedly multiply ONLY the fractional part by target base $r$, recording the integer carry generated each step. Stop when the fractional part becomes $0$ (or after the required precision). Read integer carries from TOP to BOTTOM.</li><li>Combine both parts around the radix point.</li></ol></section>
+<section><h2>3. Fast Power-of-2 Shortcuts (Binary $\leftrightarrow$ Octal $\leftrightarrow$ Hexadecimal)</h2>
+<p>Because $8 = 2^3$ and $16 = 2^4$, you NEVER need to pass through Decimal when converting among Binary, Octal, and Hexadecimal! Use direct bit-grouping:</p>
+<ul><li>Octal $\leftrightarrow$ Binary (Groups of $3$ Bits): Replace each octal digit with its $3$-bit binary code. Going Binary $\rightarrow$ Octal, group integer bits RIGHT-to-LEFT from the point (pad LEFT with $0$s), and fractional bits LEFT-to-RIGHT (pad RIGHT with $0$s).</li><li>Hexadecimal $\leftrightarrow$ Binary (Groups of $4$ Bits): Replace each hex digit with its $4$-bit binary code. Going Binary $\rightarrow$ Hex, group integer bits RIGHT-to-LEFT (pad LEFT with $0$s) and fractional bits LEFT-to-RIGHT (pad RIGHT with $0$s).</li><li>Octal $\leftrightarrow$ Hexadecimal (Two-Step Bridge via Binary): Never go through Decimal — convert Octal $\rightarrow$ Binary ($3$-bit groups), then regroup into $4$-bit chunks $\rightarrow$ Hexadecimal (and vice versa)!</li></ul>
+<aside><strong>Most Common Student Mistake in Fractional Grouping!:</strong> <p>For fractional bits, ALWAYS pad extra zeros on the RIGHT, never on the left! Example: $(.11)_2$ in Hexadecimal is $(.1100)_2 = (.C)_{16} = 0.75$, NOT $(.0011)_2 = (.3)_{16}$!</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Numbers, Complements, IEEE 754 &amp; Encodings</h2>
+        <ul><li><a href="/notes/class-11/isc-class-11-positional-number-systems-radix-memory-units/">1. Positional Number Systems, Radix/Base, Memory Units &amp; Observations</a></li><li><a href="/notes/class-11/isc-class-11-base-conversions-binary-octal-decimal-hexadecimal/">2. Base Conversions (Integer &amp; Fractional — All 12 Directions)</a></li><li><a href="/notes/class-11/isc-class-11-radix-complements-1s-2s-8s-16s-signed-range/">3. Radix Complements (1’s, 2’s, 7’s, 8’s, 15’s, 16’s) &amp; Signed Binary Range</a></li><li><a href="/notes/class-11/isc-class-11-binary-octal-hex-arithmetic-complement-subtraction/">4. Binary, Octal &amp; Hex Arithmetic + 1’s &amp; 2’s Complement Subtraction</a></li><li><a href="/notes/class-11/isc-class-11-ieee-754-floating-point-half-single-double-precision/">5. Floating-Point Normalization &amp; IEEE 754 (Half, Single, Double, Subnormals &amp; Special Cases)</a></li><li><a href="/notes/class-11/isc-class-11-character-encodings-ascii-iscii-unicode/">6. Character Encodings: ASCII, ISCII &amp; Unicode (UTF-8, UTF-16, UTF-32)</a></li><li><a href="/notes/class-11/isc-class-11-number-systems-solved-exercises-mcqs/">7. Complete Solved Exercise Bank (All 42 Exercises + Test Q1–Q10 + MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-11/isc-class-11-base-conversions-binary-octal-decimal-hexadecimal/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

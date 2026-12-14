@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>6. Find Output &amp; Find Errors (18 Solved Snippets) — Library Classes (Wrapper Classes) (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 6. Find Output &amp; Find Errors (18 Solved Snippets) under Library Classes (Wrapper Classes) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-library-output-errors/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="6. Find Output &amp; Find Errors (18 Solved Snippets) — Library Classes (Wrapper Classes) (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 6. Find Output &amp; Find Errors (18 Solved Snippets) under Library Classes (Wrapper Classes) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-library-output-errors/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="6. Find Output &amp; Find Errors (18 Solved Snippets) — Library Classes (Wrapper Classes) (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 6. Find Output &amp; Find Errors (18 Solved Snippets) under Library Classes (Wrapper Classes) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"6. Find Output & Find Errors (18 Solved Snippets)","description":"Study 6. Find Output & Find Errors (18 Solved Snippets) under Library Classes (Wrapper Classes) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-library-output-errors/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"6. Find Output & Find Errors (18 Solved Snippets)","item":"https://piandpixels.in/notes/class-10/c10-library-output-errors/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>Library Classes (Wrapper Classes)</span>
+      </nav>
+      <article>
+        <h1>6. Find Output &amp; Find Errors (18 Solved Snippets) — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on Library Classes (Wrapper Classes): 6. Find Output &amp; Find Errors (18 Solved Snippets) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Set A: Wrapper Class Revision Snippets (From Your Drive Notes)</h2>
+<section><article><h3>Snippet 1 (Revision Snippets Q1):
+System.out.println(Integer.parseInt(&quot;123&quot;));</h3><p>Parses valid numeric String &quot;123&quot; into primitive int 123 and prints:</p></article>
+<article><h3>Snippet 2 (Revision Snippets Q2):
+System.out.println(Integer.parseInt(&quot;123A&quot;));</h3><p>Runtime Error: throws java.lang.NumberFormatException because &#39;A&#39; is not a valid base-10 digit.</p></article>
+<article><h3>Snippet 3 (Revision Snippets Q3 — Tricky!):
+System.out.println(Character.isUpperCase(&#39;a&#39; - 32) + &quot;&quot; + Character.toUpperCase(&#39;a&#39;));</h3><p>Step 1: &#39;a&#39; - 32 evaluates to int 97 - 32 = 65 (ASCII code of &#39;A&#39;). Java’s Character.isUpperCase(int codePoint) accepts 65 and returns true!
+Step 2: Character.toUpperCase(&#39;a&#39;) returns &#39;A&#39;.
+Step 3: true + &quot;&quot; + &#39;A&#39; concatenates into:</p></article>
+<article><h3>Snippet 4 (Revision Snippets Q4):
+char ch = &#39;#&#39;;
+boolean a = Character.isLetterOrDigit(ch);
+boolean b = Character.isWhitespace(ch);
+if (!(a || b)) System.out.println(&quot;SP&quot;); else System.out.println(&quot;NONE&quot;);</h3><p>a = false, b = false → a || b = false → !(false) = true. Prints:</p></article></section></section>
+<section><h2>Set B: Mixed Conversion &amp; Concatenation Traps (Tests &amp; Board Papers)</h2>
+<section><article><h3>Snippet 5 (Class 10 MCQ &amp; Snippets Test Q9):
+String a = &quot;10&quot;; String b = &quot;20&quot;;
+System.out.println(Integer.parseInt(a) + Integer.valueOf(b) + a + b);</h3><p>Evaluates strictly left-to-right:
+1) Integer.parseInt(&quot;10&quot;) = 10 (int)
+2) Integer.valueOf(&quot;20&quot;) = Integer(20), unboxed to 20 (int)
+3) 10 + 20 = 30 (numeric addition!)
+4) 30 + &quot;10&quot; = &quot;3010&quot; (String concatenation)
+5) &quot;3010&quot; + &quot;20&quot; = &quot;301020&quot;</p></article>
+<article><h3>Snippet 6 (ICSE 2023 Q2-iv):
+(a) System.out.println(Character.toUpperCase(&#39;a&#39;));
+(b) System.out.println(Character.isLetterOrDigit(&#39;#&#39;));</h3><p>(a) A
+(b) false</p></article>
+<article><h3>Snippet 7 (Reverse Order of Concatenation):
+String a = &quot;10&quot;, b = &quot;20&quot;;
+System.out.println(a + b + Integer.parseInt(a) + Integer.valueOf(b));</h3><p>Because a + b starts with Strings: &quot;10&quot; + &quot;20&quot; = &quot;1020&quot;, then &quot;1020&quot; + 10 = &quot;102010&quot;, then + 20 = &quot;10201020&quot;! (Compare with Snippet 5!)</p></article>
+<article><h3>Snippet 8 (Double &amp; Integer Parsing Arithmetic):
+double d = Double.parseDouble(&quot;12.5&quot;);
+int n = Integer.parseInt(&quot;4&quot;);
+System.out.println(d + n + &quot; = &quot; + String.valueOf(n) + Double.toString(d));</h3><p>d + n = 16.5 (double). Then concatenated with &quot; = &quot; + &quot;4&quot; + &quot;12.5&quot;:</p></article>
+<article><h3>Snippet 9 (Character Alternating Case — Test on String Handling 2025 Q9):
+String s = &quot;JAVAPROGRAM&quot;, res = &quot;&quot;;
+for (int i = 0; i &lt; s.length(); i++) {
+    if (i % 2 == 0) res += Character.toUpperCase(s.charAt(i));
+    else res += Character.toLowerCase(s.charAt(i));
+}
+System.out.println(res);</h3><p>Even indices (0,2,4,6,8,10) uppercase; odd indices (1,3,5,7,9) lowercase:</p></article>
+<article><h3>Snippet 10 (Character Whitespace &amp; Digit Check):
+System.out.println(Character.isWhitespace(&#39;\t&#39;));
+System.out.println(Character.isWhitespace(&#39;\n&#39;));
+System.out.println(Character.isDigit(&#39;9&#39;));
+System.out.println(Character.isDigit(9));</h3><p>Careful on line 4! Character.isDigit(9) checks Unicode code point 9 (the horizontal tab &#39;\t&#39;), NOT the digit character &#39;9&#39; (ASCII 57)! Output:
+true
+true
+true
+false</p></article>
+<article><h3>Snippet 11 (Char Addition vs String.valueOf):
+char c1 = &#39;A&#39;, c2 = &#39;B&#39;;
+System.out.println(c1 + c2);
+System.out.println(String.valueOf(c1) + String.valueOf(c2));</h3><p>Line 1 adds ASCII values: 65 + 66 = 131.
+Line 2 converts each char to String first: &quot;A&quot; + &quot;B&quot; = &quot;AB&quot;.</p></article>
+<article><h3>Snippet 12 (Counting Digits of an Integer Using toString):
+int num = 45089;
+String s = Integer.toString(num);
+System.out.println(s.length() + &quot; &quot; + s.charAt(0) + &quot; &quot; + s.charAt(s.length() - 1));</h3><p>s is &quot;45089&quot; (length 5, first char &#39;4&#39;, last char &#39;9&#39;). Output:</p></article></section></section>
+<section><h2>Set C: Find &amp; Classify Errors (Compile-Time vs Runtime)</h2>
+<section><article><h3>Error 1:
+String s = Float.toString(12.3);</h3><p>Compile-Time Error: 12.3 is a double literal by default, and Float.toString() requires a float parameter (lossy conversion from double to float).
+Fix: Write Float.toString(12.3f); or Double.toString(12.3);.</p></article>
+<article><h3>Error 2:
+int x = Integer.parseInt(&quot; 25 &quot;);</h3><p>Runtime Error (NumberFormatException): Integer.parseInt() does NOT allow leading or trailing spaces.
+Fix: Write Integer.parseInt(&quot; 25 &quot;.trim());.</p></article>
+<article><h3>Error 3:
+String s = &quot;121&quot;;
+int n = (int) s;</h3><p>Compile-Time Error: incompatible types — String cannot be type-cast to primitive int using (int).
+Fix: Use int n = Integer.parseInt(s);.</p></article>
+<article><h3>Error 4:
+char ch = &#39;a&#39;;
+boolean b = Character.isLetter(&quot;a&quot;);</h3><p>Compile-Time Error: Character.isLetter() expects a char (&#39;a&#39;), not a String (&quot;a&quot;).
+Fix: Character.isLetter(&#39;a&#39;) or Character.isLetter(ch).</p></article>
+<article><h3>Error 5:
+Integer ob = null;
+int x = ob;</h3><p>Runtime Error (NullPointerException): Unboxing a null Wrapper reference calls ob.intValue() internally, which crashes with NullPointerException!</p></article>
+<article><h3>Error 6:
+double d = Double.parseDouble(&quot;45.67kg&quot;);</h3><p>Runtime Error (NumberFormatException): Trailing non-numeric characters &quot;kg&quot; cannot be parsed as a double.</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Library Classes (Wrapper Classes)</h2>
+        <ul><li><a href="/notes/class-10/c10-library-packages-composite/">1. Java Library Classes, Packages &amp; Primitive vs Composite Types</a></li><li><a href="/notes/class-10/c10-library-wrapper-autoboxing/">2. Wrapper Classes, Boxing, Autoboxing &amp; Unboxing</a></li><li><a href="/notes/class-10/c10-library-character-methods/">3. Character Class Methods, Special Characters &amp; ASCII Codes</a></li><li><a href="/notes/class-10/c10-library-conversions-exceptions/">4. String ↔ Primitive Conversions (parseXxx, valueOf, toString) &amp; Exceptions</a></li><li><a href="/notes/class-10/c10-library-theory-mcqs/">5. Theory Q&amp;A &amp; Complete MCQ Bank (20 Board-Style Questions)</a></li><li><a href="/notes/class-10/c10-library-output-errors/">6. Find Output &amp; Find Errors (18 Solved Snippets)</a></li><li><a href="/notes/class-10/c10-library-programs/">7. Complete Programming Bank (8 Solved Board-Style Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-library-output-errors/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

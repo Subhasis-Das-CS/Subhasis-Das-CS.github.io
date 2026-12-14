@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Linear Queue (FIFO), ISC Pointer Conventions &amp; False Overflow | Class 12 CS</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Master FIFO Linear Queues in Java, compare both ISC Board pointer conventions (front = rear = -1 vs front = rear = 0), and understand the False Overflow memory wastage problem." />
+    <meta name="keywords" content="Linear Queue FIFO Java, front = 0 rear = 0 ISC Queue, False overflow linear queue, Printer spooler queue, ISC Class 12 Computer Science, Stack LIFO Java ISC Section C, Linear Queue vs Circular Queue, Double Ended Queue Deque Java ISC, WordPile CrateRack PrintSpooler ISC, Circular Queue modulo wrap around, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-linear-queue-fifo-enqueue-dequeue-false-overflow/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Linear Queue (FIFO), ISC Pointer Conventions &amp; False Overflow | Class 12 CS" />
+    <meta property="og:description" content="Master FIFO Linear Queues in Java, compare both ISC Board pointer conventions (front = rear = -1 vs front = rear = 0), and understand the False Overflow memory wastage problem." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-linear-queue-fifo-enqueue-dequeue-false-overflow/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Linear Queue (FIFO), ISC Pointer Conventions &amp; False Overflow | Class 12 CS" />
+    <meta name="twitter:description" content="Master FIFO Linear Queues in Java, compare both ISC Board pointer conventions (front = rear = -1 vs front = rear = 0), and understand the False Overflow memory wastage problem." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Simple Linear Queues (FIFO): Enqueue, Dequeue, ISC Pointer Conventions & False Overflow","description":"Master FIFO Linear Queues in Java, compare both ISC Board pointer conventions (front = rear = -1 vs front = rear = 0), and understand the False Overflow memory wastage problem.","url":"https://piandpixels.in/notes/class-12/isc-class-12-linear-queue-fifo-enqueue-dequeue-false-overflow/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"2. Simple Linear Queues (FIFO), Both ISC Pointer Conventions & False Overflow","item":"https://piandpixels.in/notes/class-12/isc-class-12-linear-queue-fifo-enqueue-dequeue-false-overflow/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Linear Data Structures: Stacks, Queues, Circular Queues &amp; Deques</span>
+      </nav>
+      <article>
+        <h1>Simple Linear Queues (FIFO): Enqueue, Dequeue, ISC Pointer Conventions &amp; False Overflow</h1>
+        <p>Master FIFO Linear Queues in Java, compare both ISC Board pointer conventions (front = rear = -1 vs front = rear = 0), and understand the False Overflow memory wastage problem.</p>
+        <section><h2>What Is a Queue? (FIFO — First-In, First-Out) &amp; The False Overflow Limitation</h2>
+<p>A Queue is a linear data structure open at BOTH ends: insertions (enqueue) happen strictly at the REAR end, while deletions (dequeue) happen strictly at the FRONT end. It operates strictly on the FIFO (First-In, First-Out) principle — just like a ticket counter or an operating system Print Spooler.</p>
+<p>Major Limitation of an Array-Based Linear Queue (False Overflow / Memory Wastage): As elements are deleted from the front, front advances rightward while rear also moves rightward. Once rear reaches size - 1, the queue reports OVERFLOW even if slots 0, 1, ..., front - 1 have been freed and are completely empty!</p>
+<ul><li>Real-World Applications: OS Printer Spooling, CPU Round-Robin Process Scheduling, Keyboard/IO Buffers, Network Packet Buffers, and Breadth-First Search (BFS) traversal.</li></ul></section>
+<section><h2>CRITICAL ISC Exam Guide: The Two Pointer Initialization Conventions!</h2>
+<p>ISC Section C questions explicitly specify initial values for front and rear in the constructor description — sometimes front = -1, rear = -1 and sometimes front = 0, rear = 0! ALWAYS check the question’s constructor specification and match the exact rules below:</p>
+<table><thead><tr><th>Check / Operation</th><th>Convention A: front = -1, rear = -1 (Standard DSA)</th><th>Convention B: front = 0, rear = 0 (ISC PrintSpooler Style)</th></tr></thead><tbody><tr><td>Meaning of rear</td><td>Points directly to the LAST occupied element.</td><td>Points to the NEXT FREE slot (half-open range [front, rear)).</td></tr><tr><td>Empty / Underflow</td><td>front == -1  (or front &gt; rear)</td><td>front == rear</td></tr><tr><td>Full / Overflow</td><td>rear == size - 1</td><td>rear == capacity</td></tr><tr><td>Enqueue(x)</td><td>If rear == size - 1 → Full;
+else { if (front == -1) front = 0; Q[++rear] = x; }</td><td>If rear == capacity → Full;
+else Q[rear++] = x;</td></tr><tr><td>Dequeue()</td><td>If front == -1 → Empty;
+else { int v = Q[front]; if (front == rear) front = rear = -1; else front++; return v; }</td><td>If front == rear → Empty;
+else return Q[front++];</td></tr><tr><td>Display Loop</td><td>for (int i = front; i &lt;= rear; i++)</td><td>for (int i = front; i &lt; rear; i++)</td></tr></tbody></table>
+<aside><strong>Never Mix Convention A and Convention B in the Same Class!:</strong> <p>Look carefully at the constructor in your question paper! For example, in your Section C Paper Q3 (PrintSpooler), the question states: &quot;PrintSpooler(int max) to initialize capacity = max, front = 0, and rear = 0&quot; — so you MUST use Convention B (full when rear == capacity, empty when front == rear, insert at job[rear++], delete from job[front++]).</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in Linear Data Structures: Stacks, Queues, Circular Queues &amp; Deques</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-stack-lifo-push-pop-peek-java/">1. Stacks (LIFO): Operations, Overflow/Underflow, Algorithms &amp; Applications</a></li><li><a href="/notes/class-12/isc-class-12-linear-queue-fifo-enqueue-dequeue-false-overflow/">2. Simple Linear Queues (FIFO), Both ISC Pointer Conventions &amp; False Overflow</a></li><li><a href="/notes/class-12/isc-class-12-circular-queue-modulo-wrap-around-java/">3. Circular Queues: Modulo Wrap-Around, Eliminating Wastage &amp; Both Conventions</a></li><li><a href="/notes/class-12/isc-class-12-double-ended-queue-deque-java-operations/">4. Double-Ended Queues (Deques): All 4 Operations, Wrap-Around &amp; Restricted Variants</a></li><li><a href="/notes/class-12/isc-class-12-section-c-stack-queue-circular-queue-deque-programs/">5. ISC Section C Class-Design Masterclass (WordPile, CrateRack, PrintSpooler, CircularQueue &amp; Deque)</a></li><li><a href="/notes/class-12/isc-class-12-stack-queue-circular-queue-deque-mcqs/">6. Complete Practice Bank (20 Board &amp; Drive Exam MCQs + 4 Dry-Run Traces)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-linear-queue-fifo-enqueue-dequeue-false-overflow/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

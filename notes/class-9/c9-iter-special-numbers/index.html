@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>4. Factors, Primes, Digit Extraction &amp; All 13 Classic Special Numbers — Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 4. Factors, Primes, Digit Extraction &amp; All 13 Classic Special Numbers under Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-iter-special-numbers/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="4. Factors, Primes, Digit Extraction &amp; All 13 Classic Special Numbers — Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 4. Factors, Primes, Digit Extraction &amp; All 13 Classic Special Numbers under Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-iter-special-numbers/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="4. Factors, Primes, Digit Extraction &amp; All 13 Classic Special Numbers — Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 4. Factors, Primes, Digit Extraction &amp; All 13 Classic Special Numbers under Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"4. Factors, Primes, Digit Extraction & All 13 Classic Special Numbers","description":"Study 4. Factors, Primes, Digit Extraction & All 13 Classic Special Numbers under Iterative Constructs (Loops, Sequences, Series & Special Numbers) for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-iter-special-numbers/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"4. Factors, Primes, Digit Extraction & All 13 Classic Special Numbers","item":"https://piandpixels.in/notes/class-9/c9-iter-special-numbers/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers)</span>
+      </nav>
+      <article>
+        <h1>4. Factors, Primes, Digit Extraction &amp; All 13 Classic Special Numbers — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers): 4. Factors, Primes, Digit Extraction &amp; All 13 Classic Special Numbers by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>1. Factor-Based Programs (Factors, Sum, Count, Prime &amp; Perfect Number)</h2>
+<p>A positive integer i is a factor (divisor) of n if n % i == 0. Four core ICSE programs — printing factors, summing factors, Prime check, and Perfect number check — all share this exact loop structure.</p>
+<figure><figcaption>FactorsPrimePerfect.java (From Questions with Factors Sheet)</figcaption><pre><code>import java.util.Scanner;
+
+class FactorsPrimePerfect {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print(&quot;Enter a positive integer: &quot;);
+        int n = sc.nextInt();
+
+        int count = 0, sumAll = 0, sumProper = 0;
+
+        System.out.print(&quot;Factors of &quot; + n + &quot;: &quot;);
+        for (int i = 1; i &lt;= n; i++) {
+            if (n % i == 0) {
+                System.out.print(i + &quot; &quot;);
+                count++;
+                sumAll += i;
+                if (i &lt; n) sumProper += i; // Proper divisors exclude n itself
+            }
+        }
+        System.out.println();
+        System.out.println(&quot;Count of factors = &quot; + count + &quot;, Sum of all factors = &quot; + sumAll);
+
+        // Prime Number: exactly 2 factors (1 and itself)
+        System.out.println(count == 2 ? n + &quot; is a Prime Number&quot; : n + &quot; is NOT Prime&quot;);
+
+        // Perfect Number: sum of proper divisors == n (e.g., 6 = 1+2+3, 28 = 1+2+4+7+14)
+        System.out.println(sumProper == n &amp;&amp; n &gt; 0 ? n + &quot; is a Perfect Number&quot; : n + &quot; is NOT Perfect&quot;);
+    }
+}</code></pre></figure></section>
+<section><h2>2. Master Reference Table of All 13 ICSE Special Numbers</h2>
+<p>Nearly every special number program uses either the Digit Extraction while-loop template (d = temp % 10; temp /= 10;) or a factor/range loop. Always copy n into a temporary variable (int temp = n;) before dividing so you do not destroy the original number n!</p>
+<table><thead><tr><th>Special Number</th><th>Definition</th><th>Examples</th></tr></thead><tbody><tr><td>1. Prime Number</td><td>Positive integer with exactly 2 distinct factors: 1 and itself (1 is NOT prime).</td><td>2, 3, 5, 7, 11, 13, 17</td></tr><tr><td>2. Perfect Number</td><td>Sum of proper divisors (all factors strictly less than n) equals n.</td><td>6 (1+2+3), 28 (1+2+4+7+14)</td></tr><tr><td>3. Palindrome Number</td><td>Number reads the exact same forward and backward (reverse == n).</td><td>121, 1331, 454</td></tr><tr><td>4. Prime-Palindrome</td><td>A number that is BOTH Prime AND a Palindrome.</td><td>2, 3, 5, 7, 11, 101, 131, 151</td></tr><tr><td>5. Armstrong Number</td><td>Sum of cubes of its digits (3-digit) equals the original number itself.</td><td>153 (1³+5³+3³), 370, 371, 407</td></tr><tr><td>6. Niven / Harshad Number</td><td>Integer divisible by the sum of its digits (n % digitSum == 0).</td><td>18 (1+8=9, 18%9==0), 126</td></tr><tr><td>7. Spy Number</td><td>Sum of its digits equals the product of its digits.</td><td>1124 (1+1+2+4=8, 1×1×2×4=8), 123</td></tr><tr><td>8. Special 2-Digit Number</td><td>2-digit number where (sum of digits) + (product of digits) == original number.</td><td>59 ((5+9)+(5×9) = 14+45 = 59), 19, 29</td></tr><tr><td>9. Duck Number</td><td>Positive integer containing at least one digit 0, but NOT starting with 0.</td><td>1023, 405, 700 (NOT 0123)</td></tr><tr><td>10. Pronic (Oblong) Number</td><td>Product of two consecutive integers: n = k × (k + 1).</td><td>0 (0×1), 2 (1×2), 6 (2×3), 12 (3×4), 20</td></tr><tr><td>11. Automorphic Number</td><td>Its square (n²) ends with the exact same digits as n itself.</td><td>5 (25), 6 (36), 25 (625), 76 (5776)</td></tr><tr><td>12. Tech Number</td><td>Even number of digits split into two equal halves where (half1 + half2)² == n.</td><td>2025 ((20+25)² = 45² = 2025), 3025, 9801</td></tr><tr><td>13. Special / Krishnamurthy</td><td>Sum of factorials of its digits equals the original number.</td><td>145 (1! + 4! + 5! = 1+24+120 = 145)</td></tr></tbody></table></section>
+<section><h2>3. Digit Extraction Template + Solved Code for Armstrong, Niven, Spy, Special 2-Digit &amp; Duck</h2>
+<figure><figcaption>DigitBasedNumbers.java</figcaption><pre><code>class DigitBasedNumbers {
+    public static void main(String[] args) {
+        int n = 153; // Change n to test each check!
+
+        // Core Digit Extraction Template (always preserve original n using temp!)
+        int temp = n, sum = 0, prod = 1, rev = 0, cubeSum = 0, digits = 0;
+        boolean hasZero = false;
+
+        while (temp &gt; 0) {
+            int d = temp % 10;       // Extract last digit
+            sum += d;
+            prod *= d;
+            rev = rev * 10 + d;      // Build reversed number
+            cubeSum += d * d * d;
+            if (d == 0) hasZero = true;
+            digits++;
+            temp /= 10;              // Remove last digit
+        }
+
+        System.out.println(&quot;Palindrome?     &quot; + (rev == n));
+        System.out.println(&quot;Armstrong?      &quot; + (cubeSum == n));
+        System.out.println(&quot;Niven/Harshad?  &quot; + (sum != 0 &amp;&amp; n % sum == 0));
+        System.out.println(&quot;Spy Number?     &quot; + (sum == prod));
+        System.out.println(&quot;Special 2-Digit?&quot; + (n &gt;= 10 &amp;&amp; n &lt;= 99 &amp;&amp; (sum + prod == n)));
+        System.out.println(&quot;Duck Number?    &quot; + (n &gt; 0 &amp;&amp; hasZero)); // Leading 0s drop in int; use String if checking &quot;0123&quot;
+    }
+}</code></pre></figure></section>
+<section><h2>4. Solved Code for Pronic, Automorphic, Tech &amp; Armstrong Range (1–500)</h2>
+<figure><figcaption>PronicAutomorphicTech.java</figcaption><pre><code>class PronicAutomorphicTech {
+    public static void main(String[] args) {
+        // 1. Pronic Number Check (n = k * (k + 1))
+        int n1 = 12;
+        boolean pronic = false;
+        for (int k = 0; k * (k + 1) &lt;= n1; k++) {
+            if (k * (k + 1) == n1) { pronic = true; break; }
+        }
+        System.out.println(n1 + (pronic ? &quot; is Pronic&quot; : &quot; is NOT Pronic&quot;));
+
+        // 2. Automorphic Number Check (n^2 ends with n)
+        int n2 = 76;
+        int temp = n2, pow10 = 1;
+        while (temp &gt; 0) { pow10 *= 10; temp /= 10; }
+        long sq = (long) n2 * n2;
+        System.out.println(n2 + (sq % pow10 == n2 ? &quot; is Automorphic&quot; : &quot; is NOT Automorphic&quot;));
+
+        // 3. Tech Number Check (even digits, (leftHalf + rightHalf)^2 == n)
+        int n3 = 2025;
+        int t = n3, count = 0;
+        while (t &gt; 0) { count++; t /= 10; }
+        if (count % 2 == 0 &amp;&amp; count &gt; 0) {
+            int div = (int) Math.pow(10, count / 2);
+            int left = n3 / div;
+            int right = n3 % div;
+            int halfSum = left + right;
+            System.out.println(n3 + (halfSum * halfSum == n3 ? &quot; is a Tech Number&quot; : &quot; is NOT a Tech Number&quot;));
+        } else {
+            System.out.println(n3 + &quot; is NOT a Tech Number (odd digit count)&quot;);
+        }
+
+        // 4. All Armstrong Numbers between 1 and 500 (Exam on For Loop Q16)
+        System.out.print(&quot;Armstrong numbers (1..500): &quot;);
+        for (int num = 1; num &lt;= 500; num++) {
+            int x = num, s = 0;
+            while (x &gt; 0) { int d = x % 10; s += d * d * d; x /= 10; }
+            if (s == num) System.out.print(num + &quot; &quot;);
+        }
+    }
+}</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Iterative Constructs (Loops, Sequences, Series &amp; Special Numbers)</h2>
+        <ul><li><a href="/notes/class-9/c9-iter-fundamentals/">1. Loop Fundamentals: Entry vs Exit Controlled, Syntax, Iterations &amp; Traps</a></li><li><a href="/notes/class-9/c9-iter-jump-statements/">2. Jump Statements: break, continue &amp; return</a></li><li><a href="/notes/class-9/c9-iter-sequences-series/">3. Sequences, Series (Fibonacci, Pell, Factorials) &amp; 20 State-Tracking Series</a></li><li><a href="/notes/class-9/c9-iter-special-numbers/">4. Factors, Primes, Digit Extraction &amp; All 13 Classic Special Numbers</a></li><li><a href="/notes/class-9/c9-iter-mcqs-theory/">5. Complete MCQ Bank &amp; Theory Q&amp;A (From Class 9 Loop Exams)</a></li><li><a href="/notes/class-9/c9-iter-snippets-level1/">6. Solved Loop Snippets — Level 1 (24 Core for, while &amp; do-while Drills)</a></li><li><a href="/notes/class-9/c9-iter-snippets-level2/">7. Solved Loop Snippets — Level 2 (37 Hard Drills + Final Boss)</a></li><li><a href="/notes/class-9/c9-iter-programming-bank/">8. Complete Programming Bank (All 9 Solved Class 9 Loop Exam Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-iter-special-numbers/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

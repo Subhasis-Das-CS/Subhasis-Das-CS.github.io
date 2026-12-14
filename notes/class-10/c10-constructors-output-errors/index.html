@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>6. Find Output &amp; Find Errors (Solved Snippets) — Constructors (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 6. Find Output &amp; Find Errors (Solved Snippets) under Constructors for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-constructors-output-errors/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="6. Find Output &amp; Find Errors (Solved Snippets) — Constructors (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 6. Find Output &amp; Find Errors (Solved Snippets) under Constructors for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-constructors-output-errors/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="6. Find Output &amp; Find Errors (Solved Snippets) — Constructors (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 6. Find Output &amp; Find Errors (Solved Snippets) under Constructors for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"6. Find Output & Find Errors (Solved Snippets)","description":"Study 6. Find Output & Find Errors (Solved Snippets) under Constructors for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-constructors-output-errors/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"6. Find Output & Find Errors (Solved Snippets)","item":"https://piandpixels.in/notes/class-10/c10-constructors-output-errors/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>Constructors</span>
+      </nav>
+      <article>
+        <h1>6. Find Output &amp; Find Errors (Solved Snippets) — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on Constructors: 6. Find Output &amp; Find Errors (Solved Snippets) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Snippet 1: Default Constructor Values (Find Output)</h2>
+<figure><figcaption>SAQ 2 — Test on Constructors</figcaption><pre><code>class Program {
+    int a, b;
+
+    void show() {
+        System.out.println(&quot;a=&quot; + a);
+        System.out.println(&quot;b=&quot; + b);
+    }
+
+    public static void main(String args[]) {
+        Program obj = new Program();
+        obj.show();
+    }
+}</code></pre></figure>
+<section><article><h3>What is the output of Snippet 1?</h3><p>Because no constructor is defined, the compiler supplies a default constructor and initializes int instance variables a and b to 0.</p></article></section></section>
+<section><h2>Snippet 2: Constructor Overloading with this (Find Output)</h2>
+<figure><figcaption>SAQ 3 — Test on Constructors</figcaption><pre><code>class Program {
+    int x, y;
+
+    Program() {
+        x = 10;
+        y = 20;
+        System.out.println(x * y);
+    }
+
+    Program(int x, int y) {
+        this.x = x;
+        this.y = y;
+        System.out.println(x * y);
+    }
+
+    public static void main(String args[]) {
+        Program obj = new Program();
+        Program obj2 = new Program(20, 30);
+    }
+}</code></pre></figure>
+<section><article><h3>What is the output of Snippet 2?</h3><p>obj invokes Program() which prints 10 * 20 = 200. obj2 invokes Program(20, 30) which prints 20 * 30 = 600.</p></article></section></section>
+<section><h2>Snippet 3: Anonymous Object Construction (Find Output)</h2>
+<figure><figcaption>SAQ 4 — Test on Constructors</figcaption><pre><code>class Program {
+    int a, b;
+
+    Program(int x) {
+        a = x;
+        b = 1;
+        System.out.println(a + b);
+    }
+
+    public static void main(String args[]) {
+        new Program(4);
+    }
+}</code></pre></figure>
+<section><article><h3>What is the output of Snippet 3?</h3><p>new Program(4) creates an anonymous object and immediately runs Program(int x) with x = 4, setting a = 4, b = 1 and printing 4 + 1 = 5.</p></article></section></section>
+<section><h2>Snippet 4: Ternary + Switch Fall-Through + Anonymous Objects (Find Output)</h2>
+<figure><figcaption>SAQ 5 — Test on Constructors</figcaption><pre><code>class Program {
+    int x, y;
+
+    Program(int a, int b) {
+        x = a;
+        y = b;
+    }
+
+    void display1() {
+        System.out.println(x);
+    }
+
+    void display2() {
+        System.out.println(y);
+    }
+
+    public static void main(String args[]) {
+        int a = 6, b = 5;
+        switch ((a &lt; b) ? a : b) {
+            case 5: new Program(5, 6).display1();
+            case 6: new Program(10, 15).display2();
+                    break;
+            default: System.out.println(&quot;Wrong Input&quot;);
+        }
+    }
+}</code></pre></figure>
+<section><article><h3>Trace the dry run and find the output of Snippet 4.</h3><p>Step 1: (6 &lt; 5) is false, so ternary returns b = 5. Step 2: switch(5) enters case 5, creates Program(5, 6), and display1() prints x = 5. Step 3: There is NO break after case 5 (fall-through!), so execution continues into case 6, creates Program(10, 15), and display2() prints y = 15, then hits break.</p></article></section></section>
+<section><h2>Snippet 5: Multiple Constructor &amp; Scope Errors (Find Errors)</h2>
+<figure><figcaption>SAQ 6 — Test on Constructors</figcaption><pre><code>class Program {
+    int a, b;
+
+    int Program(int a, int b) {
+        this.a = a;
+        this.b = b;
+        int k = a * b / c;
+        int c = a + b;
+    }
+
+    public static void main(String args[]) {
+        Program ob = new Program(1, 2);
+        System.out.println(ob.k);
+    }
+}</code></pre></figure>
+<section><article><h3>Identify all compile-time errors in Snippet 5.</h3><p>There are 4 distinct compile-time errors:
+1) Return type on constructor: &quot;int Program(int a, int b)&quot; makes it a method (not a constructor), and it is missing a return statement.
+2) No matching constructor: Because no constructor is defined, Java only provides default Program(), so &quot;new Program(1, 2)&quot; fails.
+3) Use before declaration: Variable c is used in &quot;a * b / c&quot; before &quot;int c = a + b;&quot; is declared.
+4) Local variable accessed as instance field: k is a local variable inside Program(...), not an instance variable, so &quot;ob.k&quot; cannot be accessed in main().</p></article></section></section>
+<section><h2>Snippet 6: Missing Default Constructor &amp; Manual Call (Find Errors)</h2>
+<figure><figcaption>SAQ 7 — Test on Constructors</figcaption><pre><code>class Program {
+    int a;
+
+    Program(int n) {
+        a = n;
+    }
+
+    void show() {
+        System.out.println(a);
+    }
+
+    public static void main(String args[]) {
+        Program ob = new Program();
+        ob.Program(10);
+        ob.show();
+    }
+}</code></pre></figure>
+<section><article><h3>Identify all errors in Snippet 6 and explain how to fix them.</h3><p>Two compile-time errors:
+1) &quot;Program ob = new Program();&quot; fails because a parameterized constructor Program(int n) exists, so the compiler does NOT supply a default no-arg constructor.
+2) &quot;ob.Program(10);&quot; fails because a constructor cannot be called manually like a regular method on an existing object.
+Fix: Replace both lines with &quot;Program ob = new Program(10);&quot;.</p></article></section></section>
+<section><h2>Snippet 7: Parameter Scope Error (Find Errors)</h2>
+<figure><figcaption>SAQ 8 — Test on Constructors</figcaption><pre><code>class Program {
+    String a;
+
+    Program(String n) {
+        a = n;
+    }
+
+    void show() {
+        System.out.println(n);
+    }
+
+    public static void main(String args[]) {
+        Program obj = new Program(&quot;Hello&quot;);
+        obj.show();
+    }
+}</code></pre></figure>
+<section><article><h3>Find the error in Snippet 7.</h3><p>Compile-time error in show(): &quot;cannot find symbol: variable n&quot;. The parameter n has local scope limited only to the constructor Program(String n) and does not exist inside show(). Fix: Change System.out.println(n); to System.out.println(a);.</p></article></section></section>
+<section><h2>Snippet 8: Duplicate Constructor Definition (Find Errors)</h2>
+<figure><figcaption>SAQ 10 — Test on Constructors</figcaption><pre><code>class Program {
+    int x;
+
+    Program() {
+        x = 0;
+    }
+
+    Program() {
+        x = 1;
+    }
+
+    public static void main(String args[]) {
+        Program ob = new Program();
+        System.out.println(ob.x);
+    }
+}</code></pre></figure>
+<section><article><h3>Find the error in Snippet 8.</h3><p>Compile-time error: &quot;constructor Program() is already defined in class Program&quot;. Two constructors in the same class cannot share the exact same parameter list (both take 0 parameters). To overload them, one must accept different parameters.</p></article></section></section>
+<section><h2>Snippet 9: Local vs Instance Uninitialized Variable (Find Output / Error)</h2>
+<figure><figcaption>From CP2 Practice Paper</figcaption><pre><code>// Case A
+class DemoA {
+    void yo() {
+        int a;
+        System.out.println(a);
+    }
+}
+
+// Case B
+class DemoB {
+    int a;
+    void yo() {
+        System.out.println(a);
+    }
+}</code></pre></figure>
+<section><article><h3>What happens in Case A vs Case B when yo() is called on an object?</h3><p>Case A produces a COMPILE-TIME ERROR (&quot;variable a might not have been initialized&quot;) because local variables never receive default values. Case B compiles and prints 0 because a is an instance variable, automatically initialized to 0 by the default constructor.</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Constructors</h2>
+        <ul><li><a href="/notes/class-10/c10-constructors-intro-rules/">1. Introduction, Core Rules &amp; Access Specifiers</a></li><li><a href="/notes/class-10/c10-constructors-types/">2. Types of Constructors (Default, No-Arg, Parameterized, Copy)</a></li><li><a href="/notes/class-10/c10-constructors-this-chaining/">3. this Keyword, Variable Shadowing &amp; Constructor Chaining</a></li><li><a href="/notes/class-10/c10-constructors-overloading/">4. Constructor Overloading (Polymorphism in Constructors)</a></li><li><a href="/notes/class-10/c10-constructors-theory-mcqs/">5. Theory Q&amp;A &amp; Practice MCQs</a></li><li><a href="/notes/class-10/c10-constructors-output-errors/">6. Find Output &amp; Find Errors (Solved Snippets)</a></li><li><a href="/notes/class-10/c10-constructors-programs/">7. Complete Programming Bank (18 Solved Class-Design Programs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-constructors-output-errors/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

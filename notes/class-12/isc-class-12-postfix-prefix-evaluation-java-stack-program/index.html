@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Postfix &amp; Prefix Evaluation Stack Trace + Java Program | ISC Class 12 CS</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Step-by-step stack trace for evaluating Postfix and Prefix expressions, avoiding the op1 vs op2 subtraction/division trap, plus complete Java code for Infix-to-Postfix and Evaluation." />
+    <meta name="keywords" content="Postfix evaluation Java, Prefix evaluation stack trace, Infix to Postfix Java code ISC, ISC Class 12 Computer Science, Time Complexity Big O notation, Summations and Integrals time complexity, Master Theorem recurrence relations, Infix to Postfix conversion stack Java, Postfix expression evaluation ISC, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-postfix-prefix-evaluation-java-stack-program/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Postfix &amp; Prefix Evaluation Stack Trace + Java Program | ISC Class 12 CS" />
+    <meta property="og:description" content="Step-by-step stack trace for evaluating Postfix and Prefix expressions, avoiding the op1 vs op2 subtraction/division trap, plus complete Java code for Infix-to-Postfix and Evaluation." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-postfix-prefix-evaluation-java-stack-program/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Postfix &amp; Prefix Evaluation Stack Trace + Java Program | ISC Class 12 CS" />
+    <meta name="twitter:description" content="Step-by-step stack trace for evaluating Postfix and Prefix expressions, avoiding the op1 vs op2 subtraction/division trap, plus complete Java code for Infix-to-Postfix and Evaluation." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Stack-Based Evaluation of Postfix & Prefix Expressions With Complete Java Code","description":"Step-by-step stack trace for evaluating Postfix and Prefix expressions, avoiding the op1 vs op2 subtraction/division trap, plus complete Java code for Infix-to-Postfix and Evaluation.","url":"https://piandpixels.in/notes/class-12/isc-class-12-postfix-prefix-evaluation-java-stack-program/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"6. Evaluating Postfix & Prefix Expressions + Complete Java Implementation","item":"https://piandpixels.in/notes/class-12/isc-class-12-postfix-prefix-evaluation-java-stack-program/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Computational Complexity (Big-O, Summations &amp; Integrals) &amp; Polish Expressions</span>
+      </nav>
+      <article>
+        <h1>Stack-Based Evaluation of Postfix &amp; Prefix Expressions With Complete Java Code</h1>
+        <p>Step-by-step stack trace for evaluating Postfix and Prefix expressions, avoiding the op1 vs op2 subtraction/division trap, plus complete Java code for Infix-to-Postfix and Evaluation.</p>
+        <section><h2>1. Step-by-Step Trace: Evaluating Postfix &quot;5 6 2 + * 12 4 / -&quot;</h2>
+<p>Scan the Postfix expression LEFT to RIGHT. Push numbers onto an operand stack. Whenever an operator op arrives, pop the top element as op2 (right operand) and the next element as op1 (left operand), compute op1 op op2, and push the result back!</p>
+<table><thead><tr><th>Token Read</th><th>Action Taken</th><th>Operand Stack (Bottom → Top)</th></tr></thead><tbody><tr><td>5</td><td>Push 5</td><td>[ 5 ]</td></tr><tr><td>6</td><td>Push 6</td><td>[ 5, 6 ]</td></tr><tr><td>2</td><td>Push 2</td><td>[ 5, 6, 2 ]</td></tr><tr><td>+</td><td>Pop op2=2, op1=6 → push 6 + 2 = 8</td><td>[ 5, 8 ]</td></tr><tr><td>*</td><td>Pop op2=8, op1=5 → push 5 * 8 = 40</td><td>[ 40 ]</td></tr><tr><td>12</td><td>Push 12</td><td>[ 40, 12 ]</td></tr><tr><td>4</td><td>Push 4</td><td>[ 40, 12, 4 ]</td></tr><tr><td>/</td><td>Pop op2=4, op1=12 → push 12 / 4 = 3</td><td>[ 40, 3 ]</td></tr><tr><td>-</td><td>Pop op2=3, op1=40 → push 40 − 3 = 37</td><td>[ 37 ]  ← Final Answer!</td></tr></tbody></table>
+<aside><strong>Prefix Evaluation Difference (Scan RIGHT to LEFT!):</strong> <p>When evaluating a Prefix expression such as &quot;- * 5 + 6 2 / 12 4&quot;, scan from RIGHT to LEFT. Because the left operand is pushed AFTER the right operand, the FIRST popped element is op1 (left) and the SECOND popped element is op2 (right) — computing op1 op op2!</p></aside></section>
+<section><h2>2. Complete Java Implementation: Infix $\rightarrow$ Postfix Converter &amp; Postfix Evaluator</h2>
+<figure><figcaption>ExpressionEngine.java (Handles Precedence, Right-Associative ^ &amp; Integer Evaluation)</figcaption><pre><code>import java.util.Stack;
+
+class ExpressionEngine {
+    static int precedence(char op) {
+        if (op == &#39;^&#39;) return 3;
+        if (op == &#39;*&#39; || op == &#39;/&#39; || op == &#39;%&#39;) return 2;
+        if (op == &#39;+&#39; || op == &#39;-&#39;) return 1;
+        return 0;
+    }
+
+    static String infixToPostfix(String infix) {
+        Stack&lt;Character&gt; st = new Stack&lt;&gt;();
+        StringBuilder out = new StringBuilder();
+
+        for (int i = 0; i &lt; infix.length(); i++) {
+            char ch = infix.charAt(i);
+            if (ch == &#39; &#39;) continue;
+
+            if (Character.isLetterOrDigit(ch)) {
+                out.append(ch).append(&#39; &#39;);
+            } else if (ch == &#39;(&#39;) {
+                st.push(ch);
+            } else if (ch == &#39;)&#39;) {
+                while (!st.isEmpty() &amp;&amp; st.peek() != &#39;(&#39;) {
+                    out.append(st.pop()).append(&#39; &#39;);
+                }
+                if (!st.isEmpty()) st.pop(); // discard &#39;(&#39;
+            } else {
+                // Pop while top has higher prec, or equal prec and ch is left-associative
+                while (!st.isEmpty() &amp;&amp; st.peek() != &#39;(&#39;
+                        &amp;&amp; (precedence(st.peek()) &gt; precedence(ch)
+                        || (precedence(st.peek()) == precedence(ch) &amp;&amp; ch != &#39;^&#39;))) {
+                    out.append(st.pop()).append(&#39; &#39;);
+                }
+                st.push(ch);
+            }
+        }
+        while (!st.isEmpty()) {
+            out.append(st.pop()).append(&#39; &#39;);
+        }
+        return out.toString().trim();
+    }
+
+    static int evaluatePostfix(String postfix) {
+        Stack&lt;Integer&gt; st = new Stack&lt;&gt;();
+        String[] tokens = postfix.trim().split(&quot;\\s+&quot;);
+
+        for (String tok : tokens) {
+            if (tok.length() == 1 &amp;&amp; &quot;+-*/%^&quot;.indexOf(tok.charAt(0)) != -1) {
+                int op2 = st.pop(); // 1st pop = right operand
+                int op1 = st.pop(); // 2nd pop = left operand
+                switch (tok.charAt(0)) {
+                    case &#39;+&#39;: st.push(op1 + op2); break;
+                    case &#39;-&#39;: st.push(op1 - op2); break;
+                    case &#39;*&#39;: st.push(op1 * op2); break;
+                    case &#39;/&#39;: st.push(op1 / op2); break;
+                    case &#39;%&#39;: st.push(op1 % op2); break;
+                    case &#39;^&#39;: st.push((int) Math.pow(op1, op2)); break;
+                }
+            } else {
+                st.push(Integer.parseInt(tok));
+            }
+        }
+        return st.pop();
+    }
+
+    public static void main(String[] args) {
+        System.out.println(&quot;Postfix: &quot; + infixToPostfix(&quot;(A+B)*(C-D)/E&quot;));
+        System.out.println(&quot;Eval   : &quot; + evaluatePostfix(&quot;5 6 2 + * 12 4 / -&quot;));
+    }
+}</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Computational Complexity (Big-O, Summations &amp; Integrals) &amp; Polish Expressions</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-asymptotic-notations-big-o-omega-theta-space-complexity/">1. Asymptotic Analysis Deep-Dive (O, Ω, Θ), Limit Test, Cases &amp; Space Complexity</a></li><li><a href="/notes/class-12/isc-class-12-time-complexity-summations-harmonic-series-integral-bounds/">2. Mathematical Toolkit: Summations, Harmonic Series &amp; Integral Bounds (Calculus Method)</a></li><li><a href="/notes/class-12/isc-class-12-20-loop-time-complexity-questions-solved/">3. Complete Loop Analysis Drill: All 20 Drive Worksheet Loops Solved Step-by-Step</a></li><li><a href="/notes/class-12/isc-class-12-recurrence-relations-master-theorem-solved-examples/">4. Recurrence Relations, Recursion Trees &amp; The Master Theorem (10 Solved Problems)</a></li><li><a href="/notes/class-12/isc-class-12-infix-prefix-postfix-conversion-stack-algorithm/">5. Infix, Prefix &amp; Postfix Notations: Precedence, Associativity &amp; Conversions</a></li><li><a href="/notes/class-12/isc-class-12-postfix-prefix-evaluation-java-stack-program/">6. Evaluating Postfix &amp; Prefix Expressions + Complete Java Implementation</a></li><li><a href="/notes/class-12/isc-class-12-complexity-infix-postfix-pyqs-mcqs/">7. Complete Practice Bank (ISC Board PYQs Solved + 20 Board-Style MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-postfix-prefix-evaluation-java-stack-program/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

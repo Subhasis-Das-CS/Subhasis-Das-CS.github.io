@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Binary Tree Traversals, Reconstruction (Pre/Post + Inorder) &amp; BST | ISC Class 12</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Master recursive Preorder/Inorder/Postorder traversals, step-by-step unique tree reconstruction from Preorder+Inorder and Postorder+Inorder (from your DSA Tree Test), and BST algorithms." />
+    <meta name="keywords" content="Preorder Inorder Postorder traversal, Construct Binary Tree Preorder Inorder, Construct Binary Tree Postorder Inorder, Binary Search Tree Java, ISC Class 12 Computer Science, Singly Linked List Java ISC, Doubly Linked List Palindrome Java, LinkedStack LinkedQueue ISC, Binary Tree Preorder Inorder Postorder, Construct Binary Tree from traversals, Binary Tree height max nodes formulas, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-binary-tree-traversals-reconstruction-bst-java/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Binary Tree Traversals, Reconstruction (Pre/Post + Inorder) &amp; BST | ISC Class 12" />
+    <meta property="og:description" content="Master recursive Preorder/Inorder/Postorder traversals, step-by-step unique tree reconstruction from Preorder+Inorder and Postorder+Inorder (from your DSA Tree Test), and BST algorithms." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-binary-tree-traversals-reconstruction-bst-java/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Binary Tree Traversals, Reconstruction (Pre/Post + Inorder) &amp; BST | ISC Class 12" />
+    <meta name="twitter:description" content="Master recursive Preorder/Inorder/Postorder traversals, step-by-step unique tree reconstruction from Preorder+Inorder and Postorder+Inorder (from your DSA Tree Test), and BST algorithms." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Preorder, Inorder & Postorder Traversals, Tree Reconstruction & Binary Search Trees (BST)","description":"Master recursive Preorder/Inorder/Postorder traversals, step-by-step unique tree reconstruction from Preorder+Inorder and Postorder+Inorder (from your DSA Tree Test), and BST algorithms.","url":"https://piandpixels.in/notes/class-12/isc-class-12-binary-tree-traversals-reconstruction-bst-java/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"5. Tree Traversals (Preorder, Inorder, Postorder), Tree Reconstruction & BST Operations","item":"https://piandpixels.in/notes/class-12/isc-class-12-binary-tree-traversals-reconstruction-bst-java/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Linked Lists &amp; Binary Trees (Traversals, Reconstruction &amp; BST)</span>
+      </nav>
+      <article>
+        <h1>Preorder, Inorder &amp; Postorder Traversals, Tree Reconstruction &amp; Binary Search Trees (BST)</h1>
+        <p>Master recursive Preorder/Inorder/Postorder traversals, step-by-step unique tree reconstruction from Preorder+Inorder and Postorder+Inorder (from your DSA Tree Test), and BST algorithms.</p>
+        <section><h2>1. The Three Depth-First Binary Tree Traversals</h2>
+<p>Visiting every node of a binary tree exactly once in a systematic order is called Tree Traversal. The name of each traversal tells you EXACTLY when the Root (N) is visited relative to its Left (L) and Right (R) subtrees:</p>
+<table><thead><tr><th>Traversal</th><th>Visiting Order</th><th>Recursive Java Rule</th><th>Key Property &amp; Application</th></tr></thead><tbody><tr><td>Preorder</td><td>Root → Left → Right (N–L–R)</td><td>print(r.data); pre(r.left); pre(r.right);</td><td>1st element is ALWAYS the Root! Produces Prefix from an Expression Tree.</td></tr><tr><td>Inorder</td><td>Left → Root → Right (L–N–R)</td><td>in(r.left); print(r.data); in(r.right);</td><td>Produces elements in ASCENDING SORTED ORDER for any Binary Search Tree (BST)!</td></tr><tr><td>Postorder</td><td>Left → Right → Root (L–R–N)</td><td>post(r.left); post(r.right); print(r.data);</td><td>LAST element is ALWAYS the Root! Produces Postfix from an Expression Tree &amp; used for deleting trees.</td></tr></tbody></table></section>
+<section><h2>2. Unique Tree Reconstruction (DSA Tree Test C &amp; D Solved Step-by-Step)</h2>
+<p>A Binary Tree can be UNIQUELY reconstructed if and only if you are given Inorder PLUS either Preorder OR Postorder. (Preorder + Postorder alone CANNOT uniquely determine a general binary tree — only a Strict/Full binary tree!)</p>
+<section><article><h3>DSA Tree Test C (Preorder + Inorder): Reconstruct the unique Binary Tree from:
+Preorder: 3, 9, 20, 15, 7
+Inorder : 9, 3, 15, 20, 7</h3><p>Step 1: First element of Preorder is 3 → Root = 3.
+Step 2: Locate 3 in Inorder [9 | 3 | 15, 20, 7] → Left subtree has [9], Right subtree has [15, 20, 7].
+Step 3: Left child of 3 is leaf 9.
+Step 4: Next in Preorder for right subtree is 20 → Root of right subtree = 20.
+Step 5: Locate 20 in Inorder [15 | 20 | 7] → Left child of 20 is 15, Right child of 20 is 7.
+Verification Postorder: 9, 15, 7, 20, 3!</p></article>
+<article><h3>DSA Tree Test D (Postorder + Inorder): Reconstruct the unique Binary Tree from:
+Postorder: 4, 2, 7, 8, 5, 6, 3, 1
+Inorder  : 4, 2, 1, 7, 5, 8, 3, 6</h3><p>Read Postorder from RIGHT to LEFT to pick roots:</p></article></section></section>
+<section><h2>3. Binary Search Tree (BST) Recursive Algorithms (DSA Tree Test B Solved)</h2>
+<p>A Binary Search Tree (BST) obeys the ordering invariant at every node: ALL keys in the Left Subtree are strictly smaller than the node’s key, and ALL keys in the Right Subtree are strictly greater than the node’s key (Left &lt; Root &lt; Right). Searching takes $O(\log n)$ on a balanced BST and degrades to $O(n)$ on a skewed BST.</p>
+<figure><figcaption>Core Recursive BST &amp; Binary Tree Methods (Insert, Sum, Count, Height &amp; Even/Odd Print)</figcaption><pre><code>class TNode {
+    int data;
+    TNode left, right;
+    TNode(int d) { data = d; }
+}
+
+class BinaryTreeOps {
+    // 1. Insert key into a BST (DSA Test B1)
+    TNode insertBST(TNode root, int key) {
+        if (root == null) return new TNode(key);
+        if (key &lt; root.data) root.left = insertBST(root.left, key);
+        else if (key &gt; root.data) root.right = insertBST(root.right, key);
+        return root;
+    }
+
+    // 2. Recursive Inorder Traversal (prints BST in sorted order — DSA Test B3)
+    void inorder(TNode root) {
+        if (root == null) return;
+        inorder(root.left);
+        System.out.print(root.data + &quot; &quot;);
+        inorder(root.right);
+    }
+
+    // 3. Sum of all nodes in a Binary Tree (DSA Test B4)
+    int sumNodes(TNode root) {
+        if (root == null) return 0;
+        return root.data + sumNodes(root.left) + sumNodes(root.right);
+    }
+
+    // 4. Print only even (or odd) nodes (DSA Test B5)
+    void printParity(TNode root, boolean wantEven) {
+        if (root == null) return;
+        printParity(root.left, wantEven);
+        if ((root.data % 2 == 0) == wantEven) System.out.print(root.data + &quot; &quot;);
+        printParity(root.right, wantEven);
+    }
+
+    // 5. Count total nodes &amp; Count leaf nodes
+    int countNodes(TNode root) {
+        if (root == null) return 0;
+        return 1 + countNodes(root.left) + countNodes(root.right);
+    }
+
+    int countLeaves(TNode root) {
+        if (root == null) return 0;
+        if (root.left == null &amp;&amp; root.right == null) return 1;
+        return countLeaves(root.left) + countLeaves(root.right);
+    }
+
+    // 6. Height of Binary Tree (Edge convention: empty = -1, single root = 0)
+    int height(TNode root) {
+        if (root == null) return -1;
+        return 1 + Math.max(height(root.left), height(root.right));
+    }
+}</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Linked Lists &amp; Binary Trees (Traversals, Reconstruction &amp; BST)</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-singly-doubly-linked-list-node-architecture-java/">1. Singly &amp; Doubly Linked Lists: Node Architecture, Pointer Rewiring &amp; Arrays vs Lists</a></li><li><a href="/notes/class-12/isc-class-12-linked-list-traversal-methods-count-sum-max-search-java/">2. Master ISC Section C Pattern: All 15 Linked List Traversal Methods Solved</a></li><li><a href="/notes/class-12/isc-class-12-linked-stack-linked-queue-doubly-circular-linked-list-java/">3. Dynamic Linked Classes: LinkedStack, LinkedQueue, Delete Key, Circular &amp; Doubly Linked Lists</a></li><li><a href="/notes/class-12/isc-class-12-binary-tree-terminology-height-depth-formulas/">4. Binary Trees: Complete Terminology, 4 Tree Types &amp; Mathematical Formulas</a></li><li><a href="/notes/class-12/isc-class-12-binary-tree-traversals-reconstruction-bst-java/">5. Tree Traversals (Preorder, Inorder, Postorder), Tree Reconstruction &amp; BST Operations</a></li><li><a href="/notes/class-12/isc-class-12-linked-list-binary-tree-pyqs-mcqs/">6. Complete Practice Bank (ISC Board Tree PYQs Solved + 20 Linked List &amp; Tree MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-binary-tree-traversals-reconstruction-bst-java/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

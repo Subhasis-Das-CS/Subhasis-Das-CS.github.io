@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Double-Ended Queue (Deque) All 4 Operations in Java | ISC Class 12 CS</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Complete ISC Class 12 guide to Double-Ended Queues (Deques) with SVG diagram, backward modulo wrap formula, Input-Restricted vs Output-Restricted Deques, and full Java code." />
+    <meta name="keywords" content="Double Ended Queue Deque Java, insertFront insertRear deleteFront deleteRear, Input restricted Output restricted Deque, ISC Deque program, ISC Class 12 Computer Science, Stack LIFO Java ISC Section C, Linear Queue vs Circular Queue, Double Ended Queue Deque Java ISC, WordPile CrateRack PrintSpooler ISC, Circular Queue modulo wrap around, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-double-ended-queue-deque-java-operations/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Double-Ended Queue (Deque) All 4 Operations in Java | ISC Class 12 CS" />
+    <meta property="og:description" content="Complete ISC Class 12 guide to Double-Ended Queues (Deques) with SVG diagram, backward modulo wrap formula, Input-Restricted vs Output-Restricted Deques, and full Java code." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-double-ended-queue-deque-java-operations/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Double-Ended Queue (Deque) All 4 Operations in Java | ISC Class 12 CS" />
+    <meta name="twitter:description" content="Complete ISC Class 12 guide to Double-Ended Queues (Deques) with SVG diagram, backward modulo wrap formula, Input-Restricted vs Output-Restricted Deques, and full Java code." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Double-Ended Queues (Deques): insertFront, insertRear, deleteFront, deleteRear & Variants","description":"Complete ISC Class 12 guide to Double-Ended Queues (Deques) with SVG diagram, backward modulo wrap formula, Input-Restricted vs Output-Restricted Deques, and full Java code.","url":"https://piandpixels.in/notes/class-12/isc-class-12-double-ended-queue-deque-java-operations/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"4. Double-Ended Queues (Deques): All 4 Operations, Wrap-Around & Restricted Variants","item":"https://piandpixels.in/notes/class-12/isc-class-12-double-ended-queue-deque-java-operations/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Linear Data Structures: Stacks, Queues, Circular Queues &amp; Deques</span>
+      </nav>
+      <article>
+        <h1>Double-Ended Queues (Deques): insertFront, insertRear, deleteFront, deleteRear &amp; Variants</h1>
+        <p>Complete ISC Class 12 guide to Double-Ended Queues (Deques) with SVG diagram, backward modulo wrap formula, Input-Restricted vs Output-Restricted Deques, and full Java code.</p>
+        <section><h2>What Is a Deque (Double-Ended Queue)?</h2>
+<p>A Deque (pronounced &quot;deck&quot;, short for Double-Ended Queue) is a generalized linear data structure in which insertion AND deletion are permitted at BOTH ends — the FRONT and the REAR. Because of this flexibility, a single Deque can simulate both a Stack (LIFO) and a Queue (FIFO)!</p>
+<aside><strong>Why We Write (front - 1 + size) % size Instead of (front - 1) % size in Java!:</strong> <p>In Java, the % operator preserves the negative sign: (-1) % 5 evaluates to -1 (NOT 4!), crashing with ArrayIndexOutOfBoundsException! Adding + size before taking % size guarantees a positive wrap-around: (0 - 1 + 5) % 5 = 4!</p></aside></section>
+<section><h2>Complete Circular Array-Based Deque Implementation (Covers Exam Q6 &amp; ISC Section C)</h2>
+<figure><figcaption>Deque.java (All 4 O(1) Operations: insertFront, insertRear, deleteFront, deleteRear)</figcaption><pre><code>class Deque {
+    int[] DQ;
+    int front, rear, size;
+
+    Deque(int n) {
+        size = n;
+        DQ = new int[size];
+        front = -1;
+        rear = -1;
+    }
+
+    boolean isEmpty() {
+        return front == -1;
+    }
+
+    boolean isFull() {
+        return (rear + 1) % size == front;
+    }
+
+    // 1. Insert at FRONT (Java Programming Examination Q6!)
+    void insertFront(int x) {
+        if (isFull()) {
+            System.out.println(&quot;DEQUE OVERFLOW&quot;);
+            return;
+        }
+        if (isEmpty()) {
+            front = 0;
+            rear = 0;
+        } else {
+            front = (front - 1 + size) % size; // wrap 0 -&gt; size - 1 safely
+        }
+        DQ[front] = x;
+    }
+
+    // 2. Insert at REAR
+    void insertRear(int x) {
+        if (isFull()) {
+            System.out.println(&quot;DEQUE OVERFLOW&quot;);
+            return;
+        }
+        if (isEmpty()) {
+            front = 0;
+            rear = 0;
+        } else {
+            rear = (rear + 1) % size;
+        }
+        DQ[rear] = x;
+    }
+
+    // 3. Delete from FRONT
+    int deleteFront() {
+        if (isEmpty()) {
+            System.out.println(&quot;DEQUE UNDERFLOW&quot;);
+            return -9999;
+        }
+        int val = DQ[front];
+        if (front == rear) {
+            front = rear = -1;
+        } else {
+            front = (front + 1) % size;
+        }
+        return val;
+    }
+
+    // 4. Delete from REAR
+    int deleteRear() {
+        if (isEmpty()) {
+            System.out.println(&quot;DEQUE UNDERFLOW&quot;);
+            return -9999;
+        }
+        int val = DQ[rear];
+        if (front == rear) {
+            front = rear = -1;
+        } else {
+            rear = (rear - 1 + size) % size; // wrap 0 -&gt; size - 1 safely
+        }
+        return val;
+    }
+
+    void display() {
+        if (isEmpty()) {
+            System.out.println(&quot;Deque is empty&quot;);
+            return;
+        }
+        int i = front;
+        while (true) {
+            System.out.print(DQ[i] + &quot; &quot;);
+            if (i == rear) break;
+            i = (i + 1) % size;
+        }
+        System.out.println();
+    }
+}</code></pre></figure></section>
+<section><h2>Master Comparison Table: Stack vs Linear Queue vs Circular Queue vs Deque</h2>
+<table><thead><tr><th>Feature</th><th>Stack</th><th>Linear Queue</th><th>Circular Queue</th><th>Deque</th></tr></thead><tbody><tr><td>Operating Principle</td><td>LIFO (Last-In, First-Out)</td><td>FIFO (First-In, First-Out)</td><td>FIFO (Ring Buffer)</td><td>Both LIFO &amp; FIFO possible</td></tr><tr><td>Pointers Used</td><td>1 pointer (top)</td><td>2 pointers (front, rear)</td><td>2 pointers (front, rear)</td><td>2 pointers (front, rear)</td></tr><tr><td>Insertion End(s)</td><td>TOP only</td><td>REAR only</td><td>REAR only (wraps around)</td><td>BOTH Front &amp; Rear</td></tr><tr><td>Deletion End(s)</td><td>TOP only</td><td>FRONT only</td><td>FRONT only (wraps around)</td><td>BOTH Front &amp; Rear</td></tr><tr><td>False Overflow?</td><td>No</td><td>YES (wastes vacated front slots)</td><td>NO (reuses vacated slots)</td><td>NO (when implemented circularly)</td></tr><tr><td>Time Complexity</td><td>$O(1)$ push/pop/peek</td><td>$O(1)$ enqueue/dequeue</td><td>$O(1)$ insert/delete</td><td>$O(1)$ all 4 end ops</td></tr></tbody></table></section>
+      </article>
+      <aside>
+        <h2>More in Linear Data Structures: Stacks, Queues, Circular Queues &amp; Deques</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-stack-lifo-push-pop-peek-java/">1. Stacks (LIFO): Operations, Overflow/Underflow, Algorithms &amp; Applications</a></li><li><a href="/notes/class-12/isc-class-12-linear-queue-fifo-enqueue-dequeue-false-overflow/">2. Simple Linear Queues (FIFO), Both ISC Pointer Conventions &amp; False Overflow</a></li><li><a href="/notes/class-12/isc-class-12-circular-queue-modulo-wrap-around-java/">3. Circular Queues: Modulo Wrap-Around, Eliminating Wastage &amp; Both Conventions</a></li><li><a href="/notes/class-12/isc-class-12-double-ended-queue-deque-java-operations/">4. Double-Ended Queues (Deques): All 4 Operations, Wrap-Around &amp; Restricted Variants</a></li><li><a href="/notes/class-12/isc-class-12-section-c-stack-queue-circular-queue-deque-programs/">5. ISC Section C Class-Design Masterclass (WordPile, CrateRack, PrintSpooler, CircularQueue &amp; Deque)</a></li><li><a href="/notes/class-12/isc-class-12-stack-queue-circular-queue-deque-mcqs/">6. Complete Practice Bank (20 Board &amp; Drive Exam MCQs + 4 Dry-Run Traces)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-double-ended-queue-deque-java-operations/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

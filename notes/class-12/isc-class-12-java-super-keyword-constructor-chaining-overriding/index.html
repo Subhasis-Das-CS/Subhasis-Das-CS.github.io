@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>super Keyword, Constructor Chaining &amp; Method Overriding in Java | ISC Class 12</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Master all three uses of super in Java, top-down constructor chaining order, this() vs super(), and method overriding rules for ISC Class 12 Section C." />
+    <meta name="keywords" content="super keyword Java, Constructor chaining Java, Method overriding rules, this vs super, ISC Class 12 Computer Science, Java Inheritance notes, super keyword constructor chaining, Abstract class vs Interface Java, Method Overloading vs Overriding, ISC Section C Inheritance programs, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-java-super-keyword-constructor-chaining-overriding/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="super Keyword, Constructor Chaining &amp; Method Overriding in Java | ISC Class 12" />
+    <meta property="og:description" content="Master all three uses of super in Java, top-down constructor chaining order, this() vs super(), and method overriding rules for ISC Class 12 Section C." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-java-super-keyword-constructor-chaining-overriding/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="super Keyword, Constructor Chaining &amp; Method Overriding in Java | ISC Class 12" />
+    <meta name="twitter:description" content="Master all three uses of super in Java, top-down constructor chaining order, this() vs super(), and method overriding rules for ISC Class 12 Section C." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Using the super Keyword, Constructor Chaining & Method Overriding Rules in Java","description":"Master all three uses of super in Java, top-down constructor chaining order, this() vs super(), and method overriding rules for ISC Class 12 Section C.","url":"https://piandpixels.in/notes/class-12/isc-class-12-java-super-keyword-constructor-chaining-overriding/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"2. The super Keyword, Constructor Chaining & Method Overriding","item":"https://piandpixels.in/notes/class-12/isc-class-12-java-super-keyword-constructor-chaining-overriding/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Inheritance, Interfaces, Polymorphism &amp; Abstract Classes</span>
+      </nav>
+      <article>
+        <h1>Using the super Keyword, Constructor Chaining &amp; Method Overriding Rules in Java</h1>
+        <p>Master all three uses of super in Java, top-down constructor chaining order, this() vs super(), and method overriding rules for ISC Class 12 Section C.</p>
+        <section><h2>Three Essential Uses of the super Keyword</h2>
+<p>The super keyword is a special reference variable inside a subclass that refers directly to its immediate parent (superclass) object.</p>
+<table><thead><tr><th>Use of super</th><th>Syntax Example</th><th>Purpose</th></tr></thead><tbody><tr><td>1. Invoke Superclass Constructor</td><td>super(name, salary);</td><td>Initializes inherited superclass data members. MUST be the VERY FIRST statement in the subclass constructor!</td></tr><tr><td>2. Call Overridden Superclass Method</td><td>super.display();</td><td>Executes the parent class version of a method that has been overridden in the child class (mandatory in almost every ISC Section C program!).</td></tr><tr><td>3. Access Shadowed Superclass Variable</td><td>super.rate</td><td>Disambiguates a parent instance variable when the child declares a variable with the exact same name.</td></tr></tbody></table></section>
+<section><h2>Constructor Chaining &amp; Execution Order (Top-Down)</h2>
+<p>Whenever a subclass object is created using new, Java guarantees that every ancestor class is properly initialized before the subclass body runs. If you do not explicitly write super(...) on line 1 of a subclass constructor, the Java compiler silently inserts a no-argument super(); call.</p>
+<aside><strong>Classic ISC Compiler-Error Trap: Missing Default Superclass Constructor!:</strong> <p>If a superclass ONLY defines a parameterized constructor like Employee(String n, double s) (and NO 0-arg constructor), then any subclass constructor MUST explicitly call super(n, s) on its very first line — otherwise the compiler’s automatic super(); call causes a compilation error! Also remember: this() and super() can NEVER both appear in the same constructor because both require being statement #1.</p></aside></section>
+<section><h2>Method Overriding Rules (@Override)</h2>
+<p>Method Overriding occurs when a subclass provides its own specialized implementation of an instance method that is already defined in its superclass with the EXACT SAME method signature (name + parameter list).</p>
+<ul><li>Identical Signature: The method name and parameter list (number, types, and order) must match the superclass method identically.</li><li>Return Type: Must be the same type (or a covariant subtype — a subclass of the parent’s return type).</li><li>Access Modifier Rule: The overriding method CANNOT be more restrictive than the superclass method (e.g., overriding a public method with default or private causes a compile error, though protected → public is allowed).</li><li>Methods That CANNOT Be Overridden: (1) private methods (not visible to subclasses), (2) final methods (locked against overriding), (3) static methods (re-declaring a static method in a subclass is Method Hiding, not overriding), and (4) Constructors (never inherited).</li><li>@Override Annotation: Optional but strongly recommended — it asks the Java compiler to verify that you actually matched a parent method signature and did not accidentally misspell the method name.</li></ul>
+<figure><figcaption>Demonstrating All Three Uses of super &amp; Method Overriding</figcaption><pre><code>class Account {
+    protected double minBalance = 500.0;
+    protected String holder;
+
+    Account(String holder) {
+        this.holder = holder;
+    }
+
+    void show() {
+        System.out.println(&quot;Holder: &quot; + holder);
+    }
+}
+
+class SavingsAccount extends Account {
+    double minBalance = 1000.0; // shadows parent field
+
+    SavingsAccount(String holder) {
+        super(holder); // 1. Call superclass constructor (must be line 1)
+    }
+
+    @Override
+    void show() {
+        super.show();  // 2. Call parent version of overridden method
+        System.out.println(&quot;Account Min Bal = &quot; + super.minBalance); // 3. Shadowed parent var
+        System.out.println(&quot;Savings Min Bal = &quot; + this.minBalance);
+    }
+}</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Inheritance, Interfaces, Polymorphism &amp; Abstract Classes</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-java-inheritance-types-diamond-problem/">1. Inheritance Fundamentals, All 5 Types &amp; The Diamond Problem</a></li><li><a href="/notes/class-12/isc-class-12-java-super-keyword-constructor-chaining-overriding/">2. The super Keyword, Constructor Chaining &amp; Method Overriding</a></li><li><a href="/notes/class-12/isc-class-12-java-access-specifiers-variable-scope/">3. Access Specifiers (Visibility Matrix) &amp; Variable Types / Scopes</a></li><li><a href="/notes/class-12/isc-class-12-polymorphism-abstract-classes-interfaces-java/">4. Polymorphism (Overloading vs Overriding), Abstract Classes &amp; Interfaces</a></li><li><a href="/notes/class-12/isc-class-12-section-c-inheritance-java-programs-solved/">5. ISC Section C Inheritance Programming Masterclass (5 Complete Board Programs)</a></li><li><a href="/notes/class-12/isc-class-12-java-inheritance-mcqs-output-snippets/">6. Complete Practice Bank (All 20 Drive MCQs + 6 ISC Bonus MCQs + 4 Output Snippets)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-java-super-keyword-constructor-chaining-overriding/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

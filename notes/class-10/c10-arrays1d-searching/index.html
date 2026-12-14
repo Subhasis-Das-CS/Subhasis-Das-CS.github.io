@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2. Searching Algorithms (Linear Search &amp; Binary Search) — One-Dimensional (1D) Arrays (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 2. Searching Algorithms (Linear Search &amp; Binary Search) under One-Dimensional (1D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-arrays1d-searching/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="2. Searching Algorithms (Linear Search &amp; Binary Search) — One-Dimensional (1D) Arrays (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 2. Searching Algorithms (Linear Search &amp; Binary Search) under One-Dimensional (1D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-arrays1d-searching/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="2. Searching Algorithms (Linear Search &amp; Binary Search) — One-Dimensional (1D) Arrays (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 2. Searching Algorithms (Linear Search &amp; Binary Search) under One-Dimensional (1D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"2. Searching Algorithms (Linear Search & Binary Search)","description":"Study 2. Searching Algorithms (Linear Search & Binary Search) under One-Dimensional (1D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-arrays1d-searching/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"2. Searching Algorithms (Linear Search & Binary Search)","item":"https://piandpixels.in/notes/class-10/c10-arrays1d-searching/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>One-Dimensional (1D) Arrays</span>
+      </nav>
+      <article>
+        <h1>2. Searching Algorithms (Linear Search &amp; Binary Search) — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on One-Dimensional (1D) Arrays: 2. Searching Algorithms (Linear Search &amp; Binary Search) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Linear Search vs Binary Search (ICSE 2-Mark Comparison)</h2>
+<table><thead><tr><th>Feature</th><th>Linear Search</th><th>Binary Search</th></tr></thead><tbody><tr><td>Algorithm Type</td><td>Brute Force / Exhaustive / Sequential Search</td><td>Divide and Conquer</td></tr><tr><td>Array Prerequisite</td><td>Works on BOTH sorted and unsorted arrays.</td><td>Works ONLY on sorted arrays (ascending or descending).</td></tr><tr><td>How It Works</td><td>Compares target sequentially with each element from index 0 to n - 1.</td><td>Compares target with middle element; discards half of the remaining search space each step.</td></tr><tr><td>Speed / Time Complexity</td><td>Slower — Best: O(1), Average &amp; Worst: O(N)</td><td>Much faster — Best: O(1), Average &amp; Worst: O(log N)</td></tr><tr><td>When Preferred</td><td>Small or unsorted arrays.</td><td>Large sorted arrays (e.g., roll numbers, years, dictionary).</td></tr></tbody></table></section>
+<section><h2>1. Linear Search (Numerical &amp; String Arrays)</h2>
+<p>Linear search checks every element one by one until a match is found or the end of the array is reached. Always use a flag variable (boolean found = false; or int found = 0;) and break once found.</p>
+<figure><figcaption>LinearSearch.java (Numerical Array &amp; String Array)</figcaption><pre><code>import java.util.Scanner;
+
+class LinearSearchDemo {
+    // Numerical Linear Search
+    static void searchInt() {
+        Scanner sc = new Scanner(System.in);
+        System.out.print(&quot;Enter number of elements: &quot;);
+        int n = sc.nextInt();
+        int a[] = new int[n];
+        System.out.println(&quot;Enter &quot; + n + &quot; integers:&quot;);
+        for (int i = 0; i &lt; a.length; i++) a[i] = sc.nextInt();
+
+        System.out.print(&quot;Enter value to find: &quot;);
+        int search = sc.nextInt();
+
+        boolean found = false;
+        for (int i = 0; i &lt; a.length; i++) {
+            if (a[i] == search) {
+                System.out.println(search + &quot; found at index &quot; + i);
+                found = true;
+                break;
+            }
+        }
+        if (!found) System.out.println(search + &quot; is not present in the array.&quot;);
+    }
+
+    // String Linear Search
+    static void searchString() {
+        Scanner sc = new Scanner(System.in);
+        System.out.print(&quot;Enter number of names: &quot;);
+        int n = sc.nextInt();
+        sc.nextLine(); // Crucial: consume leftover newline after nextInt()
+
+        String a[] = new String[n];
+        System.out.println(&quot;Enter &quot; + n + &quot; strings:&quot;);
+        for (int i = 0; i &lt; a.length; i++) a[i] = sc.nextLine();
+
+        System.out.print(&quot;Enter string to find: &quot;);
+        String search = sc.nextLine();
+
+        boolean found = false;
+        for (int i = 0; i &lt; a.length; i++) {
+            if (a[i].equalsIgnoreCase(search)) { // Use .equals() for case-sensitive match
+                System.out.println(search + &quot; found at index &quot; + i);
+                found = true;
+                break;
+            }
+        }
+        if (!found) System.out.println(search + &quot; is not present in the array.&quot;);
+    }
+
+    public static void main(String[] args) {
+        searchInt();
+    }
+}</code></pre></figure></section>
+<section><h2>2. Binary Search (Ascending, Descending, String &amp; Char Arrays)</h2>
+<p>Binary Search maintains two pointers: first = 0 and last = a.length - 1. While first &lt;= last, it calculates mid = (first + last) / 2 and compares the search key s with a[mid].</p>
+<ul><li>Ascending Order Rule: If s &gt; a[mid], move right (first = mid + 1); else move left (last = mid - 1).</li><li>Descending Order Rule: Flip the direction! If s &lt; a[mid], move right (first = mid + 1); else move left (last = mid - 1).</li><li>Not Found Condition: If the loop ends naturally without finding the key, first becomes greater than last (first &gt; last) and flag found remains false.</li></ul>
+<figure><figcaption>BinarySearch.java (Ascending int, Descending int, String &amp; Char)</figcaption><pre><code>import java.util.Scanner;
+
+class BinarySearchDemo {
+    // 1. Standard Binary Search (Ascending int array)
+    static void binarySearchAscending(int a[], int s) {
+        int first = 0, last = a.length - 1;
+        boolean found = false;
+        while (first &lt;= last) {
+            int mid = (first + last) / 2;
+            if (a[mid] == s) {
+                System.out.println(&quot;Found at index &quot; + mid);
+                found = true;
+                break;
+            } else if (s &gt; a[mid]) {
+                first = mid + 1;
+            } else {
+                last = mid - 1;
+            }
+        }
+        if (!found) System.out.println(&quot;Element not found&quot;);
+    }
+
+    // 2. Binary Search on Descending Array (e.g., {90, 80, 70, 60, 50, 40, 30, 20, 10})
+    static void binarySearchDescending(int a[], int s) {
+        int first = 0, last = a.length - 1;
+        boolean found = false;
+        while (first &lt;= last) {
+            int mid = (first + last) / 2;
+            if (a[mid] == s) {
+                System.out.println(&quot;Found at position (index) &quot; + mid);
+                found = true;
+                break;
+            } else if (s &lt; a[mid]) { // Reversed condition for descending order!
+                first = mid + 1;
+            } else {
+                last = mid - 1;
+            }
+        }
+        if (!found) System.out.println(&quot;Element not found&quot;);
+    }
+
+    // 3. Binary Search on Sorted String Array (Ascending Alphabetical)
+    static void binarySearchString(String a[], String s) {
+        int first = 0, last = a.length - 1;
+        boolean found = false;
+        while (first &lt;= last) {
+            int mid = (first + last) / 2;
+            int r = s.compareToIgnoreCase(a[mid]);
+            if (r == 0) {
+                System.out.println(&quot;Found at index &quot; + mid);
+                found = true;
+                break;
+            } else if (r &gt; 0) {
+                first = mid + 1;
+            } else {
+                last = mid - 1;
+            }
+        }
+        if (!found) System.out.println(&quot;Not found&quot;);
+    }
+
+    public static void main(String[] args) {
+        int desc[] = {90, 80, 70, 60, 50, 40, 30, 20, 10};
+        binarySearchDescending(desc, 40);
+
+        char letters[] = {&#39;A&#39;, &#39;D&#39;, &#39;E&#39;, &#39;G&#39;, &#39;I&#39;, &#39;J&#39;, &#39;K&#39;, &#39;Y&#39;, &#39;Z&#39;};
+        int f = 0, l = letters.length - 1, pos = -1;
+        char target = &#39;K&#39;;
+        while (f &lt;= l) {
+            int mid = (f + l) / 2;
+            if (letters[mid] == target) { pos = mid; break; }
+            else if (target &gt; letters[mid]) f = mid + 1;
+            else l = mid - 1;
+        }
+        System.out.println(pos != -1 ? target + &quot; found at index &quot; + pos : &quot;Not found&quot;);
+    }
+}</code></pre></figure></section>
+<section><h2>3. Exam Variations: First &amp; Last Occurrence + Rotated Sorted Array</h2>
+<p>From Exam on Array Algorithm (Q2 &amp; Q9) — two popular board/olympiad extensions of Linear and Binary Search:</p>
+<section><article><h3>Show Solution: First &amp; Last Occurrence via Linear Search (Exam Q2)</h3><p>Initialize first = -1 and last = -1. Do NOT break on the first match — set first only when first == -1, and update last on every match.</p></article>
+<article><h3>Show Solution: Binary Search on a Rotated Sorted Array [5, 6, 7, 8, 1, 2, 3] (Exam Q9)</h3><p>Step 1: Find the pivot (index of the smallest element, here index 4 where value is 1). Step 2: Decide whether target s lies in the left sorted half [0..pivot-1] or right sorted half [pivot..n-1], then call binarySearch(a, first, last, s).</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in One-Dimensional (1D) Arrays</h2>
+        <ul><li><a href="/notes/class-10/c10-arrays1d-fundamentals/">1. Fundamentals, Declaration, Memory Size &amp; Exceptions</a></li><li><a href="/notes/class-10/c10-arrays1d-searching/">2. Searching Algorithms (Linear Search &amp; Binary Search)</a></li><li><a href="/notes/class-10/c10-arrays1d-sorting/">3. Sorting Algorithms (Selection Sort, Bubble Sort &amp; Parallel Arrays)</a></li><li><a href="/notes/class-10/c10-arrays1d-manipulations/">4. Duplicates, Reversal, Insertion, Deletion &amp; Merging</a></li><li><a href="/notes/class-10/c10-arrays1d-mcqs/">5. Complete MCQ Bank (30 Board-Style Questions)</a></li><li><a href="/notes/class-10/c10-arrays1d-output-errors/">6. Find Output &amp; Find Errors (All 37 Solved Snippets)</a></li><li><a href="/notes/class-10/c10-arrays1d-core-programs/">7. Solved Core Programs (Statistics, Frequency, Primes &amp; Student Reports)</a></li><li><a href="/notes/class-10/c10-arrays1d-46-worksheet/">8. Complete 46-Question 1D Array Practice Worksheet</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-arrays1d-searching/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

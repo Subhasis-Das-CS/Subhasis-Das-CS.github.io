@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>20 Stack, Queue, Circular Queue &amp; Deque MCQs + Dry Runs | ISC Class 12 CS</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Practice 20 exam-focused MCQs (including all Queue, Circular Queue, and Deque MCQs from your examination paper) plus 4 step-by-step Stack &amp; Circular Queue dry-run problems." />
+    <meta name="keywords" content="Stack Queue Deque MCQs ISC, Circular queue overflow MCQ, LIFO FIFO dry run questions, ISC Class 12 Computer Science, Stack LIFO Java ISC Section C, Linear Queue vs Circular Queue, Double Ended Queue Deque Java ISC, WordPile CrateRack PrintSpooler ISC, Circular Queue modulo wrap around, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-stack-queue-circular-queue-deque-mcqs/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="20 Stack, Queue, Circular Queue &amp; Deque MCQs + Dry Runs | ISC Class 12 CS" />
+    <meta property="og:description" content="Practice 20 exam-focused MCQs (including all Queue, Circular Queue, and Deque MCQs from your examination paper) plus 4 step-by-step Stack &amp; Circular Queue dry-run problems." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-stack-queue-circular-queue-deque-mcqs/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="20 Stack, Queue, Circular Queue &amp; Deque MCQs + Dry Runs | ISC Class 12 CS" />
+    <meta name="twitter:description" content="Practice 20 exam-focused MCQs (including all Queue, Circular Queue, and Deque MCQs from your examination paper) plus 4 step-by-step Stack &amp; Circular Queue dry-run problems." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Stacks, Queues, Circular Queues & Deques — 20 Solved MCQs & 4 Dry-Run Traces","description":"Practice 20 exam-focused MCQs (including all Queue, Circular Queue, and Deque MCQs from your examination paper) plus 4 step-by-step Stack & Circular Queue dry-run problems.","url":"https://piandpixels.in/notes/class-12/isc-class-12-stack-queue-circular-queue-deque-mcqs/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"6. Complete Practice Bank (20 Board & Drive Exam MCQs + 4 Dry-Run Traces)","item":"https://piandpixels.in/notes/class-12/isc-class-12-stack-queue-circular-queue-deque-mcqs/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Linear Data Structures: Stacks, Queues, Circular Queues &amp; Deques</span>
+      </nav>
+      <article>
+        <h1>Stacks, Queues, Circular Queues &amp; Deques — 20 Solved MCQs &amp; 4 Dry-Run Traces</h1>
+        <p>Practice 20 exam-focused MCQs (including all Queue, Circular Queue, and Deque MCQs from your examination paper) plus 4 step-by-step Stack &amp; Circular Queue dry-run problems.</p>
+        <section><h2>Part A: 20 ISC Board &amp; Drive Examination MCQs (Stacks, Queues, Circular Queues &amp; Deques)</h2>
+<section><article><h3>MCQ 1. A Stack operates on which principle?
+(a) FIFO   (b) LIFO   (c) LILO   (d) Random Access</h3><p>Correct Option: (b) LIFO (Last-In, First-Out).</p></article>
+<article><h3>MCQ 2. A Queue follows which principle?
+(a) LIFO   (b) FIFO   (c) FILO   (d) None</h3><p>Correct Option: (b) FIFO (First-In, First-Out).</p></article>
+<article><h3>MCQ 3. Which operation inserts an element into a Queue?
+(a) Pop   (b) Push   (c) Enqueue   (d) Delete</h3><p>Correct Option: (c) Enqueue.</p></article>
+<article><h3>MCQ 4. Which operation removes an element from a Queue?
+(a) Dequeue   (b) Pop   (c) Push   (d) Insert</h3><p>Correct Option: (a) Dequeue.</p></article>
+<article><h3>MCQ 5. A Circular Queue is mainly used to:
+(a) Increase array length dynamically   (b) Reduce / eliminate memory wastage (False Overflow)   (c) Sort elements automatically   (d) Reverse elements</h3><p>Correct Option: (b) Reduce / eliminate memory wastage.</p></article>
+<article><h3>MCQ 6. In a Circular Queue (with front = rear = -1 empty state), overflow occurs when:
+(a) rear == size - 1   (b) front == rear   (c) (rear + 1) % size == front   (d) front == -1</h3><p>Correct Option: (c) (rear + 1) % size == front.</p></article>
+<article><h3>MCQ 7. A Deque allows insertion at:
+(a) Front only   (b) Rear only   (c) Both front and rear   (d) Middle only</h3><p>Correct Option: (c) Both front and rear.</p></article>
+<article><h3>MCQ 8. A Deque allows deletion at:
+(a) Front only   (b) Rear only   (c) Both front and rear   (d) Middle only</h3><p>Correct Option: (c) Both front and rear.</p></article>
+<article><h3>MCQ 9. Which of the following is NOT a standard Deque operation?
+(a) insertFront()   (b) insertRear()   (c) deleteFront()   (d) sortDeque()</h3><p>Correct Option: (d) sortDeque().</p></article>
+<article><h3>MCQ 10. Which data structure is most suitable for OS Printer Scheduling (Spooling)?
+(a) Stack   (b) Queue   (c) Binary Tree   (d) Graph</h3><p>Correct Option: (b) Queue (jobs print in exact FIFO arrival order).</p></article>
+<article><h3>MCQ 11. Which data structure is used internally by the JVM to manage Recursive method calls?
+(a) Queue   (b) Stack   (c) Circular Queue   (d) Deque</h3><p>Correct Option: (b) Stack (Call Stack).</p></article>
+<article><h3>MCQ 12. In a 0-based array Stack of capacity cap with top initialized to -1, how many elements are currently in the stack when top == 6?
+(a) $5$   (b) $6$   (c) $7$   (d) $8$</h3><p>Correct Option: (c) $7$ (indices $0, 1, 2, 3, 4, 5, 6 \implies \text{top} + 1 = 7$).</p></article>
+<article><h3>MCQ 13. Attempting to pop() from an empty Stack (or dequeue() from an empty Queue) causes:
+(a) Overflow   (b) Underflow   (c) False Overflow   (d) Memory Leak</h3><p>Correct Option: (b) Underflow.</p></article>
+<article><h3>MCQ 14. Which Stack operation inspects the topmost element WITHOUT removing it?
+(a) pop()   (b) push()   (c) peek()   (d) clear()</h3><p>Correct Option: (c) peek().</p></article>
+<article><h3>MCQ 15. In an Input-Restricted Deque:
+(a) Insertion is at BOTH ends, deletion at ONE end   (b) Insertion is at ONE end, deletion at BOTH ends   (c) Both insertion and deletion at ONE end only   (d) Neither end allows insertion</h3><p>Correct Option: (b) Insertion at ONE end only; deletion at BOTH ends.</p></article>
+<article><h3>MCQ 16. In an Output-Restricted Deque:
+(a) Deletion is at ONE end only; insertion at BOTH ends   (b) Insertion is at ONE end only; deletion at BOTH ends   (c) Output is sorted   (d) Only rear deletion is allowed</h3><p>Correct Option: (a) Deletion at ONE end only; insertion at BOTH ends.</p></article>
+<article><h3>MCQ 17. What is the time complexity of push(), pop(), enqueue(), and dequeue() in array-based Stacks, Queues, Circular Queues, and Deques?
+(a) $O(1)$   (b) $O(\log n)$   (c) $O(n)$   (d) $O(n^2)$</h3><p>Correct Option: (a) $O(1)$ constant time (direct array index access without shifting).</p></article>
+<article><h3>MCQ 18. In a Circular Queue of size $8$ (0-based), if front $= 5$ and rear $= 2$, how many elements are currently in the queue?
+(a) $3$   (b) $4$   (c) $5$   (d) $6$</h3><p>Correct Option: (d) $6$. Indices occupied are $5, 6, 7, 0, 1, 2$. Formula: $(2 - 5 + 8) \bmod 8 + 1 = 5 + 1 = 6$.</p></article>
+<article><h3>MCQ 19. In a Circular Deque of size $5$, if front $= 0$ and we call insertFront(x) while space is available, what is the new value of front?
+(a) $-1$   (b) $1$   (c) $4$   (d) $5$</h3><p>Correct Option: (c) $4$ (since $(0 - 1 + 5) \bmod 5 = 4$).</p></article>
+<article><h3>MCQ 20. Which of the following sequences CANNOT be obtained as the pop output order if elements $1, 2, 3, 4$ are pushed onto a Stack in that order (interleaved pushes and pops allowed)?
+(a) $4, 3, 2, 1$   (b) $2, 1, 4, 3$   (c) $3, 1, 2, 4$   (d) $1, 3, 2, 4$</h3><p>Correct Option: (c) $3, 1, 2, 4$! To pop $3$ first, $1$ and $2$ must already be on the stack with $2$ ABOVE $1$ — so $1$ CANNOT be popped before $2$!</p></article></section></section>
+<section><h2>Part B: 4 Quick ISC Dry-Run &amp; State-Trace Drills</h2>
+<section><article><h3>Trace 1 (Stack Operations):
+Start with empty Stack: push(5), push(8), pop(), push(3), push(9), pop(), peek(). What is returned by the final peek(), and what remains in the Stack (bottom → top)?</h3><p>Trace: [5] → [5, 8] → pop 8: [5] → [5, 3] → [5, 3, 9] → pop 9: [5, 3] → peek() returns 3. Remaining stack (bottom → top): [5, 3].</p></article>
+<article><h3>Trace 2 (Circular Queue Wrap-Around, size = 4, front = rear = -1):
+insert(10), insert(20), insert(30), insert(40), delete(), delete(), insert(50). State final front, rear, and array contents CQ[0..3].</h3><p>After 4 inserts: CQ = [10, 20, 30, 40], front = 0, rear = 3.
+After 2 deletes (10, 20 removed): front = 2, rear = 3.
+After insert(50): rear = (3 + 1) % 4 = 0, CQ[0] = 50.
+Final state: front = 2, rear = 0, active logical order = [30, 40, 50]!</p></article>
+<article><h3>Trace 3 (Circular Deque, size = 5, front = rear = -1):
+insertRear(10), insertRear(20), insertFront(5), deleteRear(), insertFront(2). State final front, rear, and logical elements front → rear.</h3><p>1) insertRear(10): f=0, r=0, [10]
+2) insertRear(20): f=0, r=1, [10, 20]
+3) insertFront(5): f=(0-1+5)%5=4, DQ[4]=5
+4) deleteRear(): removes 20, r=0
+5) insertFront(2): f=(4-1+5)%5=3, DQ[3]=2.
+Final: front = 3, rear = 0, elements (front → rear): 2, 5, 10.</p></article>
+<article><h3>Trace 4 (Reversing a Queue Using a Stack):
+If a Queue contains [10, 20, 30, 40] (front = 10) and you dequeue every element pushing it onto an empty Stack, then pop every element back into the Queue, what is the final Queue order?</h3><p>Stack receives 10, 20, 30, 40 (top = 40). Popping into the Queue inserts 40, 30, 20, 10 — completely reversing the Queue in $O(n)$ time and $O(n)$ auxiliary space!</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Linear Data Structures: Stacks, Queues, Circular Queues &amp; Deques</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-stack-lifo-push-pop-peek-java/">1. Stacks (LIFO): Operations, Overflow/Underflow, Algorithms &amp; Applications</a></li><li><a href="/notes/class-12/isc-class-12-linear-queue-fifo-enqueue-dequeue-false-overflow/">2. Simple Linear Queues (FIFO), Both ISC Pointer Conventions &amp; False Overflow</a></li><li><a href="/notes/class-12/isc-class-12-circular-queue-modulo-wrap-around-java/">3. Circular Queues: Modulo Wrap-Around, Eliminating Wastage &amp; Both Conventions</a></li><li><a href="/notes/class-12/isc-class-12-double-ended-queue-deque-java-operations/">4. Double-Ended Queues (Deques): All 4 Operations, Wrap-Around &amp; Restricted Variants</a></li><li><a href="/notes/class-12/isc-class-12-section-c-stack-queue-circular-queue-deque-programs/">5. ISC Section C Class-Design Masterclass (WordPile, CrateRack, PrintSpooler, CircularQueue &amp; Deque)</a></li><li><a href="/notes/class-12/isc-class-12-stack-queue-circular-queue-deque-mcqs/">6. Complete Practice Bank (20 Board &amp; Drive Exam MCQs + 4 Dry-Run Traces)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-stack-queue-circular-queue-deque-mcqs/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

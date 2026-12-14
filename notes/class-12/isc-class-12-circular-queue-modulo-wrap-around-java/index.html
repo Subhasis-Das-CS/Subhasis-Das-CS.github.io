@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Circular Queue Modulo Arithmetic, Overflow &amp; Java Code | ISC Class 12 CS</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Visual ring-buffer diagram of a Circular Queue, why linear increment fails, modulo wrap-around formulas, and complete Java code for both ISC pointer conventions." />
+    <meta name="keywords" content="Circular Queue Java ISC, (rear + 1) % size == front, Why rear = rear + 1 fails circular queue, Circular buffer, ISC Class 12 Computer Science, Stack LIFO Java ISC Section C, Linear Queue vs Circular Queue, Double Ended Queue Deque Java ISC, WordPile CrateRack PrintSpooler ISC, Circular Queue modulo wrap around, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-circular-queue-modulo-wrap-around-java/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="Circular Queue Modulo Arithmetic, Overflow &amp; Java Code | ISC Class 12 CS" />
+    <meta property="og:description" content="Visual ring-buffer diagram of a Circular Queue, why linear increment fails, modulo wrap-around formulas, and complete Java code for both ISC pointer conventions." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-circular-queue-modulo-wrap-around-java/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Circular Queue Modulo Arithmetic, Overflow &amp; Java Code | ISC Class 12 CS" />
+    <meta name="twitter:description" content="Visual ring-buffer diagram of a Circular Queue, why linear increment fails, modulo wrap-around formulas, and complete Java code for both ISC pointer conventions." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Circular Queues: Eliminating Memory Wastage via Modulo Wrap-Around Arithmetic","description":"Visual ring-buffer diagram of a Circular Queue, why linear increment fails, modulo wrap-around formulas, and complete Java code for both ISC pointer conventions.","url":"https://piandpixels.in/notes/class-12/isc-class-12-circular-queue-modulo-wrap-around-java/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"3. Circular Queues: Modulo Wrap-Around, Eliminating Wastage & Both Conventions","item":"https://piandpixels.in/notes/class-12/isc-class-12-circular-queue-modulo-wrap-around-java/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Linear Data Structures: Stacks, Queues, Circular Queues &amp; Deques</span>
+      </nav>
+      <article>
+        <h1>Circular Queues: Eliminating Memory Wastage via Modulo Wrap-Around Arithmetic</h1>
+        <p>Visual ring-buffer diagram of a Circular Queue, why linear increment fails, modulo wrap-around formulas, and complete Java code for both ISC pointer conventions.</p>
+        <section><h2>How a Circular Queue Solves False Overflow</h2>
+<p>A Circular Queue connects the last index (size - 1) logically back to index 0, forming a closed ring buffer. Whenever front or rear reaches the end of the array, modulo arithmetic wraps the pointer seamlessly back to 0 — allowing newly inserted elements to reuse all vacated slots at the beginning of the array with ZERO wasted space!</p>
+<aside><strong>DSA Exam Q(C): Why Can’t We Use front = front + 1 and rear = rear + 1 in a Circular Queue?:</strong> <p>1) Out-of-Bounds Crash: Once rear reaches $N - 1$, simple increment rear = rear + 1 sets rear = $N$, throwing ArrayIndexOutOfBoundsException instead of wrapping to index $0$.
+2) No Space Reuse: Without modulo wrap-around, freed slots at indices $0, 1, \dots, \text{front} - 1$ can never be reached again, destroying the entire purpose of a Circular Queue and degrading it back into a wasteful Linear Queue!</p></aside></section>
+<section><h2>Circular Queue Code: Convention A (front = rear = -1) vs Convention B (front = rear = 0)</h2>
+<figure><figcaption>CircularQueueStd.java (Convention A: Uses ALL N Slots — Exam Q5 &amp; DSA Exam)</figcaption><pre><code>class CircularQueue {
+    int[] CQ;
+    int front, rear, size;
+
+    CircularQueue(int n) {
+        size = n;
+        CQ = new int[size];
+        front = -1;
+        rear = -1;
+    }
+
+    boolean isEmpty() {
+        return front == -1;
+    }
+
+    boolean isFull() {
+        return (rear + 1) % size == front;
+    }
+
+    void insert(int x) {
+        if (isFull()) {
+            System.out.println(&quot;CIRCULAR QUEUE OVERFLOW&quot;);
+            return;
+        }
+        if (front == -1) {             // inserting very first element
+            front = 0;
+            rear = 0;
+        } else {
+            rear = (rear + 1) % size;  // circular wrap-around
+        }
+        CQ[rear] = x;
+    }
+
+    int delete() {
+        if (isEmpty()) {
+            System.out.println(&quot;CIRCULAR QUEUE UNDERFLOW&quot;);
+            return -9999;
+        }
+        int val = CQ[front];
+        if (front == rear) {           // last element removed -&gt; reset to empty
+            front = -1;
+            rear = -1;
+        } else {
+            front = (front + 1) % size;
+        }
+        return val;
+    }
+
+    void display() {
+        if (isEmpty()) {
+            System.out.println(&quot;Queue is empty&quot;);
+            return;
+        }
+        int i = front;
+        while (true) {
+            System.out.print(CQ[i] + &quot; &quot;);
+            if (i == rear) break;
+            i = (i + 1) % size;
+        }
+        System.out.println();
+    }
+}</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Linear Data Structures: Stacks, Queues, Circular Queues &amp; Deques</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-stack-lifo-push-pop-peek-java/">1. Stacks (LIFO): Operations, Overflow/Underflow, Algorithms &amp; Applications</a></li><li><a href="/notes/class-12/isc-class-12-linear-queue-fifo-enqueue-dequeue-false-overflow/">2. Simple Linear Queues (FIFO), Both ISC Pointer Conventions &amp; False Overflow</a></li><li><a href="/notes/class-12/isc-class-12-circular-queue-modulo-wrap-around-java/">3. Circular Queues: Modulo Wrap-Around, Eliminating Wastage &amp; Both Conventions</a></li><li><a href="/notes/class-12/isc-class-12-double-ended-queue-deque-java-operations/">4. Double-Ended Queues (Deques): All 4 Operations, Wrap-Around &amp; Restricted Variants</a></li><li><a href="/notes/class-12/isc-class-12-section-c-stack-queue-circular-queue-deque-programs/">5. ISC Section C Class-Design Masterclass (WordPile, CrateRack, PrintSpooler, CircularQueue &amp; Deque)</a></li><li><a href="/notes/class-12/isc-class-12-stack-queue-circular-queue-deque-mcqs/">6. Complete Practice Bank (20 Board &amp; Drive Exam MCQs + 4 Dry-Run Traces)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-circular-queue-modulo-wrap-around-java/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

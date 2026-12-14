@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) — Introduction to OOP &amp; Java (ICSE Class 9) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) under Introduction to OOP &amp; Java for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-intro-objects-classes/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) — Introduction to OOP &amp; Java (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) under Introduction to OOP &amp; Java for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-intro-objects-classes/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) — Introduction to OOP &amp; Java (ICSE Class 9) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) under Introduction to OOP &amp; Java for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"4. Elementary Concepts of Objects & Classes (Blueprint, Instantiation & First Program)","description":"Study 4. Elementary Concepts of Objects & Classes (Blueprint, Instantiation & First Program) under Introduction to OOP & Java for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-intro-objects-classes/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"4. Elementary Concepts of Objects & Classes (Blueprint, Instantiation & First Program)","item":"https://piandpixels.in/notes/class-9/c9-intro-objects-classes/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-9/">Class 9 (ICSE)</a> &rsaquo;
+        <span>Introduction to OOP &amp; Java</span>
+      </nav>
+      <article>
+        <h1>4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) — Class 9 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 9 (ICSE) notes on Introduction to OOP &amp; Java: 4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Objects: Real-World &amp; Software Entities</h2>
+<p>An Object is an identifiable real-world or software entity that has a distinct identity, specific characteristics (state/attributes), and actions it can perform (behaviour/methods).</p>
+<ul><li>Three Core Properties of an Object: (1) Identity (unique name distinguishing it from others, e.g., myCar), (2) State / Attributes (data values stored in variables, e.g., color = &quot;Blue&quot;, speed = 60), and (3) Behaviour (functions/methods it can perform, e.g., accelerate(), brake()).</li><li>Instance: An object belonging to a particular class is called an Instance of that class.</li><li>Message Passing: Objects communicate and interact with one another by calling each other’s methods (sending messages).</li></ul></section>
+<section><h2>Class: The Blueprint (Object Factory)</h2>
+<p>Objects that share the same attributes and behaviour are grouped together into a single template called a Class. A class is called an &quot;Object Factory&quot; or &quot;Blueprint&quot; because you can manufacture any number of objects from one class definition — just like a single house blueprint can build many individual houses.</p>
+<ul><li>Class as a User-Defined Data Type: A class defines a custom composite data type that combines primitive variables and methods.</li><li>Instantiation: The process of creating an object (instance) of a class using the new keyword.</li><li>Object Creation Syntax: ClassName referenceVariable = new ClassName();</li><li>Example: Scanner sc = new Scanner(System.in); — here Scanner is the class, new allocates memory dynamically in the Heap, and sc is the Reference Variable storing the object’s memory address.</li></ul></section>
+<section><h2>Class vs Object (High-Frequency ICSE 2-Mark Question)</h2>
+<table><thead><tr><th>Basis of Difference</th><th>Class</th><th>Object</th></tr></thead><tbody><tr><td>Definition</td><td>A blueprint / template / object factory describing attributes and behaviours.</td><td>A real, tangible instance created from a class.</td></tr><tr><td>Nature</td><td>Logical / conceptual entity.</td><td>Physical / real-world runtime entity.</td></tr><tr><td>Memory Allocation</td><td>Does NOT occupy memory for instance fields when defined.</td><td>Occupies memory in Heap whenever created using new.</td></tr><tr><td>Creation</td><td>Declared once using the class keyword.</td><td>Many objects can be created from a single class using the new keyword.</td></tr><tr><td>Example</td><td>Student (blueprint)</td><td>s1 (&quot;Ashmita&quot;), s2 (&quot;Aadi&quot;) (actual objects)</td></tr></tbody></table></section>
+<section><h2>Your First Java Program (BlueJ / Standard Structure)</h2>
+<ul><li>class HelloWorld: Defines the class (Java programs must always be written inside a class).</li><li>public static void main(String[] args): Starting point of execution in standalone Java applications.</li><li>System.out.println(...) vs System.out.print(...): println() moves the cursor to a new line after printing, whereas print() keeps the cursor on the same line.</li><li>Semicolon (;): Statement terminator marking the end of every executable Java statement.</li></ul>
+<figure><figcaption>HelloWorld.java — Anatomy of a Basic Java Program</figcaption><pre><code>// Single-line comment: Every Java program is written inside a class
+public class HelloWorld {
+
+    // Entry point where JVM begins program execution
+    public static void main(String[] args) {
+        System.out.println(&quot;Welcome to Pi &amp; Pixels!&quot;); // Prints and moves to next line
+        System.out.print(&quot;Learning &quot;);                 // Prints on the same line
+        System.out.println(&quot;ICSE Class 9 Java!&quot;);
+    }
+}</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Introduction to OOP &amp; Java</h2>
+        <ul><li><a href="/notes/class-9/c9-intro-languages/">1. Classification of Programming Languages (Low-Level vs High-Level, POP vs OOP)</a></li><li><a href="/notes/class-9/c9-intro-translators/">2. Language Translators (Compiler, Interpreter &amp; Assembler)</a></li><li><a href="/notes/class-9/c9-intro-oop-principles/">3. Four Principles (Pillars) of Object-Oriented Programming</a></li><li><a href="/notes/class-9/c9-intro-objects-classes/">4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program)</a></li><li><a href="/notes/class-9/c9-intro-java-architecture/">5. Java Compilation Process, Bytecode, JVM, JRE, JDK, IDE &amp; Features of Java</a></li><li><a href="/notes/class-9/c9-intro-practice-bank/">6. Complete Practice Bank (30 MCQs, True/False, Fill-in-the-Blanks &amp; Theory Q&amp;A)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-9/c9-intro-objects-classes/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

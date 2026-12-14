@@ -1,5 +1,7 @@
 User-agent: *
-
 Allow: /
+
+Disallow: /admin
+Disallow: /practice-results
 
 Sitemap: https://piandpixels.in/sitemap.xml

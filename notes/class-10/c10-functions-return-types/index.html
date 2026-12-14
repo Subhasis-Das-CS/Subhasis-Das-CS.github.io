@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2. Return Types, void, Type Promotion, Nested Calls &amp; Recursion — User-Defined Methods (Functions) (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 2. Return Types, void, Type Promotion, Nested Calls &amp; Recursion under User-Defined Methods (Functions) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-functions-return-types/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="2. Return Types, void, Type Promotion, Nested Calls &amp; Recursion — User-Defined Methods (Functions) (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 2. Return Types, void, Type Promotion, Nested Calls &amp; Recursion under User-Defined Methods (Functions) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-functions-return-types/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="2. Return Types, void, Type Promotion, Nested Calls &amp; Recursion — User-Defined Methods (Functions) (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 2. Return Types, void, Type Promotion, Nested Calls &amp; Recursion under User-Defined Methods (Functions) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"2. Return Types, void, Type Promotion, Nested Calls & Recursion","description":"Study 2. Return Types, void, Type Promotion, Nested Calls & Recursion under User-Defined Methods (Functions) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-functions-return-types/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"2. Return Types, void, Type Promotion, Nested Calls & Recursion","item":"https://piandpixels.in/notes/class-10/c10-functions-return-types/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>User-Defined Methods (Functions)</span>
+      </nav>
+      <article>
+        <h1>2. Return Types, void, Type Promotion, Nested Calls &amp; Recursion — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on User-Defined Methods (Functions): 2. Return Types, void, Type Promotion, Nested Calls &amp; Recursion by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Understanding Return Types</h2>
+<p>The return type specifies the data type of the value that a method sends back to its caller using the return keyword. A method can return either nothing (void) or any valid built-in or user-defined data type.</p>
+<ul><li>Single Return Value Rule: A function can return at most ONE value per call (though that single value can be an array or object holding multiple items).</li><li>Multiple Return Statements Rule: A function MAY contain multiple return statements (e.g., inside if / else branches), but only ONE return statement executes during any single call.</li><li>Unreachable Code Rule: Executing return immediately terminates the function and sends control back to the caller. Placing any statement directly after an unconditional return causes a compile-time &quot;unreachable statement&quot; error.</li></ul>
+<table><thead><tr><th>Category</th><th>Allowed Types</th><th>Meaning</th></tr></thead><tbody><tr><td>Non-Returning</td><td>void</td><td>Performs an action (e.g., printing or updating fields) without returning any value.</td></tr><tr><td>Primitive Returning</td><td>byte, short, char, int, long, float, double, boolean</td><td>Returns a single primitive value to the caller.</td></tr><tr><td>Non-Primitive Returning</td><td>String, arrays (int[], String[]), user-defined Class, enum</td><td>Returns a reference to an object or array.</td></tr></tbody></table></section>
+<section><h2>Return Type Compatibility &amp; Type Promotion</h2>
+<p>The declared return type must match the returned expression’s data type — OR be wider/larger than it (implicit widening conversion). Returning a wider type from a narrower return type causes a compile-time error unless explicitly type-cast.</p>
+<figure><figcaption>Valid vs Invalid Return Type Conversions</figcaption><pre><code>// 1. Exact match -&gt; VALID
+int sum1(int a, int b) {
+    int s = a + b;
+    return s;
+}
+
+// 2. Wider return type (int promoted automatically to double / float) -&gt; VALID
+double sum2(int a, int b) {
+    int s = a + b;
+    return s; // Implicitly converts int to double
+}
+
+// 3. Narrower return type without cast -&gt; COMPILE-TIME ERROR
+// int sum3(double a, double b) {
+//     double s = a + b;
+//     return s; // Error: possible lossy conversion from double to int
+// }
+
+// 4. Narrower return type WITH explicit casting -&gt; VALID (fractional part lost)
+int sum4(double a, double b) {
+    double s = a + b;
+    return (int) s;
+}</code></pre></figure></section>
+<section><h2>Side-by-Side: Non-Returning (void) vs Returning (int) Factorial</h2>
+<figure><figcaption>Comparing void factorial() vs int factorial()</figcaption><pre><code>import java.util.Scanner;
+
+class FactorialDemo {
+    int n;
+
+    void input() {
+        Scanner sc = new Scanner(System.in);
+        System.out.print(&quot;Enter a number: &quot;);
+        n = sc.nextInt();
+    }
+
+    // Example 1: void function (prints directly, returns nothing)
+    void printFactorial() {
+        int p = 1;
+        for (int i = 1; i &lt;= n; i++) p *= i;
+        System.out.println(&quot;Factorial = &quot; + p);
+    }
+
+    // Example 2: returning function with multiple return statements
+    int getFactorial() {
+        if (n == 0) {
+            return 1;
+        } else {
+            int p = 1;
+            for (int i = 1; i &lt;= n; i++) p *= i;
+            return p;
+        }
+    }
+
+    public static void main(String[] args) {
+        FactorialDemo obj = new FactorialDemo();
+        obj.input();
+        obj.printFactorial();          // Simply executes
+        int k = obj.getFactorial();    // Returned value stored in k
+        System.out.println(&quot;Returned Factorial = &quot; + k);
+    }
+}</code></pre></figure></section>
+<section><h2>Calling One Function Inside Another, Nested Calls &amp; Recursion</h2>
+<ul><li>Helper Function Calls: If function A() is called inside function B(), calling B() automatically executes A() as well. Within the same class, one non-static method can call another directly without creating a second object.</li><li>Nested Function Call: Passing the return value of one method call directly as the argument to another method call — e.g., obj.square(obj.square(2)). The innermost call evaluates first.</li><li>Recursion: A process where a function calls itself directly or indirectly. Like a loop, it requires a base condition to stop.</li></ul>
+<figure><figcaption>Nested Calls &amp; Helper Function Example (nCr Combination)</figcaption><pre><code>import java.util.Scanner;
+
+class Equation {
+    int square(int x) {
+        return x * x;
+    }
+
+    // Multiple return statements (only one executes)
+    int checkEven(int n) {
+        if (n % 2 == 0) return 1;
+        else return 0;
+    }
+
+    int fact(int n) {
+        int f = 1;
+        for (int i = 1; i &lt;= n; i++) f *= i;
+        return f;
+    }
+
+    // Calls fact() directly inside printResults()
+    void printResults(int r, int n) {
+        double s = (double) fact(n) / (fact(r) * fact(n - r));
+        System.out.println(&quot;nCr = &quot; + s);
+    }
+
+    public static void main(String[] args) {
+        Equation obj = new Equation();
+
+        // Nested function call
+        System.out.println(obj.square(2));             // 4
+        System.out.println(obj.square(obj.square(2))); // square(4) -&gt; 16
+
+        // Computing 5C2 = 10.0
+        obj.printResults(2, 5);
+    }
+}</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in User-Defined Methods (Functions)</h2>
+        <ul><li><a href="/notes/class-10/c10-functions-memory-variables/">1. Syntax, Memory Allocation, Variables &amp; Variable Shadowing</a></li><li><a href="/notes/class-10/c10-functions-return-types/">2. Return Types, void, Type Promotion, Nested Calls &amp; Recursion</a></li><li><a href="/notes/class-10/c10-functions-parameters-call-pure/">3. Formal vs Actual Parameters, Call by Value/Reference &amp; Pure/Impure</a></li><li><a href="/notes/class-10/c10-functions-overloading-signature/">4. Method Prototype, Method Signature &amp; Function Overloading</a></li><li><a href="/notes/class-10/c10-functions-theory-mcqs/">5. Theory Q&amp;A, Fill-in-the-Blanks &amp; 20 Practice MCQs</a></li><li><a href="/notes/class-10/c10-functions-output-errors/">6. Find Output, Prototypes &amp; Find Errors (Solved Snippets)</a></li><li><a href="/notes/class-10/c10-functions-programming-bank/">7. Complete Programming Bank (Class Design, Overloading &amp; Exam Programs)</a></li><li><a href="/notes/class-10/c10-functions-advanced-challenges/">8. Advanced Function Challenges (8 High-Order Problems)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-functions-return-types/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

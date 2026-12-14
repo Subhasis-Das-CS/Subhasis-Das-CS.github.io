@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>5. Types of Errors in Java (Compilation, Runtime &amp; Logical — 16 Solved Drills) — Operators, Input (Scanner), Math Library &amp; Errors (ICSE Class 8) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 5. Types of Errors in Java (Compilation, Runtime &amp; Logical — 16 Solved Drills) under Operators, Input (Scanner), Math Library &amp; Errors for ICSE Class 8 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 8, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-8/c9-errors-types-drills/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="5. Types of Errors in Java (Compilation, Runtime &amp; Logical — 16 Solved Drills) — Operators, Input (Scanner), Math Library &amp; Errors (ICSE Class 8) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 5. Types of Errors in Java (Compilation, Runtime &amp; Logical — 16 Solved Drills) under Operators, Input (Scanner), Math Library &amp; Errors for ICSE Class 8 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-8/c9-errors-types-drills/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="5. Types of Errors in Java (Compilation, Runtime &amp; Logical — 16 Solved Drills) — Operators, Input (Scanner), Math Library &amp; Errors (ICSE Class 8) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 5. Types of Errors in Java (Compilation, Runtime &amp; Logical — 16 Solved Drills) under Operators, Input (Scanner), Math Library &amp; Errors for ICSE Class 8 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"5. Types of Errors in Java (Compilation, Runtime & Logical — 16 Solved Drills)","description":"Study 5. Types of Errors in Java (Compilation, Runtime & Logical — 16 Solved Drills) under Operators, Input (Scanner), Math Library & Errors for ICSE Class 8 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-8/c9-errors-types-drills/","educationalLevel":"ICSE Class 8","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 8 (ICSE)","item":"https://piandpixels.in/notes/class-8/"},{"@type":"ListItem","position":4,"name":"5. Types of Errors in Java (Compilation, Runtime & Logical — 16 Solved Drills)","item":"https://piandpixels.in/notes/class-8/c9-errors-types-drills/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-8/">Class 8 (ICSE)</a> &rsaquo;
+        <span>Operators, Input (Scanner), Math Library &amp; Errors</span>
+      </nav>
+      <article>
+        <h1>5. Types of Errors in Java (Compilation, Runtime &amp; Logical — 16 Solved Drills) — Class 8 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 8 (ICSE) notes on Operators, Input (Scanner), Math Library &amp; Errors: 5. Types of Errors in Java (Compilation, Runtime &amp; Logical — 16 Solved Drills) by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Three Types of Errors in Java</h2>
+<table><thead><tr><th>Error Type</th><th>When Detected</th><th>Cause</th><th>Classic Examples</th></tr></thead><tbody><tr><td>1. Compilation (Syntax) Error</td><td>At Compile Time (before running)</td><td>Grammatical mistakes, missing semicolons/braces, misspelled keywords, undeclared variables, or type mismatches.</td><td>int a = 10  (missing ;)
+inta = 10;  (missing space)
+int a = 12.5;  (type mismatch)
+int a = &quot;HI&quot;;</td></tr><tr><td>2. Runtime Error (Exception)</td><td>During Execution (while running)</td><td>Program compiles cleanly, but hits an illegal operation while executing (program crashes abnormally).</td><td>int k = a / 0;  (ArithmeticException)
+int a = 1/2; int b = c / a;  (divide by 0!)
+arr[5] on size-5 array (ArrayIndexOutOfBoundsException)</td></tr><tr><td>3. Logical Error</td><td>Neither compiler nor JVM catches it!</td><td>Program compiles AND runs without crashing, but produces the WRONG output due to flawed logic.</td><td>int a = 10 + 20; System.out.println(&quot;Difference=&quot; + a);
+Infinite loop: for (int i = 10; i &gt;= 0; i++)</td></tr></tbody></table></section>
+<section><h2>Part A: All 12 Solved Drills (From Find Errors Sheet)</h2>
+<section><article><h3>1. System.out.println(&quot;Hello World&quot;)  (inside main)</h3><p>Compilation (Syntax) Error: Missing semicolon (;) at the end of the println statement.</p></article>
+<article><h3>2. public class Test { public static void main(String args[]) { System.out.println(&quot;Java Programming&quot;);</h3><p>Compilation (Syntax) Error: Missing two closing curly braces (} }) for the main() method and class Test.</p></article>
+<article><h3>3. int x = 10, y = 0; System.out.println(&quot;Result: &quot; + (x / y));</h3><p>Runtime Error (ArithmeticException: / by zero): Dividing integer 10 by 0 crashes at execution time.</p></article>
+<article><h3>4. String str; System.out.println(str.length());</h3><p>Compilation Error: &quot;variable str might not have been initialized&quot; (local variables receive no default value). Note: If written as String str = null;, it compiles but throws a Runtime Error (NullPointerException).</p></article>
+<article><h3>5. for (int i = 10; i &gt;= 0; i++) { System.out.println(i); }</h3><p>Logical Error (Infinite Loop): i starts at 10 and increments (10, 11, 12...), so i &gt;= 0 remains true (until int overflow). Fix: Change i++ to i--.</p></article>
+<article><h3>6. Swapping attempt: int a = 5, b = 10; a = b; b = a; System.out.println(&quot;a: &quot; + a + &quot;, b: &quot; + b);</h3><p>Logical Error: Overwriting a with b loses the original value 5, so both a and b become 10! Fix: Use a temporary variable (int temp = a; a = b; b = temp;).</p></article>
+<article><h3>7. int x = 10; System.out.println(y);</h3><p>Compilation Error: &quot;cannot find symbol: variable y&quot; — variable y was never declared.</p></article>
+<article><h3>8. Fibonacci attempt inside loop: int next = a + b; System.out.print(next + &quot; &quot;); a = b; b = a;</h3><p>Logical Error: Writing &quot;b = a;&quot; instead of &quot;b = next;&quot; sets b equal to itself, printing 0 1 1 2 2 2 ... instead of Fibonacci numbers. Fix: Change b = a; to b = next;.</p></article>
+<article><h3>9. int arr[] = {1, 2, 3, 4, 5}; System.out.println(arr[5]);</h3><p>Runtime Error (ArrayIndexOutOfBoundsException): Valid indices for 5 elements are 0 to 4, so arr[5] is out of bounds.</p></article>
+<article><h3>10. Calling printMessage(); when method is defined as public static void PrintMessage()</h3><p>Compilation Error: Java is case-sensitive — printMessage() does not match PrintMessage().</p></article>
+<article><h3>11. int a = &quot;HI&quot;;</h3><p>Compilation Error (Type Mismatch): String literal &quot;HI&quot; cannot be assigned to an int variable.</p></article>
+<article><h3>12. int a = 5, b = 10; int s = a / (b - b);</h3><p>Runtime Error (ArithmeticException: / by zero): b - b evaluates to 0, causing division by zero at runtime.</p></article></section></section>
+<section><h2>Part B: 4 More Error Drills (From Snippets Class 9 Sheet)</h2>
+<section><article><h3>13. int a = &quot;Hello&quot;;</h3><p>Compilation Error (Type Mismatch): Cannot convert String to int.</p></article>
+<article><h3>14. int x = 10, y = 5; int c = (x * y) / (x % y);</h3><p>Runtime Error (ArithmeticException: / by zero): 10 % 5 = 0, so Java evaluates 50 / 0 at runtime!</p></article>
+<article><h3>15. int a = Math.pow(2, 3);</h3><p>Compilation Error (Lossy Conversion / Type Mismatch): Math.pow() returns double (8.0), which cannot be stored in int without explicit casting ((int) Math.pow(2, 3)) or declaring double a.</p></article>
+<article><h3>16. System.out.print(&quot;Sum=&quot;(2 * 4));</h3><p>Compilation (Syntax) Error: Missing + concatenation operator between &quot;Sum=&quot; and (2 * 4). Fix: System.out.print(&quot;Sum=&quot; + (2 * 4));.</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Operators, Input (Scanner), Math Library &amp; Errors</h2>
+        <ul><li><a href="/notes/class-8/c9-op-types-precedence/">1. Operators in Java: Arithmetic, Relational, Logical, Unary &amp; Precedence</a></li><li><a href="/notes/class-8/c9-op-conditions-modular/">2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic</a></li><li><a href="/notes/class-8/c9-input-scanner-comments/">3. Input Using Scanner Class &amp; Comments in Java</a></li><li><a href="/notes/class-8/c9-math-library/">4. Math Library Functions, Constants &amp; Math.random() Range Formula</a></li><li><a href="/notes/class-8/c9-errors-types-drills/">5. Types of Errors in Java (Compilation, Runtime &amp; Logical — 16 Solved Drills)</a></li><li><a href="/notes/class-8/c9-op-math-snippets/">6. Solved Output &amp; Expression Drills (Arithmetic, Math &amp; Test 1 SAQs)</a></li><li><a href="/notes/class-8/c9-op-input-math-practice/">7. Practice MCQs &amp; Solved Scanner / Math Programs</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-8/c9-errors-types-drills/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

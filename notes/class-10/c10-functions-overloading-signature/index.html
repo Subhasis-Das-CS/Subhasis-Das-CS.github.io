@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>4. Method Prototype, Method Signature &amp; Function Overloading — User-Defined Methods (Functions) (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 4. Method Prototype, Method Signature &amp; Function Overloading under User-Defined Methods (Functions) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-functions-overloading-signature/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="4. Method Prototype, Method Signature &amp; Function Overloading — User-Defined Methods (Functions) (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 4. Method Prototype, Method Signature &amp; Function Overloading under User-Defined Methods (Functions) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-functions-overloading-signature/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="4. Method Prototype, Method Signature &amp; Function Overloading — User-Defined Methods (Functions) (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 4. Method Prototype, Method Signature &amp; Function Overloading under User-Defined Methods (Functions) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"4. Method Prototype, Method Signature & Function Overloading","description":"Study 4. Method Prototype, Method Signature & Function Overloading under User-Defined Methods (Functions) for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-functions-overloading-signature/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"4. Method Prototype, Method Signature & Function Overloading","item":"https://piandpixels.in/notes/class-10/c10-functions-overloading-signature/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>User-Defined Methods (Functions)</span>
+      </nav>
+      <article>
+        <h1>4. Method Prototype, Method Signature &amp; Function Overloading — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on User-Defined Methods (Functions): 4. Method Prototype, Method Signature &amp; Function Overloading by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>Method Header (Prototype) vs Method Signature</h2>
+<p>Students often confuse Function Prototype (Header) with Method Signature in 1-mark and 2-mark ICSE questions. Know the exact difference:</p>
+<ul><li>Method Prototype / Header: The complete first line of a function — includes return type, function name, and parameter list with variable names (e.g., double product(int a, double b, char ch)).</li><li>Method Signature: ONLY the method name + parameter list (parameter data types and their order). It does NOT include the return type, access specifier, or static keyword.</li></ul>
+<table><thead><tr><th>Method Header (Prototype)</th><th>Method Signature</th></tr></thead><tbody><tr><td>public void print(int a)</td><td>print(int)</td></tr><tr><td>public void print(double b)</td><td>print(double)</td></tr><tr><td>public void print(int a, int b)</td><td>print(int, int)</td></tr><tr><td>double product(int a, double b, char ch)</td><td>product(int, double, char)</td></tr><tr><td>int sum(int a, char ch, float f)</td><td>sum(int, char, float)</td></tr></tbody></table>
+<aside><strong>Quick Prototype Practice (Board Format):</strong> <p>Q: Write prototype of a function &quot;hello&quot; that takes an integer and returns a character -&gt; char hello(int a). Q: Takes a String and char and returns int -&gt; int check(String s, char ch). Q: Takes a char and an int and returns a String -&gt; String display(char ch, int n).</p></aside></section>
+<section><h2>Function Overloading (Compile-Time Polymorphism)</h2>
+<p>Function Overloading (Method Overloading) allows a class to define multiple methods with the exact same name as long as their parameter lists (method signatures) are different. It implements Compile-Time Polymorphism (Static Binding) because the Java compiler decides which version to call at compile time.</p>
+<ol><li>Different NUMBER of parameters: sum(int a) vs sum(int a, int b)</li><li>Different DATA TYPES of parameters: sum(int a, int b) vs sum(int a, double b)</li><li>Different ORDER of parameter types: sum(int a, double b) vs sum(double b, int a)</li></ol>
+<figure><figcaption>Function Overloading Example (Class Apple)</figcaption><pre><code>class Apple {
+    void sum(int a) {
+        System.out.println(a + 5);
+    }
+
+    void sum(int a, int b) {
+        System.out.println(a + b);
+    }
+
+    void sum(int a, double b) {
+        System.out.println(a + b);
+    }
+
+    void sum(double b, int a) {
+        System.out.println(a + b);
+    }
+
+    public static void main(String[] args) {
+        Apple obj = new Apple();
+        obj.sum(10);          // Calls sum(int)         -&gt; 15
+        obj.sum(10, 15);      // Calls sum(int, int)    -&gt; 25
+        obj.sum(15, 12.5);    // Calls sum(int, double) -&gt; 27.5
+        obj.sum(10.5, 10);    // Calls sum(double, int) -&gt; 20.5
+    }
+}</code></pre></figure>
+<aside><strong>Return Type Alone CANNOT Overload a Method!:</strong> <p>Having &quot;void area(int a)&quot; and &quot;int area(int n)&quot; in the same class causes a COMPILE-TIME ERROR (&quot;method area(int) is already defined&quot;) because both have the identical signature area(int). Changing parameter names (a vs n) or return type (void vs int) does NOT overload a method. Fix it by changing the parameter count or data type (e.g., int area(double n)).</p></aside></section>
+      </article>
+      <aside>
+        <h2>More in User-Defined Methods (Functions)</h2>
+        <ul><li><a href="/notes/class-10/c10-functions-memory-variables/">1. Syntax, Memory Allocation, Variables &amp; Variable Shadowing</a></li><li><a href="/notes/class-10/c10-functions-return-types/">2. Return Types, void, Type Promotion, Nested Calls &amp; Recursion</a></li><li><a href="/notes/class-10/c10-functions-parameters-call-pure/">3. Formal vs Actual Parameters, Call by Value/Reference &amp; Pure/Impure</a></li><li><a href="/notes/class-10/c10-functions-overloading-signature/">4. Method Prototype, Method Signature &amp; Function Overloading</a></li><li><a href="/notes/class-10/c10-functions-theory-mcqs/">5. Theory Q&amp;A, Fill-in-the-Blanks &amp; 20 Practice MCQs</a></li><li><a href="/notes/class-10/c10-functions-output-errors/">6. Find Output, Prototypes &amp; Find Errors (Solved Snippets)</a></li><li><a href="/notes/class-10/c10-functions-programming-bank/">7. Complete Programming Bank (Class Design, Overloading &amp; Exam Programs)</a></li><li><a href="/notes/class-10/c10-functions-advanced-challenges/">8. Advanced Function Challenges (8 High-Order Problems)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-functions-overloading-signature/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

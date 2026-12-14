@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>5. Transformations: Mirror, Row/Diagonal Swap, Sorting, 90° Rotate &amp; Multiplication — Two-Dimensional (2D) Arrays (ICSE Class 10) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 5. Transformations: Mirror, Row/Diagonal Swap, Sorting, 90° Rotate &amp; Multiplication under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-arrays2d-transformations/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="5. Transformations: Mirror, Row/Diagonal Swap, Sorting, 90° Rotate &amp; Multiplication — Two-Dimensional (2D) Arrays (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 5. Transformations: Mirror, Row/Diagonal Swap, Sorting, 90° Rotate &amp; Multiplication under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-arrays2d-transformations/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="5. Transformations: Mirror, Row/Diagonal Swap, Sorting, 90° Rotate &amp; Multiplication — Two-Dimensional (2D) Arrays (ICSE Class 10) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 5. Transformations: Mirror, Row/Diagonal Swap, Sorting, 90° Rotate &amp; Multiplication under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"5. Transformations: Mirror, Row/Diagonal Swap, Sorting, 90° Rotate & Multiplication","description":"Study 5. Transformations: Mirror, Row/Diagonal Swap, Sorting, 90° Rotate & Multiplication under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-arrays2d-transformations/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"5. Transformations: Mirror, Row/Diagonal Swap, Sorting, 90° Rotate & Multiplication","item":"https://piandpixels.in/notes/class-10/c10-arrays2d-transformations/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-10/">Class 10 (ICSE)</a> &rsaquo;
+        <span>Two-Dimensional (2D) Arrays</span>
+      </nav>
+      <article>
+        <h1>5. Transformations: Mirror, Row/Diagonal Swap, Sorting, 90° Rotate &amp; Multiplication — Class 10 (ICSE) | Pi &amp; Pixels</h1>
+        <p>Complete Class 10 (ICSE) notes on Two-Dimensional (2D) Arrays: 5. Transformations: Mirror, Row/Diagonal Swap, Sorting, 90° Rotate &amp; Multiplication by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>1. Mirror Matrix, Swap First &amp; Last Rows, Swap Diagonals &amp; Even/Odd Mask</h2>
+<p>Mirror Matrix reverses every row from left to right: m[i][j] = a[i][C - 1 - j]. Swapping the first and last rows swaps a[0][j] with a[R - 1][j] for every column j. Swapping the left and right diagonals swaps a[i][i] with a[i][n - 1 - i] for every row i.</p>
+<figure><figcaption>MatrixTransformations.java (Q13, Q19, Revision Q12 &amp; SwapDiag)</figcaption><pre><code>class MatrixTransformations {
+    static void printMatrix(int a[][]) {
+        for (int i = 0; i &lt; a.length; i++) {
+            for (int j = 0; j &lt; a[i].length; j++) System.out.print(a[i][j] + &quot;\t&quot;);
+            System.out.println();
+        }
+    }
+
+    public static void main(String[] args) {
+        // 1. Mirror Matrix (Q13)
+        int a[][] = {
+            { 5, 10, 15 },
+            { 20, 25, 30 },
+            { 35, 40, 45 }
+        };
+        int R = a.length, C = a[0].length;
+        int mirror[][] = new int[R][C];
+        for (int i = 0; i &lt; R; i++) {
+            for (int j = 0; j &lt; C; j++) {
+                mirror[i][j] = a[i][C - 1 - j];
+            }
+        }
+        System.out.println(&quot;Mirror Matrix:&quot;);
+        printMatrix(mirror);
+
+        // 2. Swap First and Last Rows (Q19)
+        for (int j = 0; j &lt; C; j++) {
+            int temp = a[0][j];
+            a[0][j] = a[R - 1][j];
+            a[R - 1][j] = temp;
+        }
+
+        // 3. Swap Left &amp; Right Diagonals (Square matrix)
+        for (int i = 0; i &lt; R; i++) {
+            int temp = a[i][i];
+            a[i][i] = a[i][R - 1 - i];
+            a[i][R - 1 - i] = temp;
+        }
+
+        // 4. Replace Even with 0 and Odd with 1 (Revision Q12)
+        int mod[][] = { {4, 7, 2}, {9, 6, 1} };
+        for (int i = 0; i &lt; mod.length; i++) {
+            for (int j = 0; j &lt; mod[i].length; j++) {
+                mod[i][j] = (mod[i][j] % 2 == 0) ? 0 : 1;
+            }
+        }
+        System.out.println(&quot;Even-&gt;0 / Odd-&gt;1 Matrix:&quot;);
+        printMatrix(mod);
+    }
+}</code></pre></figure></section>
+<section><h2>2. Sorting All Matrix Elements (Q11) &amp; Sorting Each Row Individually</h2>
+<p>To sort ALL elements of an R × C matrix in ascending order: (1) Flatten all R × C elements into a 1D array temp[], (2) Sort temp[] using Selection or Bubble Sort, and (3) Copy temp[] back row-by-row into the 2D array.</p>
+<figure><figcaption>MatrixSorting.java (Full Matrix Sort &amp; Row-Wise Sort)</figcaption><pre><code>class MatrixSorting {
+    // Q11: Sort ALL elements of an R x C matrix in ascending order
+    static void sortFullMatrix(int a[][]) {
+        int R = a.length, C = a[0].length;
+        int temp[] = new int[R * C];
+        int k = 0;
+
+        // Step 1: Flatten 2D -&gt; 1D
+        for (int i = 0; i &lt; R; i++)
+            for (int j = 0; j &lt; C; j++)
+                temp[k++] = a[i][j];
+
+        // Step 2: Sort 1D array (Selection Sort)
+        for (int i = 0; i &lt; temp.length - 1; i++) {
+            int m = i;
+            for (int j = i + 1; j &lt; temp.length; j++)
+                if (temp[j] &lt; temp[m]) m = j;
+            int t = temp[i]; temp[i] = temp[m]; temp[m] = t;
+        }
+
+        // Step 3: Refill 1D -&gt; 2D
+        k = 0;
+        for (int i = 0; i &lt; R; i++)
+            for (int j = 0; j &lt; C; j++)
+                a[i][j] = temp[k++];
+    }
+
+    // Bonus: Sort EACH individual row in ascending order (in-place)
+    static void sortEachRow(int grid[][]) {
+        for (int i = 0; i &lt; grid.length; i++) {
+            int cols = grid[i].length;
+            for (int p = 0; p &lt; cols - 1; p++) {
+                for (int q = 0; q &lt; cols - 1 - p; q++) {
+                    if (grid[i][q] &gt; grid[i][q + 1]) {
+                        int t = grid[i][q];
+                        grid[i][q] = grid[i][q + 1];
+                        grid[i][q + 1] = t;
+                    }
+                }
+            }
+        }
+    }
+
+    public static void main(String[] args) {
+        int m[][] = { {9, 3, 5}, {2, 8, 1}, {7, 4, 6} };
+        sortFullMatrix(m);
+        for (int i = 0; i &lt; m.length; i++) {
+            for (int j = 0; j &lt; m[i].length; j++) System.out.print(m[i][j] + &quot; &quot;);
+            System.out.println();
+        }
+    }
+}</code></pre></figure></section>
+<section><h2>3. Bonus Challenges: 90° Clockwise Rotation, Inner-Zero Boundary &amp; Matrix Multiplication</h2>
+<section><article><h3>Show Solution: Rotate a Square Matrix 90° Clockwise + Replace Inner Elements with 0</h3><p>Trick for 90° Clockwise Rotation: Step 1 — Take Transpose of the matrix; Step 2 — Reverse every row (Mirror)! Or directly place rot[j][n - 1 - i] = a[i][j].</p></article>
+<article><h3>Show Solution: Matrix Multiplication (m × n multiplied by n × p → m × p)</h3><p>Two matrices A (m × n) and B (n × p) can be multiplied only when columns of A == rows of B. Each cell res[i][j] is the dot product of row i of A and column j of B.</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Two-Dimensional (2D) Arrays</h2>
+        <ul><li><a href="/notes/class-10/c10-arrays2d-fundamentals/">1. Fundamentals, Memory Structure, Order, Size &amp; Jagged Arrays</a></li><li><a href="/notes/class-10/c10-arrays2d-geometry/">2. Matrix Geometry &amp; Index Conditions (Diagonals, Triangles, Boundary)</a></li><li><a href="/notes/class-10/c10-arrays2d-core-ops/">3. Core Operations: Row/Col Sums, Diagonals, Boundary, Min/Max &amp; Transpose</a></li><li><a href="/notes/class-10/c10-arrays2d-special-matrices/">4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square</a></li><li><a href="/notes/class-10/c10-arrays2d-transformations/">5. Transformations: Mirror, Row/Diagonal Swap, Sorting, 90° Rotate &amp; Multiplication</a></li><li><a href="/notes/class-10/c10-arrays2d-mcqs/">6. Complete MCQ Bank (20 Board-Style Questions)</a></li><li><a href="/notes/class-10/c10-arrays2d-output-errors/">7. Find Output &amp; Find Errors (All 22 Solved Snippets)</a></li><li><a href="/notes/class-10/c10-arrays2d-worksheet/">8. Complete Practice Worksheet (All 20 Core + 13 Revision Questions)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-10/c10-arrays2d-transformations/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3. Lecture Masterclass Part 2: Digits, Palindromes, √n Prime &amp; Base Conversions — Recursion (Recurrence Relations &amp; ISC Programs) (ISC Class 11) | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Study 3. Lecture Masterclass Part 2: Digits, Palindromes, √n Prime &amp; Base Conversions under Recursion (Recurrence Relations &amp; ISC Programs) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta name="keywords" content="ISC Class 11, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-11/c11-recursion-lecture-part2/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="3. Lecture Masterclass Part 2: Digits, Palindromes, √n Prime &amp; Base Conversions — Recursion (Recurrence Relations &amp; ISC Programs) (ISC Class 11) | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 3. Lecture Masterclass Part 2: Digits, Palindromes, √n Prime &amp; Base Conversions under Recursion (Recurrence Relations &amp; ISC Programs) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-11/c11-recursion-lecture-part2/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="3. Lecture Masterclass Part 2: Digits, Palindromes, √n Prime &amp; Base Conversions — Recursion (Recurrence Relations &amp; ISC Programs) (ISC Class 11) | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 3. Lecture Masterclass Part 2: Digits, Palindromes, √n Prime &amp; Base Conversions under Recursion (Recurrence Relations &amp; ISC Programs) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"3. Lecture Masterclass Part 2: Digits, Palindromes, √n Prime & Base Conversions","description":"Study 3. Lecture Masterclass Part 2: Digits, Palindromes, √n Prime & Base Conversions under Recursion (Recurrence Relations & ISC Programs) for ISC Class 11 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-11/c11-recursion-lecture-part2/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"3. Lecture Masterclass Part 2: Digits, Palindromes, √n Prime & Base Conversions","item":"https://piandpixels.in/notes/class-11/c11-recursion-lecture-part2/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-11/">Class 11 (ISC)</a> &rsaquo;
+        <span>Recursion (Recurrence Relations &amp; ISC Programs)</span>
+      </nav>
+      <article>
+        <h1>3. Lecture Masterclass Part 2: Digits, Palindromes, √n Prime &amp; Base Conversions — Class 11 (ISC) | Pi &amp; Pixels</h1>
+        <p>Complete Class 11 (ISC) notes on Recursion (Recurrence Relations &amp; ISC Programs): 3. Lecture Masterclass Part 2: Digits, Palindromes, √n Prime &amp; Base Conversions by Subhasis Das at Pi &amp; Pixels.</p>
+        <section><h2>1. Digit-Oriented Recursion: Sum &amp; Product of Digits</h2>
+<p>For any positive integer n, integer division by 10 separates the last digit (n mod 10) from the remaining prefix (⌊n / 10⌋), immediately defining both digit recurrences.</p>
+<figure><figcaption>Java Implementation — sumDigits(int n) &amp; prodDigits(int n)</figcaption><pre><code>static int sumDigits(int n) {
+    if (n == 0) return 0;
+    else return (n % 10) + sumDigits(n / 10);
+}
+
+static int prodDigits(int n) {
+    if (n == 0) return 1;
+    else return (n % 10) * prodDigits(n / 10);
+}</code></pre></figure></section>
+<section><h2>2. Reverse a Number &amp; Number Palindrome (Tail-Recursive Accumulator)</h2>
+<p>Passing an accumulator r (initialized to 0) eliminates global variables completely. For Number Palindrome, a third parameter N preserves the original number down to the base case for direct comparison.</p>
+<figure><figcaption>Java Implementation — reverse(int n, int r) &amp; pal(int n, int r, int num)</figcaption><pre><code>static int reverse(int n, int r) {
+    if (n == 0) return r;
+    int d = n % 10;
+    return reverse(n / 10, r * 10 + d);
+}
+
+static boolean pal(int n, int r, int num) {
+    if (n == 0) {
+        return r == num;
+    }
+    int d = n % 10;
+    return pal(n / 10, r * 10 + d, num);
+}</code></pre></figure></section>
+<section><h2>3. String Palindrome Check (Two-Pointer Approach)</h2>
+<p>Start with left pointer f = 0 and right pointer l = |s| − 1. Compare symmetric characters s[f] and s[l] while shrinking inward; crossing pointers (f ≥ l) proves symmetry without allocating extra Strings.</p>
+<figure><figcaption>Java Implementation — isPalin(String s, int f, int l)</figcaption><pre><code>static boolean isPalin(String s, int f, int l) {
+    if (f &gt;= l) {
+        return true;
+    } else if (s.charAt(f) != s.charAt(l)) {
+        return false;
+    } else {
+        return isPalin(s, f + 1, l - 1);
+    }
+}</code></pre></figure></section>
+<section><h2>4. Optimized Recursive Prime Check (√n Factor-Pairing Logic)</h2>
+<p>Divisors of any composite number occur in symmetric pairs around √n. Testing candidate divisors i = 2, 3, ... up to i² ≤ n suffices to determine primality.</p>
+<figure><figcaption>Java Implementation — isPrime(int n, int i)</figcaption><pre><code>static boolean isPrime(int n, int i) {
+    if (n &lt; 2) {
+        return false;
+    }
+    if (i * i &gt; n) {
+        return true;
+    }
+    if (n % i == 0) {
+        return false;
+    }
+    return isPrime(n, i + 1);
+}</code></pre></figure>
+<aside><strong>Base-Case Order Matters for n = 1:</strong> <p>Always check n &lt; 2 BEFORE i * i &gt; n. Otherwise, calling isPrime(1, 2) evaluates 2² &gt; 1 as true and wrongly classifies 1 as prime.</p></aside></section>
+<section><h2>5. Recursive Number System Conversions (Decimal ↔ Binary)</h2>
+<p>Decimal-to-Binary shifts the recursive binary prefix left by one decimal place (multiplying by 10) and appends the remainder bit (n mod 2). Binary-to-Decimal can be written either with positional weight 2^k or in the 1-parameter factored form.</p>
+<figure><figcaption>Java Implementation — decToBin, binToDec &amp; binToDecFast</figcaption><pre><code>static int decToBin(int n) {
+    if (n == 0) return 0;
+    else return decToBin(n / 2) * 10 + (n % 2);
+}
+
+static int binToDec(int n, int k) {
+    if (n == 0) return 0;
+    else return binToDec(n / 10, k + 1) + (n % 10) * (int) Math.pow(2, k);
+}
+
+static int binToDecFast(int n) {
+    if (n == 0) return 0;
+    else return 2 * binToDecFast(n / 10) + (n % 10);
+}</code></pre></figure></section>
+      </article>
+      <aside>
+        <h2>More in Recursion (Recurrence Relations &amp; ISC Programs)</h2>
+        <ul><li><a href="/notes/class-11/c11-recursion-theory-stack/">1. Recursion Theory: Base Case, Call Stack, Types &amp; Recursion vs Iteration</a></li><li><a href="/notes/class-11/c11-recursion-lecture-part1/">2. Lecture Masterclass Part 1: Recurrence Relations (Sum, Factorial, Power, Series &amp; Fibonacci)</a></li><li><a href="/notes/class-11/c11-recursion-lecture-part2/">3. Lecture Masterclass Part 2: Digits, Palindromes, √n Prime &amp; Base Conversions</a></li><li><a href="/notes/class-11/c11-recursion-isc-programs-a/">4. ISC Board Recursion Programs — Set A (Perni, Emirp, Happy, Combination, SeriesSum)</a></li><li><a href="/notes/class-11/c11-recursion-isc-programs-b/">5. ISC Board Recursion Programs — Set B (ArmNum, DeciOct, NumDude, Binary Search &amp; Tower of Hanoi)</a></li><li><a href="/notes/class-11/c11-recursion-dry-run-snippets/">6. Recursive Output Tracing &amp; Dry-Run Drills (All 8 Drive Board Snippets)</a></li><li><a href="/notes/class-11/c11-recursion-mcqs/">7. Complete Practice Bank (15 ISC Board MCQs &amp; Theory Questions)</a></li><li><a href="/notes/class-11/c11-recursion-80-question-bank/">8. Complete 80-Question Recursion Practice Bank (All 13 Categories)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-11/c11-recursion-lecture-part2/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>

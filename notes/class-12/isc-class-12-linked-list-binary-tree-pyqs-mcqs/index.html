@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ISC Class 12 Linked List &amp; Binary Tree PYQs + 20 MCQs | Pi &amp; Pixels</title>
+    <script type="module" crossorigin src="/assets/index-CtarjlvO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CLiniS_H.css">
+      <meta name="description" content="Practice classic ISC Section C Binary Tree analysis questions (root, external/internal nodes, height, size, traversals) plus 20 MCQs covering Linked Lists and Binary Trees." />
+    <meta name="keywords" content="ISC Section C Binary Tree question, Linked List MCQs ISC, Binary Tree MCQs ISC, ISC Class 12 Computer Science, Singly Linked List Java ISC, Doubly Linked List Palindrome Java, LinkedStack LinkedQueue ISC, Binary Tree Preorder Inorder Postorder, Construct Binary Tree from traversals, Binary Tree height max nodes formulas, ISC Class 12, Pi &amp; Pixels" />
+    <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-linked-list-binary-tree-pyqs-mcqs/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:title" content="ISC Class 12 Linked List &amp; Binary Tree PYQs + 20 MCQs | Pi &amp; Pixels" />
+    <meta property="og:description" content="Practice classic ISC Section C Binary Tree analysis questions (root, external/internal nodes, height, size, traversals) plus 20 MCQs covering Linked Lists and Binary Trees." />
+    <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-linked-list-binary-tree-pyqs-mcqs/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ISC Class 12 Linked List &amp; Binary Tree PYQs + 20 MCQs | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Practice classic ISC Section C Binary Tree analysis questions (root, external/internal nodes, height, size, traversals) plus 20 MCQs covering Linked Lists and Binary Trees." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Linked Lists & Binary Trees — Solved ISC Section C Tree PYQs & 20 Board MCQs","description":"Practice classic ISC Section C Binary Tree analysis questions (root, external/internal nodes, height, size, traversals) plus 20 MCQs covering Linked Lists and Binary Trees.","url":"https://piandpixels.in/notes/class-12/isc-class-12-linked-list-binary-tree-pyqs-mcqs/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"6. Complete Practice Bank (ISC Board Tree PYQs Solved + 20 Linked List & Tree MCQs)","item":"https://piandpixels.in/notes/class-12/isc-class-12-linked-list-binary-tree-pyqs-mcqs/"}]}]</script>
+  </head>
+  <body>
+    <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
+      <nav aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/notes/">Study Hub</a> &rsaquo;
+        <a href="/notes/class-12/">Class 12 (ISC)</a> &rsaquo;
+        <span>Linked Lists &amp; Binary Trees (Traversals, Reconstruction &amp; BST)</span>
+      </nav>
+      <article>
+        <h1>Linked Lists &amp; Binary Trees — Solved ISC Section C Tree PYQs &amp; 20 Board MCQs</h1>
+        <p>Practice classic ISC Section C Binary Tree analysis questions (root, external/internal nodes, height, size, traversals) plus 20 MCQs covering Linked Lists and Binary Trees.</p>
+        <section><h2>Part A: Classic ISC Section C Binary Tree Questions (3–5 Marks Each)</h2>
+<section><article><h3>ISC Board Tree Question 1 (4 Marks): Refer to the labeled Binary Tree in Subtopic 4 (Root A; B has children D, E; C has children F, G; E has children H, I). Answer:
+(i) State the Root and all External (Leaf) nodes.
+(ii) Write the Preorder, Inorder, and Postorder traversals.
+(iii) State the Size of the right subtree of A and the Level of node H (Root at Level 0).
+(iv) List the Ancestors of node I.</h3><p>(i) Root: A. External (Leaf) Nodes: D, F, G, H, I.
+(ii) Traversals:
+• Preorder (N–L–R): A, B, D, E, H, I, C, F, G
+• Inorder (L–N–R): D, B, H, E, I, A, F, C, G
+• Postorder (L–R–N): D, H, I, E, B, F, G, C, A
+(iii) Right subtree of A = {C, F, G} → Size = 3. Level of node H = 3 (path A → B → E → H has 3 edges).
+(iv) Ancestors of node I: E, B, A.</p></article>
+<article><h3>ISC Board Tree Question 2 (3 Marks): Differentiate between:
+(a) Internal Node vs External Node.
+(b) Depth of a Node vs Height of a Binary Tree.
+(c) Linear Data Structure vs Non-Linear Data Structure.</h3><p>(a) Internal Node has at least one child (degree $\ge 1$), whereas an External (Leaf) Node has zero children (degree $= 0$).
+(b) Depth of a node is the path length from the Root DOWN to that node (root has depth $0$), whereas Height of a tree is the longest path length from the Root down to the deepest leaf.
+(c) In Linear structures (Arrays, Linked Lists, Stacks, Queues) elements follow a sequential single-level order (1-to-1 adjacency), whereas in Non-Linear structures (Trees, Graphs) elements are arranged hierarchically or in networks (1-to-many / many-to-many adjacency).</p></article></section></section>
+<section><h2>Part B: 20 ISC Board &amp; Examination MCQs (Linked Lists &amp; Binary Trees)</h2>
+<section><article><h3>MCQ 1. In a Singly Linked List, each node contains:
+(a) Data only   (b) Data and previous pointer   (c) Data and next pointer   (d) Previous and next pointers</h3><p>Correct Option: (c) Data and next pointer.</p></article>
+<article><h3>MCQ 2. The link/next field of the last node in a Singly Linked List points to:
+(a) First node   (b) Itself   (c) null   (d) Random location</h3><p>Correct Option: (c) null.</p></article>
+<article><h3>MCQ 3. The first node of a Linked List is commonly accessed through which reference variable?
+(a) temp   (b) rear   (c) start (or head)   (d) null</h3><p>Correct Option: (c) start (or head).</p></article>
+<article><h3>MCQ 4. Traversing a Linked List means:
+(a) Inserting nodes   (b) Deleting nodes   (c) Visiting every node one by one   (d) Sorting nodes</h3><p>Correct Option: (c) Visiting every node one by one.</p></article>
+<article><h3>MCQ 5. In Java, a Linked List node is implemented using a:
+(a) Primitive array   (b) Self-referential Class   (c) Switch statement   (d) Interface only</h3><p>Correct Option: (b) Self-referential Class.</p></article>
+<article><h3>MCQ 6. What is the time complexity of inserting a new node at the BEGINNING of a Singly Linked List?
+(a) $O(1)$   (b) $O(\log n)$   (c) $O(n)$   (d) $O(n^2)$</h3><p>Correct Option: (a) $O(1)$ (constant time — just 2 pointer assignments).</p></article>
+<article><h3>MCQ 7. What is the time complexity of searching for a key in an unsorted Singly Linked List of $n$ nodes?
+(a) $O(1)$   (b) $O(\log n)$   (c) $O(n)$   (d) $O(n \log n)$</h3><p>Correct Option: (c) $O(n)$ (Binary Search is NOT efficient on Linked Lists because random access takes $O(n)$!).</p></article>
+<article><h3>MCQ 8. Which Linked List variant allows direct bidirectional traversal (both forward and backward)?
+(a) Singly Linked List   (b) Doubly Linked List   (c) Linear Array   (d) Simple Stack</h3><p>Correct Option: (b) Doubly Linked List (each node has both prev/left and next/right links).</p></article>
+<article><h3>MCQ 9. In a Circular Linked List implemented using a single rear pointer, the first (front) node is directly accessible as:
+(a) rear   (b) rear.next   (c) null   (d) start.prev</h3><p>Correct Option: (b) rear.next.</p></article>
+<article><h3>MCQ 10. A Binary Tree is a:
+(a) Linear static data structure   (b) Linear dynamic data structure   (c) Non-linear hierarchical data structure   (d) Sequential file</h3><p>Correct Option: (c) Non-linear hierarchical data structure.</p></article>
+<article><h3>MCQ 11. What is the MAXIMUM number of children any node can have in a Binary Tree?
+(a) $1$   (b) $2$   (c) $3$   (d) Unlimited</h3><p>Correct Option: (b) $2$ (left child and right child).</p></article>
+<article><h3>MCQ 12. A node in a Binary Tree with degree $0$ (no children) is called:
+(a) Root node   (b) Internal node   (c) Leaf / External node   (d) Sibling node</h3><p>Correct Option: (c) Leaf / External node.</p></article>
+<article><h3>MCQ 13. How many edges are present in ANY tree containing $N = 25$ nodes?
+(a) $24$   (b) $25$   (c) $26$   (d) $50$</h3><p>Correct Option: (a) $24$ (always $N - 1$ edges).</p></article>
+<article><h3>MCQ 14. What is the maximum number of nodes possible at Level $4$ (with Root at Level $0$) of a Binary Tree?
+(a) $8$   (b) $16$   (c) $31$   (d) $32$</h3><p>Correct Option: (b) $16$ ($2^4 = 16$).</p></article>
+<article><h3>MCQ 15. How many null child pointers exist in ANY Binary Tree with $N = 12$ nodes?
+(a) $11$   (b) $12$   (c) $13$   (d) $24$</h3><p>Correct Option: (c) $13$ (always $N + 1$ null links: $2N - (N - 1) = N + 1$).</p></article>
+<article><h3>MCQ 16. In a Strict (Full) Binary Tree, if there are $7$ internal nodes of degree $2$, how many Leaf (External) nodes MUST there be?
+(a) $6$   (b) $7$   (c) $8$   (d) $14$</h3><p>Correct Option: (c) $8$ (by the identity $n_0 = n_2 + 1$).</p></article>
+<article><h3>MCQ 17. Which traversal of a Binary Search Tree (BST) ALWAYS produces all elements in ascending sorted order?
+(a) Preorder   (b) Inorder   (c) Postorder   (d) Level-order</h3><p>Correct Option: (b) Inorder (Left → Root → Right).</p></article>
+<article><h3>MCQ 18. In which traversal is the Root node ALWAYS visited LAST?
+(a) Preorder   (b) Inorder   (c) Postorder   (d) Breadth-First</h3><p>Correct Option: (c) Postorder (Left → Right → Root).</p></article>
+<article><h3>MCQ 19. Which pair of traversals is ALWAYS sufficient to uniquely reconstruct ANY general Binary Tree?
+(a) Preorder + Postorder   (b) Preorder + Inorder (or Postorder + Inorder)   (c) Inorder alone   (d) Preorder alone</h3><p>Correct Option: (b) Preorder + Inorder (or Postorder + Inorder).</p></article>
+<article><h3>MCQ 20. If a Binary Tree has $15$ nodes and is perfectly balanced (minimum possible height), what is its edge-height (Root at $0$)?
+(a) $2$   (b) $3$   (c) $4$   (d) $7$</h3><p>Correct Option: (b) $3$ ($\lfloor \log_2 15 \rfloor = 3$, corresponding to $4$ levels: $1 + 2 + 4 + 8 = 15$ nodes).</p></article></section></section>
+      </article>
+      <aside>
+        <h2>More in Linked Lists &amp; Binary Trees (Traversals, Reconstruction &amp; BST)</h2>
+        <ul><li><a href="/notes/class-12/isc-class-12-singly-doubly-linked-list-node-architecture-java/">1. Singly &amp; Doubly Linked Lists: Node Architecture, Pointer Rewiring &amp; Arrays vs Lists</a></li><li><a href="/notes/class-12/isc-class-12-linked-list-traversal-methods-count-sum-max-search-java/">2. Master ISC Section C Pattern: All 15 Linked List Traversal Methods Solved</a></li><li><a href="/notes/class-12/isc-class-12-linked-stack-linked-queue-doubly-circular-linked-list-java/">3. Dynamic Linked Classes: LinkedStack, LinkedQueue, Delete Key, Circular &amp; Doubly Linked Lists</a></li><li><a href="/notes/class-12/isc-class-12-binary-tree-terminology-height-depth-formulas/">4. Binary Trees: Complete Terminology, 4 Tree Types &amp; Mathematical Formulas</a></li><li><a href="/notes/class-12/isc-class-12-binary-tree-traversals-reconstruction-bst-java/">5. Tree Traversals (Preorder, Inorder, Postorder), Tree Reconstruction &amp; BST Operations</a></li><li><a href="/notes/class-12/isc-class-12-linked-list-binary-tree-pyqs-mcqs/">6. Complete Practice Bank (ISC Board Tree PYQs Solved + 20 Linked List &amp; Tree MCQs)</a></li></ul>
+      </aside>
+      <p><a href="https://piandpixels.in/notes/class-12/isc-class-12-linked-list-binary-tree-pyqs-mcqs/">Canonical link</a></p>
+    </main></div>
+  </body>
+</html>
