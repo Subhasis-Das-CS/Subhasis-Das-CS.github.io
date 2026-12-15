@@ -2,23 +2,28 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic — Operators, Input (Scanner), Math Library &amp; Errors (ICSE Class 8) | Pi &amp; Pixels</title>
-    <script type="module" crossorigin src="/assets/index-W380O_Rj.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-Ds-L3Zu3.css">
-      <meta name="description" content="Study 2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic under Operators, Input (Scanner), Math Library &amp; Errors for ICSE Class 8 with clear notes, examples, and solved exam questions by Subhasis Das." />
-    <meta name="keywords" content="ICSE Class 8, Pi &amp; Pixels" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+
+    <title>2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic — ICSE Class 8 CS | Pi &amp; Pixels</title>
+    <!-- Open Graph / WhatsApp & Facebook Preview -->
+    <!-- Twitter / X Preview -->
+    <!-- Structured Data: Site Name + Academy + Instructor Entity -->
+    <script type="module" crossorigin src="/assets/index-DSPsliZq.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CdiPgMSu.css">
+      <meta name="description" content="Study 2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic (Operators, Input (Scanner), Math Library &amp; Errors) for ICSE Class 8 Computer Science with clear notes, code examples &amp; solved questions by Subhasis Sir (Subhasis Das)." />
+    <meta name="keywords" content="ICSE Class 8 Computer Science, Subhasis Sir, Pi &amp; Pixels" />
     <link rel="canonical" href="https://piandpixels.in/notes/class-8/c9-op-conditions-modular/" />
     <meta property="og:type" content="article" />
-    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
-    <meta property="og:title" content="2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic — Operators, Input (Scanner), Math Library &amp; Errors (ICSE Class 8) | Pi &amp; Pixels" />
-    <meta property="og:description" content="Study 2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic under Operators, Input (Scanner), Math Library &amp; Errors for ICSE Class 8 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:site_name" content="Pi & Pixels" />
+    <meta property="og:title" content="2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic — ICSE Class 8 CS | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic (Operators, Input (Scanner), Math Library &amp; Errors) for ICSE Class 8 Computer Science with clear notes, code examples &amp; solved questions by Subhasis Sir (Subhasis Das)." />
     <meta property="og:url" content="https://piandpixels.in/notes/class-8/c9-op-conditions-modular/" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic — Operators, Input (Scanner), Math Library &amp; Errors (ICSE Class 8) | Pi &amp; Pixels" />
-    <meta name="twitter:description" content="Study 2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic under Operators, Input (Scanner), Math Library &amp; Errors for ICSE Class 8 with clear notes, examples, and solved exam questions by Subhasis Das." />
-    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"2. Writing Conditions, Divisibility Checks & Basic Modular Arithmetic","description":"Study 2. Writing Conditions, Divisibility Checks & Basic Modular Arithmetic under Operators, Input (Scanner), Math Library & Errors for ICSE Class 8 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-8/c9-op-conditions-modular/","educationalLevel":"ICSE Class 8","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 8 (ICSE)","item":"https://piandpixels.in/notes/class-8/"},{"@type":"ListItem","position":4,"name":"2. Writing Conditions, Divisibility Checks & Basic Modular Arithmetic","item":"https://piandpixels.in/notes/class-8/c9-op-conditions-modular/"}]}]</script>
+    <meta name="twitter:title" content="2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic — ICSE Class 8 CS | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic (Operators, Input (Scanner), Math Library &amp; Errors) for ICSE Class 8 Computer Science with clear notes, code examples &amp; solved questions by Subhasis Sir (Subhasis Das)." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"2. Writing Conditions, Divisibility Checks & Basic Modular Arithmetic","description":"Study 2. Writing Conditions, Divisibility Checks & Basic Modular Arithmetic (Operators, Input (Scanner), Math Library & Errors) for ICSE Class 8 Computer Science with clear notes, code examples & solved questions by Subhasis Sir (Subhasis Das).","url":"https://piandpixels.in/notes/class-8/c9-op-conditions-modular/","educationalLevel":"ICSE Class 8","author":{"@type":"Person","name":"Subhasis Das","alternateName":"Subhasis Sir"},"publisher":{"@type":"EducationalOrganization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 8 (ICSE)","item":"https://piandpixels.in/notes/class-8/"},{"@type":"ListItem","position":4,"name":"2. Writing Conditions, Divisibility Checks & Basic Modular Arithmetic","item":"https://piandpixels.in/notes/class-8/c9-op-conditions-modular/"}]}]</script>
   </head>
   <body>
     <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
@@ -29,8 +34,8 @@
         <span>Operators, Input (Scanner), Math Library &amp; Errors</span>
       </nav>
       <article>
-        <h1>2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic — Class 8 (ICSE) | Pi &amp; Pixels</h1>
-        <p>Complete Class 8 (ICSE) notes on Operators, Input (Scanner), Math Library &amp; Errors: 2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic by Subhasis Das at Pi &amp; Pixels.</p>
+        <h1>2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic — ICSE Class 8 Computer Science</h1>
+        <p>Complete ICSE Class 8 Computer Science notes on Operators, Input (Scanner), Math Library &amp; Errors: 2. Writing Conditions, Divisibility Checks &amp; Basic Modular Arithmetic by Subhasis Sir (Subhasis Das) at Pi &amp; Pixels.</p>
         <section><h2>Relational Conditions (Single Checks)</h2>
 <p>Conditions are boolean expressions that evaluate to either true or false. They are built using relational, logical, and arithmetic operators and are used inside if-else statements, ternary expressions, and loops.</p>
 <table><thead><tr><th>English Statement</th><th>Java Condition</th></tr></thead><tbody><tr><td>A is greater than B / greater than 5</td><td>A &gt; B   |   A &gt; 5</td></tr><tr><td>A is smaller than B / less than 1</td><td>A &lt; B   |   B &lt; 1</td></tr><tr><td>A and B are equal / C equals 2</td><td>A == B   |   C == 2</td></tr><tr><td>A and B are unequal / k is not equal to 3</td><td>A != B   |   k != 3</td></tr><tr><td>n is greater than or equal to 10</td><td>n &gt;= 10</td></tr><tr><td>p is smaller than or equal to k</td><td>p &lt;= k</td></tr><tr><td>Sum of a and b equals 10</td><td>a + b == 10</td></tr></tbody></table></section>

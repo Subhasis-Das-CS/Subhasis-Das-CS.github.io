@@ -2,23 +2,28 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>5. Logic Gates: Basic, XOR/XNOR &amp; Universal Gates (NAND-Only &amp; NOR-Only) — Propositional Logic, Boolean Algebra &amp; Logic Hardware (ISC Class 11) | Pi &amp; Pixels</title>
-    <script type="module" crossorigin src="/assets/index-W380O_Rj.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-Ds-L3Zu3.css">
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+
+    <title>5. Logic Gates: Basic, XOR/XNOR &amp; Universal Gates (NAND-Only &amp; NOR-Only) — ISC Class 11 CS | Pi &amp; Pixels</title>
+    <!-- Open Graph / WhatsApp & Facebook Preview -->
+    <!-- Twitter / X Preview -->
+    <!-- Structured Data: Site Name + Academy + Instructor Entity -->
+    <script type="module" crossorigin src="/assets/index-DSPsliZq.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CdiPgMSu.css">
       <meta name="description" content="Complete ISC Class 11 Computer Science notes on Propositional Logic, Truth Tables, Syllogisms, Boolean Algebra Laws, Algebraic Simplification, Universal NAND/NOR Gates, Half &amp; Full Adders, and 45 solved MCQs." />
-    <meta name="keywords" content="ISC Class 11 Computer Science, Propositional Logic, Boolean Algebra Laws, Syllogisms Modus Ponens Modus Tollens, Universal Gates NAND NOR, Half Adder Full Adder, ISC Class 11, Pi &amp; Pixels" />
+    <meta name="keywords" content="ISC Class 11 Computer Science, Propositional Logic, Boolean Algebra Laws, Syllogisms Modus Ponens Modus Tollens, Universal Gates NAND NOR, Half Adder Full Adder, Subhasis Sir, Pi &amp; Pixels" />
     <link rel="canonical" href="https://piandpixels.in/notes/class-11/c11-logic-gates-universal/" />
     <meta property="og:type" content="article" />
-    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
-    <meta property="og:title" content="5. Logic Gates: Basic, XOR/XNOR &amp; Universal Gates (NAND-Only &amp; NOR-Only) — Propositional Logic, Boolean Algebra &amp; Logic Hardware (ISC Class 11) | Pi &amp; Pixels" />
+    <meta property="og:site_name" content="Pi & Pixels" />
+    <meta property="og:title" content="5. Logic Gates: Basic, XOR/XNOR &amp; Universal Gates (NAND-Only &amp; NOR-Only) — ISC Class 11 CS | Pi &amp; Pixels" />
     <meta property="og:description" content="Complete ISC Class 11 Computer Science notes on Propositional Logic, Truth Tables, Syllogisms, Boolean Algebra Laws, Algebraic Simplification, Universal NAND/NOR Gates, Half &amp; Full Adders, and 45 solved MCQs." />
     <meta property="og:url" content="https://piandpixels.in/notes/class-11/c11-logic-gates-universal/" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="5. Logic Gates: Basic, XOR/XNOR &amp; Universal Gates (NAND-Only &amp; NOR-Only) — Propositional Logic, Boolean Algebra &amp; Logic Hardware (ISC Class 11) | Pi &amp; Pixels" />
+    <meta name="twitter:title" content="5. Logic Gates: Basic, XOR/XNOR &amp; Universal Gates (NAND-Only &amp; NOR-Only) — ISC Class 11 CS | Pi &amp; Pixels" />
     <meta name="twitter:description" content="Complete ISC Class 11 Computer Science notes on Propositional Logic, Truth Tables, Syllogisms, Boolean Algebra Laws, Algebraic Simplification, Universal NAND/NOR Gates, Half &amp; Full Adders, and 45 solved MCQs." />
-    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"5. Logic Gates: Basic, XOR/XNOR & Universal Gates (NAND-Only & NOR-Only)","description":"Complete ISC Class 11 Computer Science notes on Propositional Logic, Truth Tables, Syllogisms, Boolean Algebra Laws, Algebraic Simplification, Universal NAND/NOR Gates, Half & Full Adders, and 45 solved MCQs.","url":"https://piandpixels.in/notes/class-11/c11-logic-gates-universal/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"5. Logic Gates: Basic, XOR/XNOR & Universal Gates (NAND-Only & NOR-Only)","item":"https://piandpixels.in/notes/class-11/c11-logic-gates-universal/"}]}]</script>
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"5. Logic Gates: Basic, XOR/XNOR & Universal Gates (NAND-Only & NOR-Only)","description":"Complete ISC Class 11 Computer Science notes on Propositional Logic, Truth Tables, Syllogisms, Boolean Algebra Laws, Algebraic Simplification, Universal NAND/NOR Gates, Half & Full Adders, and 45 solved MCQs.","url":"https://piandpixels.in/notes/class-11/c11-logic-gates-universal/","educationalLevel":"ISC Class 11","author":{"@type":"Person","name":"Subhasis Das","alternateName":"Subhasis Sir"},"publisher":{"@type":"EducationalOrganization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 11 (ISC)","item":"https://piandpixels.in/notes/class-11/"},{"@type":"ListItem","position":4,"name":"5. Logic Gates: Basic, XOR/XNOR & Universal Gates (NAND-Only & NOR-Only)","item":"https://piandpixels.in/notes/class-11/c11-logic-gates-universal/"}]}]</script>
   </head>
   <body>
     <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
@@ -29,8 +34,8 @@
         <span>Propositional Logic, Boolean Algebra &amp; Logic Hardware</span>
       </nav>
       <article>
-        <h1>5. Logic Gates: Basic, XOR/XNOR &amp; Universal Gates (NAND-Only &amp; NOR-Only) — Class 11 (ISC) | Pi &amp; Pixels</h1>
-        <p>Complete Class 11 (ISC) notes on Propositional Logic, Boolean Algebra &amp; Logic Hardware: 5. Logic Gates: Basic, XOR/XNOR &amp; Universal Gates (NAND-Only &amp; NOR-Only) by Subhasis Das at Pi &amp; Pixels.</p>
+        <h1>5. Logic Gates: Basic, XOR/XNOR &amp; Universal Gates (NAND-Only &amp; NOR-Only) — ISC Class 11 Computer Science</h1>
+        <p>Complete ISC Class 11 Computer Science notes on Propositional Logic, Boolean Algebra &amp; Logic Hardware: 5. Logic Gates: Basic, XOR/XNOR &amp; Universal Gates (NAND-Only &amp; NOR-Only) by Subhasis Sir (Subhasis Das) at Pi &amp; Pixels.</p>
         <section><h2>All Seven Digital Logic Gates (Standard Symbols &amp; Summary)</h2>
 <table><thead><tr><th>Gate</th><th>Category</th><th>Boolean Equation</th><th>Output $= 1$ Condition</th></tr></thead><tbody><tr><td>NOT (Inverter)</td><td>Basic Gate</td><td>$Y = A&#39; = \overline{A}$</td><td>When input $A = 0$.</td></tr><tr><td>AND</td><td>Basic Gate</td><td>$Y = A \cdot B$</td><td>ONLY when ALL inputs are $1$.</td></tr><tr><td>OR</td><td>Basic Gate</td><td>$Y = A + B$</td><td>When AT LEAST ONE input is $1$.</td></tr><tr><td>NAND</td><td>Universal Gate</td><td>$Y = (A \cdot B)&#39; = \overline{A \cdot B} = A&#39; + B&#39;$</td><td>Always $1$ EXCEPT when ALL inputs are $1$ ($0$ only at $1,1$).</td></tr><tr><td>NOR</td><td>Universal Gate</td><td>$Y = (A + B)&#39; = \overline{A + B} = A&#39; \cdot B&#39;$</td><td>$1$ ONLY when ALL inputs are $0$ ($1$ only at $0,0$).</td></tr><tr><td>XOR (Exclusive-OR)</td><td>Derived Gate</td><td>$Y = A \oplus B = A&#39;B + AB&#39;$</td><td>When inputs are DIFFERENT (or an ODD number of inputs are $1$).</td></tr><tr><td>XNOR (Exclusive-NOR)</td><td>Derived Gate</td><td>$Y = A \odot B = AB + A&#39;B&#39;$</td><td>When inputs are EQUAL (or an EVEN number of inputs are $1$).</td></tr></tbody></table></section>
 <section><h2>Combined Truth Table for All Two-Input Logic Gates</h2>

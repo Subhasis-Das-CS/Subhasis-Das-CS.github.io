@@ -2,23 +2,28 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square — Two-Dimensional (2D) Arrays (ICSE Class 10) | Pi &amp; Pixels</title>
-    <script type="module" crossorigin src="/assets/index-W380O_Rj.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-Ds-L3Zu3.css">
-      <meta name="description" content="Study 4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
-    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+
+    <title>4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square — ICSE Class 10 CS | Pi &amp; Pixels</title>
+    <!-- Open Graph / WhatsApp & Facebook Preview -->
+    <!-- Twitter / X Preview -->
+    <!-- Structured Data: Site Name + Academy + Instructor Entity -->
+    <script type="module" crossorigin src="/assets/index-DSPsliZq.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CdiPgMSu.css">
+      <meta name="description" content="Study 4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square (Two-Dimensional (2D) Arrays) for ICSE Class 10 Computer Science with clear notes, code examples &amp; solved questions by Subhasis Sir (Subhasis Das)." />
+    <meta name="keywords" content="ICSE Class 10 Computer Science, Subhasis Sir, Pi &amp; Pixels" />
     <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-arrays2d-special-matrices/" />
     <meta property="og:type" content="article" />
-    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
-    <meta property="og:title" content="4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square — Two-Dimensional (2D) Arrays (ICSE Class 10) | Pi &amp; Pixels" />
-    <meta property="og:description" content="Study 4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:site_name" content="Pi & Pixels" />
+    <meta property="og:title" content="4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square — ICSE Class 10 CS | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square (Two-Dimensional (2D) Arrays) for ICSE Class 10 Computer Science with clear notes, code examples &amp; solved questions by Subhasis Sir (Subhasis Das)." />
     <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-arrays2d-special-matrices/" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square — Two-Dimensional (2D) Arrays (ICSE Class 10) | Pi &amp; Pixels" />
-    <meta name="twitter:description" content="Study 4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
-    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular & Magic Square","description":"Study 4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular & Magic Square under Two-Dimensional (2D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-arrays2d-special-matrices/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular & Magic Square","item":"https://piandpixels.in/notes/class-10/c10-arrays2d-special-matrices/"}]}]</script>
+    <meta name="twitter:title" content="4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square — ICSE Class 10 CS | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square (Two-Dimensional (2D) Arrays) for ICSE Class 10 Computer Science with clear notes, code examples &amp; solved questions by Subhasis Sir (Subhasis Das)." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular & Magic Square","description":"Study 4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular & Magic Square (Two-Dimensional (2D) Arrays) for ICSE Class 10 Computer Science with clear notes, code examples & solved questions by Subhasis Sir (Subhasis Das).","url":"https://piandpixels.in/notes/class-10/c10-arrays2d-special-matrices/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das","alternateName":"Subhasis Sir"},"publisher":{"@type":"EducationalOrganization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular & Magic Square","item":"https://piandpixels.in/notes/class-10/c10-arrays2d-special-matrices/"}]}]</script>
   </head>
   <body>
     <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
@@ -29,8 +34,8 @@
         <span>Two-Dimensional (2D) Arrays</span>
       </nav>
       <article>
-        <h1>4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square — Class 10 (ICSE) | Pi &amp; Pixels</h1>
-        <p>Complete Class 10 (ICSE) notes on Two-Dimensional (2D) Arrays: 4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square by Subhasis Das at Pi &amp; Pixels.</p>
+        <h1>4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square — ICSE Class 10 Computer Science</h1>
+        <p>Complete ICSE Class 10 Computer Science notes on Two-Dimensional (2D) Arrays: 4. Special Matrices: Symmetric, Identity, Diagonal, Sparse, Triangular &amp; Magic Square by Subhasis Sir (Subhasis Das) at Pi &amp; Pixels.</p>
         <section><h2>Quick Reference: All 8 Special Matrix Definitions</h2>
 <table><thead><tr><th>Matrix Type</th><th>Must Be Square?</th><th>Mathematical / Java Condition</th></tr></thead><tbody><tr><td>Symmetric Matrix</td><td>Yes (M × M)</td><td>A = A^T  →  a[i][j] == a[j][i] for all i, j</td></tr><tr><td>Skew-Symmetric Matrix</td><td>Yes (M × M)</td><td>A^T = −A  →  a[i][j] == -a[j][i] for all i, j (forces all diagonal elements to be 0)</td></tr><tr><td>Identity (Unit) Matrix</td><td>Yes (M × M)</td><td>a[i][j] == 1 when i == j, AND a[i][j] == 0 when i != j</td></tr><tr><td>Diagonal Matrix</td><td>Yes (M × M)</td><td>a[i][j] == 0 for ALL non-diagonal positions (i != j)</td></tr><tr><td>Upper Triangular Matrix</td><td>Yes (M × M)</td><td>All elements strictly below primary diagonal are 0: a[i][j] == 0 whenever i &gt; j</td></tr><tr><td>Lower Triangular Matrix</td><td>Yes (M × M)</td><td>All elements strictly above primary diagonal are 0: a[i][j] == 0 whenever i &lt; j</td></tr><tr><td>Sparse Matrix</td><td>No (any R × C)</td><td>Count of 0 elements &gt; Count of non-zero elements (zeros &gt; (R * C) / 2)</td></tr><tr><td>Magic Square</td><td>Yes (M × M)</td><td>Every row sum, every column sum, primary diagonal sum, and secondary diagonal sum are ALL equal</td></tr></tbody></table>
 <aside><strong>SP-Equivalent Matrix (From Test 1 Q3.2):</strong> <p>An R × C matrix is called an SP-Equivalent Matrix if the Sum of all its elements equals the Product of all its elements (e.g., {{1, 2}, {3, 0}} fails since product=0, while {{1, 2}, {1, 4}} has sum=8, product=8!).</p></aside></section>

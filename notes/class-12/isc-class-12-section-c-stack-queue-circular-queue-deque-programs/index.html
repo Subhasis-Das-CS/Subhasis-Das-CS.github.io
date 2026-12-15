@@ -2,23 +2,28 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+
     <title>ISC Section C Stack, Queue, Circular Queue &amp; Deque Programs Solved | Pi &amp; Pixels</title>
-    <script type="module" crossorigin src="/assets/index-W380O_Rj.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-Ds-L3Zu3.css">
+    <!-- Open Graph / WhatsApp & Facebook Preview -->
+    <!-- Twitter / X Preview -->
+    <!-- Structured Data: Site Name + Academy + Instructor Entity -->
+    <script type="module" crossorigin src="/assets/index-DSPsliZq.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CdiPgMSu.css">
       <meta name="description" content="Exact 5-mark ISC Section C solutions for WordPile (Stack), CrateRack (Stack), PrintSpooler (Linear Queue), CircularQueue (front=rear=0), and linear-array Deque (ISC Holder/RingGame pattern)." />
-    <meta name="keywords" content="WordPile ISC Java, CrateRack ISC Stack, PrintSpooler ISC Queue, CircularQueue front=0 rear=0 ISC, ISC Class 12 Computer Science, Stack LIFO Java ISC Section C, Linear Queue vs Circular Queue, Double Ended Queue Deque Java ISC, WordPile CrateRack PrintSpooler ISC, Circular Queue modulo wrap around, ISC Class 12, Pi &amp; Pixels" />
+    <meta name="keywords" content="WordPile ISC Java, CrateRack ISC Stack, PrintSpooler ISC Queue, CircularQueue front=0 rear=0 ISC, ISC Class 12 Computer Science, Stack LIFO Java ISC Section C, Linear Queue vs Circular Queue, Double Ended Queue Deque Java ISC, WordPile CrateRack PrintSpooler ISC, Circular Queue modulo wrap around, Subhasis Sir, Pi &amp; Pixels" />
     <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-section-c-stack-queue-circular-queue-deque-programs/" />
     <meta property="og:type" content="article" />
-    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:site_name" content="Pi & Pixels" />
     <meta property="og:title" content="ISC Section C Stack, Queue, Circular Queue &amp; Deque Programs Solved | Pi &amp; Pixels" />
     <meta property="og:description" content="Exact 5-mark ISC Section C solutions for WordPile (Stack), CrateRack (Stack), PrintSpooler (Linear Queue), CircularQueue (front=rear=0), and linear-array Deque (ISC Holder/RingGame pattern)." />
     <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-section-c-stack-queue-circular-queue-deque-programs/" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="ISC Section C Stack, Queue, Circular Queue &amp; Deque Programs Solved | Pi &amp; Pixels" />
     <meta name="twitter:description" content="Exact 5-mark ISC Section C solutions for WordPile (Stack), CrateRack (Stack), PrintSpooler (Linear Queue), CircularQueue (front=rear=0), and linear-array Deque (ISC Holder/RingGame pattern)." />
-    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"ISC Class 12 Section C Data Structure Programs — 5 Complete Model Solutions","description":"Exact 5-mark ISC Section C solutions for WordPile (Stack), CrateRack (Stack), PrintSpooler (Linear Queue), CircularQueue (front=rear=0), and linear-array Deque (ISC Holder/RingGame pattern).","url":"https://piandpixels.in/notes/class-12/isc-class-12-section-c-stack-queue-circular-queue-deque-programs/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"5. ISC Section C Class-Design Masterclass (WordPile, CrateRack, PrintSpooler, CircularQueue & Deque)","item":"https://piandpixels.in/notes/class-12/isc-class-12-section-c-stack-queue-circular-queue-deque-programs/"}]}]</script>
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"ISC Class 12 Section C Data Structure Programs — 5 Complete Model Solutions","description":"Exact 5-mark ISC Section C solutions for WordPile (Stack), CrateRack (Stack), PrintSpooler (Linear Queue), CircularQueue (front=rear=0), and linear-array Deque (ISC Holder/RingGame pattern).","url":"https://piandpixels.in/notes/class-12/isc-class-12-section-c-stack-queue-circular-queue-deque-programs/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das","alternateName":"Subhasis Sir"},"publisher":{"@type":"EducationalOrganization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"5. ISC Section C Class-Design Masterclass (WordPile, CrateRack, PrintSpooler, CircularQueue & Deque)","item":"https://piandpixels.in/notes/class-12/isc-class-12-section-c-stack-queue-circular-queue-deque-programs/"}]}]</script>
   </head>
   <body>
     <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">

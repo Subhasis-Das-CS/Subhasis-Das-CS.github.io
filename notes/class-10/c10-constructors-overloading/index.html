@@ -2,23 +2,28 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>4. Constructor Overloading (Polymorphism in Constructors) — Constructors (ICSE Class 10) | Pi &amp; Pixels</title>
-    <script type="module" crossorigin src="/assets/index-W380O_Rj.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-Ds-L3Zu3.css">
-      <meta name="description" content="Study 4. Constructor Overloading (Polymorphism in Constructors) under Constructors for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
-    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+
+    <title>4. Constructor Overloading (Polymorphism in Constructors) — ICSE Class 10 CS | Pi &amp; Pixels</title>
+    <!-- Open Graph / WhatsApp & Facebook Preview -->
+    <!-- Twitter / X Preview -->
+    <!-- Structured Data: Site Name + Academy + Instructor Entity -->
+    <script type="module" crossorigin src="/assets/index-DSPsliZq.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CdiPgMSu.css">
+      <meta name="description" content="Study 4. Constructor Overloading (Polymorphism in Constructors) (Constructors) for ICSE Class 10 Computer Science with clear notes, code examples &amp; solved questions by Subhasis Sir (Subhasis Das)." />
+    <meta name="keywords" content="ICSE Class 10 Computer Science, Subhasis Sir, Pi &amp; Pixels" />
     <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-constructors-overloading/" />
     <meta property="og:type" content="article" />
-    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
-    <meta property="og:title" content="4. Constructor Overloading (Polymorphism in Constructors) — Constructors (ICSE Class 10) | Pi &amp; Pixels" />
-    <meta property="og:description" content="Study 4. Constructor Overloading (Polymorphism in Constructors) under Constructors for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:site_name" content="Pi & Pixels" />
+    <meta property="og:title" content="4. Constructor Overloading (Polymorphism in Constructors) — ICSE Class 10 CS | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 4. Constructor Overloading (Polymorphism in Constructors) (Constructors) for ICSE Class 10 Computer Science with clear notes, code examples &amp; solved questions by Subhasis Sir (Subhasis Das)." />
     <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-constructors-overloading/" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="4. Constructor Overloading (Polymorphism in Constructors) — Constructors (ICSE Class 10) | Pi &amp; Pixels" />
-    <meta name="twitter:description" content="Study 4. Constructor Overloading (Polymorphism in Constructors) under Constructors for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
-    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"4. Constructor Overloading (Polymorphism in Constructors)","description":"Study 4. Constructor Overloading (Polymorphism in Constructors) under Constructors for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-constructors-overloading/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"4. Constructor Overloading (Polymorphism in Constructors)","item":"https://piandpixels.in/notes/class-10/c10-constructors-overloading/"}]}]</script>
+    <meta name="twitter:title" content="4. Constructor Overloading (Polymorphism in Constructors) — ICSE Class 10 CS | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 4. Constructor Overloading (Polymorphism in Constructors) (Constructors) for ICSE Class 10 Computer Science with clear notes, code examples &amp; solved questions by Subhasis Sir (Subhasis Das)." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"4. Constructor Overloading (Polymorphism in Constructors)","description":"Study 4. Constructor Overloading (Polymorphism in Constructors) (Constructors) for ICSE Class 10 Computer Science with clear notes, code examples & solved questions by Subhasis Sir (Subhasis Das).","url":"https://piandpixels.in/notes/class-10/c10-constructors-overloading/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das","alternateName":"Subhasis Sir"},"publisher":{"@type":"EducationalOrganization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"4. Constructor Overloading (Polymorphism in Constructors)","item":"https://piandpixels.in/notes/class-10/c10-constructors-overloading/"}]}]</script>
   </head>
   <body>
     <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
@@ -29,8 +34,8 @@
         <span>Constructors</span>
       </nav>
       <article>
-        <h1>4. Constructor Overloading (Polymorphism in Constructors) — Class 10 (ICSE) | Pi &amp; Pixels</h1>
-        <p>Complete Class 10 (ICSE) notes on Constructors: 4. Constructor Overloading (Polymorphism in Constructors) by Subhasis Das at Pi &amp; Pixels.</p>
+        <h1>4. Constructor Overloading (Polymorphism in Constructors) — ICSE Class 10 Computer Science</h1>
+        <p>Complete ICSE Class 10 Computer Science notes on Constructors: 4. Constructor Overloading (Polymorphism in Constructors) by Subhasis Sir (Subhasis Das) at Pi &amp; Pixels.</p>
         <section><h2>What is Constructor Overloading?</h2>
 <p>Defining multiple constructors within the same class — all sharing the class name — with different parameter lists is called Constructor Overloading. It is an example of Compile-Time Polymorphism because the Java compiler decides which constructor to invoke based on the number, data type, or order of arguments passed to new.</p>
 <ul><li>Different number of parameters: Data(), Data(int a), Data(int x, int y)</li><li>Different data types of parameters: Demo(int x), Demo(double x), Demo(String x)</li><li>Different order of parameter types: Demo(int a, double b), Demo(double a, int b)</li><li>Invalid Overloading: Two constructors with the exact same parameter types (even if parameter names differ, e.g., Demo(int a) and Demo(int b)) cause a compile-time error.</li></ul></section>

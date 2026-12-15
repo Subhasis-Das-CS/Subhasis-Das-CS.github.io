@@ -2,23 +2,28 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+
     <title>Circular Queue Modulo Arithmetic, Overflow &amp; Java Code | ISC Class 12 CS</title>
-    <script type="module" crossorigin src="/assets/index-W380O_Rj.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-Ds-L3Zu3.css">
+    <!-- Open Graph / WhatsApp & Facebook Preview -->
+    <!-- Twitter / X Preview -->
+    <!-- Structured Data: Site Name + Academy + Instructor Entity -->
+    <script type="module" crossorigin src="/assets/index-DSPsliZq.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CdiPgMSu.css">
       <meta name="description" content="Visual ring-buffer diagram of a Circular Queue, why linear increment fails, modulo wrap-around formulas, and complete Java code for both ISC pointer conventions." />
-    <meta name="keywords" content="Circular Queue Java ISC, (rear + 1) % size == front, Why rear = rear + 1 fails circular queue, Circular buffer, ISC Class 12 Computer Science, Stack LIFO Java ISC Section C, Linear Queue vs Circular Queue, Double Ended Queue Deque Java ISC, WordPile CrateRack PrintSpooler ISC, Circular Queue modulo wrap around, ISC Class 12, Pi &amp; Pixels" />
+    <meta name="keywords" content="Circular Queue Java ISC, (rear + 1) % size == front, Why rear = rear + 1 fails circular queue, Circular buffer, ISC Class 12 Computer Science, Stack LIFO Java ISC Section C, Linear Queue vs Circular Queue, Double Ended Queue Deque Java ISC, WordPile CrateRack PrintSpooler ISC, Circular Queue modulo wrap around, Subhasis Sir, Pi &amp; Pixels" />
     <link rel="canonical" href="https://piandpixels.in/notes/class-12/isc-class-12-circular-queue-modulo-wrap-around-java/" />
     <meta property="og:type" content="article" />
-    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
+    <meta property="og:site_name" content="Pi & Pixels" />
     <meta property="og:title" content="Circular Queue Modulo Arithmetic, Overflow &amp; Java Code | ISC Class 12 CS" />
     <meta property="og:description" content="Visual ring-buffer diagram of a Circular Queue, why linear increment fails, modulo wrap-around formulas, and complete Java code for both ISC pointer conventions." />
     <meta property="og:url" content="https://piandpixels.in/notes/class-12/isc-class-12-circular-queue-modulo-wrap-around-java/" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Circular Queue Modulo Arithmetic, Overflow &amp; Java Code | ISC Class 12 CS" />
     <meta name="twitter:description" content="Visual ring-buffer diagram of a Circular Queue, why linear increment fails, modulo wrap-around formulas, and complete Java code for both ISC pointer conventions." />
-    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Circular Queues: Eliminating Memory Wastage via Modulo Wrap-Around Arithmetic","description":"Visual ring-buffer diagram of a Circular Queue, why linear increment fails, modulo wrap-around formulas, and complete Java code for both ISC pointer conventions.","url":"https://piandpixels.in/notes/class-12/isc-class-12-circular-queue-modulo-wrap-around-java/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"3. Circular Queues: Modulo Wrap-Around, Eliminating Wastage & Both Conventions","item":"https://piandpixels.in/notes/class-12/isc-class-12-circular-queue-modulo-wrap-around-java/"}]}]</script>
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"Circular Queues: Eliminating Memory Wastage via Modulo Wrap-Around Arithmetic","description":"Visual ring-buffer diagram of a Circular Queue, why linear increment fails, modulo wrap-around formulas, and complete Java code for both ISC pointer conventions.","url":"https://piandpixels.in/notes/class-12/isc-class-12-circular-queue-modulo-wrap-around-java/","educationalLevel":"ISC Class 12","author":{"@type":"Person","name":"Subhasis Das","alternateName":"Subhasis Sir"},"publisher":{"@type":"EducationalOrganization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 12 (ISC)","item":"https://piandpixels.in/notes/class-12/"},{"@type":"ListItem","position":4,"name":"3. Circular Queues: Modulo Wrap-Around, Eliminating Wastage & Both Conventions","item":"https://piandpixels.in/notes/class-12/isc-class-12-circular-queue-modulo-wrap-around-java/"}]}]</script>
   </head>
   <body>
     <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">

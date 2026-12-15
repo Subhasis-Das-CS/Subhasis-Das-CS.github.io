@@ -2,23 +2,28 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) — Introduction to OOP &amp; Java (ICSE Class 9) | Pi &amp; Pixels</title>
-    <script type="module" crossorigin src="/assets/index-W380O_Rj.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-Ds-L3Zu3.css">
-      <meta name="description" content="Study 4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) under Introduction to OOP &amp; Java for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
-    <meta name="keywords" content="ICSE Class 9, Pi &amp; Pixels" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+
+    <title>4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) — ICSE Class 9 CS | Pi &amp; Pixels</title>
+    <!-- Open Graph / WhatsApp & Facebook Preview -->
+    <!-- Twitter / X Preview -->
+    <!-- Structured Data: Site Name + Academy + Instructor Entity -->
+    <script type="module" crossorigin src="/assets/index-DSPsliZq.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CdiPgMSu.css">
+      <meta name="description" content="Study 4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) (Introduction to OOP &amp; Java) for ICSE Class 9 Computer Science with clear notes, code examples &amp; solved questions by Subhasis Sir (Subhasis Das)." />
+    <meta name="keywords" content="ICSE Class 9 Computer Science, Subhasis Sir, Pi &amp; Pixels" />
     <link rel="canonical" href="https://piandpixels.in/notes/class-9/c9-intro-objects-classes/" />
     <meta property="og:type" content="article" />
-    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
-    <meta property="og:title" content="4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) — Introduction to OOP &amp; Java (ICSE Class 9) | Pi &amp; Pixels" />
-    <meta property="og:description" content="Study 4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) under Introduction to OOP &amp; Java for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:site_name" content="Pi & Pixels" />
+    <meta property="og:title" content="4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) — ICSE Class 9 CS | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) (Introduction to OOP &amp; Java) for ICSE Class 9 Computer Science with clear notes, code examples &amp; solved questions by Subhasis Sir (Subhasis Das)." />
     <meta property="og:url" content="https://piandpixels.in/notes/class-9/c9-intro-objects-classes/" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) — Introduction to OOP &amp; Java (ICSE Class 9) | Pi &amp; Pixels" />
-    <meta name="twitter:description" content="Study 4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) under Introduction to OOP &amp; Java for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das." />
-    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"4. Elementary Concepts of Objects & Classes (Blueprint, Instantiation & First Program)","description":"Study 4. Elementary Concepts of Objects & Classes (Blueprint, Instantiation & First Program) under Introduction to OOP & Java for ICSE Class 9 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-9/c9-intro-objects-classes/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"4. Elementary Concepts of Objects & Classes (Blueprint, Instantiation & First Program)","item":"https://piandpixels.in/notes/class-9/c9-intro-objects-classes/"}]}]</script>
+    <meta name="twitter:title" content="4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) — ICSE Class 9 CS | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) (Introduction to OOP &amp; Java) for ICSE Class 9 Computer Science with clear notes, code examples &amp; solved questions by Subhasis Sir (Subhasis Das)." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"4. Elementary Concepts of Objects & Classes (Blueprint, Instantiation & First Program)","description":"Study 4. Elementary Concepts of Objects & Classes (Blueprint, Instantiation & First Program) (Introduction to OOP & Java) for ICSE Class 9 Computer Science with clear notes, code examples & solved questions by Subhasis Sir (Subhasis Das).","url":"https://piandpixels.in/notes/class-9/c9-intro-objects-classes/","educationalLevel":"ICSE Class 9","author":{"@type":"Person","name":"Subhasis Das","alternateName":"Subhasis Sir"},"publisher":{"@type":"EducationalOrganization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 9 (ICSE)","item":"https://piandpixels.in/notes/class-9/"},{"@type":"ListItem","position":4,"name":"4. Elementary Concepts of Objects & Classes (Blueprint, Instantiation & First Program)","item":"https://piandpixels.in/notes/class-9/c9-intro-objects-classes/"}]}]</script>
   </head>
   <body>
     <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
@@ -29,8 +34,8 @@
         <span>Introduction to OOP &amp; Java</span>
       </nav>
       <article>
-        <h1>4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) — Class 9 (ICSE) | Pi &amp; Pixels</h1>
-        <p>Complete Class 9 (ICSE) notes on Introduction to OOP &amp; Java: 4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) by Subhasis Das at Pi &amp; Pixels.</p>
+        <h1>4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) — ICSE Class 9 Computer Science</h1>
+        <p>Complete ICSE Class 9 Computer Science notes on Introduction to OOP &amp; Java: 4. Elementary Concepts of Objects &amp; Classes (Blueprint, Instantiation &amp; First Program) by Subhasis Sir (Subhasis Das) at Pi &amp; Pixels.</p>
         <section><h2>Objects: Real-World &amp; Software Entities</h2>
 <p>An Object is an identifiable real-world or software entity that has a distinct identity, specific characteristics (state/attributes), and actions it can perform (behaviour/methods).</p>
 <ul><li>Three Core Properties of an Object: (1) Identity (unique name distinguishing it from others, e.g., myCar), (2) State / Attributes (data values stored in variables, e.g., color = &quot;Blue&quot;, speed = 60), and (3) Behaviour (functions/methods it can perform, e.g., accelerate(), brake()).</li><li>Instance: An object belonging to a particular class is called an Instance of that class.</li><li>Message Passing: Objects communicate and interact with one another by calling each other’s methods (sending messages).</li></ul></section>

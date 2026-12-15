@@ -2,23 +2,28 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>3. Sorting Algorithms (Selection Sort, Bubble Sort &amp; Parallel Arrays) — One-Dimensional (1D) Arrays (ICSE Class 10) | Pi &amp; Pixels</title>
-    <script type="module" crossorigin src="/assets/index-W380O_Rj.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-Ds-L3Zu3.css">
-      <meta name="description" content="Study 3. Sorting Algorithms (Selection Sort, Bubble Sort &amp; Parallel Arrays) under One-Dimensional (1D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
-    <meta name="keywords" content="ICSE Class 10, Pi &amp; Pixels" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+
+    <title>3. Sorting Algorithms (Selection Sort, Bubble Sort &amp; Parallel Arrays) — ICSE Class 10 CS | Pi &amp; Pixels</title>
+    <!-- Open Graph / WhatsApp & Facebook Preview -->
+    <!-- Twitter / X Preview -->
+    <!-- Structured Data: Site Name + Academy + Instructor Entity -->
+    <script type="module" crossorigin src="/assets/index-DSPsliZq.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CdiPgMSu.css">
+      <meta name="description" content="Study 3. Sorting Algorithms (Selection Sort, Bubble Sort &amp; Parallel Arrays) (One-Dimensional (1D) Arrays) for ICSE Class 10 Computer Science with clear notes, code examples &amp; solved questions by Subhasis Sir (Subhasis Das)." />
+    <meta name="keywords" content="ICSE Class 10 Computer Science, Subhasis Sir, Pi &amp; Pixels" />
     <link rel="canonical" href="https://piandpixels.in/notes/class-10/c10-arrays1d-sorting/" />
     <meta property="og:type" content="article" />
-    <meta property="og:site_name" content="Pi & Pixels — Academy of Computer Science" />
-    <meta property="og:title" content="3. Sorting Algorithms (Selection Sort, Bubble Sort &amp; Parallel Arrays) — One-Dimensional (1D) Arrays (ICSE Class 10) | Pi &amp; Pixels" />
-    <meta property="og:description" content="Study 3. Sorting Algorithms (Selection Sort, Bubble Sort &amp; Parallel Arrays) under One-Dimensional (1D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
+    <meta property="og:site_name" content="Pi & Pixels" />
+    <meta property="og:title" content="3. Sorting Algorithms (Selection Sort, Bubble Sort &amp; Parallel Arrays) — ICSE Class 10 CS | Pi &amp; Pixels" />
+    <meta property="og:description" content="Study 3. Sorting Algorithms (Selection Sort, Bubble Sort &amp; Parallel Arrays) (One-Dimensional (1D) Arrays) for ICSE Class 10 Computer Science with clear notes, code examples &amp; solved questions by Subhasis Sir (Subhasis Das)." />
     <meta property="og:url" content="https://piandpixels.in/notes/class-10/c10-arrays1d-sorting/" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="3. Sorting Algorithms (Selection Sort, Bubble Sort &amp; Parallel Arrays) — One-Dimensional (1D) Arrays (ICSE Class 10) | Pi &amp; Pixels" />
-    <meta name="twitter:description" content="Study 3. Sorting Algorithms (Selection Sort, Bubble Sort &amp; Parallel Arrays) under One-Dimensional (1D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das." />
-    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"3. Sorting Algorithms (Selection Sort, Bubble Sort & Parallel Arrays)","description":"Study 3. Sorting Algorithms (Selection Sort, Bubble Sort & Parallel Arrays) under One-Dimensional (1D) Arrays for ICSE Class 10 with clear notes, examples, and solved exam questions by Subhasis Das.","url":"https://piandpixels.in/notes/class-10/c10-arrays1d-sorting/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das"},"publisher":{"@type":"Organization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"3. Sorting Algorithms (Selection Sort, Bubble Sort & Parallel Arrays)","item":"https://piandpixels.in/notes/class-10/c10-arrays1d-sorting/"}]}]</script>
+    <meta name="twitter:title" content="3. Sorting Algorithms (Selection Sort, Bubble Sort &amp; Parallel Arrays) — ICSE Class 10 CS | Pi &amp; Pixels" />
+    <meta name="twitter:description" content="Study 3. Sorting Algorithms (Selection Sort, Bubble Sort &amp; Parallel Arrays) (One-Dimensional (1D) Arrays) for ICSE Class 10 Computer Science with clear notes, code examples &amp; solved questions by Subhasis Sir (Subhasis Das)." />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"LearningResource","name":"3. Sorting Algorithms (Selection Sort, Bubble Sort & Parallel Arrays)","description":"Study 3. Sorting Algorithms (Selection Sort, Bubble Sort & Parallel Arrays) (One-Dimensional (1D) Arrays) for ICSE Class 10 Computer Science with clear notes, code examples & solved questions by Subhasis Sir (Subhasis Das).","url":"https://piandpixels.in/notes/class-10/c10-arrays1d-sorting/","educationalLevel":"ICSE Class 10","author":{"@type":"Person","name":"Subhasis Das","alternateName":"Subhasis Sir"},"publisher":{"@type":"EducationalOrganization","name":"Pi & Pixels","url":"https://piandpixels.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://piandpixels.in/"},{"@type":"ListItem","position":2,"name":"Study Hub","item":"https://piandpixels.in/notes/"},{"@type":"ListItem","position":3,"name":"Class 10 (ICSE)","item":"https://piandpixels.in/notes/class-10/"},{"@type":"ListItem","position":4,"name":"3. Sorting Algorithms (Selection Sort, Bubble Sort & Parallel Arrays)","item":"https://piandpixels.in/notes/class-10/c10-arrays1d-sorting/"}]}]</script>
   </head>
   <body>
     <div id="root"><main style="max-width:900px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6;">
@@ -29,8 +34,8 @@
         <span>One-Dimensional (1D) Arrays</span>
       </nav>
       <article>
-        <h1>3. Sorting Algorithms (Selection Sort, Bubble Sort &amp; Parallel Arrays) — Class 10 (ICSE) | Pi &amp; Pixels</h1>
-        <p>Complete Class 10 (ICSE) notes on One-Dimensional (1D) Arrays: 3. Sorting Algorithms (Selection Sort, Bubble Sort &amp; Parallel Arrays) by Subhasis Das at Pi &amp; Pixels.</p>
+        <h1>3. Sorting Algorithms (Selection Sort, Bubble Sort &amp; Parallel Arrays) — ICSE Class 10 Computer Science</h1>
+        <p>Complete ICSE Class 10 Computer Science notes on One-Dimensional (1D) Arrays: 3. Sorting Algorithms (Selection Sort, Bubble Sort &amp; Parallel Arrays) by Subhasis Sir (Subhasis Das) at Pi &amp; Pixels.</p>
         <section><h2>Selection Sort vs Bubble Sort (Key Theory &amp; Complexity)</h2>
 <table><thead><tr><th>Feature</th><th>Selection Sort</th><th>Bubble Sort</th></tr></thead><tbody><tr><td>Core Idea</td><td>Finds the minimum (or maximum) element in the unsorted part and swaps it into the beginning of the unsorted part.</td><td>Repeatedly compares adjacent elements (a[j] and a[j+1]) and swaps them if out of order.</td></tr><tr><td>After 1st Pass (Ascending)</td><td>The SMALLEST element reaches index 0 (beginning).</td><td>The LARGEST element bubbles to index n - 1 (end).</td></tr><tr><td>Number of Passes</td><td>n - 1 passes</td><td>n - 1 passes</td></tr><tr><td>Swaps (Exchanges)</td><td>At most 1 swap per pass (max n - 1 swaps total).</td><td>Up to n(n - 1) / 2 swaps in worst case (e.g., for n = 10, max = 45 exchanges).</td></tr><tr><td>Time Complexity</td><td>Best / Average / Worst: O(N²)</td><td>Standard: O(N²); Optimized (with swapped flag): Best Case O(N).</td></tr></tbody></table>
 <aside><strong>Ascending vs Descending in One Character!:</strong> <p>In Selection Sort: use a[j] &lt; a[m] for Ascending, and a[j] &gt; a[m] for Descending. In Bubble Sort: use a[j + 1] &lt; a[j] (or a[j] &gt; a[j + 1]) for Ascending, and a[j + 1] &gt; a[j] (or a[j] &lt; a[j + 1]) for Descending.</p></aside></section>
