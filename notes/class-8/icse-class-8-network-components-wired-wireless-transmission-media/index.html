@@ -2,21 +2,26 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/png" href="/logo.png" />
-    <link rel="apple-touch-icon" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0f172a" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
 
     <title>Network Components &amp; Wired vs Wireless Transmission Media | ICSE Class 8</title>
     <!-- Open Graph / WhatsApp & Facebook Preview -->
     <!-- Twitter / X Preview -->
     <!-- Structured Data: Site Name + Academy + Instructor Entity -->
-    <!-- Instant Pre-React Pi Loader Styles -->
-    <style>html,body{background-color:#020617;margin:0}#pi-boot-loader{z-index:99999;color:#fff;text-align:center;background:radial-gradient(circle at 50% 25%,#0f172a 0%,#020617 75%);flex-direction:column;justify-content:center;align-items:center;padding:24px;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;transition:opacity .24s,visibility .24s;display:flex;position:fixed;inset:0}#pi-boot-loader.pi-boot-hide{opacity:0;visibility:hidden;pointer-events:none}.pi-boot-orbit-wrap{justify-content:center;align-items:center;width:92px;height:92px;display:flex;position:relative}.pi-boot-ring{border:3px solid #38bdf8;border-color:#38bdf8 #2563eb #38bdf829 #38bdf829;border-radius:50%;animation:.85s linear infinite piBootSpin;position:absolute;inset:0}.pi-boot-badge{background:linear-gradient(135deg,#2563eb 0%,#1d4ed8 100%);border-radius:16px;justify-content:center;align-items:center;width:60px;height:60px;animation:1.6s ease-in-out infinite piBootPulse;display:flex;box-shadow:0 12px 30px #2563eb73}.pi-boot-title{letter-spacing:-.01em;margin-top:20px;font-size:20px;font-weight:800}.pi-boot-sub{letter-spacing:.16em;text-transform:uppercase;color:#7dd3fc;margin-top:5px;font-size:11px;font-weight:700}.pi-boot-status{color:#94a3b8;margin-top:14px;font-size:12px;font-weight:500}@keyframes piBootSpin{to{transform:rotate(360deg)}}@keyframes piBootPulse{0%,to{transform:scale(1)}50%{transform:scale(1.06)}}</style>
+    <!-- Instant Pre-React Pi Loader Styles + Android Edge-to-Edge Safe Area Support -->
+    <style>html,body{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom);background-color:#020617;margin:0}#pi-boot-loader{z-index:99999;color:#fff;text-align:center;background:radial-gradient(circle at 50% 25%,#0f172a 0%,#020617 75%);flex-direction:column;justify-content:center;align-items:center;padding:24px;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;transition:opacity .24s,visibility .24s;display:flex;position:fixed;inset:0}#pi-boot-loader.pi-boot-hide{opacity:0;visibility:hidden;pointer-events:none}.pi-boot-orbit-wrap{justify-content:center;align-items:center;width:92px;height:92px;display:flex;position:relative}.pi-boot-ring{border:3px solid #38bdf8;border-color:#38bdf8 #2563eb #38bdf829 #38bdf829;border-radius:50%;animation:.85s linear infinite piBootSpin;position:absolute;inset:0}.pi-boot-badge{background:linear-gradient(135deg,#2563eb 0%,#1d4ed8 100%);border-radius:16px;justify-content:center;align-items:center;width:60px;height:60px;animation:1.6s ease-in-out infinite piBootPulse;display:flex;box-shadow:0 12px 30px #2563eb73}.pi-boot-title{letter-spacing:-.01em;margin-top:20px;font-size:20px;font-weight:800}.pi-boot-sub{letter-spacing:.16em;text-transform:uppercase;color:#7dd3fc;margin-top:5px;font-size:11px;font-weight:700}.pi-boot-status{color:#94a3b8;margin-top:14px;font-size:12px;font-weight:500}@keyframes piBootSpin{to{transform:rotate(360deg)}}@keyframes piBootPulse{0%,to{transform:scale(1)}50%{transform:scale(1.06)}}</style>
     <noscript>
       <style>html,body{background-color:#fff}#pi-boot-loader{display:none!important}</style>
     </noscript>
-    <script type="module" crossorigin src="/assets/index-V5R-IULT.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CsPHlpU1.css">
+    <script type="module" crossorigin src="/assets/index-DGpaYrnV.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DF5rt66u.css">
       <meta name="description" content="Understand what a computer network is, its 5 core components (Sender, Receiver, Message, Medium, Protocol), Analog vs Digital signals, and Wired vs Wireless media." />
     <meta name="keywords" content="Computer network components, Twisted pair Coaxial Optical fiber, Wi-Fi Bluetooth Infrared, ICSE Class 8 Computer Networks, PAN LAN CAN MAN WAN differences, Bus Star Ring Mesh topology diagrams, Hub vs Switch vs Router vs Modem, HTTP FTP TCP IP SMTP IMAP protocols, Cloud Computing Public Private Hybrid SaaS PaaS IaaS, ICSE Class 8 Computer Science, Subhasis Sir, Pi &amp; Pixels" />
     <link rel="canonical" href="https://piandpixels.in/notes/class-8/icse-class-8-network-components-wired-wireless-transmission-media/" />
@@ -113,8 +118,17 @@
           observer.observe(root, { childList: true });
         }
 
-        // Safety fallback so users are never stuck if a network script fails
         setTimeout(hideLoader, 12000);
+
+        // Register lightweight offline-aware PWA Service Worker (production HTTPS only)
+        if (
+          'serviceWorker' in navigator &&
+          (window.location.protocol === 'https:' || window.location.hostname === 'localhost')
+        ) {
+          window.addEventListener('load', function () {
+            navigator.serviceWorker.register('/sw.js').catch(function () {});
+          });
+        }
       })();
     </script>
 

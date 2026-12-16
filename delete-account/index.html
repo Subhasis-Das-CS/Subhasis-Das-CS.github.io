@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Delete Account &amp; Data — Pi &amp; Pixels Student Portal</title>
+    <meta
+      name="description"
+      content="How to permanently delete your Pi &amp; Pixels Student Portal account and associated personal data."
+    />
+    <link rel="canonical" href="https://piandpixels.in/delete-account/" />
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: #f8fafc;
+        color: #0f172a;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        line-height: 1.7;
+      }
+      header {
+        background: linear-gradient(135deg, #020617, #1e3a8a);
+        color: #ffffff;
+        padding: 36px 20px;
+      }
+      .wrap { max-width: 780px; margin: 0 auto; }
+      header a { color: #7dd3fc; text-decoration: none; font-size: 13px; font-weight: 700; }
+      header h1 { margin: 12px 0 6px; font-size: 28px; font-weight: 900; }
+      header p { margin: 0; color: #cbd5e1; font-size: 14px; }
+      main {
+        max-width: 780px;
+        margin: 28px auto 60px;
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 20px;
+        padding: 32px 26px;
+        box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+      }
+      h2 { margin: 24px 0 10px; font-size: 19px; color: #1e3a8a; }
+      h2:first-child { margin-top: 0; }
+      p, li { font-size: 15px; color: #334155; }
+      .cta {
+        display: inline-block;
+        margin-top: 8px;
+        padding: 12px 20px;
+        border-radius: 12px;
+        background: #1d4ed8;
+        color: #ffffff;
+        text-decoration: none;
+        font-weight: 800;
+        font-size: 14px;
+      }
+      .warn {
+        background: #fff1f2;
+        border: 1px solid #fecdd3;
+        border-radius: 14px;
+        padding: 15px 18px;
+        color: #881337;
+        font-size: 14px;
+        margin-top: 16px;
+      }
+      a { color: #1d4ed8; font-weight: 600; }
+      footer { text-align: center; padding: 24px; color: #64748b; font-size: 13px; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <a href="/">&larr; Back to Pi &amp; Pixels</a>
+        <h1>Account &amp; Data Deletion</h1>
+        <p>Pi &amp; Pixels — Student Portal (Web &amp; Android App)</p>
+      </div>
+    </header>
+
+    <main>
+      <h2>Option 1: Instant Self-Service Deletion (Recommended)</h2>
+      <ol>
+        <li>Open the <strong>Pi &amp; Pixels</strong> app or visit <a href="/#/portal">piandpixels.in/#/portal</a> and sign in with your Google account.</li>
+        <li>Open <strong>Profile &amp; Badges</strong> from the left navigation menu.</li>
+        <li>Scroll to <strong>Danger Zone &rarr; Delete My Account</strong>, type <code>DELETE</code> to confirm, and tap <strong>Permanently Delete Account</strong>.</li>
+      </ol>
+      <a class="cta" href="/#/portal">Open Student Portal to Delete Account</a>
+
+      <h2>Option 2: Request Deletion by Email</h2>
+      <p>
+        If you cannot sign in, send an email from your registered Google email address to
+        <a href="mailto:piandpixels@gmail.com?subject=Account%20Deletion%20Request%20-%20Pi%20%26%20Pixels">piandpixels@gmail.com</a>
+        with the subject <strong>&ldquo;Account Deletion Request&rdquo;</strong>. We will verify ownership and permanently remove your account within <strong>7 days</strong>.
+      </p>
+
+      <h2>What Data Is Permanently Deleted</h2>
+      <ul>
+        <li>Your private user record (<code>users/{uid}</code>: Full Name, Email, Phone Number, Class, Board, Streak).</li>
+        <li>Your public community/leaderboard card (<code>public_profiles/{uid}</code>).</li>
+        <li>Your saved MCQ practice progress, bookmarks, XP, and activity log (<code>practice_progress/{uid}</code>).</li>
+        <li>Your Firebase Authentication login record.</li>
+      </ul>
+      <div class="warn">
+        <strong>Note:</strong> Account deletion is permanent and cannot be undone. No personal contact information is retained after deletion.
+      </div>
+    </main>
+
+    <footer>&copy; Pi &amp; Pixels — Academy of Computer Science &bull; <a href="/privacy/">Privacy Policy</a></footer>
+  </body>
+</html>

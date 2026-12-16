@@ -1,0 +1,67 @@
+{
+  "id": "https://piandpixels.in/#/portal",
+  "name": "Pi & Pixels — Student Portal",
+  "short_name": "Pi & Pixels",
+  "description": "ICSE & ISC Computer Science Student Portal by Subhasis Sir — Practice MCQs, Board PYQs (2023–2026), Sample Papers, Logic Gate Lab & Study Hub.",
+  "start_url": "/#/portal",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait-primary",
+  "theme_color": "#0f172a",
+  "background_color": "#020617",
+  "lang": "en-IN",
+  "categories": [
+    "education",
+    "books"
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Board PYQs",
+      "short_name": "PYQs",
+      "url": "/#/portal/pyq-papers",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Logic Gate Lab",
+      "short_name": "Logic Lab",
+      "url": "/#/portal/logic-lab",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
