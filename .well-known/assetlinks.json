@@ -7,8 +7,10 @@
       "namespace": "android_app",
       "package_name": "in.piandpixels.portal",
       "sha256_cert_fingerprints": [
-        
-        "36:03:C7:3D:F0:2E:DB:63:EF:D0:B0:E1:B1:8C:A8:0A:87:70:9E:90:9C:B7:95:A3:1C:DB:4D:F0:65:6A:EF:17"
+        "36:03:C7:3D:F0:2E:DB:63:EF:D0:B0:E1:B1:8C:A8:0A:87:70:9E:90:9C:B7:95:A3:1C:DB:4D:F0:65:6A:EF:17",
+        "DD:11:A0:35:41:CE:6C:40:A4:9F:86:BD:DF:DD:7E:20:B4:72:EF:86:99:9D:01:C8:A5:93:43:32:C5:49:94:34",
+        "D0:33:F4:B5:A6:2C:D0:05:2F:A1:BD:3B:55:28:2B:3B:14:B0:DC:98:1E:C3:56:C9:41:C5:CD:26:99:FF:F0:05",
+        "8F:AD:62:CB:5B:F5:CE:5B:12:AA:2C:EF:24:DE:2A:E8:FF:51:1A:89:21:B3:D1:DC:9A:19:65:74:23:13:CD:C9"
       ]
     }
   }
