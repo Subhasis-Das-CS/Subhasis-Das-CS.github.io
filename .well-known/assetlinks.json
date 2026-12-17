@@ -7,8 +7,8 @@
       "namespace": "android_app",
       "package_name": "in.piandpixels.portal",
       "sha256_cert_fingerprints": [
-        "REPLACE_WITH_PLAY_APP_SIGNING_SHA256_FROM_PLAY_CONSOLE",
-        "REPLACE_WITH_LOCAL_UPLOAD_KEY_SHA256_FROM_BUBBLEWRAP"
+        
+        "2D:51:83:8B:D3:E0:33:C7:02:4B:88:86:48:D8:02:7A:A4:23:EA:8F:A2:64:44:E5:DD:1B:A3:5E:6D:8A:CC:F8"
       ]
     }
   }
