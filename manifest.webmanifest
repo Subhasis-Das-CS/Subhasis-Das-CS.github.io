@@ -1,9 +1,9 @@
 {
-  "id": "https://piandpixels.in/#/portal",
+  "id": "https://piandpixels.in/?app=portal",
   "name": "Pi & Pixels — Student Portal",
   "short_name": "Pi & Pixels",
   "description": "ICSE & ISC Computer Science Student Portal by Subhasis Sir — Practice MCQs, Board PYQs (2023–2026), Sample Papers, Logic Gate Lab & Study Hub.",
-  "start_url": "/#/portal",
+  "start_url": "/?app=portal",
   "scope": "/",
   "display": "standalone",
   "display_override": [
@@ -42,7 +42,7 @@
     {
       "name": "Board PYQs",
       "short_name": "PYQs",
-      "url": "/#/portal/pyq-papers",
+      "url": "/?app=portal#/portal/pyq-papers",
       "icons": [
         {
           "src": "/icons/icon-192.png",
@@ -54,7 +54,7 @@
     {
       "name": "Logic Gate Lab",
       "short_name": "Logic Lab",
-      "url": "/#/portal/logic-lab",
+      "url": "/?app=portal#/portal/logic-lab",
       "icons": [
         {
           "src": "/icons/icon-192.png",
