@@ -178,7 +178,7 @@
 
         // Register lightweight offline-aware PWA Service Worker (production HTTPS only)
         if (
-          'serviceWorker' in navigator &&
+          'serviceWorker' in navigator &&A
           (window.location.protocol === 'https:' || window.location.hostname === 'localhost')
         ) {
           window.addEventListener('load', function () {
