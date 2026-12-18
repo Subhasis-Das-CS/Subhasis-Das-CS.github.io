@@ -1,4 +1,12 @@
 /* global importScripts, firebase, clients */
+self.addEventListener('install', () => {
+  self.skipWaiting();
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(self.clients.claim());
+});
+
 importScripts('https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js');
 importScripts('https://www.gstatic.com/firebasejs/10.14.1/firebase-messaging-compat.js');
 
@@ -22,7 +30,7 @@ messaging.onBackgroundMessage((payload) => {
     'Open the Student Portal to view the latest update.';
   const url = payload.data?.url || 'https://piandpixels.in/#/portal';
 
-  self.registration.showNotification(title, {
+  return self.registration.showNotification(title, {
     body,
     icon: '/icons/icon-192.png',
     badge: '/icons/icon-192.png',
@@ -37,10 +45,12 @@ self.addEventListener('notificationclick', (event) => {
   const targetUrl = event.notification.data?.url || 'https://piandpixels.in/#/portal';
 
   event.waitUntil(
-    clients.matchAll({ type: 'window', includeUncontrolled: true }).then((windowClients) => {
+    clients.matchAll({ type: 'window', includeUncontrolled: true }).then(async (windowClients) => {
       for (const client of windowClients) {
         if (client.url.startsWith('https://piandpixels.in') && 'focus' in client) {
-          client.navigate(targetUrl);
+          if ('navigate' in client) {
+            await client.navigate(targetUrl).catch(() => {});
+          }
           return client.focus();
         }
       }
